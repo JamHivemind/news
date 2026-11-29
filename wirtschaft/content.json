@@ -1,84 +1,112 @@
 {
-  "date": "2026-11-28",
-  "intro": "Der Bundestag hat den Haushalt 2027 mit hoher Neuverschuldung beschlossen, die Metallbranche einigt sich im Tarifstreit, und der Arbeitsmarkt bleibt trotz leichtem Rückgang schwach.",
+  "date": "2026-11-29",
+  "intro": "Zum Wochenende rücken Preise in den Fokus: Der Spritpreisdeckel soll kommen, und Ökonomen warnen vor wieder steigender Inflation. Am Arbeitsmarkt bleibt es schwierig.",
   "top": [
     {
-      "title": "Metall-Tarifstreit: Einigung mit mehr Spielraum für Firmen",
-      "text": "Arbeitgeber und IG Metall haben sich in der Metall- und Elektroindustrie geeinigt. Firmen sollen künftig in bestimmten Fällen Mehrarbeit ohne zusätzlichen Lohn und auch Lohnverzicht vereinbaren können. Die IG Metall betont, dass die 35-Stunden-Woche grundsätzlich bleibt. Für Beschäftigte heißt das: Je nach Betrieb können sich Arbeitszeit und Bezahlung verändern.",
-      "url": "https://www.spiegel.de/wirtschaft/ig-metall-und-arbeitgeber-einigen-sich-in-tarifstreit-a-152b7f28-1470-44a8-9958-c6fe9db5d584#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Arbeit & Soziales"
+      "title": "Spritpreisdeckel soll ab 4. Januar gelten",
+      "text": "Statt des Tankrabatts soll ein Spritpreisdeckel kommen, also eine Obergrenze für die Margen beim Sprit. Er soll schon zu Jahresbeginn greifen und könnte länger dauern. Die Mineralölwirtschaft warnt vor Engpässen. Der SPD dürften die zugestandenen Margen noch zu hoch sein.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/nach-tankrabatt-spritpreisdeckel-nimmt-gestalt-an-accg-201726134.html",
+      "source": "FAZ",
+      "category": "Energie"
     },
     {
-      "title": "Arbeitslosenzahl sinkt im November nur leicht",
-      "text": "Die übliche Herbstbelebung am Arbeitsmarkt ist größtenteils ausgeblieben. Im November ging die Zahl der Arbeitslosen nur leicht zurück, obwohl es der Wirtschaft zuletzt etwas besser ging. Für Jobsuchende bleiben die Chancen damit schwierig.",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html",
-      "source": "tagesschau Wirtschaft",
-      "category": "Arbeit & Soziales"
+      "title": "Warum die Preise wieder stärker steigen könnten",
+      "text": "Die Inflation ist niedriger als 2022 und 2023. Doch höhere Preiserwartungen der Firmen und steigende Erzeugerpreise (Preise ab Fabrik) geben Anlass zur Sorge. Dazu passt die EZB-Umfrage: Verbraucher nahmen im Oktober deutlich mehr Inflation wahr und erwarten mehr für die kommenden zwölf Monate.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
+      "source": "tagesschau",
+      "category": "Konjunktur"
     },
     {
-      "title": "Bundestag beschließt Haushalt 2027 mit 210 Mrd. Euro neuen Schulden",
-      "text": "Der Bundestag hat den Bundeshaushalt 2027 mit den Stimmen der schwarz-roten Koalition beschlossen. Er sieht Ausgaben von 555,9 Milliarden Euro vor, die Neuverschuldung liegt bei mehr als 210 Milliarden Euro. Der Bund nimmt also deutlich mehr Kredit auf, als er über Steuern deckt.",
-      "url": "https://www.handelsblatt.com/video/politik/etat-210-milliarden-euro-neue-schulden-bundestag-verabschiedet-haushalt-fuer-2027/100273360.html",
-      "source": "Handelsblatt",
-      "category": "Politik & Handel"
+      "title": "SAP streicht 10.000 Stellen",
+      "text": "Laut FAZ zeigt der Stellenabbau bei SAP, dass KI selbst hoch bezahlte frühere Spezialisten überflüssig machen kann. Für Beschäftigte in der IT ist das ein Signal, Weiterbildung ernst zu nehmen.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/sap-streicht-10-000-stellen-macht-ki-selbst-spezialisten-ueberfluessig-201723633.html",
+      "source": "FAZ",
+      "category": "Arbeit & Soziales"
     }
   ],
   "entries": [
     {
-      "title": "EU-Sondergipfel zum Haushalt endet vorzeitig ohne Einigung",
-      "summary": "Die 27 Staats- und Regierungschefs lagen beim langfristigen EU-Haushalt weit auseinander. Laut Kanzler Merz fiel deshalb der zweite Gipfeltag aus.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
-      "source": "tagesschau Wirtschaft",
+      "title": "VW-Tarifstreit: Lies kritisiert den Konzern",
+      "summary": "VW plant Nullrunden, weniger Zulagen und flexiblere Arbeitszeiten. Niedersachsens Ministerpräsident Lies nennt das Vorgehen „keine Art des Umgangs“. Die Zeichen stehen auf Konflikt.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/autokonzern-in-der-krise-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs/100273474.html",
+      "source": "Handelsblatt",
+      "category": "Unternehmen"
+    },
+    {
+      "title": "DAX setzt Erholung fort",
+      "summary": "Dank starker US-Börsen am Black Friday konnte der DAX seine Erholung nach einer tiefroten Vorwoche fortsetzen.",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
+      "source": "tagesschau",
+      "category": "Börse & Märkte"
+    },
+    {
+      "title": "ifo-Umfrage: Wirtschaft gibt Bundesregierung Note 4,5",
+      "summary": "Die deutsche Wirtschaft bewertet die Arbeit der Bundesregierung nur mit 4,5, also fast mangelhaft.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTERQWFROUkRuT19DTUdiaU1wdmdBQVRULUNISzVEVXVSWDRzcmlwcTJFQWx3LWtLbDRDd2dBeGJuVWJqNE1rZG1oSkhsYlpXRHlOYzlwR0Z1MXdrVzBfOVZqWmlWZ2NZRWx2TERZRnp6ejZSbU9NMUlQT3BvLVJHS3N6M1hwQ2hiekRValR3WUh1Vm5wSng5cG1adWNXaHpJSlNMd0tDMTEtaWVxY29LY3o0Rzl2Zw?oc=5",
+      "source": "WirtschaftsWoche",
       "category": "Politik & Handel"
     },
     {
-      "title": "Reallöhne wachsen im Sommer langsamer",
-      "summary": "Nach Abzug der Inflation blieb im Sommer ein Lohnplus von 1,3 Prozent. Das ist so wenig wie zuletzt Anfang 2025.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZHdacHBzenZRazI5TG9pb1h4ZHhwN0R6Wi1VRmhJNGZ1d0VXOWJXZkw1RG9iLVlWSzRaaHJ6OXFkNzVRQ3BfWFRPbVc0bDJyNElNb3VSR3FBLVUyYWhtMzNhak9iTDUyVHVvdTFwZHdoWmVtTEdxaG8tN1Zicnd6ei1kaldGbU5JaFJROWYyUFFPcHhvSFgyWlRoNkF5UE1hRjFnSVRBd0kxbVRHX2tKeXQtMm9pZEtNSl9xVk96NVpTMlk?oc=5",
-      "source": "tagesschau Wirtschaft",
-      "category": "Konjunktur"
-    },
-    {
-      "title": "Wofür steht der künftige EZB-Präsident Hernández de Cos?",
-      "summary": "Der Spanier ist 55 und bringt viel geldpolitische Erfahrung mit. Tagesschau fragt, welchen Kurs die Europäische Zentralbank unter ihm nehmen könnte.",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/nachfolger-ezb-de-cos-portrait-100.html",
-      "source": "tagesschau Wirtschaft",
-      "category": "Zinsen & Geldpolitik"
-    },
-    {
-      "title": "SAP erwägt Abbau von mehr als 10.000 Stellen",
-      "summary": "Laut Berichten lässt der Softwarekonzern Pläne für einen umfangreichen Stellenabbau erarbeiten. Hintergrund ist der Druck durch künstliche Intelligenz auf das Geschäftsmodell.",
-      "url": "https://www.spiegel.de/wirtschaft/sap-erwaegt-den-abbau-von-mehr-als-10-000-stellen-a-c4a7caff-a097-4ccb-867a-da1e469855fc#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Unternehmen"
-    },
-    {
-      "title": "Uber übernimmt fast 90 Prozent von Delivery Hero",
-      "summary": "Die milliardenschwere Übernahme des Berliner Essenskuriers durch Uber ist fast abgeschlossen.",
-      "url": "https://www.spiegel.de/wirtschaft/uber-sichert-sich-fast-90-prozent-der-anteile-von-delivery-hero-a-e3ce4aeb-2c38-4e99-9069-dc1159a62ca3#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Unternehmen"
-    },
-    {
-      "title": "Rente: Schweitzer schickt Entwurf ohne Abstimmung los",
-      "summary": "Arbeitsminister Schweitzer hat einen Rentenentwurf ohne Abstimmung an die anderen Ministerien gegeben. Die Aufregung in der Koalition ist groß.",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/rente-riskanter-alleingang-von-arbeitsminister-alexander-schweitzer-a-778dd4a2-450d-4c05-8c27-9a8603ce449b#ref=rss",
-      "source": "Spiegel Wirtschaft",
+      "title": "Arbeitsmarkt: Herbstbelebung stoppt den Abwärtstrend nicht",
+      "summary": "Auch die übliche Herbstbelebung bremst den negativen Trend am Arbeitsmarkt nicht, berichtet der Spiegel.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV25BX0Raa1VwSjRiVTlfeUM2clBNSllYQjRNZGY2VG1OeFlvRERvMjVsWGdVUVNmaUtUaS1uUWo2NERscTlmemxTcEpQYU9NXzhXVm5WYk1weVVlMG9RQmxidFh3ZkozcDZqZ1g4QTJlb3lfSHZ3bG5HTVhpTDJ0Ulh6UXdMYTdXWTdNNDlMaTZMeko5bEFES0lqNXNxTTZfMWI1TVg2NW43S2ZMcGIyYW5GQWFrNXoxVkJfektldTVYaHkwNkYtc0ZuNWVPYUMy?oc=5",
+      "source": "Spiegel",
       "category": "Arbeit & Soziales"
     },
     {
-      "title": "Rheinmetall senkt Prognose wegen verzögerter Aufträge",
-      "summary": "Der Rüstungskonzern kappt seine Jahresprognose und ist auch bei den Mittelfristzielen vorsichtiger. Auf dem Kapitalmarkttag kam das bei Anlegern gut an.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-senkt-ziele-armin-papperger-will-konservativer-planen-201723237.html",
-      "source": "FAZ Wirtschaft",
+      "title": "Arbeitslosigkeit bei Schwerbehinderten auf Rekordhoch",
+      "summary": "2025 lag die Arbeitslosenquote bei Menschen mit Schwerbehinderung bei zwölf Prozent, fast doppelt so hoch wie im Gesamtmarkt.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
+      "source": "tagesschau",
+      "category": "Arbeit & Soziales"
+    },
+    {
+      "title": "Fachkräftemangel: Firmen setzen auf Weiterbildung",
+      "summary": "Der demografische Wandel trifft den Arbeitsmarkt stärker. Auch gezielte Zuwanderung gleicht den Mangel nicht mehr aus, deshalb bilden viele Firmen ihr Personal weiter.",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/demografie-fachkraefte-weiterbildung-100.html",
+      "source": "tagesschau",
+      "category": "Arbeit & Soziales"
+    },
+    {
+      "title": "Bundeshaushalt 2027 ist beschlossen",
+      "summary": "Der Haushalt 2027 ist der größte in der Geschichte der Bundesrepublik. Der Spiegel zeigt in vier Grafiken, wohin das Geld fließt.",
+      "url": "https://www.spiegel.de/wirtschaft/service/bundeshaushalt-2027-diese-vier-grafiken-zeigen-wohin-ihr-steuergeld-fliesst-a-a443d60d-a93e-4300-bae9-f4bcd3d9c995#ref=rss",
+      "source": "Spiegel",
+      "category": "Politik & Handel"
+    },
+    {
+      "title": "Wirtschaftsrat warnt vor Haushaltskrise 2028",
+      "summary": "Der Präsident des Wirtschaftsrats, Wolfgang Steiger, fordert von Kanzler Merz Reformen und kritisiert den SPD-Steuerkurs.",
+      "url": "https://nius.de/wirtschaft/wirtschaftsrat-boss-steiger-so-kann-es-nicht-weitergehen",
+      "source": "NIUS",
+      "category": "Politik & Handel"
+    },
+    {
+      "title": "Klavierbauer Sauter stellt Insolvenzantrag",
+      "summary": "Die Firma aus Baden-Württemberg baut seit mehr als 200 Jahren Flügel und Klaviere. Jetzt hat sie Insolvenz beantragt.",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/sauter-klavierbauer-stellt-insolvenzantrag-a-a3df64ca-76e0-4225-8baf-a40c22fb35f0#ref=rss",
+      "source": "Spiegel",
       "category": "Unternehmen"
     },
     {
-      "title": "Billigflieger Norse Atlantic meldet Insolvenz an",
-      "summary": "Die Airline streicht alle Flüge, 1.071 Beschäftigte sind betroffen. Hohe Kerosinpreise belasten laut Handelsblatt die ganze Branche.",
-      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/norse-atlantic-billigflieger-streicht-alle-fluege-und-beantragt-insolvenz/100273357.html",
-      "source": "Handelsblatt",
+      "title": "Handgepäck: Nur eine Tasche pro Passagier",
+      "summary": "Das Oberlandesgericht Frankfurt erlaubt Fluggästen nur eine Tasche als Handgepäck. Die Regeln legt jede Airline selbst fest.",
+      "url": "https://www.spiegel.de/wirtschaft/service/handgepaeck-oberlandesgericht-frankfurt-am-main-erlaubt-nur-eine-tasche-pro-passagier-a-1642d5d5-9ff0-4170-a85d-f224a9b9e54d#ref=rss",
+      "source": "Spiegel",
+      "category": "Unternehmen"
+    },
+    {
+      "title": "EU-Kommission will Plug-in-Hybrid-Herstellern mehr Zeit geben",
+      "summary": "Die EU-Kommission will für Hersteller von Plug-in-Hybriden Fristen verlängern.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3NsMm5GbG9vS1lISkY1SjdKUWE2VFVBa1dtTjM2WW02dWdoa3g1X3M1cEdoNGQwVl9SZlllLW05eHFzOGU0enlOZXY5Z21iU1hyMFhkT1Y3WlBpWVdXT3dHcUFVbVpWSVhOSUlHSW53cWNXSUxrNlRISTR0WnVGR3llSElmVE92d3JYUmMwSG5iOGdmOEJ6Rm9nOEVkM3JVVVRoRk8wYWIwNDNRTlIwNHRtYzRBNm82YTJyYmpMT2xZdjNnRWZCM0xZNWJqcUww?oc=5",
+      "source": "Allgemeine Zeitung",
+      "category": "Politik & Handel"
+    },
+    {
+      "title": "Tesla will in Grünheide ab 2029 autonome Autos bauen",
+      "summary": "Werkleiter André Thierig nennt Deutschland einen guten Produktionsstandort. Das Werk will schon 2029 vollautonome Fahrzeuge bauen.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-macht-der-tesla-werkleiter-andre-thierig-wenn-autonome-fahrzeuge-keine-zulassung-bekommen-accg-201711989.html",
+      "source": "FAZ",
       "category": "Unternehmen"
     }
   ]
