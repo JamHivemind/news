@@ -1,17 +1,102 @@
 {
-  "date": "2026-11-29",
-  "intro": "Israel sucht nach der Wahl eine Regierung, ein Bericht über Starlink im Iran-Krieg sorgt für Wirbel und die Ukraine wird weiter angegriffen. Aus dem Hamburger Hafen kommen Nachrichten zur Börse und zu Kooperationen.",
+  "date": "2026-11-30",
+  "intro": "Spanien hat nach rechts gewählt, im Golf von Hormus spitzt sich der Streit zwischen den USA und dem Iran weiter zu, und Israel stimmt erstmals einer Friedenstruppe für Gaza zu.",
   "regionen": {
-    "Europa": "In Georgien und Albanien gehen Menschen gegen ihre Regierungen auf die Straße, in der Ukraine gehen die russischen Angriffe weiter.",
-    "Nahost": "Israel verhandelt über eine Rotation im Amt des Regierungschefs, acht Staaten fordern eine Palästinenserwahl bis Ende März.",
-    "Asien": "In Myanmar trifft ein Luftangriff eine Dorfschule, in Taiwan bleibt Taipeh in Oppositionshand.",
-    "Amerika": "Los Angeles erlebt ein Erdbeben der Stärke 5,0, die WHO fordert ein Ende der US-Sanktionen gegen Kuba."
+    "Europa": "Spanien wird künftig wohl von den Konservativen mit Unterstützung der Rechtspopulisten regiert, in Albanien gibt es erneut gewaltsame Proteste, und vor Kreta greifen Küstenwache und Frontex rund 1.200 Migranten auf.",
+    "Nahost": "Israel billigt eine internationale Truppe für Gaza, die Regierungsbildung in Israel stockt, und im Golf von Hormus fängt das US-Militär nach eigenen Angaben iranische Minenlegung-Versuche ab.",
+    "Asien": "In Myanmar töten Luftangriffe des Militärs viele Zivilisten, und in Ostafghanistan sterben bei einer Explosion neben einer Schule Kinder und Jugendliche.",
+    "Amerika": "Ein Erdbeben der Stärke 5,0 erschüttert Los Angeles und beschädigt unter anderem den Flughafen.",
+    "Afrika": "In der Demokratischen Republik Kongo sind laut Regierung über 6.000 Menschen an Ebola gestorben."
   },
   "top": [
     {
-      "title": "Israel: Netanjahu bietet Rivalen Eisenkot das Amt zuerst an",
-      "text": "Vier Wochen nach der Wahl ringt Israel um eine Regierung. Ministerpräsident Netanjahu hat seinem Rivalen Gadi Eisenkot eine Rotation angeboten: Beide wechseln sich im Amt ab, Eisenkot dürfte als Erster Regierungschef werden. Netanjahu begründet das mit dem „Ausmaß der existenziellen Bedrohung“. Heute wollen sich beide treffen, Eisenkot hat laut BBC eine Woche, um eine Regierung zu bilden.",
-      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+      "title": "Spanien wählt rechts: Konservative vorn, Sánchez räumt Niederlage ein",
+      "text": "Bei der vorgezogenen Wahl liegt die konservative Volkspartei klar vorn. Ministerpräsident Pedro Sánchez von den Sozialisten hat seine Niederlage eingeräumt. Für eine Mehrheit sind die Konservativen laut Berichten auf die Rechtspopulisten von Vox angewiesen. Spanien ist damit nach acht Jahren wieder konservativ geführt.",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "source": "tagesschau",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Spanien",
+        "lat": 40.42,
+        "lon": -3.7
+      },
+      "hamburg": "Spanien ist EU-Partner, daher zählt auch für Deutschland, wie die neue Regierung in Brüssel auftritt.",
+      "stimmen": [
+        {
+          "source": "Spiegel",
+          "richtung": "links",
+          "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss"
+        },
+        {
+          "source": "BBC",
+          "richtung": "mitte",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b0c794ca31ad7ed7343de32/wahl-in-spanien-rechtsbuendnis-holt-die-absolute-mehrheit-sozialist-sanchez-abgewaehlt.html"
+        }
+      ]
+    },
+    {
+      "title": "Hormus: US-Militär stoppt iranische Minenleger",
+      "text": "Der Iran hat nach Angaben der USA versucht, Seeminen in der Straße von Hormus zu legen. Das US-Militär schoss eine iranische Drohne ab. Die Meerenge ist seit Monaten ein zentrales Konfliktfeld im Iran-Krieg. Reuters meldet außerdem, die USA hätten ein Schiff außer Gefecht gesetzt, das Iran verlassen wollte.",
+      "url": "https://www.welt.de/politik/ausland/article6b0d00ac741a4ef94784d30a/drohnen-abschuss-konflikt-in-strasse-von-hormus-us-militaer-hindert-iran-am-auslegen-von-seeminen.html",
+      "source": "WELT",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Straße von Hormus",
+        "lat": 26.57,
+        "lon": 56.25
+      },
+      "hamburg": "Durch die Straße von Hormus läuft ein großer Teil des Öltransports. Spannungen dort können sich auf Öl- und Spritpreise auch in Deutschland auswirken.",
+      "stimmen": [
+        {
+          "source": "Reuters",
+          "richtung": "mitte",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Israel stimmt Friedenstruppe für Gaza zu",
+      "text": "US-Präsident Trump und sein „Friedensrat“ wollen mit internationalen Truppen die Waffenruhe im Gazastreifen absichern. Israel hat erstmals der Stationierung einer solchen Stabilisierungstruppe zugestimmt, laut Deutschlandfunk in begrenztem Umfang. Das ist ein Schritt, aber noch kein Ende der Gewalt.",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+      "source": "tagesschau",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Gazastreifen",
+        "lat": 31.5,
+        "lon": 34.47
+      },
+      "stimmen": [
+        {
+          "source": "Deutschlandfunk",
+          "richtung": "mitte",
+          "url": "https://www.deutschlandfunk.de/israel-billigt-begrenzten-einsatz-internationaler-truppen-im-gazastreifen-100.html"
+        },
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b0cc74da31ad7ed7343e0e6/druck-aus-usa-israels-kabinett-billigt-entsendung-einer-friedenstruppe-nach-gaza.html"
+        },
+        {
+          "source": "NZZ",
+          "richtung": "rechts",
+          "url": "https://www.nzz.ch/international/auf-druck-der-usa-israel-billigt-entsendung-einer-friedenstruppe-nach-gaza-ld.10078244"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "title": "Israel: Netanjahu und Eisenkot ohne Einigung",
+      "summary": "Die Gespräche über eine Einheitsregierung in Israel enden ohne Ergebnis. Die Regierungsbildung stockt weiter.",
+      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
       "source": "tagesschau",
       "category": "Weltpolitik",
       "art": "politik",
@@ -19,24 +104,12 @@
         "name": "Israel",
         "lat": 31.77,
         "lon": 35.22
-      },
-      "stimmen": [
-        {
-          "source": "Süddeutsche Zeitung",
-          "richtung": "links",
-          "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-news-israel-netanjahu-eisenkot-angebot-abwechseln-regierungsfuehrung-li.3586371"
-        },
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      }
     },
     {
-      "title": "Iran soll Starlink für Angriffe auf US-Truppen genutzt haben",
-      "text": "Laut „Washington Post“ hat das iranische Militär den Satelliten-Internetdienst Starlink von Elon Musk für Angriffe auf US-Ziele genutzt. Musk soll über die Neuigkeit sehr verärgert sein. WELT schreibt, die US-Regierung habe zuvor Tausende Starlink-Terminals in den Iran schmuggeln lassen. Der Bericht stammt aus einer einzigen Quelle und ist nicht unabhängig bestätigt.",
-      "url": "https://www.spiegel.de/ausland/iran-militaer-soll-starlink-fuer-angriffe-auf-us-truppen-genutzt-haben-a-f885d5ea-15cf-43d6-9829-062d94477d19#ref=rss",
+      "title": "Streit um Starlink: Nutzte der Iran Musks Satellitendienst im Krieg?",
+      "summary": "Ein US-Medienbericht behauptet, der Iran habe Starlink bei Angriffen auf US-Truppen genutzt. SpaceX weist das zurück und nennt den Bericht „offensichtlich falsch“.",
+      "url": "https://www.spiegel.de/ausland/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink-a-271c9733-a810-4314-9281-ad1378139573#ref=rss",
       "source": "Spiegel",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
@@ -44,65 +117,39 @@
         "name": "Iran",
         "lat": 35.69,
         "lon": 51.39
-      },
-      "stimmen": [
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b0b75f57df78695bac97543/hegseth-bericht-musk-angeblich-wuetend-iran-nutzte-starlink-gegen-us-truppen.html"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-usa-wehren-offenbar-drohnen-an-militaerbasis-ab-iran-unter-verdacht-faz-200583539.html"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: Neue russische Angriffe, Selenskyj weitet Zensur aus",
-      "text": "Bei russischen Angriffen in der Ukraine starben mindestens acht Menschen, in Kiew eine Frau, vier Menschen wurden verletzt. Russland meldet zwei Tote in besetzten Gebieten und mehr als 1.200 abgefangene ukrainische Drohnen. Zugleich verbietet Präsident Selenskyj Berichte über Schäden an kritischer Infrastruktur, etwa Energieanlagen.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "stimmen": [
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b0b1b7dd6d8a1d6fd2ebe3a/ukraine-krieg-selenskyj-weitet-militaerzensur-aus-berichte-ueber-schaeden-an-kritischer-infrastruktur-betroffen.html"
-        },
-        {
-          "source": "Süddeutsche Zeitung",
-          "richtung": "links",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-zensur-kiew-klitschko-verletzte-li.3585810"
-        }
-      ]
-    }
-  ],
-  "entries": [
-    {
-      "title": "Tausende demonstrieren in Georgien für EU-Annäherung",
-      "summary": "Zehntausende Anhänger der Opposition gingen für eine Annäherung an die EU auf die Straße. Georgien steckt seit zwei Jahren in einer politischen Krise, die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
-      "url": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html",
-      "source": "Deutschlandfunk",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Georgien",
-        "lat": 41.72,
-        "lon": 44.79
       }
     },
     {
-      "title": "Myanmar: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
-      "summary": "Laut Opposition starben bei dem Angriff auch ein Baby und Schulkinder. Das Militär schweigt, auf Telegram ist von einem Rebellentreffen die Rede. Die BBC berichtet von Dutzenden toten Zivilisten in mehreren Angriffen.",
-      "url": "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de#ref=rss",
+      "title": "Russland und Ukraine melden neue Drohnenangriffe",
+      "summary": "Russland sagt, mehr als 1.000 ukrainische Drohnen abgefangen zu haben. In Saporischschja stirbt nach ukrainischen Angaben eine Frau.",
+      "url": "https://www.spiegel.de/ausland/russland-will-mehr-als-1000-drohnen-abgefangen-haben-ukraine-meldet-tote-und-verletzte-a-8c1c2b73-92d0-42e6-a3ac-f5c8bec4f71e#ref=rss",
       "source": "Spiegel",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Saporischschja",
+        "lat": 47.84,
+        "lon": 35.14
+      }
+    },
+    {
+      "title": "Russische Flotte dreht nach Versenkung eines Kriegsschiffs ab",
+      "summary": "Laut Reuters-Quellen kehrte ein russischer Marineverband mit Ziel Libyen um, nachdem am 22. November ein Kriegsschiff versenkt wurde.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5",
+      "source": "Reuters",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Libyen",
+        "lat": 32.89,
+        "lon": 13.19
+      }
+    },
+    {
+      "title": "Myanmar: Luftangriffe auf Hochzeitssaal und Schule",
+      "summary": "Das Militär hat in den vergangenen Tagen bei Luftangriffen Dutzende Zivilisten getötet.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
@@ -112,23 +159,23 @@
       }
     },
     {
-      "title": "Albanien: Elf Verletzte bei Protesten gegen Regierungschef Rama",
-      "summary": "In Tirana zogen Hunderte durch die Straßen. Es gab Verletzte bei Protesten gegen Edi Rama.",
-      "url": "https://www.spiegel.de/ausland/albanien-elf-verletzte-bei-protesten-gegen-edi-rama-in-tirana-a-5b3e23e9-96d5-4d89-9829-5ae4d70b120d#ref=rss",
-      "source": "Spiegel",
-      "category": "Europa",
-      "art": "politik",
+      "title": "Afghanistan: Explosion nahe Schule tötet zehn Schüler",
+      "summary": "Mehr als 100 Menschen wurden verletzt. Das Innenministerium nennt Unachtsamkeit an einem nahen Sprengstofflager als Ursache.",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
       "ort": {
-        "name": "Albanien",
-        "lat": 41.33,
-        "lon": 19.82
+        "name": "Ostafghanistan",
+        "lat": 34.43,
+        "lon": 70.45
       }
     },
     {
-      "title": "Erdbeben der Stärke 5,0 erschüttert Los Angeles",
-      "summary": "Am Flughafen kam es zu Verzögerungen, Scheiben gingen zu Bruch, es gab Dutzende kleine Nachbeben. Die Schäden blieben leicht.",
-      "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-      "source": "tagesschau",
+      "title": "Erdbeben der Stärke 5,0 trifft Los Angeles",
+      "summary": "Am Flughafen LAX zersprangen Scheiben, einzelne Geschäfte und Wohnungen meldeten Schäden. Es folgten mehrere Nachbeben.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "category": "Katastrophen & Klima",
       "art": "katastrophe",
       "ort": {
@@ -138,103 +185,77 @@
       }
     },
     {
-      "title": "Acht Staaten fordern Palästinenserwahl bis Ende März",
-      "summary": "Die Palästinenser hätten am Samstag nach 20 Jahren ein neues Parlament wählen sollen, die Wahl fand nicht statt. Frankreich und sieben weitere Staaten fordern eine landesweite Wahl bis Ende März.",
-      "url": "https://www.spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Palästinensergebiete",
-        "lat": 31.9,
-        "lon": 35.2
-      }
-    },
-    {
-      "title": "US-Militär wehrt Drohnen an britischer Luftwaffenbasis ab",
-      "summary": "Laut Berichten vertrieben US-Soldaten im November Drohnen von einer britischen Basis. Der Verdacht richtet sich laut WELT gegen Iran. Das ist nicht bestätigt.",
-      "url": "https://www.welt.de/politik/ausland/article6b0b13c1741a4ef94784ba89/verdacht-gegen-iran-us-militaer-soll-drohnen-ueber-britischem-luftwaffenstuetzpunkt-abgewehrt-haben.html",
-      "source": "WELT",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Großbritannien",
-        "lat": 52.41,
-        "lon": 0.56
-      }
-    },
-    {
-      "title": "Dobrindt warnt vor „Schattenfront“ aus Spionage und Sabotage",
-      "summary": "Bundesinnenminister Dobrindt sieht wegen zunehmender Spionage- und Sabotageakte eine „Schattenfront“ in Deutschland.",
-      "url": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html",
+      "title": "Ebola im Kongo: Mehr als 6.000 Tote",
+      "summary": "Es ist der zweitgrößte Ausbruch, der je registriert wurde. Das geht aus Regierungszahlen hervor.",
+      "url": "https://www.deutschlandfunk.de/mehr-als-6-000-tote-durch-ebola-epidemie-in-der-demokratischen-republik-kongo-104.html",
       "source": "Deutschlandfunk",
-      "category": "Weltpolitik",
-      "art": "politik",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
       "ort": {
-        "name": "Deutschland",
-        "lat": 52.52,
-        "lon": 13.4
-      },
-      "hamburg": "Die Warnung betrifft ganz Deutschland, also auch Häfen und Energieanlagen wie in Hamburg."
-    },
-    {
-      "title": "WHO-Chef fordert Ende der US-Sanktionen gegen Kuba",
-      "summary": "Die Lebenserwartung auf Kuba ist um mehr als vier Jahre gesunken, wegen der Versorgungslage. Nach einer Reise fordert WHO-Chef Tedros die USA zur Aufhebung der Sanktionen auf.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/who-ruft-usa-zu-aufhebung-der-kuba-sanktionen-auf-accg-201726789.html",
-      "source": "FAZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Kuba",
-        "lat": 23.11,
-        "lon": -82.37
+        "name": "DR Kongo",
+        "lat": -4.44,
+        "lon": 15.27
       }
     },
     {
-      "title": "Taiwan: Regierungspartei gewinnt, verliert aber Taipeh",
-      "summary": "Bei den Lokalwahlen legte die regierende DPP deutlich zu. Die Hauptstadt Taipeh hält jedoch die oppositionelle KMT.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/lokalwahlen-in-taiwan-regierungspartei-gewinnt-hinzu-verliert-aber-in-taipeh-accg-201725935.html",
-      "source": "FAZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Taiwan",
-        "lat": 25.03,
-        "lon": 121.57
-      }
-    },
-    {
-      "title": "Schweizer Abstimmung über Waffenexporte",
-      "summary": "Die Schweiz stimmt über eine Lockerung des Kriegsmaterialgesetzes ab. Sie soll vor allem der heimischen Rüstungsindustrie helfen, die Ukraine soll laut FAZ aber leer ausgehen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/referendum-in-der-schweiz-ueber-waffenexporte-201713292.html",
-      "source": "FAZ",
+      "title": "Kreta: Rund 1.200 Migranten in zwei Tagen aufgegriffen",
+      "summary": "Küstenwache und Frontex retten viele Menschen aus dem Meer. Die griechische Regierung macht Libyen Vorwürfe.",
+      "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+      "source": "tagesschau",
       "category": "Europa",
       "art": "politik",
       "ort": {
-        "name": "Schweiz",
-        "lat": 46.95,
-        "lon": 7.45
+        "name": "Kreta",
+        "lat": 35.24,
+        "lon": 24.81
+      },
+      "hamburg": "Die Zahl der Ankommenden an Europas Außengrenzen prägt auch die Debatte um Unterkünfte für Geflüchtete in Deutschland und Hamburg."
+    },
+    {
+      "title": "Albanien: Erneut gewaltsame Proteste gegen die Regierung",
+      "summary": "In Tirana fliegen Steine und Brandsätze, die Polizei setzt Wasserwerfer und Tränengas ein. Die Wut richtet sich gegen Regierungschef Edi Rama.",
+      "url": "https://www.spiegel.de/ausland/proteste-in-albanien-es-ist-zeit-fuer-einen-neuanfang-a-7dc43706-3630-4f3d-a39b-8f2e7211bf92#ref=rss",
+      "source": "Spiegel",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Tirana",
+        "lat": 41.33,
+        "lon": 19.82
       }
     },
     {
-      "title": "Somalische Piraten verlassen gekaperten Frachter",
-      "summary": "Die Piraten haben den vor der Küste Jemens gekaperten Frachter wieder verlassen.",
-      "url": "https://www.deutschlandfunk.de/somalische-piraten-kapern-frachter-vor-jemenitischer-kueste-104.html",
+      "title": "Prozess gegen Duterte vor dem Weltstrafgericht beginnt",
+      "summary": "Dem früheren Präsidenten der Philippinen werden Tausende willkürliche Tötungen im „Krieg gegen die Drogen“ vorgeworfen.",
+      "url": "https://www.deutschlandfunk.de/prozess-gegen-philippinischen-ex-praesidenten-duterte-beginnt-100.html",
       "source": "Deutschlandfunk",
-      "category": "Hafen & Schifffahrt",
-      "art": "konflikt",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Jemen",
-        "lat": 12.8,
-        "lon": 45.03
-      },
-      "hamburg": "Die Route vor Jemen gehört zu den Seewegen zwischen Asien und dem Hamburger Hafen."
+        "name": "Den Haag",
+        "lat": 52.08,
+        "lon": 4.31
+      }
     },
     {
-      "title": "Hafenlogistiker HHLA beendet Börsennotierung",
-      "summary": "Hamburgs großer Hafenlogistiker zieht sich von der Börse zurück.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkFuYVU0UncwSDNkRXNtbThUZGhjQUhBNk4tYlliVnhQV2NFSGFNaW1Ndi14RU9RWXZ1SUxHM0RHN0FNWU03T3V4TjlCcll5dnFIY0dPT3hFWEM1dU4wbnRJQnF4R0tsMGw1aklVZTZVZkVtZ1c4eDFVTDB3Z0daZFQwMy03Y1VkcjdqbzJWSXNRSlBtMkxWVDZXblp2Mmt5dkZv?oc=5",
-      "source": "DIE ZEIT",
+      "title": "Seegerichtshof lehnt Eilantrag Argentiniens gegen Ölbohrungen ab",
+      "summary": "Argentinien wollte ein britisches Ölprojekt vor den Falklandinseln stoppen. Es scheitert damit und drängt nun auf ein Schiedsgericht.",
+      "url": "https://www.welt.de/politik/ausland/article6b0ae2ed741a4ef94784b68e/falklandinseln-seegerichtshof-weist-argentiniens-antrag-gegen-oelfoerderung-ab.html",
+      "source": "WELT",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Falklandinseln",
+        "lat": -51.8,
+        "lon": -59.52
+      },
+      "hamburg": "Der Internationale Seegerichtshof, der entschieden hat, hat seinen Sitz in Hamburg."
+    },
+    {
+      "title": "HHLA zieht sich nach 19 Jahren von der Börse zurück",
+      "summary": "Der Hamburger Hafenkonzern verlässt den Kurszettel. Nach NDR-Angaben bleibt die Stadt Hamburg Mehrheitseigner, MSC übernimmt das Ruder.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEtlUFVrZjdLc1dLWllBSU9OSEtIXzA4Um5yYjNNYnN2NWtINm1tZVBfWF8zS0wtaU5PUmlDWEp3SURNMjhPX3VuNWx4R0JqUzRUQWxSQmlEa2ZoRkY5X0JqX2tIYkEwTVdoUENJdmlsMzluZzdLa3ZJNkhTQlotOVVWRl9zWnRHM2tMUTdUV19KWUljOUhlWGR6M1h2NTZicXAtX2gtaW4?oc=5",
+      "source": "Börsen-Zeitung",
       "category": "Hafen & Schifffahrt",
       "art": "wirtschaft",
       "ort": {
@@ -242,57 +263,8 @@
         "lat": 53.55,
         "lon": 9.99
       },
-      "hamburg": "Es geht um einen der wichtigsten Arbeitgeber im Hamburger Hafen."
-    },
-    {
-      "title": "Hamburg, Rotterdam und Antwerpen weiten Hafenkooperation aus",
-      "summary": "Die drei großen Nordseehäfen wollen enger zusammenarbeiten.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVhJd3NZSWdPTS10MHVnRFI0MnlMNS0zeWJSaDJRckVvT3VQV01hZ1ZHNkNIeWhtRkkwZ2NKSmE2NElVaTd6MGlXMzJBWVF1VXFlQ2lVZEEzSC1Wa2JkUmUtNnRjdXdwQ0FhSUJHR2VvVUs1NFJZc3ZDVjF6N3RFZG9jYkpBRDI2a1NQdkRZRWtyMTgyS0djYjFNUQ?oc=5",
-      "source": "DIE ZEIT",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Rotterdam",
-        "lat": 51.92,
-        "lon": 4.48
-      },
-      "hamburg": "Hamburg ist einer der drei beteiligten Häfen."
-    },
-    {
-      "title": "Seegericht weist Argentiniens Antrag im Falkland-Streit ab",
-      "summary": "Argentinien wollte Ölerkundungen nördlich der Falklandinseln stoppen. Das Internationale Seegericht lehnte den Antrag ab. Ein britisch-israelisches Gemeinschaftsunternehmen will dort nach Öl und Gas suchen.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Falklandinseln",
-        "lat": -51.7,
-        "lon": -57.85
-      },
-      "hamburg": "Der Internationale Seegerichtshof tagt in Hamburg."
-    },
-    {
-      "title": "Spritpreisdeckel soll ab Anfang 2027 gelten",
-      "summary": "Dann sollen täglich bundesweite Höchstpreise je Liter Super und Diesel gelten, aber nicht an jeder Tankstelle. Er soll den auslaufenden Tankrabatt ablösen.",
-      "url": "https://www.sueddeutsche.de/politik/bundesregierung-spritpreisdeckel-2027-tanken-hoechstpreise-li.3587637",
-      "source": "Süddeutsche Zeitung",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Deutschland",
-        "lat": 52.52,
-        "lon": 13.4
-      },
-      "hamburg": "Autofahrer in Hamburg wären davon an den Tankstellen betroffen."
-    },
-    {
-      "title": "Anleger ziehen so viel aus Aktienfonds wie seit 14 Monaten nicht",
-      "summary": "Laut Reuters verzeichneten globale Aktienfonds den größten Wochenabfluss seit 14 Monaten.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWTZpU3RzSnllQi1jd3N1NUlfSFBGN2NkaW8yYWI3QV9GNTlpVWc1VWxkTnVJS2FKbnVUckJ6VGhVUHlEQ2FaNWRNdFkxbFh3UTdncUI5WVA2ZGhFOFdYQ3BoTExrNXhBb01lNFdVQm8zY05jV2twSnRxYzRaOGlzTFdR?oc=5",
-      "source": "Reuters",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft"
+      "hamburg": "Beim größten Hafenbetreiber der Stadt ändert sich die Eigentümerstruktur, Hamburg behält aber die Mehrheit."
     }
-  ]
+  ],
+  "rueckblick": "Die Woche war von Krieg und Handel geprägt: Die Ukraine versenkte ein russisches Kriegsschiff vor Libyen, im Golf von Oman beschoss das US-Militär einen Frachter, und die USA kündigten neue Zölle gegen die EU, China und andere an. Beim EU-Haushaltsgipfel gab es kein Ergebnis, und die Weltklimakonferenz endete ohne Einigung. In Israel bot Netanjahu seinem Rivalen Eisenkot zunächst das Amt an, am Ende brachen die Gespräche ab."
 }
