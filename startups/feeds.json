@@ -1,11 +1,17 @@
 {
- "fetched": "2026-11-30T05:24:25.384Z",
+ "fetched": "2026-11-30T09:04:10.744Z",
  "hours": 80,
  "sources": [
   {
    "name": "deutsche-startups.de",
    "ok": true,
    "items": [
+    {
+     "title": "#StartupTicker - +++ Reverse Pitches +++ Nomerra +++ Quantum Systems +++ A11 +++ Sovereign Tech Equity Fund +++",
+     "url": "https://www.deutsche-startups.de/2026/11/30/reverse-pitches-nomerra-quantum-systems-a11-sovereign-tech-equity-fund/",
+     "date": "2026-11-30T06:55:00.000Z",
+     "text": "+++ #StartupTicker +++ DID YOU KNOW? Investoren im Pitch-Fieber +++ Startup der Woche: Nomerra +++ Quantum Systems steigt wohl zum Decacorn auf +++ Project A-Ableger A11 entdeckt das Softwaregeschäft +++ Sovereign Tech Equity Fund: Milliarden für Europas Tech-Szene +++"
+    },
     {
      "title": "#Wochenrückblick - +++ cylib +++ Pair Finance +++ Pliant +++ CommerzVentures +++ N26 +++ Fly Ventures +++",
      "url": "https://www.deutsche-startups.de/2026/11/28/cylib-pair-finance-pliant-commerzventures-n26-fly-ventures/",
@@ -50,8 +56,8 @@
    "items": [
     {
      "title": "Eine Millionen Huangs: Wie KI den Gründerkult im Silicon Valley verstärkt",
-     "url": "https://www.businessinsider.de/gruenderszene/ki-macht-den-founder-mode-moeglich-warum-tech-gruender-wie-jensen-huang-kuenftig-noch-mehr-kontrolle-haben/zxwg9lb/",
-     "date": "2026-11-29T12:00:00.000Z",
+     "url": "https://www.businessinsider.de/gruenderszene/ki-macht-den-founder-mode-moeglich-warum-tech-gruender-kuenftig-mehr-kontrolle-haben/zxwg9lb/",
+     "date": "2026-11-30T07:26:00.000Z",
      "text": "Jensen Huang ist ein Gründer, der sich in jedes Detail seines Unternehmens einmischt, kaum Verantwortung abgibt und Nvidia eng an seine eigene Person bindet. Was Management-Lehrbücher als Mikromanagement kritisieren würden, hat im Silicon Valley einen Namen: „Founder Mode“. Und kaum jemand verkörpert ihn so konsequent wie der Nvidia-Chef. Das schafft er mit KI."
     },
     {
@@ -65,7 +71,7 @@
   {
    "name": "EU-Startups",
    "ok": false,
-   "error": "The operation was aborted due to timeout",
+   "error": "HTTP 403",
    "items": []
   },
   {
@@ -153,6 +159,13 @@
    "ok": true,
    "items": [
     {
+     "title": "Fish & Founders 2026 Hamburg: Termin, Ort, Programm - Gründerfreunde",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tb1RNbmExY0xZbUdaM3doMG9aZTJDV1NQQ3kxZVNzZnFJUnhGdEYtbFdNMm04WGZzWWYzLXRwbVZGLTI1Um5kcG1zXzVTX0RMblcwVk1VN0lzcnZfLUlrR1hR?oc=5",
+     "date": "2026-11-30T06:27:31.000Z",
+     "text": "Fish & Founders 2026 Hamburg: Termin, Ort, Programm Gründerfreunde",
+     "via": "Gründerfreunde"
+    },
+    {
      "title": "DESY eröffnet Gründerzentrum in Lurup: Startups tüfteln an Quantentechnologie und neuen Materialien - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVG5lRFNQNnVVb1M0eWRnaEU1elFsZnE3SHhYeXYzU1pZQzFpOVYzdUtVQjREeVFRWXZ6T1RZdVhEazI2Y0I5OGlBSnFhbDhtUkQxU2FZclNPMTVOOVk0OWt2bno2VFJualVrdEl2ZERzaEpVc1EtUnYtT0h0S0JNeklveVhQM0U1ZWk2bkYyTDlucThtLUVMNUdaUWhDMW03M2FSUzJCX1dRRmNlWUNV?oc=5",
      "date": "2026-11-24T18:55:00.000Z",
@@ -160,18 +173,18 @@
      "via": "NDR.de"
     },
     {
+     "title": "Unternehmen: Desy und Stadt eröffnen Gründungszentrum in Hamburg-Lurup - DIE ZEIT",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHNEYlRfMWoyQkVTdFQtYU1NSzhzczBmWEVodU9ENnpUS3lncmE4NUI4U2c5TTMwMF9uOVdFR1daeFhZdjFpa3JUWG9CR0IxUzB1MzVINWNwQld4cTFycWlNTWU1dlp2c3ZiN2cyejFPU2lJcnlzaHpRUkV2TERKWDRHVVF0eW5FRFpiT1B2aFBkWl9Mc1R0RlVHUQ?oc=5",
+     "date": "2026-11-24T14:37:45.000Z",
+     "text": "Unternehmen: Desy und Stadt eröffnen Gründungszentrum in Hamburg-Lurup DIE ZEIT",
+     "via": "DIE ZEIT"
+    },
+    {
      "title": "(+) Warum Hamburgs Öko-Start-ups jetzt kämpfen - MOPO",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2x1aElNeXhhem1heEFsU25mUDNsdlRxZlo3c3BsM21lV2E0T1VZOWZhWV9kbElDRkQ0enc4cjJJSmQ5QlNuU1JTRW5SM2FMYWh6dk5PNFZxaXV3eWFteDljdmd3OWsxV1d2Rm1DaTNWVU1jcVZrb2hhSl9HRTdwRXpsYjhoWFpwenBkLVR0UDVPWXlRTG44Z3U3RUh5dw?oc=5",
      "date": "2026-11-26T20:00:43.000Z",
      "text": "(+) Warum Hamburgs Öko-Start-ups jetzt kämpfen MOPO",
      "via": "MOPO"
-    },
-    {
-     "title": "Desy und Stadt eröffnen Gründungszentrum in Hamburg-Lurup - WELT",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHNwZnZ2WDhxMHJaaU10Z1lGUFJ3cWVjdUlJemtmVEwwczdfRWV6RllVYnlCcXVIbGtBTmNCWElRWHdYcmN2Zm1DNnJhR1EtNGFlTnJvWmRqcmRPdlJ6bVRMLW5oUVNzTTREU0RPdDJpb05fY2hnYkhBcWxFYXFoSERKWTlyeWpobXYtOHN3MTNDTzNlbHlNMHQtSnM1WVY1bjQ4X1Y5ekN2TzlHRkhpWXpzT2ZTMzRsaHQ4Q2tmTDBHNEtLXzBzVGdUUmxtZVZK?oc=5",
-     "date": "2026-11-24T14:48:24.000Z",
-     "text": "Desy und Stadt eröffnen Gründungszentrum in Hamburg-Lurup WELT",
-     "via": "WELT"
     },
     {
      "title": "Discover-Zeile: Hamburger Chorleiter erhält Bundesverdienstorden – dann überraschen ihn 50 Senioren - MOPO",
@@ -193,6 +206,20 @@
      "date": "2026-11-27T14:17:00.000Z",
      "text": "Zürcher KI-Startup Nextesy bekommt über 10 Millionen Inside IT",
      "via": "Inside IT"
+    },
+    {
+     "title": "Keine Bewerbung, kein Accelerator-Programm: Wie diese Gründer an Y-Combinator-Geld kamen - Business Insider Deutschland",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQVhRY1FPTFVOTHdrUEVRbEZ0RVBrWVNuMUtNT3A2RlE3aWVJbFI5RHUyT1dZbW82akxOZGhTU3ZXRWtlNEppeU1Eek9GQUVTUVdYN293NVE0MU1fVlJZQklkSklEamZIYTMyLUxzZkFPNTFqMUdwTnpZOTJYbW1RWDFTV0pmMnlYWVdId0NuRkFLdGZxQk04RHFnMl93VnU0aE5PNGo2Z1hRNENaaFNzT3JXMUtIcHUtOFZRNG1zdXQ5NlJsM0hLNXJxNkR1SnYxdmdZSV81cDQ?oc=5",
+     "date": "2026-11-28T11:50:00.000Z",
+     "text": "Keine Bewerbung, kein Accelerator-Programm: Wie diese Gründer an Y-Combinator-Geld kamen Business Insider Deutschland",
+     "via": "Business Insider Deutschland"
+    },
+    {
+     "title": "Outcome1.AI schließt eine Finanzierungsrunde über eine Million für seine digitalen Mitarbeiter ab - Foro3D",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFpRZlBnVGVZTW1pNHFSZW9IQldSaVR3dW0zWDF0aXZmeHprWGZSNm9IV1M2SS1HUzdBcWE4c3lkMEJXSGdzeEU2R2RvQWdiMHpMbXAxVnB5XzRTa2pkbFZPaFRqTmVEMkRjU255NjktRHg5N0N1aTJxSTZxV0l6R1N6a3hyLXFvREphamwyOGRqeF9KS1BmcGpqZ1RVcnpNM2VnYm9FYTgtZklXMWtZ?oc=5",
+     "date": "2026-11-29T12:51:50.000Z",
+     "text": "Outcome1.AI schließt eine Finanzierungsrunde über eine Million für seine digitalen Mitarbeiter ab Foro3D",
+     "via": "Foro3D"
     }
    ]
   }
