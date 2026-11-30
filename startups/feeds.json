@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30T05:22:33.931Z",
+ "fetched": "2026-11-30T05:24:25.384Z",
  "hours": 80,
  "sources": [
   {
@@ -46,9 +46,21 @@
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Eine Millionen Huangs: Wie KI den Gründerkult im Silicon Valley verstärkt",
+     "url": "https://www.businessinsider.de/gruenderszene/ki-macht-den-founder-mode-moeglich-warum-tech-gruender-wie-jensen-huang-kuenftig-noch-mehr-kontrolle-haben/zxwg9lb/",
+     "date": "2026-11-29T12:00:00.000Z",
+     "text": "Jensen Huang ist ein Gründer, der sich in jedes Detail seines Unternehmens einmischt, kaum Verantwortung abgibt und Nvidia eng an seine eigene Person bindet. Was Management-Lehrbücher als Mikromanagement kritisieren würden, hat im Silicon Valley einen Namen: „Founder Mode“. Und kaum jemand verkörpert ihn so konsequent wie der Nvidia-Chef. Das schafft er mit KI."
+    },
+    {
+     "title": "Y Combinator macht Ausnahme: Diese Ex-US-Regierungsbeamten bekommen Millionen für ihr Startup",
+     "url": "https://www.businessinsider.de/gruenderszene/keine-bewerbung-kein-accelerator-programm-wie-diese-gruender-an-y-combinator-geld-kamen/f0d6p2q/",
+     "date": "2026-11-28T11:50:00.000Z",
+     "text": "Frisches Kapital von Y Combinator, aber ohne das Programm: Das Legal-AI-Startup FluxCap hat sich Geld des berühmten Silicon-Valley-Beschleunigers gesichert, ohne dessen Programm zu durchlaufen."
+    }
+   ]
   },
   {
    "name": "EU-Startups",

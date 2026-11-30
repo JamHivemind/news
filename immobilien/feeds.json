@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30T05:22:14.483Z",
+ "fetched": "2026-11-30T05:24:08.296Z",
  "hours": 80,
  "sources": [
   {
@@ -293,7 +293,7 @@
     {
      "title": "Hamburg-Hammerbrook: Bus landet nach Unfall im Kanal",
      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-hammerbrook-bus-landet-nach-unfall-im-kanal,busunfall-274.html",
-     "date": "2026-11-30T04:46:44.000Z",
+     "date": "2026-11-30T05:23:10.000Z",
      "text": "Der Busfahrer wurde verletzt und rettete sich selbst an Land. Fahrgäste waren nicht an Bord. Ein Kran hob den Bus aus dem Wasser."
     },
     {
@@ -890,9 +890,45 @@
   },
   {
    "name": "Google News: Büromarkt Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Büromarkt Hamburg. Reicht 7 Tage zurück, weil Marktberichte selten erscheinen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Die Nordreportage: Büro wird Wohnraum - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeE5IOTRVX1NxbTY5bmFSb2pkVVdqTF9DRnpWU1dlSnVfZjJZcldSTXZKT05lZDBlUEh0NXZDMGlyalFjUWVyOUtwSG9Ic0VXS0I4V2dhUnJNbjdCUmYzWWgtSlpDMlZiTW5ESmRYRnFNZ1RSM0F4VnJTN0o3YUNGcXhySDNHenkzR1czbzM5QzhDSkhSQTVDcG5aMFI0UQ?oc=5",
+     "date": "2026-11-25T08:00:00.000Z",
+     "text": "Die Nordreportage: Büro wird Wohnraum NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Hamburger Büromarkt 2026: Mieter gewinnen Verhandlungsspielraum - openPR.de",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYWplTUZjRWk4amlzcjhIcXVNdVppUHg1ZlcwNC1TZS1ZcUxrUWJpdkx6UlpPZFFMNzBtTEFpemZOSFVtd0tVUnhIWVhYaDBxQmFzN2FnMHNpdlZlYlQ1Y3hPRjdDZVlfa0FseE1OTGY1endZbVkwck5RRFRLbV9tRDdIUE02b193M2Z1NGFhY0djWWlBZkc5Zk94OTctSk9CRnlMU0tR?oc=5",
+     "date": "2026-11-24T12:39:00.000Z",
+     "text": "Hamburger Büromarkt 2026: Mieter gewinnen Verhandlungsspielraum openPR.de",
+     "via": "openPR.de"
+    },
+    {
+     "title": "HIH verlängert in Hamburg rund 7.400 m² Büro- und Logistikfläche - ImmoFokus",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1A3YlI1SVctaDY3QlluNVpSU0NacVR4U0RwdGdGSFBaS1VtRnFEUXRGeUFIZWswOHJUakozVUZvM2txbzZ2LXljREZpV3U0NHl3ZVlFajZOS0NJQUFfNkRKYlRJMUhDdkdpMjFGcGxsbFozZHBXcmhQa2tzMUJhN0YxZnRscnVfaHV0Z2dTaTcySU1IcUhpeW0waTJvZmZF?oc=5",
+     "date": "2026-11-23T09:20:00.000Z",
+     "text": "HIH verlängert in Hamburg rund 7.400 m² Büro- und Logistikfläche ImmoFokus",
+     "via": "ImmoFokus"
+    },
+    {
+     "title": "Hybrides Arbeiten in Hamburger Büros: Wie sich Flächen, Hygiene und Instandhaltung verändern - Hamburgportal",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeWZYNzBIM2ZaT2pVUFFoQk9fRDlKTURxaS1oOXJvX2xJMXQ1T0Q3T1BtcE9nc0tFSktwcmF5bjJfWmhvWEh3RFhuZjZaX3Bocm1oZzlwNG5tUGhZNUFzdU1hUndNYnV1TTI4N2VJQ0VJM28yelJpR2djM1NTamdWcWI0VnRJZWVKTnppZA?oc=5",
+     "date": "2026-11-24T08:02:45.000Z",
+     "text": "Hybrides Arbeiten in Hamburger Büros: Wie sich Flächen, Hygiene und Instandhaltung verändern Hamburgportal",
+     "via": "Hamburgportal"
+    },
+    {
+     "title": "Cushman & Wakefield setzt Wachstumsoffensive fort: Neue Führungskräfte und zwölf Neuzugänge für Hamburg und Frankfurt - Konii",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXhURU1qZHhwZ3pVbUJ6SmlNV0w4MVdvMTUydXJKVDZKVHMtMHZfLTUxbGRZM1Y2TGF0RGhhXzZLYnRUWURiVVlrSF9fMWJkcFQzY1FZZ1FZUU43UTEwc2hIa1dtdjNxQVBtUWo5US1BNDlPYjNublBhcGtNdnNpbHBjNkx0Q1pBRklBaVU2OXRVdW80OXd4Y1owZWhndUhoRGR5VTlEM1BnQlNHakxXVnZYeHg2YmZUaWU0V3Q1R1NZSWpuMHBVQlJma3dxaXpjOE9FV0ZmVG51dUxsNVNv?oc=5",
+     "date": "2026-11-23T11:00:00.000Z",
+     "text": "Cushman & Wakefield setzt Wachstumsoffensive fort: Neue Führungskräfte und zwölf Neuzugänge für Hamburg und Frankfurt Konii",
+     "via": "Konii"
+    }
+   ]
   },
   {
    "name": "Google News: Immobilienmarkt Deutschland",
