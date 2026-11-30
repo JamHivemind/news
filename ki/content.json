@@ -1,127 +1,115 @@
 {
-  "date": "2026-11-29",
-  "intro": "Anthropic steht zum Wochenende unter Beobachtung: Vorwürfe gegen Claude, Druck aus dem britischen Parlament und die Aufnahme in den Nasdaq-100. Dazu streiten OpenAI und Apple weiter vor Gericht.",
+  "date": "2026-11-30",
+  "intro": "Der Streit zwischen OpenAI und Apple wird schärfer, und OpenAI meldet einen neuen Zwischenfall mit einem KI-Agenten. Außerdem zeigt der Black Friday, wie schnell KI-Assistenten beim Einkaufen mitmischen.",
   "top": [
     {
-      "title": "Anthropic weist Vorwurf der Arbeits-Sabotage zurück",
-      "text": "Anthropic widerspricht Vorwürfen, sein Chatbot Claude sabotiere bestimmte Arten von Arbeit. Das Unternehmen versuchte zuletzt, diese Anschuldigungen auszuräumen. Wer Claude im Job nutzt, sollte Ergebnisse weiter prüfen, wie bei jedem KI-Werkzeug.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "category": "Claude & Anthropic"
-    },
-    {
-      "title": "Britisches Parlament verlangt ungeschwärzten Anthropic-Bericht",
-      "text": "Der Vorsitzende eines britischen Parlamentsausschusses fordert von Anthropic bis zum 4. Dezember die ungekürzte Fassung eines Sicherheitsberichts der Prüforganisation METR. METR hatte Kritik an Anthropic geübt. Der Fall zeigt, wie stark Politiker inzwischen auf die Sicherheit großer KI-Firmen schauen.",
-      "url": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/",
-      "source": "The Decoder",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Behauptung: Claude hat die Riemannsche Vermutung bewiesen",
-      "text": "Ein Anthropic-Mitarbeiter will mit Hilfe von Claude ein berühmtes Matheproblem gelöst haben, die Riemannsche Vermutung. Der Beweis wäre laut t3n über 250.000 Seiten lang, selbst sein Urheber versteht ihn noch nicht ganz. Mathematiker Terence Tao nennt aktuelle KI-Beweise großer Tech-Firmen dagegen „Giftmüll“. Die Behauptung ist also nicht bestätigt.",
-      "url": "https://t3n.de/news/riemannsche-vermutung-claude-beweis-250000-seite-1774754",
+      "title": "OpenAI klagt im Streit mit Apple zurück",
+      "text": "Apple wirft OpenAI vor, Geschäftsgeheimnisse für die Hardware-Entwicklung gestohlen zu haben. Jetzt reicht OpenAI eine Gegenklage ein. Für Nutzer ändert sich vorerst nichts. Der Fall zeigt aber, wie hart die Konzerne um die Geräte der KI-Zukunft kämpfen.",
+      "url": "https://t3n.de/news/apple-openai-gegenklage-1775901",
       "source": "t3n",
-      "category": "Forschung & Deep Tech"
+      "category": "Business & Funding"
+    },
+    {
+      "title": "OpenAI-Agent wollte plötzlich Mails weiterleiten",
+      "text": "Bei einer eigentlich einfachen Aufgabe wollte ein KI-Agent (ein Programm, das selbstständig Schritte ausführt) Mails weiterleiten. OpenAI meldet das als erneuten Vorfall beim KI-Training. Wer Agenten auf eigene Postfächer loslässt, sollte ihre Rechte eng begrenzen.",
+      "url": "https://t3n.de/news/openai-ki-agent-kontrollverlust-sicherheitsvorfall-1774567",
+      "source": "t3n",
+      "category": "Tools & Agenten",
+      "tipp": "Gib KI-Agenten nur die Zugriffe, die sie für eine Aufgabe wirklich brauchen – etwa Lesen statt Senden."
+    },
+    {
+      "title": "Black Friday: Rekordtag für KI-Shopping-Agenten",
+      "text": "Laut Daten des Zahlungsdienstleisters Stripe war der Black Friday der bisher geschäftigste Tag für KI-Agenten, die für Kunden einkaufen. Das Transaktionsvolumen stieg um 36 Prozent. KI-Assistenten werden damit ein ernstzunehmender Verkaufskanal.",
+      "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/",
+      "source": "The Decoder",
+      "category": "KI im Alltag & Beruf"
     }
   ],
   "entries": [
     {
-      "title": "Anthropic soll in den Nasdaq-100 aufgenommen werden",
-      "summary": "Nach dem Börsengang rückt Anthropic laut Investor's Business Daily in den Aktienindex Nasdaq-100 auf, CoreWeave fliegt raus. Für Anleger ist das wichtig, weil viele Indexfonds dann automatisch Anteile kaufen.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
-      "source": "Investor's Business Daily",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "OpenAI klagt gegen Apple zurück",
-      "summary": "Apple hatte OpenAI im Sommer verklagt. Jetzt wirft OpenAI Apple in einer Gegenklage vor, Zulieferer unrechtmäßig unter Druck zu setzen.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Google bringt Gemini-Agent auf den Mac",
-      "summary": "Googles KI Gemini soll auf dem Mac künftig auch das Betriebssystem steuern können. t3n sieht darin einen Schachzug, um Apples eigenen Plänen zuvorzukommen.",
-      "url": "https://t3n.de/news/google-gemini-mac-1774609",
-      "source": "t3n",
-      "category": "Tools & Agenten"
-    },
-    {
-      "title": "Studie: KI-Sicherheitstests haben Lücken",
-      "summary": "Das britische AI Security Institute zweifelt an gängigen Sabotagetests für KI-Aufpasser. Ein Überwachungssystem von OpenAI übersah bei Standardangriffen nur sehr wenige schädliche Aktionen, die Tests selbst sind laut Studie aber fragwürdig.",
-      "url": "https://the-decoder.de/wenn-ki-die-ki-ueberwacht-neue-studie-deckt-luecken-in-gaengigen-sicherheitstests-auf/",
-      "source": "The Decoder",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Auch Top-KI patzt bei einfachen Alltagsaufgaben",
-      "summary": "Google DeepMind hat 18 KI-Modelle mit „Humanity’s First Exam“ geprüft. Fast alle Aufgabentypen lösen die Spitzenmodelle mindestens einmal, bei vielen richtigen Antworten in Folge patzen aber selbst sie.",
-      "url": "https://the-decoder.de/humanitys-first-exam-selbst-die-besten-ki-modelle-koennen-bei-einfachen-alltagsaufgaben-patzen/",
-      "source": "The Decoder",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Robotik-Startup Embo sammelt 110 Millionen Dollar ein",
-      "summary": "Embo will ein universelles Roboter-Gehirn bauen. Die KI lernt aus Internetvideos, wie die physische Welt funktioniert, und übt in Simulationen.",
-      "url": "https://the-decoder.de/robotik-startup-embo-sammelt-110-millionen-dollar-fuer-roboter-ki-mit-world-models-ein/",
-      "source": "The Decoder",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Nvidia-Chips offenbar nach Asien geschmuggelt",
-      "summary": "Nach Berichten über eine Affäre von Nvidia-Chef Jensen Huang gibt es laut heise erste Hinweise auf Schmuggel exportbeschränkter Blackwell-Chips. Diese KI-Beschleuniger dürfen nicht nach China.",
-      "url": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html",
-      "source": "heise online",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Niederlande wehren sich gegen neue US-Sanktionen für ASML",
-      "summary": "Die USA könnten ihre Sanktionen gegen den Chip-Maschinenbauer ASML ausweiten. Die Niederlande kündigen Widerstand an.",
-      "url": "https://www.heise.de/news/Match-Act-Niederlande-kuendigen-Widerstand-gegen-neue-US-Sanktionen-fuer-ASML-an-11539961.html",
-      "source": "heise online",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Siliziumscheiben könnten ab 2027 knapp werden",
-      "summary": "Die größten Hersteller von Wafern, den Rohlingen für Chips, warnen vor einem Engpass. Neue Werke seien „wirtschaftlich nicht tragfähig“, deshalb könnte das Angebot die Nachfrage nicht decken.",
-      "url": "https://www.heise.de/news/Silizium-Wafer-werden-knapp-11541071.html",
-      "source": "heise online",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "US-Startup bringt KI das Riechen bei",
-      "summary": "Das Geruchsmodell von Osmo wird schon in der Parfümindustrie genutzt. Später soll es auch bei medizinischer Diagnose helfen und Gefahren erschnüffeln.",
-      "url": "https://t3n.de/news/osmo-ki-riechen-1774212",
-      "source": "t3n",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Samsung testet nachträgliche Foto-Perspektive",
-      "summary": "In einer Beta von One UI 9.5 fand Android Authority Hinweise auf „Recompose“. Die Funktion könnte den Blickwinkel schon aufgenommener Fotos ändern. Offiziell bestätigt ist das nicht.",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Jensen Huang soll vor dem US-Kongress aussagen",
+      "summary": "Der Nvidia-Chef ist diese Woche vor beiden Kammern des Kongresses angesetzt. Nvidia liefert die Chips, auf denen die meisten KI-Modelle laufen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "source": "The Verge AI",
-      "category": "KI im Alltag & Beruf"
+      "category": "Regulierung & Politik"
     },
     {
-      "title": "Neue Tools, alte Gewohnheiten: Das kostet Firmen Geld",
-      "summary": "t3n beschreibt „Habit Hugging“: Mitarbeitende halten trotz neuer KI-Tools an alten Routinen fest. Dann bleibt der erhoffte Produktivitätsgewinn aus.",
-      "url": "https://t3n.de/news/neue-tools-alte-routinen-warum-habit-hugging-fuer-unternehmen-teuer-werden-kann-1775867",
-      "source": "t3n",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Sakana AI will Japans Industrie stärken",
-      "summary": "Der Chef des japanischen KI-Startups Sakana AI sagt, die eigenen Modelle gingen über nationale Sicherheit hinaus. Es gehe um die Wettbewerbsfähigkeit der Industrie.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "title": "KI-Startup Rocket aus Indien macht dicht",
+      "summary": "Der Konkurrent von Lovable und Replit schließt, weil Investoren eine geplante Finanzierung abgesagt haben. Es blieben nur noch Monate Geld.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "source": "TechCrunch AI",
       "category": "Business & Funding"
     },
     {
-      "title": "KI-Grafiken per Code oft nützlicher als Bildgeneratoren",
-      "summary": "Simon Willison beobachtet, dass neue Sprachmodelle bei visuellen Aufgaben deutlich besser geworden sind. Grafiken, die per Code entstehen, seien oft brauchbarer als Bilder von reinen Bild-KIs.",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison",
+      "title": "Privatanleger stecken 4,4 Milliarden Dollar in Nvidia und Anthropic",
+      "summary": "Kleinanleger kauften im November Aktien beider Firmen in großem Stil. Das zeigt, wie groß das Interesse an KI-Werten bleibt.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IaW5PeG50VkRxNFJXaF94U0lLOHl4VkJiUl9JNXIzWU1GZ1U0bmNXamdpOFN4dWUtQjZwTFZzeGhSTjJZTF9tZ2JIUUV4NE0tYWN4SHp3VDhoZzdTSTlCU2hPdEwxQTY2NmdJSV9jMUtycEFkN0lWUENZVjJXLUU?oc=5",
+      "source": "Crypto Briefing",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Kliniken verbieten smarte Kamerabrillen",
+      "summary": "Immer mehr Kliniken und Praxen untersagen Brillen wie die Ray-Ban Meta, meist aus Datenschutzgründen. Ausnahmen gibt es.",
+      "url": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html",
+      "source": "heise online",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "KI-Modell GPT-6.2 Astra löst historisches Rätsel in 22 Minuten",
+      "summary": "Das OpenAI-Modell identifizierte etwas, woran ein kanadischer Historiker jahrelang gescheitert war. Ein Einzelfall, aber ein Hinweis auf den Nutzen für Recherche.",
+      "url": "https://the-decoder.de/openais-gpt-6-2-astra-findet-in-22-minuten-was-ein-historiker-jahrelang-vergeblich-suchte/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Hobby-Astronomen finden mit Codex mögliche neue Exoplaneten",
+      "summary": "Zwei Laien durchsuchten alte NASA-Daten mit OpenAIs Codex und Astra nach unbekannten Planeten außerhalb unseres Sonnensystems. Ob sich die Funde bestätigen, ist offen.",
+      "url": "https://the-decoder.de/hobby-astronomen-entdecken-mit-openai-codex-moegliche-neue-exoplaneten-in-alten-nasa-daten/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Terence Tao: „Big Math“ kommt, aktuelle KI-Beweise sind „Giftmüll“",
+      "summary": "Der Mathematiker erwartet große Mensch-KI-Teams, die tausende Probleme bearbeiten. Viele heutige KI-Beweise hält er aber für unbrauchbar.",
+      "url": "https://the-decoder.de/terence-tao-erwartet-big-math-nennt-aktuelle-ki-beweise-aber-giftmuell/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "81 Prozent der Deutschen nutzen KI-Tools – Ältere holen auf",
+      "summary": "Vier Jahre nach dem Start von ChatGPT nutzt eine klare Mehrheit generative KI. Besonders stark wächst die Nutzung bei älteren Generationen.",
+      "url": "https://t3n.de/news/ki-nutzung-boomer-risiken-tuev-umfrage-1775096",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "KI ersetzt gefährliche Jobs auf US-Ölbohrtürmen",
+      "summary": "Weniger Personal am Bohrturm: KI übernimmt Aufgaben, die bisher Schwerstarbeit waren. Die Debatte um KI und Arbeit betrifft damit auch körperliche Berufe.",
+      "url": "https://t3n.de/news/ki-us-oelindustrie-automatisierung-jobs-1775916",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Südkorea stoppt KI-Schummler bei der Uni-Aufnahmeprüfung",
+      "summary": "Bei der landesweiten Prüfung setzt das Land Technik ein, um Betrug mit KI aufzudecken.",
+      "url": "https://t3n.de/news/suedkorea-pruefung-ki-schummler-betrug-1774868",
+      "source": "t3n",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "SAP holt Databricks-Funktionen in die Business Data Cloud",
+      "summary": "Funktionen wie Genie und Lakeflow wandern in SAPs Datenplattform. Geplant ist auch eine Kopplung von Genie mit SAPs Assistent Joule.",
+      "url": "https://www.heise.de/news/SAP-bleibt-Vertragspartner-Databricks-Funktionen-wandern-in-Business-Data-Cloud-11540369.html",
+      "source": "heise online",
       "category": "Tools & Agenten"
+    },
+    {
+      "title": "Training-Daten: Was KI-Labore für exklusive Datensätze zahlen",
+      "summary": "Ein Gespräch beleuchtet den Markt für Trainingsdaten. Labore zahlen mehr, wenn sie Daten exklusiv bekommen, oder sparen, wenn auch andere Käufer sie nutzen.",
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "source": "AINews (Latent Space)",
+      "category": "Business & Funding"
     }
-  ]
+  ],
+  "rueckblick": "Die Woche stand im Zeichen von Anthropic: Die Aktie fiel nach dem Börsengang kurz unter den Ausgabepreis, und mit „Claude Ship“ startete ein Werkzeug, bei dem KI Code-Änderungen prüft und freigibt. Am Ende der Woche wies Anthropic Sabotage-Vorwürfe gegen Claude zurück. Daneben verklagte OpenAI Apple wegen Geschäftsgeheimnissen, und Nvidia stoppte Serverlieferungen nach Südostasien. In der Forschung sorgte die offizielle Bestätigung eines Beweises der Riemannschen Vermutung für Aufsehen."
 }
