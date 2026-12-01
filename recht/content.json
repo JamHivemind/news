@@ -1,123 +1,23 @@
 {
-  "date": "2026-11-30",
-  "intro": "Zum Jahreswechsel ändert sich beim Sprit einiges: Der Tankrabatt endet, ein Preisdeckel ist geplant. Außerdem warnen Verbraucherschützer vor Bankbriefen mit QR-Codes.",
+  "date": "2026-12-01",
+  "intro": "Mieter bekommen Rückenwind für Balkonkraftwerke, und beim Corona-Impfschaden steht fest, wer zahlt. Außerdem warnt die Verbraucherzentrale vor einer neuen Betrugsmasche per Einschreiben.",
   "top": [
-    {
-      "title": "Spritpreisdeckel soll ab 4. Januar den Tankrabatt ablösen",
-      "text": "Zu Silvester endet der Tankrabatt. Ab dem 4. Januar soll eine Preis-Obergrenze an den Zapfsäulen gelten, der Spritpreisdeckel. Er soll aber begrenzt sein und Ausnahmen haben. Das ist bisher geplant, nicht beschlossen.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
-      "source": "tagesschau Inland",
-      "category": "Neue Gesetze & Fristen"
-    },
-    {
-      "title": "Heizkosten-Abrechnung: Mieter sollten bei Nachzahlung genau hinsehen",
-      "text": "Wer nach dem Winter eine Nachzahlung bekommt, sollte die Abrechnung prüfen, denn Fehler kommen vor. Das rät die tagesschau. Für Mieter kann sich das lohnen, weil sie zu viel gezahlte Beträge sonst nicht zurückbekommen.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
-      "source": "tagesschau Inland",
-      "category": "Miete & Wohnen",
-      "tipp": "Bei einer Nachzahlung die Heizkostenabrechnung Posten für Posten prüfen und im Zweifel die Belege beim Vermieter einsehen."
-    },
-    {
-      "title": "Quishing: Verbraucherzentrale warnt vor Bankbriefen mit QR-Code",
-      "text": "Betrüger verschicken gefälschte Bankbriefe mit QR-Codes. Wer den Code scannt, landet womöglich auf einer Fälschungsseite („Quishing“, eine Mischung aus QR-Code und Phishing). Die Verbraucherzentrale NRW warnt davor.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZi0wY3FJYlF2bWN0QzlPQjM5QnluQUpNTEpVLW9NTFVHVWJ2bmNBWUUyYzQ4RXd3b3RQbHNUM0NmM2o1OEF6akZXTFRTZlYwV3BqYlhpY0RPU2dUVFFzLXBJNkhBbWc1V085NXdsVVZneFlFcF9Dcl9DT01RbnJTb2RuVmNtc2dZYXpDMndWS25mdDgyMTktSjJjWGh0ZHg0MnI3elNDTFJLdzduYVNURkpPVVU4UQ?oc=5",
-      "source": "WAZ",
-      "category": "Warnungen & Betrug",
-      "tipp": "QR-Codes aus unerwarteter Post nicht scannen, sondern bei der Bank über die bekannte Nummer oder Website nachfragen."
-    }
+    { "title": "BGH: Vermieter dürfen Balkonkraftwerke nicht pauschal verbieten", "text": "Der Bundesgerichtshof hat entschieden, dass Vermieter Balkonkraftwerke (kleine Solaranlagen für den Balkon) nicht einfach pauschal untersagen dürfen. Sie müssen konkrete Gründe vorlegen. Mieter können also nicht mit einem allgemeinen Nein abgespeist werden. Das Aktenzeichen nennen die Überschriften nicht.", "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQm51eXhoYVRIanIxYjQxMWxxOWFCanhuU2RnZ2tYUEpEQnJWOVJtc0lrLXdGaXUwRnlNaHRHTXRRQkQtdFlDX1hRYWRHN182dDVCU0x3SDB5RGhBcTRNZ3ZPck9QbVlKZHZ2a1lqellxVjJRaWNDYXh2aHdvNzVubXVvWXBKRnVCLVZFMnZhZXVfcTRFdEJERHIyN0Zib0VsZ1loMl9rNHN2RUJk?oc=5", "source": "AssCompact", "category": "Urteile" },
+    { "title": "BGH: Der Bund haftet bei fehlerhafter Corona-Impfung", "text": "Wenn bei einer Corona-Impfung ein Behandlungsfehler passiert ist, haftet laut Bundesgerichtshof der Bund, nicht die Länder. Der Staat trägt schon laut einem früheren Urteil die Verantwortung für solche Fehler, das Gericht hat nun präzisiert, wer genau zahlt. Das betrifft Geschädigte, die Schadenersatz fordern wollen.", "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1JfWjhNOFFQRXYyWWRPRXJJOHdDdmRIUHVpa1oyejk3bDRWemFDWlRaUW1kcWVzVnYwbjhjRzRPRHQ3SC15Rjh6eFFmRkZMd1FFd1pZSW5Rb05RbTJtTnlkNzZVc09GN1BVOXhIUVZvcUpiYTgwbEpqV0xQbFNocVRHQVhPZTJKTmpQRFh2SEY0a1RYbTdCZm1fVEU?oc=5", "source": "Legal Tribune Online", "category": "Urteile" },
+    { "title": "Quishing per Einschreiben: Warnung vor Bankbriefen mit QR-Code", "text": "Die Verbraucherzentrale warnt vor einer neuen Betrugsmasche. Kriminelle verschicken Briefe per Einschreiben, die wie Bankpost aussehen und einen QR-Code enthalten. Wer ihn scannt, landet vermutlich auf einer gefälschten Seite. „Quishing“ heißt Phishing mit QR-Code.", "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzZnT3lyN0ttLW1jYzdlN2hZaGZpUHZUSEpOYXZtRmtjbS1LMEt2ZGgyUG9QYVZYckFJaGdYMUlUTi13V2FMY1h2VW9sblhJMnJ1Y1JFX1EzN3hTNTByWXNWYXdiNVl3ckpjVzBUQVFvMEZubW16ZDg1cTEwVDM0QVA1ME5ZUzlmMUtYbFA1YUhjVzVHVl9iRzZmWVFFd0k?oc=5", "source": "n-tv.de", "category": "Warnungen & Betrug", "tipp": "Den QR-Code in unerwarteter Bankpost nicht scannen, sondern die Bank über die bekannte Telefonnummer fragen." }
   ],
   "entries": [
-    {
-      "title": "Kfz-Versicherung: Gericht kippt Kostenfalle nach Unfällen",
-      "summary": "Die Stiftung Warentest meldet, dass ein Gericht eine Kostenfalle bei Unfallschäden gekippt hat. Einzelheiten stehen im Artikel.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORF9CZ0hhYTB0bnhvamQ2S2p4b3M0SWJsb1Z6WVRveURabTd3MlhzM3NOZ0JjY3dqQzVIamhPWC05dXJ5YzhnNm1Ob1RwRkJZSjZQN1RFNTV6OENPWlZDQjNMS0I1WE5vWnY3c1BrX3Y5SlZKaC1nODRvZ2dxUlpBTmtn?oc=5",
-      "source": "Stiftung Warentest",
-      "category": "Urteile"
-    },
-    {
-      "title": "BGH hebt Urteil auf: Mieterin wollte 40.000 Euro Abfindung",
-      "summary": "Eine Mieterin verlangte nach der Schlüsselübergabe 40.000 Euro vom Vermieter. Der Bundesgerichtshof hob das Urteil der Vorinstanz auf.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdlBLRjE2cjJaTlBiSG1JVFJLMUJsUXJHZ0RBUW4xbjZJTXhfSVVIVzlTbzJxZG9BbXlCQlJyRXY1NmpHV2JSNFlzd0FRMEJuVmVMdjFHMVFVdTc0dlNRcVVQN20ydjljSndCQ01zYVNDM3RoNXFVRmFNVUNwc0RuMi1yWDhBZHZWYTBBT2Z3ZkVKVHNJZTVVQUwwbkZWUkFmZTZkblBubnRZRHpMMXFyUm82aG1BUVYtOGxHamdQY0szUlVNSkE?oc=5",
-      "source": "Gegen Hartz IV",
-      "category": "Urteile"
-    },
-    {
-      "title": "Tinnitus nach „Wenn du fröhlich bist“: kein Arbeitsunfall",
-      "summary": "Ein Gericht sah in dem Hörschaden nach dem Mitsing-Lied keinen Arbeitsunfall.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjFzV0ZSNnpYblVPV1R1RUZCM24xRHdQM2x6YmY1b2huTXF0MU1ObEV2TDR0M2hCTGs2M3lpZ2FMS21fd2F6dFozckEwVi0yTEJLc213QTlvcEdxX21WbnVKQmNOeEh5dFRyWXlvWW1jMlUyQW1QM1BpRFN6clhDQ2ZCQTV0R2p1YWlGdndrSk5tNFJERHB2cURBMm5rZ1lITnV2eEVNLXNIRUZRMmVDSlpOV1oxQUk?oc=5",
-      "source": "Haufe",
-      "category": "Urteile"
-    },
-    {
-      "title": "Erstmals gewählter Betriebsrat kann Sozialplan erzwingen",
-      "summary": "Haufe berichtet über eine Entscheidung, nach der ein neuer Betriebsrat einen Sozialplan durchsetzen kann.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOHRsNGlIa3R1dXYtUE9HakktU2ZkcU5hb2xyT2dzTkE4UU9fZ09xT2ZpS3gwejlBZ3R2eFg3cy13cW9iXzVJT0pJMkRJMHVfdEhsUzRwRGh1bFp1dE9WT09jdDlTYVRRYkFFYjdieWR0UG92WGFHRzg4Mlp1b2lldWQ4RFBUUjlNTVk3bE5jYW1sRms5TTNUMFh6aldjbHdwaWpXWHhFeG04OFBpRTd6OHFJUTJSQWpXcW9LZU1TMA?oc=5",
-      "source": "Haufe",
-      "category": "Arbeit & Digitales"
-    },
-    {
-      "title": "Neue Regeln für den Dispo",
-      "summary": "Das ändert sich laut Merkur, wenn Sie Ihr Konto überziehen. Der Artikel erklärt die neuen Vorgaben.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYW5rUk1wOXMzNmh3QVRJXzRod2pDVG83VzZOeFdER01OUmRWMkNhUGlma0RWdmdva21xOUduQnlQYTJFZnF0OWFsWEd4SmhIMDl1UWFDMG1WcFk3cy1vX1d4R2REbno2ZEdITUFoLUZlZWhjN3FSQ3libkxXbGVibjVjSmRGVXljMURhX0tkanlzU00yVW1Da2JpSFZvdjg5YURwejZsWkY5NVBFMS03NWJGWkx3Q1Y3MkZsWktsbWFiSXM?oc=5",
-      "source": "Merkur",
-      "category": "Neue Gesetze & Fristen"
-    },
-    {
-      "title": "Dezember 2026: Neue Regeln, Fristen und das TV-Aus",
-      "summary": "Teltarif fasst Änderungen zusammen, die im Dezember wichtig werden.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb05lcjZudVd0T3h1S2w0WHA0SUhYQlhYZ1JPZEd3enRJaEZYbjFMUFQ0eWZvRHFIS0FYX185bzlDcXZGNi04NExycHJ4dEVlM2FTSHpDZ2xJdHdIUzhzS3dhbWZGMVM0cHl4YU9fV0h5U1IxNURITm5hSkdvaXFfRVlBSUt5UQ?oc=5",
-      "source": "Teltarif",
-      "category": "Neue Gesetze & Fristen"
-    },
-    {
-      "title": "Verbraucherzentrale mahnt Anthropic und OpenAI ab",
-      "summary": "Es geht um die Regeln bei KI-Abos. Eine Abmahnung ist eine förmliche Aufforderung, ein Verhalten zu ändern.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQclkwaldyMS1nTDJ0YjBFbzdHZVZlU2tQM0FhdjVNQ3lYdFYwTWlYYlQyUTlXcWx1aDdVWEZXSEFuTG9yOU1qWlM1Yl9fNnBWZTJ2VE9IQzJzREk3ZUFzM28xNkRBMGRxTlBrQWxNaUEwajl3MGtMM0tCTFdPR0thZnctR0hxdw?oc=5",
-      "source": "Netz Trends",
-      "category": "Arbeit & Digitales"
-    },
-    {
-      "title": "Black-Friday-Masche: Verbraucherzentrale Sachsen warnt",
-      "summary": "Die Verbraucherschützer warnen in der Black Week vor einer „fiesen“ Masche. Fake-Angebote sind in diesen Tagen besonders häufig.",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSk1FRjZ4T2VnTFRsT2pXN2hzTy1SMkhLMlJ6eFAzX29wMmJpVkt6QUJmN0QwTGJwNUtGZURnVG96eXIxTEZDWkVfWE56V0R4NlZpNl9JNlBBRHlUbG80cWtrSGo3NG9HeW1GakZqbzRKVnp4UWFDLWtfTEw2OGxOaWwzS0s2b0UwNWNTejMxQ1U0bm5rdzlPTjdLbXhjbXBLQnZSSXdmTUs3WUh6UFNiejFIbWJNbTU5anRST2sxUHpUM1pfaFpJ?oc=5",
-      "source": "t-online",
-      "category": "Warnungen & Betrug"
-    },
-    {
-      "title": "„Mogelpackung des Monats“ geht an Edeka",
-      "summary": "Die Verbraucherzentrale kritisiert ein Produkt von Edeka als Mogelpackung.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV1prMUxKamxNTkk4NjczaG1QLW44VE92LVBiVjYwcXZqQjlQLWFwQXdEdnpVU2lPeVZ0N3FOcktzV3NwbExZYXJIUDFKc1c1LU1rVmozX2xvU0VBNE53QW9PMjRIZHZvNnNhVV9QQ21wa1BReEtVVnA3a0JuRFFJbGxBUllzZFIwMzhEamJENFVRa29kMUQxRVhBMjd1aEU0T1B0dVVtUEhINm5ISE1EZEZ0eVRtSFFNT09sRQ?oc=5",
-      "source": "Watson",
-      "category": "Geld, Verträge & Versicherung"
-    },
-    {
-      "title": "Diese Krankenkassen wollen 2027 nicht teurer werden",
-      "summary": "Finanztip nennt unter anderem TK, DAK und firmus als Kassen, die ihre Beiträge stabil halten wollen.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWJ0Q3VjX293YW52a3RsbExNMGlOb3RKU1JpWlNyWWhzYzE3YXgtZHNEVnZJNjhxckwyXzJMeFNyaTl0SnBwTGtGM2c3akJTV3RZSnR6OEpMOTNyaDBpc1hXeHBLc2kybnB6MktJN1J5ZVNCYW9zUlMweXBwb0xMcHNQcmhhY0JBcThVTVdwV0NiNTV1OE9CY3g0Z093ZUVYdjh3?oc=5",
-      "source": "Finanztip",
-      "category": "Geld, Verträge & Versicherung"
-    },
-    {
-      "title": "Private Altersvorsorge: Verbraucherschützer raten zum Warten",
-      "summary": "Bremer Verbraucherschützer empfehlen, mit neuen Verträgen zur privaten Altersvorsorge noch zu warten.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaS1va1NuQ21PMnNydklIUGJnWVFaZFJEQ2RJNDV4S3hISWR1cjJubUpESEdWblBYdW1pTlBudEJRU1pVWTlfeVFfYWdyWk5wa3Q2bWQwaXZpTHpZVjZFcWl3NTNLYXluWUpka0ZUMlhNQzdNc0xndFBDYV9SQjFCcnQ4dXRfNXByc0QwZ1l4UEZUQk40QkdTOGxYWWlDSjdPMU9vQnN3?oc=5",
-      "source": "buten un binnen",
-      "category": "Geld, Verträge & Versicherung"
-    },
-    {
-      "title": "Gasanschluss stilllegen für 1.904 Euro?",
-      "summary": "Die Stiftung Warentest prüft, was es kostet, den Gasanschluss nach dem Umstieg auf eine Wärmepumpe stilllegen zu lassen.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLTg5bWVkby1taC00QUJneEVIYmRyQlNBM0JGOUNySkdXclllQ0VqTzZ5U2NxOGFXNG5LSnR4YmYyVTg2aDRGQ0lxTDJ2TWJtLXNaZTE3aWV5VlI2ei03WC1WYm5wVUwzX2FnSU9QNVVpcXY0TnJ5b09vUzJ4N1JYTERGNFo4cUJmXzJmUGgxdHQzcTNFRG1JaWdGRlRaay0xSGtQVHZn?oc=5",
-      "source": "Stiftung Warentest",
-      "category": "Miete & Wohnen"
-    },
-    {
-      "title": "Gilt ein Testament auf einem Kneipenblock?",
-      "summary": "Die Stiftung Warentest beantwortet diese Leserfrage zum Erbrecht.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUZZWHYxckxUSVZ1RHFJeVJvUEJ6TjlBenVMWEhqeFI0VTJGejBCblZqcl9ocGs2c0hYanVFU3M5bEhjTWE3Wjd1bmlkZzBDdE5Ub2VtSndjMUNRR2JrdDRnVG40c2RPTmFlVHFQeXVMaTlKS2ZyTEV5d1ZrWFpOaFhWaC1Cd05zS3Zn?oc=5",
-      "source": "Stiftung Warentest",
-      "category": "Geld, Verträge & Versicherung"
-    }
-  ],
-  "rueckblick": "In der letzten Woche stand der BGH im Mittelpunkt: Er entschied, dass Vermieter Balkonkraftwerke nicht allein wegen der Optik verbieten dürfen. Dazu kamen Verbraucherthemen: Die Verbraucherzentrale ging gegen OpenAI wegen des ChatGPT-Abos und gegen die Meta-Kamerabrillen vor, und es wurden neue Regeln für Verbraucherkredite mit Bonitätsprüfung auch bei kleinen Summen bekannt. Politisch ging es darum, Femizide eindeutig als Mord zu behandeln."
+    { "title": "Verbraucherzentrale mahnt OpenAI und Anthropic ab", "summary": "Die Verbraucherzentrale Niedersachsen hält die Abo-Regeln der beiden KI-Anbieter für rechtswidrig und hat sie abgemahnt.", "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnlOMmpJUlFGc2dfelc5TkZtT3IydjZwa0xMOUZrT0EwMnpoS3Ntd0tYcGs1RkdxNFNwQ3RfQVZQcGFwM2VsYlNyRGthM0xhaWR1ejEzQlNIazVlN3ZHV19rN3NRLUtJajNYeVlBX3Zic2FJazZhd1p0bHNrQ3RGQlZrNzl4Qm4tbGpiYnhKWElxODRPNmJmTU1rOE0wbnZWd3BSZGFYYWRGSjhDbk1nTF9UX0QzZFdhb1M1NWtmNkN2SnVPOXdsNEFvQTllX3kwemhnWVM3dlpxOV92?oc=5", "source": "Golem", "category": "Arbeit & Digitales" },
+    { "title": "Krankenkassen müssen bei Beitragserhöhungen wieder hinweisen", "summary": "Der Gesetzgeber führt die Hinweispflicht bei Beitragserhöhungen wieder ein.", "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXRVbHlRcVhTbFVER2FoVUNkYy1LYXRJcl96Rk5Cd2J0SFE4RnVrUE5SLUdNMFZjUGlYYzBtQW56MTlGdmtYSjg3WFZ2VGd6cW15WkxERTVlTUxvWUY0cUwxYThlNFBUclI5TFhBRWlfX0p2ZEZQRExJaDFkdWJsdWVXV29icFV1S1kxWm01RjA5cHhtTlFvYndrS0Vmc3AxZE9rSlNXY1NmclZKVjhLUmlpZlFBR1J0Qk4ycXV5WU5TQUN6WFlTMmlR?oc=5", "source": "Haufe", "category": "Neue Gesetze & Fristen" },
+    { "title": "Fahrerflucht gilt auch auf dem E-Scooter als Straftat", "summary": "Wer nach einem Schaden mit dem E-Scooter einfach wegfährt, begeht eine Straftat, genau wie im Auto.", "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmR2I2Nml6WEVuaEdsLTI0RWY4NHJuSEVRRkM4ajFvbmVTcGlReTRNcWN1YWtQZHhuSDFrZFJGYl9tOEdudjBTVmpqbjlTaFlOeGN4OFZZUzAzVy1zU2VRag?oc=5", "source": "Stiftung Warentest", "category": "Urteile" },
+    { "title": "Krankenkasse zahlt weiter Mutterschutzlohn für stillende Flugbegleiterinnen", "summary": "Die Krankenkasse muss weiter für stillende Flugbegleiterinnen zahlen.", "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQTU9oODBKdG01SGVTQlRDZzF3b29fYkxRbExjR2dMVFNUVkM5eDhXNzVfTkdEZlR5Zjh6d0trWHc3WS1kVmNmUTBTM2ZHMHo1VlFkSTlpT2U4dlctMFk5Zm5GSlB5clE?oc=5", "source": "Stiftung Warentest", "category": "Urteile" },
+    { "title": "Digitale Käufe: Welche Rechte es bei E-Books, Spielen und Musik gibt", "summary": "Stiftung Warentest erklärt die Rechte bei E-Books, Spielen, Filmen und Musik.", "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFJZbm5qUGI5YWxKbXpLa19qYkFpSjJ0eEZPMXFMcE9TZGxuOE1UWm15UVk5Q0ZRU0MzLUVUWjM2T2dsLTRBU21OYnJidFd2YXpHdURlWFBWOEVPS2dwLUtHb2lnVThXbXhTdmlQb2dXWlFwbzhVRlpZazRhaTFqVHlwaVA5VFN6eFZLa3ctZ1VCWU9Y?oc=5", "source": "Stiftung Warentest", "category": "Geld, Verträge & Versicherung" },
+    { "title": "Rundfunkbeitrag: Auch Rentner sind grundsätzlich zahlungspflichtig", "summary": "Rentner werden nicht automatisch befreit, sondern müssen grundsätzlich zahlen.", "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkc0eHJRRmIydElINFdkeFNJNGdLbXhqYmJGZDRPT0t0NG4zVWxsM29KTURBaDRNdjcyb20wMXRjVWc5NERURHVnU0FiRlRkbnh2UVdxR2tMdkxQWTFCei1WbHItclJ5RC16TGVMZW0xdEh0aGVSZUd5cUNidGtrT21DcER4bmxacnF6OW5QVGJzRzZpaFBWT1FIb3BfX2N1djBYVTNadjRNNWhzRUcxT0NBOVRXM1Mzb3lJX1dmNA?oc=5", "source": "verbaende.com", "category": "Geld, Verträge & Versicherung" },
+    { "title": "Verbraucherschützer gehen gegen Meta und Ray-Ban vor", "summary": "Es geht um die Datenbrillen. Die Verbraucherschützer wollen Meta und Ray-Ban zu Änderungen bewegen.", "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHdiY0lxZ2JJUUhCUTMyYWZ2ZUVEOGVxOUZObEo1b0tmS3d1bzIzS2k0ZW5sOUNOaHFUQ2tVOXU0RGlqeFV4YnEzbkpzSVc4bVpGaTRqVEJPeFRFSHlGdl9xZ1dfSVRMQ2d4eWcyQjU1SHBvT0syZGR3d25DTWZ3b3FPRVcweEhIZVBTSWZGNTczcHhEVDUwZjhqYw?oc=5", "source": "techbook", "category": "Arbeit & Digitales" },
+    { "title": "Warnung: Kärcher-Eiskratzer für 30 Euro ist eine Betrugsfalle", "summary": "Das Angebot ist laut Merkur ein Fake. Wer bestellt, riskiert Geld und Daten.", "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmgzYkxjUGdubXNSRXZiVTRqaE5jX0JIaDZPQlUxZElIb2Z2akhtRkRRTi1ISGp5ZEZIdFdaREF2eEQzeDIyLVVFOTdvZXUwMXJoamNZM1JubFNNY0t3Q1piRkRVZlRXdWJzcXJnb0pac2JERVVuTENzVTRzN19hOGFkSzY3UFZ2SXhySHg2SzRocUwxdkFsSjc0c252eVpCZGRfYmR5UHlWWDJUOHhEMQ?oc=5", "source": "Merkur", "category": "Warnungen & Betrug" },
+    { "title": "Das ändert sich im Dezember 2026", "summary": "WEB.DE stellt neue Regeln und Fristen für den Dezember zusammen, darunter Bahn und Steuern.", "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVDRfMmlQU0FDWDdJNjM0ODNyZThPd1E4Vy1iLUNXb1lIV1IzbS12QnRGd1hvY0lTWnR5LTAwRlQ4bl9OMTM0U2l4Q0p5ZlNQTHNzRWhIRU9oNXhkRkZBb09PLU1JQWF6QnhUcU9nQWlZMk93OGpWbVU1Z1hIdk5QUUZ6NHY1dE1sMjlzZmM3Z0wyM0ZtUE1kZDdPeUk2UVJDb1FGWUVYSFVUbm8?oc=5", "source": "WEB.DE", "category": "Neue Gesetze & Fristen" },
+    { "title": "Das ändert sich 2027 im Alltag und auf dem Konto", "summary": "Die Verbraucherzentrale NRW erklärt, was 2027 neu wird.", "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVHlQSXpDNS11V2IwRl8xYms2amlFTlZza3djWFEzRmZwSUN3aVFoSXoyNG5iTHQyRzhXMUZHem1vSHhEV0xHTW1jWWU0UW53d2hsbmJJZXlOd2lUbGNSMnpvSENXZkVyWk1HRlJ3VEsxemtwMXBzc0tDN2FlbVNob1VQVE02YUdtZ3FvM3lJTGl5cHNVOFYwcXFoS1Z1Q3FndS0teXFpeGNzNi02NWZpVFdfZkVEVTJYdUhMenN2bTFGVUlHbEZqR0JYU0VpcHZMU3ljYw?oc=5", "source": "AK-Kurier", "category": "Neue Gesetze & Fristen" },
+    { "title": "Klarna: Neue Kreditprüfung hat Lücken", "summary": "Beim Bezahlen später zeigt sich laut Stern, wo die neue Kreditprüfung Schwächen hat.", "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRi0tQl96elJTdUE3UXUxd2dpMGZtcjd5UW1OeHQzNFlzZExtM1huc3NDT1ByVm1RYXY5cFYwR011czRJdUJFQTE5LTE4RUlLQXE0ODdDcGVTOTFpQ3RtSGR1c3U3OHFMcW1wOHYtTlhqMjRmN214d0JheE55ME9FS3FTaE9SZjFjRHpvU1lJRTlXZ2FJVk9QdFotZW4xbEhpdnA3ZS1WSHJnTzljaHp5Sy1rMDB6MWM1WlI0WTJHSQ?oc=5", "source": "STERN.de", "category": "Geld, Verträge & Versicherung" },
+    { "title": "Neues GModG ersetzt das GEG", "summary": "Die Verbraucherzentrale NRW erklärt in einem Online-Vortrag, was im neuen Gesetz steht.", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFI5S0RXWWl1NGhCWkh3X2I4d2VkQ1c5TDZjU1UwSlFFWHFFMkw5ZVd2eDFkM1ZQRF9FaGhDYi1qSkRoSzY4UDBVSktkdjd3WVF5b0lhaDJrX3paRWxpbGlBdzNmNW5kcGp2N1ktV0xhTjRMT0Zmd1k1aENyakVvSDZUWHVqUlpEblNKT1cyajBYb0JZOGJwUng5RVhjTTZ3N0J2YUZnbEpDVXdKaUhKNG9QdDRkdGtxaUE?oc=5", "source": "Verbraucherzentrale NRW", "category": "Miete & Wohnen", "tipp": "Wer Hausbesitzer oder Mieter ist, kann den Online-Vortrag der Verbraucherzentrale NRW dazu besuchen." }
+  ]
 }
