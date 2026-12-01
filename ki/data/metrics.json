@@ -84,6 +84,11 @@
    "cs.AI": 176,
    "cs.LG": 218,
    "cs.CL": 119
+  },
+  "2026-12-01": {
+   "cs.AI": 208,
+   "cs.LG": 282,
+   "cs.CL": 142
   }
  },
  "stocks": {
@@ -1113,41 +1118,41 @@
  "hf": [
   {
    "id": "thinkingmachines/Inkling-2-Mini",
-   "likes": 6977,
+   "likes": 7013,
    "downloads": 241735,
    "task": "image-text-to-text"
   },
   {
    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "likes": 1025,
+   "likes": 1037,
    "downloads": 659285,
    "task": "text-generation"
   },
   {
    "id": "SulphurAI/Sulphur-3",
-   "likes": 1585,
+   "likes": 1593,
    "downloads": 966925,
    "task": ""
   },
   {
    "id": "unsloth/Inkling-2-Mini-GGUF",
-   "likes": 1827,
+   "likes": 1832,
    "downloads": 4246128,
    "task": "image-text-to-text"
   },
   {
    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "likes": 526,
+   "likes": 541,
    "downloads": 2958,
    "task": "image-to-image"
   },
   {
-   "id": "Lightricks/LTX-2.5",
-   "likes": 14130,
-   "downloads": 3074880,
-   "task": "image-to-video"
+   "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "likes": 494,
+   "downloads": 171591,
+   "task": "text-generation"
   }
  ],
- "updated": "2026-12-01T05:26:59.163Z",
+ "updated": "2026-12-01T10:07:43.519Z",
  "updatedDay": "2026-11-06"
 }
