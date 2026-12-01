@@ -1,72 +1,22 @@
 {
-  "date": "2026-11-30",
-  "intro": "Ein ruhiger Montag mit zwei gegensätzlichen Meldungen: Ein indisches Raketen-Startup sammelt 75 Millionen Dollar ein, ein KI-Startup aus Indien macht dicht, weil das Geld ausgeht. Aus Hamburg gibt es heute keine Startup-Meldung.",
+  "date": "2026-12-01",
+  "intro": "Quantencomputer, KI-Chips und Energiesoftware ziehen frisches Geld an: Riverlane, Nuvacore und Reonic melden große Runden. Aus Deutschland kommen eher kleinere Finanzierungen und neue Gründungen.",
   "top": [
-    {
-      "title": "Astrobase aus Indien holt 75 Millionen Dollar für wiederverwendbare Raketen",
-      "text": "Das Startup aus Bengaluru will wiederverwendbare Raketen im Stil von SpaceX bauen. Der Antrieb nutzt dasselbe Brennverfahren wie SpaceX' Raptor-Triebwerk. Der erste Flug in die Umlaufbahn ist für 2029 geplant. Nach den vorliegenden Angaben fließen 75 Millionen Dollar.",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "source": "TechCrunch Startups",
-      "category": "Finanzierungen"
-    },
-    {
-      "title": "KI-Startup Rocket schließt, weil Investoren eine Runde absagen",
-      "text": "Rocket, ein indischer Konkurrent von Lovable und Replit, macht dicht. Unterstützt wurde es von Accel und Salesforce Ventures. Weil Investoren eine geplante Finanzierungsrunde absagten, blieben nur noch Monate an Geld. Eine Warnung, wie abhängig junge Firmen von der nächsten Runde sind.",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "source": "TechCrunch Startups",
-      "category": "Europa & Welt"
-    },
-    {
-      "title": "Zürcher KI-Startup Nextesy bekommt über 10 Millionen",
-      "text": "Das Schweizer KI-Startup erhält laut Inside IT mehr als 10 Millionen. Wer die Investoren sind und in welcher Währung, nennt die Überschrift nicht.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYXg4Z1kyWDJIc25ZTWlYSFR0UlozN2pyQjZsYVRreS1peU1rRi1fM092TnlaSEV6MG5sSFJQNy03UUxoeHFUOTIyVE80Ty1RYTBsVkFZS3pwM1NtM3FjYnIyRVNYaGRIWFNPZnlpeWcyUFFTeGo4d2dWZk9sUTJDQ0RsNWVZTUxuaFFlMVcwQmJ4dw?oc=5",
-      "source": "Inside IT",
-      "category": "Finanzierungen"
-    }
+    { "title": "Riverlane sammelt 140 Millionen Dollar für Quantentechnik ein", "text": "Das britische Startup Riverlane schließt eine Series D über 140 Millionen Dollar ab. Mit dabei sind laut Sifted die Chip-Konzerne Nvidia und AMD. Riverlane arbeitet an Quantencomputern, also Rechnern, die bestimmte Aufgaben viel schneller lösen sollen als heutige Computer. Die Runde zeigt, wie ernst große Chipfirmen die Technik nehmen.", "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/", "source": "Sifted", "category": "Deep Tech & Forschung" },
+    { "title": "Chip-Startup Nuvacore wird mit 2,2 Milliarden Dollar bewertet", "text": "Das acht Monate alte Startup Nuvacore, das Prozessoren der nächsten Generation baut, holt 200 Millionen Dollar in einer Series A. Angeführt wird die Runde von Coatue. Die Bewertung liegt damit bei 2,2 Milliarden Dollar, ein sehr hoher Wert für eine so junge Firma.", "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/", "source": "TechCrunch Startups", "category": "Finanzierungen" },
+    { "title": "Reonic: 40 Millionen Euro für KI in der Energiewende", "text": "Das Startup Reonic erhält 40 Millionen Euro in einer Series B, um den Ausbau grüner Energie mit KI zu beschleunigen. Die Finanzierung bekräftigt, dass Software für Solar- und Energietechnik gefragt ist.", "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/", "source": "Sifted", "category": "Finanzierungen" }
   ],
   "entries": [
-    {
-      "title": "Y-Combinator-Geld ohne Bewerbung und Accelerator",
-      "summary": "Business Insider erzählt, wie Gründer an Geld des Investors Y Combinator kamen, ohne sich zu bewerben oder ein Programm zu durchlaufen.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQVhRY1FPTFVOTHdrUEVRbEZ0RVBrWVNuMUtNT3A2RlE3aWVJbFI5RHUyT1dZbW82akxOZGhTU3ZXRWtlNEppeU1Eek9GQUVTUVdYN293NVE0MU1fVlJZQklkSklEamZIYTMyLUxzZkFPNTFqMUdwTnpZOTJYbW1RWDFTV0pmMnlYWVdId0NuRkFLdGZxQk04RHFnMl93VnU0aE5PNGo2Z1hRNENaaFNzT3JXMUtIcHUtOFZRNG1zdXQ5NlJsM0hLNXJxNkR1SnYxdmdZSV81cDQ?oc=5",
-      "source": "Business Insider Deutschland",
-      "category": "Finanzierungen"
-    },
-    {
-      "title": "Outcome1.AI sammelt über eine Million für „digitale Mitarbeiter“ ein",
-      "summary": "Das Startup hat eine Finanzierungsrunde von mehr als einer Million abgeschlossen. Es baut KI-Programme, die wie Mitarbeiter arbeiten sollen.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFpRZlBnVGVZTW1pNHFSZW9IQldSaVR3dW0zWDF0aXZmeHprWGZSNm9IV1M2SS1HUzdBcWE4c3lkMEJXSGdzeEU2R2RvQWdiMHpMbXAxVnB5XzRTa2pkbFZPaFRqTmVEMkRjU255NjktRHg5N0N1aTJxSTZxV0l6R1N6a3hyLXFvREphamwyOGRqeF9KS1BmcGpqZ1RVcnpNM2VnYm9FYTgtZklXMWtZ?oc=5",
-      "source": "Foro3D",
-      "category": "Finanzierungen"
-    },
-    {
-      "title": "Gründerkult: Wie KI das Bild vom Alleskönner-Gründer verstärkt",
-      "summary": "Die Gründerszene beschreibt Jensen Huang als Gründer, der sich in jedes Detail einmischt und Nvidia eng an sich bindet. Die Frage: Was bedeutet das für andere Gründer?",
-      "url": "https://www.businessinsider.de/gruenderszene/ki-macht-den-founder-mode-moeglich-warum-tech-gruender-wie-jensen-huang-kuenftig-noch-mehr-kontrolle-haben/zxwg9lb/",
-      "source": "Gründerszene",
-      "category": "Europa & Welt"
-    },
-    {
-      "title": "Conduct baut ein KI-Betriebssystem für IT-Teams",
-      "summary": "Der Chef sagt im Sifted-Interview, man sei keine Migrationssoftware. Das Startup richtet sich an IT-Abteilungen großer Unternehmen.",
-      "url": "https://sifted.eu/articles/conduct-ceo-on-building-an-ai-operating-system-for-enterprise-it-teams/",
-      "source": "Sifted",
-      "category": "Gründungen & Produkte"
-    },
-    {
-      "title": "Läuft das Newsletter-Geschäft heißer als gedacht – oder langsamer?",
-      "summary": "TechCrunch fragt, ob das Geschäft mit Newslettern bremst. Plattformen wie Substack und Beehiiv kämpfen mit vollen Postfächern, einem reiferen Markt und KI.",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "source": "TechCrunch Startups",
-      "category": "Gründungen & Produkte"
-    },
-    {
-      "title": "Neue Sport-App nur für Frauensport – ohne Wetten",
-      "summary": "Die App will Fans von Frauensport anders ansprechen, ohne Glücksspiel um echtes Geld.",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "source": "TechCrunch Startups",
-      "category": "Gründungen & Produkte"
-    }
-  ],
-  "rueckblick": "Die Woche brachte große Summen in Deep Tech und KI: Der Robotik-Hersteller Embo sammelte 110 Millionen Dollar ein, Agon holte 64 Millionen Euro (70 Millionen Dollar) für Verteidigungs-KI, und ElevenLabs verhandelte über eine Finanzierung mit 33 Milliarden Dollar Bewertung. In Hamburg eröffneten Desy und die Stadt ein Gründungszentrum in Lurup. Der Deep Tech Startup Monitor zeigte mehr Gründer, aber weiter eine Lücke zum Markt. Black Forest Labs setzte auf „World Models“."
+    { "title": "Deepslate: Berliner Gründer bauen eigene KI-Sprachmodelle", "summary": "Zwei frühere Minecraft-Server-Programmierer fordern OpenAI und Google heraus. Zuletzt sammelten sie 7,7 Millionen Euro ein.", "url": "https://www.deutsche-startups.de/2026/11/30/zwei-minecraft-fans-greifen-die-ki-giganten-an/", "source": "deutsche-startups.de", "category": "Finanzierungen" },
+    { "title": "Quantum Systems steigt wohl zum Decacorn auf", "summary": "Laut deutsche-startups.de wird das Drohnen-Startup wohl mit über zehn Milliarden bewertet. Zudem geht es im Ticker um einen Sovereign Tech Equity Fund mit Milliarden für Europas Tech-Szene.", "url": "https://www.deutsche-startups.de/2026/11/30/reverse-pitches-nomerra-quantum-systems-a11-sovereign-tech-equity-fund/", "source": "deutsche-startups.de", "category": "Förderung & Politik" },
+    { "title": "Fünf neue Startups: Snap Fusion, RhymeQ, VIRIDION, Palary, kint", "summary": "deutsche-startups.de stellt fünf frisch gegründete Firmen vor, die man auf dem Radar haben sollte.", "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/", "source": "deutsche-startups.de", "category": "Gründungen & Produkte" },
+    { "title": "Sunrise Robotics: 40 Millionen Dollar von Atomico und Plural", "summary": "An der Runde beteiligen sich auch Atomico, Plural und Thomas Wolf.", "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/", "source": "Sifted", "category": "Finanzierungen" },
+    { "title": "Gründerszene: Ist Polen das bessere Deutschland?", "summary": "Ein Investor schildert, dass Anleger Polen heute anders sehen als andere osteuropäische Märkte. Thema sind günstigere Produktion und weniger Bürokratie.", "url": "https://www.businessinsider.de/gruenderszene/stichwort-wirtschaft-ist-polen-das-bessere-deutschland/9l6mmw9/", "source": "Gründerszene", "category": "Europa & Welt" },
+    { "title": "Rival Security sammelt 10 Millionen Dollar in Seed-Runde ein", "summary": "Das Cybersecurity-Startup verlässt den Stealth-Modus (die Phase ohne öffentliche Auftritte). Es baut KI-Agenten für erfolgsbasierte Sicherheit.", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTER3UlpnZVl1WmxRd0t1SXdyYlFZOWFIV2h1R1RTVlc3Nmd4MG5UU0tMdVlJRUtkZ2pPYTFqbzZkYXd6UnBNdmFEbzQ3U0NJVGp5OWNOMlNYMU90OXJYU3NnajN6ckc1cks5Mm5JU1pFZnVsLXpuaEVtQzdlRlVTZFRpTFdDOC0yeFh2RVRn?oc=5", "source": "Unite.AI", "category": "Finanzierungen" },
+    { "title": "Caelus Space sagt Gebäudeeinstürze aus dem All voraus", "summary": "Das Startup nutzt KI und Satellitenbilder, um winzige Verschiebungen an Gebäuden und Brücken zu erkennen.", "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/", "source": "TechCrunch Startups", "category": "Deep Tech & Forschung" },
+    { "title": "Paligo: Logistik-Startup erhält 1,5 Millionen Euro", "summary": "Das deutsche Unternehmen bekommt frisches Kapital.", "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaG5WSmZhalhNMDl6Y3hLUzhQUWk4eGdzVnhiUmZrTlJiZy1Xektvd21kdU9IQ01qZjFrSWh0RE5aVDNSdzlHUUNsdHRSVDJtRzh2R0E3YUIxaGs0Q09hZ290SlFRXzdCQjdseC00LTVadHJhVXRZakhJUWQwQ2pKcWQtZ1gyNGdXeEVXTmlRNG1UeGhK?oc=5", "source": "Trending Topics", "category": "Finanzierungen" },
+    { "title": "Signatur Biosciences: 5 Millionen Dollar für Brustkrebsdiagnostik", "summary": "Das Startup erhält Geld, um die Früherkennung weiterzuentwickeln.", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmo2V0NKeXZiNF9tLUJYZzVDZ19fN1JlZGQzUVRVVUdJNW1uWjd0czJiYWJwdHZXUW9sU1V0SGJpSW00NkNOSnYxVktELWlrc1Q2a3d3ek1MR25GZTZfSTlkSGhaRG5BbV9PZzhqdE90RENYSjVYRzI0UE5XM3QxZVV2eGVPVVV1ZDM2ZU1ndU5Kd0laX2JORmtTUGxYYi1SZHFEOEdZbEUwdw?oc=5", "source": "Startbase", "category": "Finanzierungen" },
+    { "title": "Fish & Founders 2026 in Hamburg: Termin, Ort, Programm", "summary": "Die Gründerfreunde haben Termin, Ort und Programm der Hamburger Startup-Veranstaltung veröffentlicht.", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tb1RNbmExY0xZbUdaM3doMG9aZTJDV1NQQ3kxZVNzZnFJUnhGdEYtbFdNMm04WGZzWWYzLXRwbVZGLTI1Um5kcG1zXzVTX0RMblcwVk1VN0lzcnZfLUlrR1hR?oc=5", "source": "Gründerfreunde", "category": "Hamburg & Norddeutschland" },
+    { "title": "Britische Seed-Investoren verschwinden", "summary": "Sifted beschreibt, warum in Großbritannien immer weniger Frühphasen-Investoren aktiv sind.", "url": "https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/", "source": "Sifted", "category": "Europa & Welt" }
+  ]
 }
