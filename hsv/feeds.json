@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T05:20:08.377Z",
+ "fetched": "2026-12-01T05:26:16.521Z",
  "hours": 48,
  "sources": [
   {
@@ -28,27 +28,556 @@
   },
   {
    "name": "kicker (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur HSV-Meldungen. Doppelte mit dem direkten kicker-Feed nur einmal.",
+   "ok": true,
+   "items": [
+    {
+     "title": "(k+) Dankerts Pluspunkt - und ein Fehler: Die Schiedsrichter-Kritik zu HSV-Bayern - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZW1MNDNYM2Q4eXpvWHFEX3BLQnZTUjRCZGFFN3UzRjIxcWZFQWJWUG80T0k2T3JPTEQwTDgtRk5CX1Rod2hJMWtjODlkU3FaTEZOVGxkbEFiQVVrU2NkT1dyU0FPcUVXVWtQZ1dtMFl0YUdic2RKWkcyWExMZEVRakZvQkRLNnd5TFFYcFlkcFFRY3lTWV85TFlZeFNOZ2wzQWZVY19mbmhVR1YyNVEwUQ?oc=5",
+     "date": "2026-11-30T12:34:48.000Z",
+     "text": "(k+) Dankerts Pluspunkt - und ein Fehler: Die Schiedsrichter-Kritik zu HSV-Bayern Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "OP nötig: Laimer fehlt FC Bayern \"bis auf Weiteres\" - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQkVXdnoxUG9zazFTaDJUUW95UTZONkJoeWluemdtVFV6WUVxNkpEeTN0SUNjVUJoQmFnRTduQ3pLa3hiTXR1dzFtZlJCcDZPY0YwZjBDWGgtWmhXQTE0MUlDRlJkb3p4ZVBiZXdGVG5pdkFDVUs5SGZKMTlSNEsxSVczMU5EVHhiaVNNWFl1TWI?oc=5",
+     "date": "2026-11-29T09:55:00.000Z",
+     "text": "OP nötig: Laimer fehlt FC Bayern \"bis auf Weiteres\" Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Vuskovic: Auf Anhieb ein Bessermacher - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQmUxbUJpN2RxYWN1X2s2ckpsa2g4V1pCb2ExMC1pOUxZb0YxcDlSMDl5ZFpxUktoT04xR2RzaHZjR0k4eGdmSURHUjAxM2hITFBYS3kwVjBfY2FCYlVlRFlHekw2ZDFBUk9TVS04VHdyYzZMMl9qYmVjSW0wdjA?oc=5",
+     "date": "2026-11-29T09:00:15.000Z",
+     "text": "Vuskovic: Auf Anhieb ein Bessermacher Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Thorup: \"Ich werde nicht der beste Freund der Spieler sein\" - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeEdseUJONUxudWMzYXUwVXhMUnNsaU10NTlIY3ZRaFFmMDN5UHJwaW84RXJvQWJ3TDdtU3hqV0lmRXZ3UmdSZmZqRERwanhpSVBDMXRQSFZaZjBBMmhFWTkwSDRGMEJrQjlxM2JJRGxqcTI5MWhOLXVvM0xGempGQnhweFRCaE16RzZxOTlKT3duODlJdHo1cHRR?oc=5",
+     "date": "2026-11-30T15:12:22.000Z",
+     "text": "Thorup: \"Ich werde nicht der beste Freund der Spieler sein\" Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Hoeneß über Kimmich: \"Jeder darf mal einen Fehler machen\" - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEJSZ1JjZ0haejhTaWg5NmtSckk1WXAxMEZBRWpyaVYyMkNuVkxlYzRhekZPSFh6US1PaUFoYlNnOFFsRS16S2J4WEc5bkNxa3RPUjZTamxpejgtQk5IbXE0X0dwQ3hoa2lYbVUyN1dQWUpqVC1FN0NPM04xTDU5RlZfTlEtUkpjN082LXU0N0ZHRmQ1X2VqRXdn?oc=5",
+     "date": "2026-11-29T12:30:00.000Z",
+     "text": "Hoeneß über Kimmich: \"Jeder darf mal einen Fehler machen\" Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "(k+) Spiel mit dem Feuer: Wie Pyro einen Teufelskreis entzündet hat - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXRrYmtIdFVORnFYU0xDc2ZWeUFfdzJaLWRpVnVuTjR1Tk9oSkhoTU0yTDc4emdXTDJmVEdHTEoxcVNDTnExXzhmV0xGQ2paMDJPcko2U1cxbDN6cnA3Q2Rka3FIM2lxLTlBeXk5Rk10RU1Ib2ljSEZtdTN0cUEwWnBMaFVxYVc5WjNxZVJ6ZEljNE1rRmM5b3V2dUtQNmhKYVE?oc=5",
+     "date": "2026-11-30T19:26:50.000Z",
+     "text": "(k+) Spiel mit dem Feuer: Wie Pyro einen Teufelskreis entzündet hat Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Baumgartner entreißt Freiburg den fast schon sicher geglaubten Sieg - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaHdaYkEtNElabWhqSHAxQzFJXy1aaGcwRlJ5cXdUUGxiRXB4bklkZDRiQWJiQXE0VGVDTWVwT0xuRmFSWmsycE1GNW9scDlIc29jSjhNTjJFTEJfYmZ0dkNhaHduV3AzMDhQWUN0MWpRN1VxVF96S05DR2ZkNEt2MWdR?oc=5",
+     "date": "2026-11-29T16:29:00.000Z",
+     "text": "Baumgartner entreißt Freiburg den fast schon sicher geglaubten Sieg Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY2oyMlRRM0xMenJvVmw2TW9BcW02WXp2aFNpY3ZocFlOX1RkbEdRMV83VzBFSVBrY1BLV1dwb21RbDNIUGlXV3dhSkM0Y2EtZmNnOVAwa2otTE96MnVRTmVFOTdHOElVRDRMNkpYdEpyNHF1S2FXUk42ZncwcG0yd3lZWUdsVUE4N0lPN21pQkNzQnVBRjE5dEpGeThUS1pvczlqUl9zYkZVaWNfZkFuM3ZINFBOd1dHeHNZQ2NwWG4?oc=5",
+     "date": "2026-11-30T12:12:39.000Z",
+     "text": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Ein ruhender Ball nach dem anderen: Augsburg zerlegt zehn Hoffenheimer - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMlJWd0JEOW9VSmJxVHBfOTluZkg4bDlPc05mYzRodWVCcEtobWMwSnM2LWswMnBZajl5c0NzcnpMYUVhRVhhSjZycUg3LW55RHpibVB6VkdUX0lOSEkxRVVta2pDV1dPZ2Q0Ny0xUU9NQ2k4dmV6VFo2eG5xdjlFUVdqQi1VUQ?oc=5",
+     "date": "2026-11-29T18:39:00.000Z",
+     "text": "Ein ruhender Ball nach dem anderen: Augsburg zerlegt zehn Hoffenheimer Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Baumann jetzt Dritter: Die Rekordkeeper der Bundesliga - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0lCQk82RE1DQXlmcV9vM3hhZlpwZlg4aU1lMTAxUTVPU2tQMU9KaUJjNVJyS2d0UXk3bFVYUUlVVGlOMEJJakk5eU5CWGJYYkhvZElvR2dhTkw2ajNpMVpMdEt6Q1RrVERVQU8ySlA1Q1A5emxEZ21sakxaSFRWOU5WZXdMTzFQODhGSF8zN0ZQNXNFenp5YQ?oc=5",
+     "date": "2026-11-29T16:32:56.000Z",
+     "text": "Baumann jetzt Dritter: Die Rekordkeeper der Bundesliga Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Regionalliga: 24 witterungsbedingte Absagen an diesem Wochenende - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUl5YmlMQnpXX0VfTkIyZUlleXp2ZEJTMHNGc2tsRHdhUVJqMjhJZVRvNm1YZUlpV2tmbUJMakk1Ty1oelVLU2UyUkJ1NEZNZTZSLTNWNlVPR3lDZTNwZFByeEZtR2JkUDRoX2xyR2dLYjdKUUM1WEFkSEYxMjNMZUxUM3QxNm16T1B3MU1NSWZBcXBCdVVCR3loekdHVVBMVGM0?oc=5",
+     "date": "2026-11-29T12:15:42.000Z",
+     "text": "Regionalliga: 24 witterungsbedingte Absagen an diesem Wochenende Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Schalkes Saisonstart des Grauens - und was dennoch Hoffnung macht - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHpJT1I3MDdiY1lJVXJOUUxOSkF1cXNrQnYybkxUUnNaemhXZ0xIa0NnbkFJZ3p6bF9jcmJOZGd6dlhGVlFMZXI5eWxNNlY2VUx1d2dVbVlZU0tBcXUzaEJ2NTB6dnFMbFRFZUp5SkdXYVd0VERFc0E4RW51VGwwbmRFVjZod3d2MHgyMF8xMnJ1Tm8yUEhYSDl1d2RTRjMxUmZj?oc=5",
+     "date": "2026-11-30T10:37:19.000Z",
+     "text": "Schalkes Saisonstart des Grauens - und was dennoch Hoffnung macht Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2lFeDNodmI4dDJmQ0FpdlNEZ3Bwb2VJaGphcGgxSXpaMDVfakl5Q0xybHotYmlfOEpOZUh0MnM4RVFnWUwxSEZWbzdLYmVUcWRrWnJSeGkzWFJsZUZrTVV2Z3NfQVFhMmVuWTc3R0V3V0dqbDgyNDI0cEdHSkNGNWJOREpYUGlwV0xwdmRjdzlUbUJGdlk0VlpsUV9yMmN3LTBfMA?oc=5",
+     "date": "2026-11-30T09:05:00.000Z",
+     "text": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Hoffenheimer Nickerchen und Nackenschläge - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzRtVnc0NkhIRzNQNk5xQTdUM0VtU2F3Mk1xdk9nNkM5TE03djd0bk9oS1N5dzFXaEk0bHRYdlNWVTRfSVJ4bHVNRjBXRVM5T0hWS2FjY21zWXlOeDFhSk9BTHM1ZEdQak9DSG5wbmxMOFlUbklyMVo5ZmpuYWpRNVNQVXRqeVU?oc=5",
+     "date": "2026-11-30T19:33:17.000Z",
+     "text": "Hoffenheimer Nickerchen und Nackenschläge Kicker",
+     "via": "Kicker"
+    }
+   ]
   },
   {
    "name": "Hamburger Abendblatt (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur HSV-Meldungen, keine Liveticker.",
+   "ok": true,
+   "items": [
+    {
+     "title": "HSV-Weihnachtssingen: 1,3 Milliarden Spotify-Streams live im Volksparkstadion - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQVlYM3RDdzFia1JGcjlqbkw4UUZ1RHFja0NqU0ZVUXFYVUEzVDFmbjFTUmhzYlB1MHRzM19BZzVpX282dXp3ZkVBZk5tQjJycEhHRWVSZVBNNmdmbkdvNEtQazBFZVhLVFVFWGdtRGdNdzhTZWRxVDJsclRXRENuWlR6bXYyNzhWSWZwVlFwWlZ6UzhHb3FlelZlMUNSWXY4TVlvaHpHN25QX1VGZWxwMVctUmFKSGhRSTU5UVBpTmZncjBBdU1JekpjT3A1UQ?oc=5",
+     "date": "2026-12-01T04:45:00.000Z",
+     "text": "HSV-Weihnachtssingen: 1,3 Milliarden Spotify-Streams live im Volksparkstadion Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "System, Transfers, Nachwuchs: Der Zukunftsplan der HSV-Trainer - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlY3SkJ0NGlCVDljeWg1NU5MTTVDYnI5UzRILUI2VzFraTl5X3Nqc3dNc0FhRlZYZWZLUnFBM1dpQlBMUFZDcFhvVUIyYzVOVkxSWnpDa1hnVG9Pa2VQN2lZdTVhTlVybmdwU1JhQnhjcWNfZ052Q0FCR0ZPQ1NBaEtjSm5HQnRFdlJDNEpmenFKZm5NNGhmcklwV2VROG1wT3VhejdnX3RMQURuaFBDbUtzZ042Q1NW?oc=5",
+     "date": "2026-12-01T04:05:00.000Z",
+     "text": "System, Transfers, Nachwuchs: Der Zukunftsplan der HSV-Trainer Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Neues Stadion: HSV-Boss hofft auf WM-Arena für Hamburg – was macht die Stadt? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMEdtbXRsd1J2V3hpdTYwUjJfdWFjVUxZYzlzQnl0STkyRGd0NDAwbE9YY211X2QxOVJOdVJiV3BkdTYtcHA1T3B5dVhPSTlHQ3QtOHkzTjI2TWNMZVhMeE9xSVBjeFBPODExXzVLUm4xQWZ5c1pBeDBxVWQtdzBQazZtaktzMGZHajc0M2cyN1dXNnlDcDNGN24yNGgyR0NfWDd3Y0FSM0xhb1BwemJXSG8zaFRCV1k5aTBUdlZ5Z0IzclJDMF84?oc=5",
+     "date": "2026-11-30T15:05:00.000Z",
+     "text": "Neues Stadion: HSV-Boss hofft auf WM-Arena für Hamburg – was macht die Stadt? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Nach Aufstieg und Vuskovic: Beim HSV entsteht die nächste Doku - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWlsYnpIdTFDd1NFS2czbkhaaWhSa1NBNERjMGJsYUM5RnM5d1dhcHFtTEJ1YmEyTWllNkpDNlBmblNBNkpaY2ZrZFo0a1dNM2NPci1YVGtRczcxREJIVU9pczRESWlTODBYaVlOMm8ydmotT1RYMjFiakVTQ2ZhbXpWczBNR1FPZWVheEZ4N2dtZFhvNE82SnpfYkxPUGZQUEhPQWxfTGlRTGZ2Vng5cTQ1YUxDQjYyRS03bw?oc=5",
+     "date": "2026-11-30T14:07:00.000Z",
+     "text": "Nach Aufstieg und Vuskovic: Beim HSV entsteht die nächste Doku Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Vuskovic und Bornauw überzeugen beim HSV: Was wird jetzt aus Capaldo? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObnphc0tKdi1tV2Q1LXl3ZDAwMmVZZnd1NTBmeVdQT0c2Q2RKOE4zS1pNQUNXNFJQc0hlN0dkTmlJNmkxeU5YY0IyZ3R5UDdmamwyb2Z1QVhOa2ZaVGhEdjJCaDlkNk9ia1pzb0FZdnoxTEhkVnZodWNBODd1aFJtM2twcWZKVTN0R2tfT0JlZ0lFVWk2bVhSSjczdy1udlJrY1VqTjcyNGt5Q0oyVi1GRlRXbkhSY2U4UmVEd3NRekxpVTRn?oc=5",
+     "date": "2026-11-30T04:05:00.000Z",
+     "text": "Vuskovic und Bornauw überzeugen beim HSV: Was wird jetzt aus Capaldo? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "HSV gegen den FC Bayern: die emotionalsten Fan-Fotos vom Volksparkstadion - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0RYdDlzY1FzajFoMWoySWlrRnFvSVJ5UVU4UE91Q2R0czVFcnRVU2R1MksxM285Wm91bDUxMnR5MGZUVjNVYzVoTFBfTUlKUUY0cFBwajl3OXRCZ0hxX1Rlc3ZDTVVFZmoyOUdZNnBwSG1NelBZSnJHLTI3Z0lYSjFfNF80MGtRM2lrOWZET1RrR2pwYVZraWMxUmhSWWkxWGdMYmxZdFk3c3pWVHQzTFBtYUpaaWFETXN4WlNjS2pSak0tbFE?oc=5",
+     "date": "2026-11-29T10:43:00.000Z",
+     "text": "HSV gegen den FC Bayern: die emotionalsten Fan-Fotos vom Volksparkstadion Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Ist einfach dämlich“: HSV-Fans lachen im Video über Bayern-Kapitän Kimmich - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdDlOQk1reE9HSFpZV3hCTkotRldrTlpqQ3B1eW1TMkNGSjFkUmJ2bzZsbDlMQU1FWmd5clhET0hDcTViYkhmQkw0ekFOU0JzOU1pSE1SOW9vNlZ5OHJtTXl0R0Z1NzU4YzI5Zm5sdzdpS0JUc0h6blV0Wi1ielEwRkRVU2M3eDFZcmZ4VVRMNW83S2FyeV9aVVJBR05BOG5YQTVaTzJvdlhpS1pBR2cwbUpZWlcyV1lKdTNVTW1LemZJck5EYkZtNjBidFo?oc=5",
+     "date": "2026-11-29T12:50:00.000Z",
+     "text": "„Ist einfach dämlich“: HSV-Fans lachen im Video über Bayern-Kapitän Kimmich Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Diese zwei taktischen HSV-Tricks stellten Kompanys Bayern vor Rätsel - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOEg2UGtoWFh5RmlTSWpOUDBraHVadFNocFJ2OVhsOVlkWWJPaTJRbXNkZmRaYmVheEwxS0pWUy10a2Z4c0pEUlhvcHFEWWlBZ2RDQUpWVG1lYkY0RkVIU2k0LUlBdGRQV25DaVJXMGI1N2xaTTUwb2hQTUtvc1BtYmR4dktkdnZ5TEIxWEtLREhjRHNGU0RGeE5QOEdvQVNycVRfbkl2dTBkTWo5SXkwX2RJNnhMSGpGQVJNNlg2V05SWlFuUEtzQ050TGZyUQ?oc=5",
+     "date": "2026-11-29T10:46:00.000Z",
+     "text": "Diese zwei taktischen HSV-Tricks stellten Kompanys Bayern vor Rätsel Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Jetzt fehlt auch noch Laimer – Not des FC Bayern spitzt sich immer mehr zu - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS0dqMXUwcnNKdHhubUsySk1Tc09ySEtfRTJyZWxSejZFaUt6Zlg0eG41a0RjRExXZ2dRaUxXUlFndlYtUktkZjJnSFY4b2xwcmdUb29uT1BLTWJHUThYYTBhV3V3a2QtWUFGenR4OHNYSkZmZ0pOWW9pWWkzMGI3cEVfVThkcGFDQUVrOG9CMk0wNmxPcUdlbzVsbEp4LUhtLVhSNHJNNkUtdlhhSlh3NjZ6Nzk0THFsUDZQS3RNaDNHaG5x?oc=5",
+     "date": "2026-11-29T11:25:19.000Z",
+     "text": "Jetzt fehlt auch noch Laimer – Not des FC Bayern spitzt sich immer mehr zu Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Neue Lage: Altona 93 darf länger in seiner Adolf-Jäger-Kampfbahn bleiben - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRnhDbU1Sb1NJaWFZRjlGem1EQkFCX3E5S2FjTzR2SHFndnNHcXBrNndESWk5cHBGSVpWVE9ma2t6OE4zSnlGblNkZ2p2dk1GRzlhRm1Day1hY1dGMms2aTY1T2M5YWthbUtPMmZyOGlMYWN5aWRxTjVXNjNSQ1pKQ0R5SjVtOVpGUnhDT214VUhoZU1IUHdCYjFNNkxfRXBtMkhWRHIxb3ZHT09OTGlSa2k2cjhKdFpLTlF2eW5NMkc1RFJNOWc?oc=5",
+     "date": "2026-11-30T05:00:00.000Z",
+     "text": "Neue Lage: Altona 93 darf länger in seiner Adolf-Jäger-Kampfbahn bleiben Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Der Plan mit Rössing-Lelesiit und Vuskovic - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXBQYnNBaU1OVFp0RlZFVFB4ZUpBRXIwSmFJblZna2c3ZXBGbmN3TkNzMFdyLW55cS1KMHl4Vm9YeFpsTWxBclpkY1JLelRhZVlObWRsaW9JMUJSd2JHd1poSWRVbHYxNVJMbTZuQUFfUUctYW01Vmxjd29GcDljV19HTFR5YkIwMmdfMGNrbXZtYXhGaXl6elMzYVpuQQ?oc=5",
+     "date": "2026-11-30T14:22:52.000Z",
+     "text": "Der Plan mit Rössing-Lelesiit und Vuskovic Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Meinungen der Abendblatt-Leser: 30. November 2026 - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNjFHNEREcGRXOWE4ZnhBbkFFMUs4QU1XNHkyRWxyUWpBZmhuUHhiR3BINExJV2FkajhQRzBMbmRQeG9Zbkt4N2czd3RfSnVwVG51NWRJazVKRm5NNFFkT3Q2QTFaZTVocUJqMVYyNGJJbWY4a08tUXJ2YUstcVFZRHJ4QTkyeHR5UG52eU1mS0RWMTc5N2VYYUtRV2tOMUhJR1FKOVpR?oc=5",
+     "date": "2026-11-30T23:05:00.000Z",
+     "text": "Meinungen der Abendblatt-Leser: 30. November 2026 Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Kommunikationsproblem”: Reese sauer über Auswechselung - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IYngwZWtJU0l3d2JaSFhXam1sdmJHYi03TkJaQlJiZGl1dF9GVlZYWGJVUHJvWExLZXprT3hPN01MTFNrTjhRMHZwc1pwZXZtNXp1elFPSFA0bDlPTkppejZxS29ZZWJsZzdONg?oc=5",
+     "date": "2026-11-30T04:05:00.000Z",
+     "text": "„Kommunikationsproblem”: Reese sauer über Auswechselung Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Nach der Rettung das Happy End? Diese vier Stuten suchen eine neue Heimat - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZm92eFdsNUxZNVBFSm9RcE4wZkF3MnVNN2dpZWZaNHlMdnNiNWVUcE1XUHk0STdYRTgwRVJjUGdLdTZqZ2JXUUFfOE1DRVNfSjFyQWZvZmxwd28tdlVqMEZYUFFHQ2gxcHJlaFAwRWFWWVdhY1ZRdV8wZDQ1Q3B3ZktiU1g0MjdTSmpEQzZuRFVZdFBiZm5MZTZacFRlNTRPQmNhYWducG5vYmVaRXZQT3ZnZjh2aGFkTEw5SEJmQVF6bHVpQzhZQnlR?oc=5",
+     "date": "2026-11-29T14:00:00.000Z",
+     "text": "Nach der Rettung das Happy End? Diese vier Stuten suchen eine neue Heimat Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Razzia bei Dynamo Dresden: St.-Pauli-Ultras planen Aktion, Grote wundert sich - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWMyckRyLWFscmxqaVNFWUJ1Ty1Bd0Q3SHk1d3pnWVRQN2JPSG9UYVU5akNEaDlPMkpvS2xHVG9SdVNDR1JRUHVlVm1weFFFM2hkZ1FiN2V5blFReWpiaktnN3NNWnVtYVhIOThrYWVNNm1GNG1LVXduTHgtTmMtOEZ2eC1vcXpfRHdVb0s1NUJnTTJKX2hveVhlYy1nSWJ6bDhNcFZUTnpxRkEtMzIzWXlwanFuWjgxMHc?oc=5",
+     "date": "2026-11-30T17:30:00.000Z",
+     "text": "Razzia bei Dynamo Dresden: St.-Pauli-Ultras planen Aktion, Grote wundert sich Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Legendäres NDR-Studio schließt: „Zukunft des Hörspiels steht nicht zur Debatte“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSjFFVFZFUThSbkFTRG4tU3EwR21wcHNXM0N3VXZxMG5ESzZ4czZTajFIQ2N0ZDRickxBUUZVWlR4SWUwN3JpcU1iWmJBQnBuRzg3dFhLdFM3TkkwZkk5c2lSa3dac29abW5nZ3pCa2JGbHgxcUxxYnRjYS1GNS1mQk1CYTdaNHF3Z1FHSlJLU2R2aTRNWnNubzdGa3RLTTdwNHpuR3h2d2FlQkpRRHlqZFBCWXhfaGg3aGdwWnBzeTN0VS1KRjc3TkRsYTVwaDhURWJrR0lLLURrZw?oc=5",
+     "date": "2026-12-01T05:15:00.000Z",
+     "text": "Legendäres NDR-Studio schließt: „Zukunft des Hörspiels steht nicht zur Debatte“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "VHH-Bus im Kanal versunken: Bergung vorerst abgesagt, weil es Bedenken gibt - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVNFV1JQcXU4d2Iza3kwX1E5dlQ1R2cwZGl3UE9jbFMxcFJpSnFLRXd3ZVZsRktyS2JTWlB6MmZ1OV9OTnFqMUtLTHYyWm4zU0QtamlEUTNpUkZxMWxaeURrajBZY2dhc19JMExpb2E0MDVyRVc2UGhDQ3MzUUFZdlVuY2c1ZWRrMS15ZGRtWTJQbDktS0RxUG5pTzc3SC1tZ1pqQ2Zsam1zZnlWSXJ2YjdOWWpiZTJZRTBPaWVfbnJoX0xDbGZWRTZlSmREQWMxdnlR?oc=5",
+     "date": "2026-11-30T16:36:00.000Z",
+     "text": "VHH-Bus im Kanal versunken: Bergung vorerst abgesagt, weil es Bedenken gibt Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Abriss an Holstenstraße: Bewohnerin zeigt sich emotional - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQajh0eXhIUXhxbFNKSk1aeFBiaFVINExfRzNBV2xQcUdoVkZrbExjQUV2ejNkWEdsRzZUWWJ4ZHBhSHhhbUlBdnhKMkdLamxjaGUxRV92WUZUSGJvU0ZQM1VTWWJQbXJRX0ZLVEtwUERfZDhhZWlPbndxTGpmby04Nk5lLXNlaEJZRDRzZkcycF9XX0MzbzVicGNlbHdDb01VQnowRGRKdWZhNnlUVHRv?oc=5",
+     "date": "2026-11-29T18:46:00.000Z",
+     "text": "Abriss an Holstenstraße: Bewohnerin zeigt sich emotional Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Die Dynamo-Dresden-Razzia und die Folgen für St. Pauli - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTQ2VGE5TTZOUUlfRWhxakhaSkhCTmtDRTlFbE1sc0RpaEozS3JOUDFBZ182ODg0aG9uaFl5ejA0MUtsUllmR1ZCUkRWc2I3VllVNVJPTmRlR1o1Y3o2X1Z4T1FtY21rcFVJWGRTWXZXalNJOXB4Nkh6Y0VobkFNb21OeGpGekFUVGFVWDJxNFdjZk1NU0tBVUVDdmpyMTNZQUE0c2pFWEZTdzlH?oc=5",
+     "date": "2026-11-30T12:52:16.000Z",
+     "text": "Die Dynamo-Dresden-Razzia und die Folgen für St. Pauli Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Wiener Charme im Harburg-Style: So warmherzig und lecker ist das neue Café Wien - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVnd1MGJ5S3hFRjlmaWZvVnV3LXdpTk9TcXEwOExmMloycC1nUGZlZHNWZHhVREJmSjdYYzVCOUlKWHNTTHh3SGFBaFdMSEJaaGxSeGgxWEpkcG13UGJmRHhkMzZCcENCNDhIc052VXhjSFA0TnFaSWtkOUc3Vy1hNGlvTWdnUTQwLXVzOVoxSEJZY3VKRy1TSERuMldkVVhlSlRmYk9YbV9mSmdvWVBOQmpTUDQ2VXVBanpKbVl1YWhKUkE?oc=5",
+     "date": "2026-11-29T09:23:00.000Z",
+     "text": "Wiener Charme im Harburg-Style: So warmherzig und lecker ist das neue Café Wien Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Bundesförderung verfällt: Was wird aus dem Haus der Digitalen Welt? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzF4TndYb192cERJSVl2Ny1iTDctc2c3TGZEOXk5Rjc1RjF2a0x1WmpSRFlkYkFqcHN4T1VkdzJENGhqbDJxX3dGNUVUdTJYX3Q0bUJGbTkxSFhyLUNkSUlxUHpOUFBraXVWdjIxYVdXdVFRRHBIVFRha1ZyVi1nWmZvX2VaWHlRdm1OTmktMU9Ba1pFWFV5Q3dRNTUzcUlqUDFYUGpFSF9LYXc2d1RNMWpWa3pIaWlQWDBsbkZORGI1dHBJelY1cTlycw?oc=5",
+     "date": "2026-11-30T04:20:00.000Z",
+     "text": "Bundesförderung verfällt: Was wird aus dem Haus der Digitalen Welt? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Italien: Merz trifft Meloni – diese fünf Konflikte bleiben ungelöst - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEJVZHI5eGRQdlUzLXM4ODZ5WW5ZU1pFVlN6bEVvTk41VDIxZEdFUFNwcTBuekVtZ2JPZC1kZ2RaZVhiQlRfTzNoRkltTk5ZYjYyVFVKRnF4RjAxNlNZa2FISENhZlppNXNYU3BNZl9NdmFDRTIwNzJPcXA0UlV4WjdJZW1BSVJRdGpOXzJvdE55Z0VXWlVhRUV4bllJa2t5S2wwT2JoWERMMWJSNUJZZnhlWjc?oc=5",
+     "date": "2026-11-30T16:27:50.000Z",
+     "text": "Italien: Merz trifft Meloni – diese fünf Konflikte bleiben ungelöst Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Wahl in Spanien: Diese Baustellen warten auf die neue Regierung - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDBNN2M3QTZCUm1ob1BjZTRnTkFrUnhTc2FISm4tYlZGTlppbEF2Y2wwVnV1dVE3cVNranNra0pGUnFpcEJIYTNZTEdDOG51U3RWcHdqbnlWQkVmWjU4Y0g3TnB4SzFUNnJHOTdpSGdmdUdVU0o5ZTNaV1F2a1RpaXdrNE1nS2ZmVEQxS1ZOYXJRbzdQME8zb3hlLWt3TUV5Wk9PZmtvNFFMbzdvVkVhcWhGdnVnUTd4eHREbXZFM3NhV2U1UGhSdWNkOTNjOTZC?oc=5",
+     "date": "2026-11-29T19:40:48.000Z",
+     "text": "Wahl in Spanien: Diese Baustellen warten auf die neue Regierung Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVl93bTh5c3ZhWUx0QkJvRlFZa1dmZWRZS1d3R1dxa3F2X016VnZaZG9sRmlMcFVVX3hXT0lhakp1NWVZV3JoZUgzQld6c3VWYTYwX0oxS0xsZjByUUVDSzVSNHlmTGpSaWgzR3VDZDlUOHR5eXZGV0NBZ2hmcXlKQTctZ1RtR2R4UjBkeHQxbW1lRVFqLUxaSklMODh3TkEwZ242NVZTOEV3RWZDRnZGaC1XWjlCSlA0WTZGcQ?oc=5",
+     "date": "2026-11-29T12:00:00.000Z",
+     "text": "Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Kitchen Impossible“-Star Juan Amador ist tot: Bewegende Worte von Tim Raue & Co. - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMENLdElVdlZsRjh4Yml2bXNyZTNqWERyTDhjNUl1MGxLLTVFX1JoU2lTbnNWeWRUTHE2OGNFVDdqZWhqUENXdnI2M1dZelp1VTNJMUh5bDFUTERUN2V5Y0IxNUh3RU9KT0RMa3dJam82VXczSGxjbmNqX25DdV9hc0R5cFFfSE5hTEhsYUQxbVVHbS1ZM2g4ZU9fNlkwOEthU05ZMmJsOHY4Mld4ampxNVdjOWFNXzk3VlFpd190MA?oc=5",
+     "date": "2026-11-30T09:21:28.000Z",
+     "text": "„Kitchen Impossible“-Star Juan Amador ist tot: Bewegende Worte von Tim Raue & Co. Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Späte Pleite, Ultra-Razzia und die IMK: Was heißt das für St. Pauli? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW94V204SEJFZTlrMG1rMS1FZ1FTZExvY1ctZUJpSl9MOEdxZTRFbW9YVnpiSDRjYlVXZ19iS0ttNnNhd2MtLU0wSUFpbDVvdUV5NWNJSlpnVml0aGZaR01NbE5TdmFic08zOUFuNXR2SXZXWVpuSVNGRnBTaUdrS04ya3VIeDQtZHRTMEtwbjMyZ2phVVduODFYZ2UyVG9XRHBXbUtoQjVsZ2NWU1JUMUdaVTVBVVI0djM4QlU3a2Y?oc=5",
+     "date": "2026-11-30T11:04:00.000Z",
+     "text": "Späte Pleite, Ultra-Razzia und die IMK: Was heißt das für St. Pauli? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Haus & Grund fordert Steuerbefreiung für Erstkäufer - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR0hzMmdjNGJEQlpSZW1IMktxa0ZVVjg2RUNvOVNnRnR1NEFSYlI0NW1URl9tdkpuM0lRLVM2dWl4SkhfUVRHN3RlWXc2ZzVhQXRTZ3pkT1R0dWpJOG1FTTRLMlFOeXhubENObEdKdUE3emhTNmhhRm9yNVdJUjdSQ1NzU3NsZWc5Zlg2ZVBEdXo4NWJFX3VZbHZGNGpDVE0yMXhZSUtFVnFHZWR0eHB3?oc=5",
+     "date": "2026-11-30T11:02:56.000Z",
+     "text": "Haus & Grund fordert Steuerbefreiung für Erstkäufer Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "AIDA-Profi verrät, auf welchen Reisen sich das Internetpaket nicht lohnt - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2c4RUZ6cDdGVEk2d0lkeDJkMjlXZlZsV3Z1SkdZVXpPazZVWWRmX1pqaVEwWkhpMHpfbHVVZVJGSm5NdXRzSWVDRVdzV2pIVVB5M0lkWEJlNm9rY2lnYjdreFlaTzhUYUpQT01mWGFzbUJfM1hiTkQteklSbFRESjRmdlhGUUpDRWMtQXN3WDBGRkRRcHJDT0REUU5FZzZZc0Z5SWJZTURDQQ?oc=5",
+     "date": "2026-11-30T08:34:00.000Z",
+     "text": "AIDA-Profi verrät, auf welchen Reisen sich das Internetpaket nicht lohnt Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Schlimmer als Eimsbüttel“: Anwohner in Bergedorf finden keine Parkplätze mehr - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVXhRY2dlNE5HTTgyNEtsbEttSERHaGROUFB2dDRWRC11RDhtY21yaHlfUHRCLXpkeXJZbTdrXzFHZXo3bjVYblpjdkV5NU1lZkx4UXk4WFdaYU1fRmxBMVRVSEMwOGg3QWxHSkltbUJkUUhSekxhaHhwQjhjTTFydE10dXlCV3I5LWVYZzYzNVprQlFsXzRmUnpsRmFJV3l6UDIxc1JqdXBaMkU2ZEZWYjUwdmFFNEZpY09FNS04MG9nVGxXallpbFBwdEFUR011a3BFMnIyRFJyR21G?oc=5",
+     "date": "2026-11-30T04:45:00.000Z",
+     "text": "„Schlimmer als Eimsbüttel“: Anwohner in Bergedorf finden keine Parkplätze mehr Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Benzin und Diesel: E-Autos boomen – wann der Kipppunkt erreicht ist - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0cwcE9ZbWdZZ29hVUJ4Qlp6N3FvVXZWTDVEWnRUTXZFdXZzc0FvY2R4bVB2Q0llRVMzX1I4cDNCN0N4bndZYm1YQkYyNjFZNWJGQVdQMjJkQUhtRFN4YTJPdnMtc3BWMkg5cC1ENWxRSzJWYjk0S3RZbWI5Sl8xQy1odnJQTUxja1JhdDB6TzRiNUVDNkdiNmlTQl9OeFVTVWxUVmljN0poczhTeGxiR1J6dXJXOEtsTWNjM3k3U2YzZno3UWRFakVB?oc=5",
+     "date": "2026-11-30T17:37:19.000Z",
+     "text": "Benzin und Diesel: E-Autos boomen – wann der Kipppunkt erreicht ist Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    }
+   ]
   },
   {
    "name": "Hamburger Morgenpost (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur HSV-Meldungen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Frauen-Bundesliga im TV: Für Fans wird es bitter - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0FucWtqeVB6MGNxN3EwQVlkTW9tQkxLX2ZSVmhjXzhId0Vaai1HZjVUYkFjTTF0RDNTaHNZVnZCYkl2V1ZycVZpeEtDMmthajRvMlhiWVBKWUE2VkhXRHFiQTdDdFp6UWZ6ejUwRk1pZVI4SlFwX1lGNFFGMTduQ0VGNk5OSmJhYmk2NDBreGdFNmpXZHE3RFJHR2hlbGJMQ3FXUmJaT1U?oc=5",
+     "date": "2026-11-30T15:14:27.000Z",
+     "text": "Frauen-Bundesliga im TV: Für Fans wird es bitter MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV knackt nächsten Zuschauerrekord schon gegen Schalke - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFdmOXRZZmhxcXM4amVsRWZJR0hvSThRTkF4YUJYY3prZDlEalNfQ1pXbS12RkNvbkx0S1E2bnBRTGVUcEFHZUo1YUltMG1nRzVpWDgxUmlHX3hMRFRWdkZqbzRPTWdVa3F1MXRMLUlyQ2tySkpsRk9NYTRZa0hwVy1KX1JyYXhSVHdXN3AzTk1TWTZlR04zVkdBWHdCXzEyVzNweGhHcmdPS1J1OU9aalVROWR0aE5iWE9DQg?oc=5",
+     "date": "2026-11-30T19:07:35.000Z",
+     "text": "HSV knackt nächsten Zuschauerrekord schon gegen Schalke MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV plant Winter-Coup: Die Bosse jagen neue Juwelen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamNrbkQ4VkZFWml0MWprQVVockJFTEc0b1Y4LWgzQURlczNtRTBYU0N4WUswbTlyeF80YU1yX0wyWVBhRGJ0b0pPWGxLblBWVXMzOW9weVhMbGpFUmMtVmNLdHJwVWhqNTdhZTN2Rnd5d3dYbFpDRG1Vb3M1RnZ6dXRPWm1UTmJjUWg5akgyVUxiRkg5eW9EcGxsdHN2WGlhYkd2REEtTVNlUzF1WU5J?oc=5",
+     "date": "2026-11-30T13:36:30.000Z",
+     "text": "HSV plant Winter-Coup: Die Bosse jagen neue Juwelen MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Union-Knall vor HSV-Duell: Das droht Hamburg jetzt - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmxLMHh3Z3JVRzdFbnhVODRfMERwVzBzdUZhYVlPS3NPVlFpSlgxdm9uSXJLOFhPVERNV19IbWVVTjJqSzdnX3k5MEF0V1ZOaFZ4U0Z3NDgxcjJIcW1KeFlnMVFBdDhZZnRQVWRhMktkTzdFa1BhX0h0d3VXQnMtSTBCb0piZ0FJU2Zib09oRkJLaUV4X0JLOC02ajVkT1BzbFZJeWtTMTl2bjM2REpyNG5XNF9RUjFaQUI0czl4Zw?oc=5",
+     "date": "2026-11-30T05:55:09.000Z",
+     "text": "Union-Knall vor HSV-Duell: Das droht Hamburg jetzt MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "„Nicht freiwillig angetan“: Neuer deutscher Ski-Star spricht über seine Liebe zum HSV - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2hSV2NnSTFPYU9nVDQ3bnU1SWtNYldEejVHWDgzVnhUTXNvOWxlMUdoRWVJYzlOUHM4emlwYU1JNlkxN3c3T09Wel9ua3JsVy00bHZrN1FIbzJRUnIzc1RzT3BZS0hQWmptcHhZdm0zZXlKS2M4bThSUGMxRmJrRzIzRWU3aE5EVWdoM3Q0T25nV01INkZPazdsWXhpMkstTnZDcnRtZnlWY0hlaDJtRnNhbjMwMFhPZkdxY2YtMkJMZkRl?oc=5",
+     "date": "2026-11-30T12:30:06.000Z",
+     "text": "„Nicht freiwillig angetan“: Neuer deutscher Ski-Star spricht über seine Liebe zum HSV MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "„Bin ein Winner!“ Neuer Union-Trainer selbstbewusst vor HSV-Duell - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQl9PUmktRDdCSFkyYVJrQWFkR2NVdXExX200cWx2QWhmb0c5cWNUUkc4NHFtT0RhRWxvaGlWcThVYUtfOGRkUmNiUmVHSGNFaTV6Sm50NjlDVW9aMFgydk9uUUU5WW5SNmxoM2M2NnR4LWp2ZW1seFRIenBPVVpMbnZQd0VlcEV1NWxHODAxZzl6ejBVbk5zLUREYTVPU1VJSlE?oc=5",
+     "date": "2026-11-30T16:14:00.000Z",
+     "text": "„Bin ein Winner!“ Neuer Union-Trainer selbstbewusst vor HSV-Duell HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "HSV fordert Revolution im Frauenfußball - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWFXREZ1NHFLTDVINTBFbGdXYTNrbDhVVTduNlhCeGxETEZKQURUMmNVQ3hGc3pZeFo3ZEw5R1RYQ2k2aW4yV0NRYjhlOXhFNTR0UEpJZFdIeGFZMFg2aWJPRDQ1aWxPLTZZTlc2cVVFVENRa1g3RFFCd2k3YWJfTU9sNFFDaWRGXzNnem1YNVNraWJmWTFUVWpIOTBvOEdmek1qSXNhTVptREFmYm1JMXV3?oc=5",
+     "date": "2026-11-29T20:06:03.000Z",
+     "text": "HSV fordert Revolution im Frauenfußball MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Beim HSV-Hit gegen die Bayern: Diese drei Szenen waren nicht im TV zu sehen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamh4R3FHcEJkLXlBWnB3T2JQX2NFMVp2N2dZR1BfNWRLYXVqZUJYaHdla2JZN05Jby1iLUtWWTJPMnlSNzlsdV9EdU5iZmlvMlNJWXhYVG80ZVBwQ0dydmY3S3BkeS0tLVdLYlZVTVVLVmNZRkRKY2FVek52XzJ0MWNrQVp1T0lUS3hKUmlkNkxnU2t6cElXVVFqMWp2cVczd1NaVkRXWG9IMTcwSVpQR1pR?oc=5",
+     "date": "2026-11-29T17:17:28.000Z",
+     "text": "Beim HSV-Hit gegen die Bayern: Diese drei Szenen waren nicht im TV zu sehen MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV bangt vor Union um Vizekapitän Capaldo - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUdwcEUyOWkwN3NiNVhqRHItOEdjRWx1T0paTThoVmJTVXprRGVOeDZkcmxJenRlN3h2UjFlYWVzY2ttNWlUYUlrY0pQVExlR1ZlNlpqc3lTd1Z5R2hSSVRrand3Zkh5Sm5OWllRUUM4UTNLNndRTXZlSHFITjNTVDJaN2Nkd1hWd01SSFM3NnRxeVc3WVc1cGdBM3ZnM0lPc0FhRGJBXzNUaG1kQXVTUWhjcHFHU25i?oc=5",
+     "date": "2026-11-29T14:00:23.000Z",
+     "text": "HSV bangt vor Union um Vizekapitän Capaldo MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Mehr Bundesliga gratis: RTL plant große Free-TV-Offensive - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2dWbEFWVUk3WkJwNUN2c3BiTU10RzJYVl9nNWlFQ1JDYkhHNm9Id2JnaWtPQ0RkTmRnSFl0RlVyYlJvYmg1ZldDbk5GNWpxUE9SaUpoUU9Rcm5jcExjLUFEcGlJckk0SVotVjZ0Y1U0MzlhcWxEU0VzcVJ6aGwwVmpoOV90ZkxvLXVlTm4xLUdOZHZrdGExcl82dXpESmZoNm9SbGtZYjkzTUdCbEdFazZ6NmFyZ1p5TktrWkQtMA?oc=5",
+     "date": "2026-11-30T10:19:54.000Z",
+     "text": "Mehr Bundesliga gratis: RTL plant große Free-TV-Offensive MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Revolution der Frauen-Bundesliga? HSV stellt sich gegen Liga-Giganten - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSjgzclBkQ1lOVkZjbU1GSVZLTU9VR3F6eVRnR1RHQ0xyM3BWbGVVbnlucDh6QU9ZbWRiZXJYVUNzZW84S1BseFpnWlFtZmRHdEJ0WWIybmdGTWJSVW5mRnU2M2thX0JSV0dGT3dYZFcyUmhEcXdDQi1Ldm1LaG5kbDZKYVFDOXdjbzFvOHBLYXQ2YW9jOHNXVEhOcUFkT0NiTjktTjA1ODUzdw?oc=5",
+     "date": "2026-11-30T12:45:00.000Z",
+     "text": "Revolution der Frauen-Bundesliga? HSV stellt sich gegen Liga-Giganten HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Dieser HSV-Youngster brachte Kimmich zur Weißglut - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXBGNWtUckZLc2dua2Rza3MyNXE5dkl0QzJXWlRCOHNVeHJYT3locF9EM0tWZVpUOTZodzdfMFNzVmZybG1sX3BIajQ2ek04YmllNXFna3p0cXJpc0k3UG1tNXNRLVd5ZV9ubllkSjg5bnJyQWloSXo1QVhEeDNQcEp4QWVtOFowcXFuV25kSEZzQVA0Qk43REhKLUlvcUc1Wk0tRlJB?oc=5",
+     "date": "2026-11-29T11:23:00.000Z",
+     "text": "Dieser HSV-Youngster brachte Kimmich zur Weißglut MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "So geht es für den HSV nach dem 0:0 gegen Bayern in dieser Woche weiter - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQlBVLWdkRDNmMGRHdHEzME9HRGNVcDBUYUZnejRycE5IYXNldkpSRGZiX1BIeDJNUS1aaHhScWhrX0hnUDBfNWZyWmw3YmdCOWNsUnBFZmdmQl8xaW5sWnVac2ZTMVI0ajJQbzU5S0J6RFZCdnQxVVVOUmEtbkVMX3cxX0pLNmVuXzluNzNnbWQ5WjhJUHRZeVVacFpNVGktcWREZHhSSHczMThmNGc?oc=5",
+     "date": "2026-11-29T07:28:00.000Z",
+     "text": "So geht es für den HSV nach dem 0:0 gegen Bayern in dieser Woche weiter HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Neuer Union-Trainer schon gegen den HSV vor Debüt - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkY2WHNMMHBOTlhaZW9TOFRnSGxWZEhIdU16UFM2TTNlbndSNHV2ZVZEWGRlQnoxQUlFdmE3WDdqY29nRTdYUXQzbmFDNHVfYTBUREEzbFkyQVkwQ0NnTWZ0RXRXdl9ZQ2V5YXZ1Y0EydEJQX1hlX1MzUTFzSFNReDBPREl1SnhJWTgwX0NxNXZ5M2tSV19rYjZmSjVnckw3UklfR20wVXNNYVphb0R3ZFEtWHpaQQ?oc=5",
+     "date": "2026-11-29T14:15:42.000Z",
+     "text": "Neuer Union-Trainer schon gegen den HSV vor Debüt MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Hoeneß reagiert auf Kimmich-Rot – und warnt die Konkurrenz - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWo0aVJFZHNXM3RvcnRqQ3h2VGFPLS1oUFlldlZnZVo5eXJHQW1hZ29iSXh4UTA4VDdjS1duYWxGQzE5cl9xMnJoRFVNNUhnY0lqM1k4bVhpZXlqdE9lV3FsWkdrdXpFV3dMbzFVNEFYWG1zRGZqaGxCMTA2SThMc3NSVWpjRGtIcDRQTGxfWEpDMWVCMER2T3d4RDhaZmtySXF1Nk5SYzFab2ZtU1h2NHRINlVSbFEtbUJhdHQ3OWdjM3R1?oc=5",
+     "date": "2026-11-29T13:34:04.000Z",
+     "text": "Hoeneß reagiert auf Kimmich-Rot – und warnt die Konkurrenz MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Offiziell! Nächster HSV-Gegner verkündet neuen Trainer - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS3RyMjFJc3VVVWM0VGd5U1pLRjhxMUhfcEJtdWl3cEZiUy04RFd3MjNfVjNuelN5TmVoUWMwSGpyOVFxRFkwWVliMDFzWjMzcXlHOVJfcUR6N2NicFdiT2FXMWM2MlJSZ0dEdGlJRVZXMERnNTNfaXJyek9zYU5pc01hbXpvUERxNF9nNldha0pTQTdtbGdCbA?oc=5",
+     "date": "2026-11-30T09:33:00.000Z",
+     "text": "Offiziell! Nächster HSV-Gegner verkündet neuen Trainer HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "„Die schlimmsten Tage seit Jahren“: HSV-Leader zeigt eine beachtliche Reaktion - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDJGLTFvaERqMmxuYWlzVmVYUzU5NlV5VzlabDk1NXBjaFBZaDUxRkFDNldYOEJ3X01rb09MeHlSTFZDLUdJM2N6ZGxib1puVlFhemp1QmhFZWlvdFk5N1c3SlpUcE5mbkhtMU1waUU2enVBSnU0WTVzNGJ0NUNhUUZHblI3REtwcnkyV0xTdF9mNlhDeXlfblRMWUJHbnU4NXdBTi1kbUZJZV90bG91bFNrSQ?oc=5",
+     "date": "2026-11-29T09:23:17.000Z",
+     "text": "„Die schlimmsten Tage seit Jahren“: HSV-Leader zeigt eine beachtliche Reaktion MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "„Geh sterben ...“: Rassismus-Vorfall gegen HSV-Star überschattet Remis gegen Bayern - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHN4eWYzQ2p1alVyaVJJdkRPQ2ZhUWRheWNuTGRZejZucGo2enZ4dm5DU2luUk9ubFNBcUVoNXlLMXR3QmpsYmdDb3g5TTFvZ0l4b21FWnk5bWc0RGFScFdaUU8zS0s0LUZfN1REc3FxdFRUWjVEQ203NW5HTnVrdmdjUWFkUmxFODJCay1WRlRacVlFYktHSXZiWUFuWkV1cnJPbVY3Rm9Hd2JaUmxmNDVNOU0tZw?oc=5",
+     "date": "2026-11-29T10:12:31.000Z",
+     "text": "„Geh sterben ...“: Rassismus-Vorfall gegen HSV-Star überschattet Remis gegen Bayern MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Nächster Bayern-Schock nach dem HSV-Remis - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzBjSGFlOVhwZm54MVgta3pzQzRzS1ppaUxRaGtEeVdHakZEcVI1ZTJVSFFQWHVFVllkaWZUS1g2NEtzNERVVG8wY3VCRENlSnVzQjNaektCcDUycDBzUWl5aVpmRjRWZ0ljbVZuTE9MTmdacTJITjRtUkpjVHNiaGdJRUdHQ2RZWE9FTzZIWGFPZFhad1Z5cmZDYlAyQnlCcWFVckZraXM4QnMtR2JneWpOUlZNRzdBVV9OdEdySjhQdw?oc=5",
+     "date": "2026-11-29T10:31:50.000Z",
+     "text": "Nächster Bayern-Schock nach dem HSV-Remis MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Eine Saison zum Vergessen! HSV-Abgang verliert Kellerduell - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXpSMzdaX2QwZ2puQXpGRk1NbmoxS19BaFYwVGFHUGhRYmxRWUxYaldaTmdsSVN5c045TEpiOTFrU0RyTHFmcElVTDlGaXJMS0ZxT05FY2xtOTV5NU5sRjlVc1RhZ1BjYU55MmJ2Rzg4UWZJQjJwb2xaODdVSFlCY3N3WW8tU29FaDk1WUhHYUtIdWZGRDd4OTZmTQ?oc=5",
+     "date": "2026-11-30T11:41:00.000Z",
+     "text": "Eine Saison zum Vergessen! HSV-Abgang verliert Kellerduell HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Noch zwei weitere Verletzte! Wie schlimm hat es diese HSV-Profis erwischt? - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWxKQXVNdzVscDkwbnhMTk5FN3pweFcwSjhvUWltTFdqN0dKY2RYNHJ5ZmxUQ0R4dWlhVUs4S2E2T2huY1V3RkcwLWo3MVBZcThMbVN2OTR3aHJiUlBuRUtSMWg3Q2VTZ09uM0FnVUY1M1JETFI5VXRpeU0tRjJCWnBkZVV6S01yZEM5ZVprYWpWTnhRWEQ0VTROdy1IS2VxSm03V2YwbTROTl9ldXI0?oc=5",
+     "date": "2026-11-29T07:07:27.000Z",
+     "text": "Noch zwei weitere Verletzte! Wie schlimm hat es diese HSV-Profis erwischt? MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Reaktion auf Verletzungen: Planen die HSV-Bosse Wintertransfers? - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXJFWm1iUDVYNjJtQkdwWVRPSU9vdC13alhmWlUxYnhRUmRJTHZ0am95TUw1bEhqUmFhSFN0ci1EaWtVMnJpV2c5NndIX1ppT2NicjEtT0x5WGJqS0F1V3loQTd4N1cwUjZob2xFSDVZM0U4aUc1MFFMNW1IOW9zZmctTlN5c01aZ2p0Yl9MMDN3Wk5QcjJhNFRpb2c3alVsaUE?oc=5",
+     "date": "2026-11-30T17:19:00.000Z",
+     "text": "Reaktion auf Verletzungen: Planen die HSV-Bosse Wintertransfers? HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Ex-HSV-Profi Heyer feiert nach langer Pause Premiere bei neuem Klub - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbF9aUTVGOTFJR292MXVTaGp3ZWtfZTNXQjExTjhKeEtQRmM2aGZSbWUxejlmVTRaMUNGd2NPT1Rta2QwQ19iSjVza00wckJodU5PRFdaSTBYSDE0UHN4azNlbGZSY3MyYnhfSE1Mb0xMRW9HRDRDMVRxemdsVl8xZG9PU3pOeUlsQm5NS2NfaEE4QWJCWTE4RUNPck4zUmw4NGlJN1BzM3U?oc=5",
+     "date": "2026-11-30T06:48:00.000Z",
+     "text": "Ex-HSV-Profi Heyer feiert nach langer Pause Premiere bei neuem Klub HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "HSV mit Erfolg: Veränderung in der Frauen-Bundesliga - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRUNESUFsNnBSR2laR05CQm1IUkhna2tSZnZOWHAyRWZIRHR2QzRIeUM2MTNheUZ3VG9CS3A3c2M4bThkR0d5bk05X1dmUFNYT0RISTBPWmVkdEN0TUFYTHVMLXBmM1F2aEQ0Y1M0Skw4MUtvbmItbUdsbFpiYTcwWE1BVTg4enI4VGRmZ2FIT1N6T0dT?oc=5",
+     "date": "2026-11-30T21:15:00.000Z",
+     "text": "HSV mit Erfolg: Veränderung in der Frauen-Bundesliga HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "14:1! HSV-Nachwuchs feiert zweistelligen Gala-Sieg - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1U1aUVSTUN1cTlzNzlvVnhYajQ2V0plYlVqdWV1VUFEWDFwT1hjWWVjbWJuSE9tNXRvbUphSkNMRmo0ZUZhdHVjNWhQd3lwMHd3OEw2aWFhRnRJV1c0MXo5UUI2TEpieHh1NFNFY05OdHhrNDdkT3l1RnFVZi1yMG1Ka2xwTDUxUmJYdmVIaw?oc=5",
+     "date": "2026-11-30T19:33:00.000Z",
+     "text": "14:1! HSV-Nachwuchs feiert zweistelligen Gala-Sieg HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Diese drei Szenen waren beim HSV-Hit gegen Bayern nicht im TV zu sehen - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeWZSQUlUaVEtMGI4RmRqenJWODR6MTBqczdaUm05UjFxSTFCWXpCdThSZXZvTFdrX1pXZ09Wc1F1WHk2MUFvSjBvaXAyU0J1bHJfV2U2NTdLb3c3WWl5SzUtNTdLQUVGUVdLVWltS00wcC1nWDVYTnloSmVJM0FfdjdCTW9DaFdWSHMxcGJSMGtVTWRTcnVIWkFwblo4NmlJLUZJRGNJQ3ZaZE5B?oc=5",
+     "date": "2026-11-29T20:18:00.000Z",
+     "text": "Diese drei Szenen waren beim HSV-Hit gegen Bayern nicht im TV zu sehen HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Gezielte Provokation von HSV-Profi? So hat Didi Hamann die Kimmich-Szene gesehen - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFjbjhBOVV1aE1lNlk1dFBmQUUtLVNDaUZnTmxLM01ydE53aHkxeV92ZzNiODZyc2EzTXMyT3d0ZHh1YW1DclNDZGFLYm5VN3g5cjBMUjltNTJkRDRUZ2hqN0w2MlA5elMtZFdGbFB4dVI0aGVBVFRDRTVPUnNKd2ZJNER5U0FKNEFoNnpGa09nRGp2eVI2eDQtYTk1dzk3cEFBYTdXSlhwSk9mcU1fTjRoZXZjTEhVNUlTVFM1cw?oc=5",
+     "date": "2026-11-30T13:52:00.000Z",
+     "text": "Gezielte Provokation von HSV-Profi? So hat Didi Hamann die Kimmich-Szene gesehen HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Dieser HSV-Rekord hält nur für ein Spiel - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLW1UVDY3VjVicGZqbDFubEQwZzhJanR4RmdEbWs4NnZjRlBNV1dMcDk1MzR2am54NGllRVBfZ3lIczhTM05xUFhMcWRKcG1zdTJWTWVDMWpfM0JITDk0SjVpOXFZRzU1TGZ2UkNZU2hnamIyWjRlU3VkM1lfNTZQRHk0YWhFR28?oc=5",
+     "date": "2026-11-29T06:26:00.000Z",
+     "text": "Dieser HSV-Rekord hält nur für ein Spiel HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Neuer Trainer für den nächsten HSV-Gegner - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXpVVXFBQTI1TjlselA5c01uYjJyb1VzNnFVckNRWkF1QkpsQjMzSXFiZWlJQ1F5eE91OTB1VS1Ya3l0dUh4SlNSMlBIQ2ZMdy1jcjdEQnc2bGtkMmRJcHhEWklfSkN6bW1XdTFiZlc3cWhZY3JNOGFoSG11dzhiYzlzSmd2bWdH?oc=5",
+     "date": "2026-11-29T08:42:00.000Z",
+     "text": "Neuer Trainer für den nächsten HSV-Gegner HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Coach und Geschäftsführer weg: HSV-Gegner jetzt mit Trainerbonus? - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2YyV2psczdVbkZPZG9fazNIZk5UOVFaTHBlLVpmUVh5eDQ1VXJxdThlRHJHNlVocFVzeEY2UzMyenlMcllYMmM1Y3hwcDdSWmRqM3E0U2gwUGdqX1JJMG9RRk1vN3FsXzkzVXduZ2p5OVNuUnVvNWtuVEJfTkczZEw5M3VScTBOWkxQSzYzeFBPZkFQMnduRlBxcG91NUhPaGQ2OW13?oc=5",
+     "date": "2026-11-30T10:37:00.000Z",
+     "text": "Coach und Geschäftsführer weg: HSV-Gegner jetzt mit Trainerbonus? HSV24",
+     "via": "HSV24"
+    }
+   ]
   },
   {
    "name": "hsv.de (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Offizielle Vereinsmeldungen: Spieltag, Personal, Tickets, Verein.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Weihnachtszeit ist HSV-Familienzeit: Das HSV-Weihnachtssingen 2026 - HSV",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGhFVy1sazNRcG5XMng5ZUlSNGdkTkxvWFNjZWtNMHpHa3ZqMjJ6eExONEJnV0dmVmw1Z0Y5TWFjNlMzTmMwdVlDcERuY3hHeGt2YU0xMVBUZnhZSEtXZWtqSUQ1bmFIZmFsc1BrQS1jVUxuQm5zMmNBV1VscWhiYk5qREpocWh5MXJ0Qm8waURwc1E?oc=5",
+     "date": "2026-12-01T05:18:35.000Z",
+     "text": "Weihnachtszeit ist HSV-Familienzeit: Das HSV-Weihnachtssingen 2026 HSV",
+     "via": "HSV"
+    }
+   ]
   },
   {
    "name": "NDR Sport",
@@ -131,27 +660,745 @@
   },
   {
    "name": "Google News: HSV",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur Meldungen über den Hamburger SV (nicht andere Vereine mit HSV im Namen).",
+   "ok": true,
+   "items": [
+    {
+     "title": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZTgxd0RxaG1tUVo3VVZEVzdCMEM0S2hFa0lQVGZoVlpBV0lJVVYyZF9CSDF6QUNqMlFfU0dqeWpIZEdCTjhtWHdxekFfbjdXTmZOZjhFNUtkVnNQOTRTZmV0NXJtS2ZzOG01bVJaUnJoVkFSVXFyNWhmbjlCZUVYTXRkVm9vbTVrcVQ3MUVkcWJxdDZGNzF4anVrbGJESzgzcVR3S1hFbTB4bThSbTFRTjNFWENueHBPMnZ3d0tNYnRickY4T0pQZzFEeC1NcWlLMG5RcG1Nc2JfZ2s2WEt6NQ?oc=5",
+     "date": "2026-11-30T20:20:07.000Z",
+     "text": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" sportschau.de Vuskovic zurück, Kimmich sieht Rot: HSV trotzt Bayern Remis ab NDR.de Nach Aussetzer von Kimmich: Zehn Münchner spielen beim HSV nur remis Kicker Nach Roter Karte für Kimmich: Rassismus-Attacke auf HSV-Star T-Online Unentschieden gegen den HSV FC Bayern HSV gegen FC Bayern: Rot-Schock! Kimmich fliegt wegen Haareziehen vom Platz SPORT BILD Bayern patzen erneut: Kimmich-Blackout verhilft HSV zu Remis sportschau.de Rös",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Hamburger SV: Mario Vušković spricht über sein Comeback nach Dopingsperre - Spiegel",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa2gwNFVHZ2NmY08yOWhIN0VkSW16UFhDTmtlOTMwZ2VySHdNTkZoRzA1NGowYV84ejB1SnNSLXlkM0V5a1RPM2pBZ3Z4RkxoLUJhaVhkLTlOdzRaUDFIN0w0MGtEcWdhRmhtUUItbEktRjdzczVHYkFocXFYclZEOFE3cHE2MEVPU1RtSVJyTFpjUzctTHBtWFd1bVRvLTdmQ2lVREhub0ZQUlRtYk5CeVVoTmd6LUR1N1hQWXZYSkN3VFVaQm5TbEhGZnN5R1gxb3YzbVpVdUM2cHcza0x6YzlLMnk?oc=5",
+     "date": "2026-11-29T13:28:00.000Z",
+     "text": "Hamburger SV: Mario Vušković spricht über sein Comeback nach Dopingsperre Spiegel",
+     "via": "Spiegel"
+    },
+    {
+     "title": "HSV-Splitter – der Liveticker rund um die Rothosen - HSV",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UYnZmS3AxQi1oUzNxMDdZdDdDVFItNUJiVjdHSURDbWxQbVVfVUowYm84S2l1eGNDLUctOEhWME5lS0dYbFhpTWJ4eU4?oc=5",
+     "date": "2026-12-01T00:37:36.000Z",
+     "text": "HSV-Splitter – der Liveticker rund um die Rothosen HSV",
+     "via": "HSV"
+    },
+    {
+     "title": "Transferzeugnis: Zweimal Note 5 für den HSV - Fussball Transfers",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzhieXVNeW1DaWo1TVdOUEZOc3p6QUtwU1czaUVRYVFYR21UY2U4N3lKalJyTXMxLXh6ajg1MS0yeWJHa0tkQ01zbmlRYkpIZlI1TW9WcDhNcjlSSkpmTnQzNUhDcGpoZ3dScGUzUF9HSExfUlkzWVFoczFWaVJacVV2SmR3OTBlY3MtMzBMbWhyUFZzSEp0TjZuV0toWVU?oc=5",
+     "date": "2026-11-30T22:03:00.000Z",
+     "text": "Transferzeugnis: Zweimal Note 5 für den HSV Fussball Transfers",
+     "via": "Fussball Transfers"
+    },
+    {
+     "title": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY2oyMlRRM0xMenJvVmw2TW9BcW02WXp2aFNpY3ZocFlOX1RkbEdRMV83VzBFSVBrY1BLV1dwb21RbDNIUGlXV3dhSkM0Y2EtZmNnOVAwa2otTE96MnVRTmVFOTdHOElVRDRMNkpYdEpyNHF1S2FXUk42ZncwcG0yd3lZWUdsVUE4N0lPN21pQkNzQnVBRjE5dEpGeThUS1pvczlqUl9zYkZVaWNfZkFuM3ZINFBOd1dHeHNZQ2NwWG4?oc=5",
+     "date": "2026-11-30T12:12:39.000Z",
+     "text": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "HSV plant Winter-Coup: Die Bosse jagen neue Juwelen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamNrbkQ4VkZFWml0MWprQVVockJFTEc0b1Y4LWgzQURlczNtRTBYU0N4WUswbTlyeF80YU1yX0wyWVBhRGJ0b0pPWGxLblBWVXMzOW9weVhMbGpFUmMtVmNLdHJwVWhqNTdhZTN2Rnd5d3dYbFpDRG1Vb3M1RnZ6dXRPWm1UTmJjUWg5akgyVUxiRkg5eW9EcGxsdHN2WGlhYkd2REEtTVNlUzF1WU5J?oc=5",
+     "date": "2026-11-30T13:36:30.000Z",
+     "text": "HSV plant Winter-Coup: Die Bosse jagen neue Juwelen MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Mario Vuskovic beim HSV: Tot, aber glücklich - Sport - SZ.de - SZ.de",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3JpaWlTanRxS01hQjhRdHBPZ0JCTjlLTEVYeVFfM1ItUmRubGd6UGNnRkNubkpJSFF4Tk9ybm95M01DYjBkS3pxN3hwYW14OXlsZTMzQTJ0eXlpbUxsQ0dnUW4tbnh2bHREc0lWd0x3LUF2ZFVDTGxQM3VUUGlyOVlkSGtRUDdqekhyUjc5STJIYk1OakV3YWtmemg?oc=5",
+     "date": "2026-11-29T12:25:18.000Z",
+     "text": "Mario Vuskovic beim HSV: Tot, aber glücklich - Sport - SZ.de SZ.de",
+     "via": "SZ.de"
+    },
+    {
+     "title": "System, Transfers, Nachwuchs: Der Zukunftsplan der HSV-Trainer - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlY3SkJ0NGlCVDljeWg1NU5MTTVDYnI5UzRILUI2VzFraTl5X3Nqc3dNc0FhRlZYZWZLUnFBM1dpQlBMUFZDcFhvVUIyYzVOVkxSWnpDa1hnVG9Pa2VQN2lZdTVhTlVybmdwU1JhQnhjcWNfZ052Q0FCR0ZPQ1NBaEtjSm5HQnRFdlJDNEpmenFKZm5NNGhmcklwV2VROG1wT3VhejdnX3RMQURuaFBDbUtzZ042Q1NW?oc=5",
+     "date": "2026-12-01T04:05:00.000Z",
+     "text": "System, Transfers, Nachwuchs: Der Zukunftsplan der HSV-Trainer Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "\"Wirklich glücklich\" - So emotional lief das Bundesliga-Debüt von HSV-Rückkehrer Mario Vuskovic - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVRJRUhtYjEydFp5anVCOTVfRDZxcTM3cWxhMlM4dlNXeGVrZktraHlFLTBqaUYtSG4yWi0yNDF3cHFJMG9VTVM3UWtraUEyUDliUUtLSmNHMXctcHNxTEJweHBPd045TDF4cU93RUMwOVVEaVZodlZJd1BUX05VR1RGSkxQMFFUVHVoM0RzbkhmVm91cFcwUndVX1lIcmNkcnJpSEZSdFh0UnhrT0Fyd3MtRmxueHNhQXI3eGFXdmhrTTQ?oc=5",
+     "date": "2026-11-29T12:59:50.000Z",
+     "text": "\"Wirklich glücklich\" - So emotional lief das Bundesliga-Debüt von HSV-Rückkehrer Mario Vuskovic NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "HSV-Weihnachtssingen: 1,3 Milliarden Spotify-Streams live im Volksparkstadion - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQVlYM3RDdzFia1JGcjlqbkw4UUZ1RHFja0NqU0ZVUXFYVUEzVDFmbjFTUmhzYlB1MHRzM19BZzVpX282dXp3ZkVBZk5tQjJycEhHRWVSZVBNNmdmbkdvNEtQazBFZVhLVFVFWGdtRGdNdzhTZWRxVDJsclRXRENuWlR6bXYyNzhWSWZwVlFwWlZ6UzhHb3FlelZlMUNSWXY4TVlvaHpHN25QX1VGZWxwMVctUmFKSGhRSTU5UVBpTmZncjBBdU1JekpjT3A1UQ?oc=5",
+     "date": "2026-12-01T04:45:00.000Z",
+     "text": "HSV-Weihnachtssingen: 1,3 Milliarden Spotify-Streams live im Volksparkstadion Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Mit Krücken ins Studio: HSV-Kapitän Remberg über Reha, Rassismus und Weihnachtssingen - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGxHLUFRTmc2UXlHX1NMWlpqenZHSkFVdk5QZDZGTWFad3dNVlVhVXcwYVBFbnBmRnpuX3FidldWQWR0T0NXaVlZVVBIek9RSTlIVUI3N19fMGZmSWE0V1A4YkNwckhxU1U0QWNfcm1SWlFBeW9RUDdVd1RHWHItbUdncEZYV3c2MG0yLWtvT25pYzQ0Z3NxNExzMy1tczZpQ2h4Q19YXzE0TlZQY1RQSmF6M1hPTFpWVjVqNGhn?oc=5",
+     "date": "2026-11-29T19:49:00.000Z",
+     "text": "Mit Krücken ins Studio: HSV-Kapitän Remberg über Reha, Rassismus und Weihnachtssingen NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "HSV nach Heimspiel gegen Bayern - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkZkSlZ3eHVjWXJCRTd1OEZ0MTBYNzl5bTh3cmlUbmJOa2VLVTdqV1dxR2lWcnM4YlhSOFdqRjZOendEczlYcm5VdWpwUEk5TEdtV1hDdl9yNTByLWYzWWFtem9rYlFqNFIxS05KdDdCbVlpY0UxbmoxbExxeG1McjRiYU5GbjV5ZzhFd0tFVDJidHVDTTVmUjdhMWxlaUxzS3lVQUhxcG9uUQ?oc=5",
+     "date": "2026-11-29T08:08:26.000Z",
+     "text": "HSV nach Heimspiel gegen Bayern NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Nach Kimmich-Szene: HSV-Youngster rassistisch beleidigt - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUldCMm9hYjM2ZGxKdUdEbUc3LWRZSzhJaFM4TjVhUmIzanJqYU1aT2ptbG5wQm1WQTV5MnNaYXlKSDBXNV9IN2ZDc0l4OC03NU1HS2l4SFFWTGFCeVJLbzVwSjByYVNGT1E2alZnMXBoRHpVdEpEdTlMOTV2OGlwNVdUbzRwWmJkTDVKaERUd0QtOG5ubTduOHVMVkMyb0pXY1o2R0dUcWp3ek9nNmJJ?oc=5",
+     "date": "2026-11-29T08:37:00.000Z",
+     "text": "Nach Kimmich-Szene: HSV-Youngster rassistisch beleidigt SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Männerfußball: HSV zufrieden, St. Pauli frustriert - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjBDSXBFZFFocTRFYmh0TUdxWEtjVGpUbTVHc01wTzE2aFRBYnNmOHF1b3hwbWx4RU9NbndpdXMxcms1Ti1aZEpVSkNLY1ZfSXQtMXp6dDh2a200dkNHR1V1N3hZQ2RQeHZPVWJkZFVqY3FjVFVHZ0I1VHJjQ1V6dFk4U2pGeC11U3lLcTVUN0QyWXNUQmppN1p2d1FTc1VFVzhaQ3JNM1RpdzVtVGFDcXJBTkJUNmdzWndESg?oc=5",
+     "date": "2026-11-30T17:19:48.000Z",
+     "text": "Männerfußball: HSV zufrieden, St. Pauli frustriert NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Union-Knall vor HSV-Duell: Das droht Hamburg jetzt - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmxLMHh3Z3JVRzdFbnhVODRfMERwVzBzdUZhYVlPS3NPVlFpSlgxdm9uSXJLOFhPVERNV19IbWVVTjJqSzdnX3k5MEF0V1ZOaFZ4U0Z3NDgxcjJIcW1KeFlnMVFBdDhZZnRQVWRhMktkTzdFa1BhX0h0d3VXQnMtSTBCb0piZ0FJU2Zib09oRkJLaUV4X0JLOC02ajVkT1BzbFZJeWtTMTl2bjM2REpyNG5XNF9RUjFaQUI0czl4Zw?oc=5",
+     "date": "2026-11-30T05:55:09.000Z",
+     "text": "Union-Knall vor HSV-Duell: Das droht Hamburg jetzt MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Stammplatz-Hosts nicht einig: Zoff um HSV-Punkt gegen die Bayern! - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEYtSTlVVC1TRVlkUVlqWk81MVdNNW84OXhzcnNGNTl4SXNwQW15ZUgtM1BENkJQRXRhQnltSnpXZ0d0X2RZOTJ6YVhPbmZSOTN1NjFVQUlyc2JqUXU3elBqczZZbXh1QVlhVm45ai1xRWNwYngxMnN6WUdrV013aW5LT2ptZHVJbzJJQUNHbExmQXIwaHd1MVA2cTR1ODVKaGtiTUxpMkZGbE5rdjJWQ082S2dtZW02VnVsQ1FCem0?oc=5",
+     "date": "2026-11-29T08:28:52.000Z",
+     "text": "Stammplatz-Hosts nicht einig: Zoff um HSV-Punkt gegen die Bayern! BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Vier Jahre gewartet: Vuskovic feiert mit den HSV-Fans - SPORT BILD",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTy1MRWQ5UWF1cm40ckFDSXNjUlpqc3lXOVM5VHcyVDJaNUJJMEFMNUx3QUp0S0FzMWFkbGRobllhOTduYXRBcE16eUdNN3YyeUg2aERFblJWdFc5bEZnWjFiR2thR1FOMWpyMDZsbmJrYTFmNmxLX0xERG5adGZfeUtwaW5SSDdVYlhCYzVfVVlGT3BEZGwzVkhfUk1uUXZhYzB1WG5NaEc1ZjB1VDhYdmJwNVVoNzVIbWh3TlU0SEZOa1U?oc=5",
+     "date": "2026-11-29T23:00:32.000Z",
+     "text": "Vier Jahre gewartet: Vuskovic feiert mit den HSV-Fans SPORT BILD",
+     "via": "SPORT BILD"
+    },
+    {
+     "title": "Noch zwei weitere Verletzte! Wie schlimm hat es diese HSV-Profis erwischt? - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWxKQXVNdzVscDkwbnhMTk5FN3pweFcwSjhvUWltTFdqN0dKY2RYNHJ5ZmxUQ0R4dWlhVUs4S2E2T2huY1V3RkcwLWo3MVBZcThMbVN2OTR3aHJiUlBuRUtSMWg3Q2VTZ09uM0FnVUY1M1JETFI5VXRpeU0tRjJCWnBkZVV6S01yZEM5ZVprYWpWTnhRWEQ0VTROdy1IS2VxSm03V2YwbTROTl9ldXI0?oc=5",
+     "date": "2026-11-29T07:07:27.000Z",
+     "text": "Noch zwei weitere Verletzte! Wie schlimm hat es diese HSV-Profis erwischt? MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV will Vertrag mit Mario Vuskovic bis 2030 verlängern - Sky.de",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtkSmZLaG5pZTZWWlVBaWJQdDhiRGN0OXRSTDV6c3dWLTNjLU1NYWMyVHp0N05UcmJ0UGRxUF8ySUlZaVVuNzFkcDJwMUcweEVXRHAzb1p4clVpMThkWXlnSHRjeEZOUlROcWFUR3pCMVpiSFU2NUQweERXOUdZTmF5TGVERjhoV1RNcHlkLWxDckRNdkNmSUNXTTA2U2g0ZUFCZm5NOGJnaXRyOGc?oc=5",
+     "date": "2026-11-30T17:25:00.000Z",
+     "text": "HSV will Vertrag mit Mario Vuskovic bis 2030 verlängern Sky.de",
+     "via": "Sky.de"
+    },
+    {
+     "title": "Ein HSV-Wochenende voller Gegensätze und Überraschungen - FuPa ⚽️",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTUlaMXppeFptOEtaQVhkcmswU3UxbUR5b19kVklLVTVia0o1cDlUOS00SDBaSUJKTUkwN3ZaRTFuQng1QjRUcFhac1IycEU5OUtUejNUTmFnaDBDTU5MbnN4a1dfOFdlQVF2Nk9JNzNMNkh1MnA5REVydEJicDdSM05rbml0cUJhdS1DQ1ZvUW9iX09CaXc?oc=5",
+     "date": "2026-11-30T21:22:00.000Z",
+     "text": "Ein HSV-Wochenende voller Gegensätze und Überraschungen FuPa ⚽️",
+     "via": "FuPa ⚽️"
+    },
+    {
+     "title": "HSV: Geld und Laufzeit! Vuskovic-Vertrag hat die meisten Klauseln - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTnpKUjZlRUV3eFZFZEthSEYxOE5DcVAySEJFNUJqeHRNUzByaWxwQzVQRlQxd0NITHdyM1FRVkVIV1JfU3ROSjM2Q04wQktacU1ZTFJRVDd6YldBY0ZQNzEzYlRzcy1VRnoxU1FLemRodkViRnhLbktYX1BQd0lIem90eV9mdHRTX0RmMm05Y3Y1Q0VZVFRLejVhc2lHV3dnMllBWFhOMUVrY3dHa08wbWgtV0dBVVJ5NW9YVlFfa20?oc=5",
+     "date": "2026-11-30T15:48:48.000Z",
+     "text": "HSV: Geld und Laufzeit! Vuskovic-Vertrag hat die meisten Klauseln BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "„Die schlimmsten Tage seit Jahren“: HSV-Leader zeigt eine beachtliche Reaktion - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDJGLTFvaERqMmxuYWlzVmVYUzU5NlV5VzlabDk1NXBjaFBZaDUxRkFDNldYOEJ3X01rb09MeHlSTFZDLUdJM2N6ZGxib1puVlFhemp1QmhFZWlvdFk5N1c3SlpUcE5mbkhtMU1waUU2enVBSnU0WTVzNGJ0NUNhUUZHblI3REtwcnkyV0xTdF9mNlhDeXlfblRMWUJHbnU4NXdBTi1kbUZJZV90bG91bFNrSQ?oc=5",
+     "date": "2026-11-29T09:23:17.000Z",
+     "text": "„Die schlimmsten Tage seit Jahren“: HSV-Leader zeigt eine beachtliche Reaktion MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Beim HSV-Hit gegen die Bayern: Diese drei Szenen waren nicht im TV zu sehen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamh4R3FHcEJkLXlBWnB3T2JQX2NFMVp2N2dZR1BfNWRLYXVqZUJYaHdla2JZN05Jby1iLUtWWTJPMnlSNzlsdV9EdU5iZmlvMlNJWXhYVG80ZVBwQ0dydmY3S3BkeS0tLVdLYlZVTVVLVmNZRkRKY2FVek52XzJ0MWNrQVp1T0lUS3hKUmlkNkxnU2t6cElXVVFqMWp2cVczd1NaVkRXWG9IMTcwSVpQR1pR?oc=5",
+     "date": "2026-11-29T17:17:28.000Z",
+     "text": "Beim HSV-Hit gegen die Bayern: Diese drei Szenen waren nicht im TV zu sehen MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV bangt vor Union um Vizekapitän Capaldo - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUdwcEUyOWkwN3NiNVhqRHItOEdjRWx1T0paTThoVmJTVXprRGVOeDZkcmxJenRlN3h2UjFlYWVzY2ttNWlUYUlrY0pQVExlR1ZlNlpqc3lTd1Z5R2hSSVRrand3Zkh5Sm5OWllRUUM4UTNLNndRTXZlSHFITjNTVDJaN2Nkd1hWd01SSFM3NnRxeVc3WVc1cGdBM3ZnM0lPc0FhRGJBXzNUaG1kQXVTUWhjcHFHU25i?oc=5",
+     "date": "2026-11-29T14:00:23.000Z",
+     "text": "HSV bangt vor Union um Vizekapitän Capaldo MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "„Geh sterben ...“: Rassismus-Vorfall gegen HSV-Star überschattet Remis gegen Bayern - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHN4eWYzQ2p1alVyaVJJdkRPQ2ZhUWRheWNuTGRZejZucGo2enZ4dm5DU2luUk9ubFNBcUVoNXlLMXR3QmpsYmdDb3g5TTFvZ0l4b21FWnk5bWc0RGFScFdaUU8zS0s0LUZfN1REc3FxdFRUWjVEQ203NW5HTnVrdmdjUWFkUmxFODJCay1WRlRacVlFYktHSXZiWUFuWkV1cnJPbVY3Rm9Hd2JaUmxmNDVNOU0tZw?oc=5",
+     "date": "2026-11-29T10:12:31.000Z",
+     "text": "„Geh sterben ...“: Rassismus-Vorfall gegen HSV-Star überschattet Remis gegen Bayern MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV knackt nächsten Zuschauerrekord schon gegen Schalke - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFdmOXRZZmhxcXM4amVsRWZJR0hvSThRTkF4YUJYY3prZDlEalNfQ1pXbS12RkNvbkx0S1E2bnBRTGVUcEFHZUo1YUltMG1nRzVpWDgxUmlHX3hMRFRWdkZqbzRPTWdVa3F1MXRMLUlyQ2tySkpsRk9NYTRZa0hwVy1KX1JyYXhSVHdXN3AzTk1TWTZlR04zVkdBWHdCXzEyVzNweGhHcmdPS1J1OU9aalVROWR0aE5iWE9DQg?oc=5",
+     "date": "2026-11-30T19:07:35.000Z",
+     "text": "HSV knackt nächsten Zuschauerrekord schon gegen Schalke MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Joshua Kimmich sieht Rot: FC Bayern nach HSV-Spiel weiter unter Druck - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFk0V2ZRRGhTc0xaTXU3MXk1UmFndmZBN2VxNkZOdGZQSmRDQWtvYUNybDdMMUNJUWJMS0VhTFBsbnluQ0JBbkVPMUtoMUY0MmlaMlo5ZlNha0xIcDBmcU51MHY3emZ2WjRFdUg4OVhuMnNJdFUzcDVBeElfZ1FCQXF4RnhMRTZYN1JiTEw5QWZRZ3JGQmY5cW1QaUVfSzdBeHhhNTVIVHdjRk51TDNIQWYwRnZIQlZMU3FnajdMZHkxdExpVHJTV3JoSEpWdHJXWGNvZw?oc=5",
+     "date": "2026-11-29T11:27:02.000Z",
+     "text": "Joshua Kimmich sieht Rot: FC Bayern nach HSV-Spiel weiter unter Druck WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Verletzten-Update: Hoffnung beim HSV und bei Werder Bremen - ComunioMagazin",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2dFX084N1JjU2hhSDdKZ1lMdEx5ak5tbFEwMTZ0bnJxYlRQQ0NWUVNtbjdwdFhwbmRBWVo5V0NzNkFrSXduZE8tb01WR1VKem5pSFpmMDFGQ0RtMjZlVWpMQ2FWTHR6NjluS2Z6dXF3a0tDZXVUYkpiU1lOeWxFMVdiX0VLS2dzX21SclVB?oc=5",
+     "date": "2026-11-30T15:44:22.000Z",
+     "text": "Verletzten-Update: Hoffnung beim HSV und bei Werder Bremen ComunioMagazin",
+     "via": "ComunioMagazin"
+    },
+    {
+     "title": "Bayern-Einsatz löst Klausel aus – Vušković bleibt bis 2028 beim HSV - n-tv.de",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQnFqVmNxajh0U3NpNnpONE9Ub0RUTVJ6NHV5N2EtVGF1dHlLQndpTmRjOE1nYlR0ZFhRR1ptX0VzZl9HSXZLeF9wUFd6a25GWmpCSU41UzBCZFNWbWpIV3pKQ3lNb21scTFOODNtUVlTQ2NyUlVSNV80enlybHo5aDRLSTVpUmVkN0pjVk02YlZWSFZ3aFNQRVNKU3lHcDZuVW5DWG8wMno1LXRzRW94VkFnVGpTV3hSY0txeDF6d01nOHZ1TTFMUkc3V0RXZEZjaFVaZ3huYnNvdXc0N3VzLWJFRGxRZw?oc=5",
+     "date": "2026-11-30T17:45:00.000Z",
+     "text": "Bayern-Einsatz löst Klausel aus – Vušković bleibt bis 2028 beim HSV n-tv.de",
+     "via": "n-tv.de"
+    },
+    {
+     "title": "Nach Polzin soll auch der HSV-Sportdirektor verlängern - n-tv.de",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWmJsZHJLRFZSbGxYejRWSUtqQkxVcTZVQVdHMGR6RmZ1MjRyMkJaV2RYck04Y1dYeXVqVnBHMnlocHJES0cxMGI3N2dVUGQ0cWNNcXNVZnBEa3lwTThabXlWeHNqRDJPOXMxNl9XczVKUExOYXl2WDRQMmpqVHpjQzcydE1fTWlmeVVoU3B4YmhTZlp5TkRjMWlMX0tOaHhPbVlnZTZlaHF5TmxkVnh1d1FpcnhkaUxBajZEZHExZ0RqdzBudlN5d2Mzdk5CWXdhVzZIcENid3owcmZBaXF0aFlmYlY?oc=5",
+     "date": "2026-11-30T17:45:00.000Z",
+     "text": "Nach Polzin soll auch der HSV-Sportdirektor verlängern n-tv.de",
+     "via": "n-tv.de"
+    }
+   ]
   },
   {
    "name": "NDR (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur HSV-Meldungen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Rössing-Lelesiit rassistisch beleidigt - HSV prüft rechtliche Schritte - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmtyTGVyRXQyTmJJVDZOWWRpclhkQlF5WGJlN2hCOElDR3d4VmM2WXpfUUVodmtYQ0dzcjJ1dnZyUXA4d3V5WHVPTVhjNS0yelhxbjR5bVJfUTRXUmszbnJPTzFWSmo0T1FueG5PSk5BQV9tdU1lY1FPN09hd2I2Yk82VER2dWExRmdMQVJJWXZtUzMtVU5MdHFiVlRWNUFyanNyeFhndDZwaUV0YU03M01FWS1sclhGbkE?oc=5",
+     "date": "2026-11-29T16:18:38.000Z",
+     "text": "Rössing-Lelesiit rassistisch beleidigt - HSV prüft rechtliche Schritte NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Mit Krücken ins Studio: HSV-Kapitän Remberg über Reha, Rassismus und Weihnachtssingen - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGxHLUFRTmc2UXlHX1NMWlpqenZHSkFVdk5QZDZGTWFad3dNVlVhVXcwYVBFbnBmRnpuX3FidldWQWR0T0NXaVlZVVBIek9RSTlIVUI3N19fMGZmSWE0V1A4YkNwckhxU1U0QWNfcm1SWlFBeW9RUDdVd1RHWHItbUdncEZYV3c2MG0yLWtvT25pYzQ0Z3NxNExzMy1tczZpQ2h4Q19YXzE0TlZQY1RQSmF6M1hPTFpWVjVqNGhn?oc=5",
+     "date": "2026-11-29T19:49:00.000Z",
+     "text": "Mit Krücken ins Studio: HSV-Kapitän Remberg über Reha, Rassismus und Weihnachtssingen NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "\"Wirklich glücklich\" - So emotional lief das Bundesliga-Debüt von HSV-Rückkehrer Mario Vuskovic - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVRJRUhtYjEydFp5anVCOTVfRDZxcTM3cWxhMlM4dlNXeGVrZktraHlFLTBqaUYtSG4yWi0yNDF3cHFJMG9VTVM3UWtraUEyUDliUUtLSmNHMXctcHNxTEJweHBPd045TDF4cU93RUMwOVVEaVZodlZJd1BUX05VR1RGSkxQMFFUVHVoM0RzbkhmVm91cFcwUndVX1lIcmNkcnJpSEZSdFh0UnhrT0Fyd3MtRmxueHNhQXI3eGFXdmhrTTQ?oc=5",
+     "date": "2026-11-29T12:59:50.000Z",
+     "text": "\"Wirklich glücklich\" - So emotional lief das Bundesliga-Debüt von HSV-Rückkehrer Mario Vuskovic NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Männerfußball: HSV zufrieden, St. Pauli frustriert - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjBDSXBFZFFocTRFYmh0TUdxWEtjVGpUbTVHc01wTzE2aFRBYnNmOHF1b3hwbWx4RU9NbndpdXMxcms1Ti1aZEpVSkNLY1ZfSXQtMXp6dDh2a200dkNHR1V1N3hZQ2RQeHZPVWJkZFVqY3FjVFVHZ0I1VHJjQ1V6dFk4U2pGeC11U3lLcTVUN0QyWXNUQmppN1p2d1FTc1VFVzhaQ3JNM1RpdzVtVGFDcXJBTkJUNmdzWndESg?oc=5",
+     "date": "2026-11-30T17:19:48.000Z",
+     "text": "Männerfußball: HSV zufrieden, St. Pauli frustriert NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "HSV-Profi Alexander Rössing-Lelesiit rassistisch beleidigt - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1FGOC0wcGxKWkxvVmUtQWE4UEVBdjlUcjhzdHY4NjJfMDlqX3p5b0JqVThyZDNhM01XOGY3QWhrX0RZY1oyclFqd184VndLZm1IZkVMdE5EaEMyZkV4MzNCUURGdk4wNUx3NVRtejZOMlJpNjA2WkU5cFhraGJqLUd5Z1hPVHRSdE9xYXhUZFkzVXBvZEFUaFNYNWRhckZ4X0VVQ2lZZnFONkFiSm9iTE1n?oc=5",
+     "date": "2026-11-29T16:18:38.000Z",
+     "text": "HSV-Profi Alexander Rössing-Lelesiit rassistisch beleidigt NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Emotionaler Höhepunkt: HSV-Fans feiern Vuskovic-Comeback - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTURjeU5RSFlOeG1qSWtDRjRyS2FteVV1NFpNdndJX3NfRGhRT1FVVVh4d1kwWEdRU0NudTNncEFyZzNwQzFIYzRJaUdQVHhWWVl2ZHN4eWpVTmRoN080cDZEdzNPS1M5bDZsWnZaVkF6elY3TU9BTzJkbG8xdkFBWFFXNWh2aEgxSDN5aklyYnNhbTlYbVlMQjVOUjdXYmZNYV9qR2RORmU2OVRfQmc?oc=5",
+     "date": "2026-11-29T09:39:20.000Z",
+     "text": "Emotionaler Höhepunkt: HSV-Fans feiern Vuskovic-Comeback NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "HSV nach Heimspiel gegen Bayern - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkZkSlZ3eHVjWXJCRTd1OEZ0MTBYNzl5bTh3cmlUbmJOa2VLVTdqV1dxR2lWcnM4YlhSOFdqRjZOendEczlYcm5VdWpwUEk5TEdtV1hDdl9yNTByLWYzWWFtem9rYlFqNFIxS05KdDdCbVlpY0UxbmoxbExxeG1McjRiYU5GbjV5ZzhFd0tFVDJidHVDTTVmUjdhMWxlaUxzS3lVQUhxcG9uUQ?oc=5",
+     "date": "2026-11-29T08:08:26.000Z",
+     "text": "HSV nach Heimspiel gegen Bayern NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Braunschweig erzielt späten Ausgleich gegen Wolfsburg - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1dDT3Y5UURiZGRTYnQ2M21HbjB1c1QyLXVoTEtjXzFqS0VvUlNPMmJ3SEVMcEIyc240cXBuRllRblVrREV0emFXQ2FmY2NtLTl5ZHczZmFOUWlZVjZyUmdpcHVRY0E4YWRPM1pBcDJfS2pOR3M1WjFlMlNOVzFBLTRIUXBqNVkwbXZlTUxNQmtJR0Rla3JoYXJsYk4zU1B6WGlKV3FtVFBMT1hDWlN6WWZRaTRJVGs0V0Z1T0EyLU91aHRGMmc?oc=5",
+     "date": "2026-11-29T14:30:46.000Z",
+     "text": "Braunschweig erzielt späten Ausgleich gegen Wolfsburg NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Spielstatistik Hoffenheim - FC Augsburg - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjX01Xc2VLMkdBd3ZKMTZzXzlKWmI1Ukk3eEQ3ZllNN0VVY2pocHVzcE1wR2NZX2lxel9MUF8wZDZDUElENXFzcmloUm1yTk9MdkZQY1pXSUhnMERzOE1rSHc5cUhma1ZUTGh3Sw?oc=5",
+     "date": "2026-11-29T15:45:26.000Z",
+     "text": "Spielstatistik Hoffenheim - FC Augsburg NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Mike Krüger – Ein Porträt - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVENvMlBoaWVEZUp1RzN4Ujg1T0VIa1RUVmhBYmxzMnBTRk5PZVJ6d0dMZXp1UGwybGhBZlBNNlV4OHBETVk5Yzd4MURDNGU2enVKamdoeDUyZTh2Ty1fUXRVUTJlUGlRTlJpNHM0aTBOd3J1dGlsc1lYX3V3RUN3cVJKZjVvdVVhWGpCR1Zn?oc=5",
+     "date": "2026-11-30T17:08:34.000Z",
+     "text": "Mike Krüger – Ein Porträt NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "\"Hand in Hand für Norddeutschland\" in Hamburg - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmZkNEFscTAxdnNrZHdOSE82MG9yWE13Zkh4cVUyWXJoODNQN1ZTTXZKVWpEY0pCaXI2aVNlSWZLcXBSNVgzTXhURGxmRnVCbGJsOXFaa1VTT0NzcmU4TmpHSklhcWVsTTktbFZrclNmMDRjaGNMMDVNSjMtMEYxRlFRWmxxODNueVBQQkxldG1SRVVEV2h6VnZuNHB2XzVLa0pPVjE5U25PQW11blpZRy03VEtmYnRxdlctUG0xd0JTcGN3UFE?oc=5",
+     "date": "2026-11-29T23:02:45.000Z",
+     "text": "\"Hand in Hand für Norddeutschland\" in Hamburg NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "DFB-Frauen verlieren überraschend in Argentinien - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFdWZGliWWtrY0d5dHhlNGxVZExaRDBkV3J1RHdvQjBaYXlNQVBBWldtcUdDT2RtSTJ1N1VUUFdHd0gyQ3dwZWg1NngxelAtbFI0a3NIMVgzQUhaVWVHZmNxX3Zud2p3RHFhUHVLTWNqTFZuUWtMUEE1S3N6UGxhODBwbmlYQW9qRkRmTmFEbXcwMEdIM3FKRlh5N2xNZk01UTRpZA?oc=5",
+     "date": "2026-11-30T01:37:29.000Z",
+     "text": "DFB-Frauen verlieren überraschend in Argentinien NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Weltrekord-Schwimmer Johannes Liebmann startet erfolgreich in Schwimm-Saison - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHJFaFZWR3NvcjhBRFl0bXZHaGhNUTRRcHlfaW53eW51aDZUOUJhZWF3QW9mTU1tc1JtQzBOdVlkYWJnLVduVnRZNU0wdlFQVjJHUlI1eWhiWWJneWRKaTYydW5Gcng4dnpRcjQtTnkzMFRQZ1BkRFhFQ2R3eE5kUkVTTV9mMXZLS1RWRUI3aTcxODRUYjlTY0x2eVJtUm1UZkNJcUl1MktsQ2VCdURYWWduNG5tUmJkdEFFdDJRbWVpb1dLUUdz?oc=5",
+     "date": "2026-11-30T07:22:16.000Z",
+     "text": "Weltrekord-Schwimmer Johannes Liebmann startet erfolgreich in Schwimm-Saison NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Hecking kritisiert eigene Fans scharf - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONm5BdERoOGplWUNXX0t5Y3pURTE4Q2szcEdUZDliMXJKTV9DRUQ0M1NiYXVHc05RX3pGWHY4ODFHZHQ0X2VWeHZsLS1hcEdTVnRuZW1KeF93eGNhbXpDWFhqQ0dmVG1kaHg1UlREMkxNNUtoSXJETG5ud1IzVjdJUElocFl3dnR6SUtONzl5d1R3STZT?oc=5",
+     "date": "2026-11-30T12:42:30.000Z",
+     "text": "Hecking kritisiert eigene Fans scharf NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Hecking kritisiert Wolfsburg-Fans nach Vandalismus in Braunschweig - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHMyc2N1dy1MUlZ2MlVOcHYyMEh2MndfVUdQVi1VQV9DckJCbHBBWUEtaWFPY2NUU01peU1HMXc0d2t1RHZLeTl6ZDc4SjNDWWhLV215OEU3OWstckwwOF9kWkJUT1EwZmpwSktPbVhLS3ZrODY4YkMzVEpCQTlnQkk1TEFiNDVSR1I0N3RNWnRzblpUNXlwUzZzZE1Gby1BSl9kQ29NN2loY2xDYjkxRmVPV3VyRGFKTHk3Tm0zVXN6b3M?oc=5",
+     "date": "2026-11-30T12:42:30.000Z",
+     "text": "Hecking kritisiert Wolfsburg-Fans nach Vandalismus in Braunschweig NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "\"Hand in Hand für Norddeutschland\": Schwerpunkte der Aktion in Hamburg - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQa1BBc01GY2xBbGc1TUIxTG5vTkhIaE5hMGxIN3A0TGJDTjZVcXJzYnpKUnJzel9zV2tVc0htekV6bjZLdmdlVHBIeUR5Z0FoVV9vbFhiQThLVjd4S3IySU94RHBYQkpmMDM2UG1qOGU2Nmh6YjZHZTFyVUlqel9MUFhtM3lBd25KMlV0NUQ2cElfWDRtcEVlMkFEWW50X1ozakVjOG5rLVU4TW9pRjRWQTkzNHgyYUZLeGxQeEFBaDJ0WENrcHdtR3lIUXhqS3c2V2ZUZGN2bVRmMHpGWFNJb2FNWml1MVo3Z053amZROWZjakxXc0Z5WkcwQU5uanBFdjVqSkxmdnA5Ums?oc=5",
+     "date": "2026-11-29T19:03:36.000Z",
+     "text": "\"Hand in Hand für Norddeutschland\": Schwerpunkte der Aktion in Hamburg NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Meppen spielt Ping-Pong und trotzt Wehen Wiesbaden einen Punkt ab - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa2FyelJZWDZMSlN1OEItSFdJLVlEMkpZaV9xS2g5NzRRZHdhM1JJckFWQ2NhLUpQcmRLR1F0V0VENTFUYUJhek1UVUFVdkh4LWNYclYxRi16Rmp3ZklfdWFiaW1zT1dQWThxa1IxZ1hmRFNxWWc2NmVOUlo5cW41REdWUW9NNEYzRTg3MXB2UjJXLTlaSTJRVl9WOXRjUWs1X2IxckRnd3h0aTdW?oc=5",
+     "date": "2026-11-29T17:36:45.000Z",
+     "text": "Meppen spielt Ping-Pong und trotzt Wehen Wiesbaden einen Punkt ab NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Neue Polizeieinheit sagt illegalen Schusswaffen den Kampf an - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVUM5T2FfY0laeXN0aGpfREpGTUNTOHZzUWpETkRRN3RFakxYdk1ybHpfQlV3Ny1VZzZXUk5HcEhmT1AtZG8xTGY0UXpwdTZWckpkV1pnbmRtNjBNeXZJREQwYU5VckJiZjV3WHJaRWg4WHFUWVc0TlVlWlF4Y3FKVGZoeVlkNk9Db2E4OHlEbEFTQXZNMmRNT3lDajlhd0ZLUzVSMUNyTHBHSk9mc0M2aGdjN2hEMjQ4N0NEUjBVZTQ5dm54TEE?oc=5",
+     "date": "2026-11-30T14:36:33.000Z",
+     "text": "Neue Polizeieinheit sagt illegalen Schusswaffen den Kampf an NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Holstenstraße 197: Demo gegen möglichen Abriss - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTEdNTHZrVWtzaHBsLW1xdjN0WHpEaFotTU5Nc0FXLXR3M2lBNE84eHQ1M05YTmhTQmV3M3J2ckJGalRWQU8xbWRSS1J3dU1nd1FJLV8tNEEwNks1dTYtS0hQUVdZREJDaWg5SG1Gbnc5N3YyTE9OQThhN2VRMFBuSWJMUkxZVVF2bEZ0MjFEUQ?oc=5",
+     "date": "2026-11-30T09:39:24.000Z",
+     "text": "Holstenstraße 197: Demo gegen möglichen Abriss NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Vom Polizeipferd zum Kindertherapeuten: Warum Wallach \"Knut\" bald kleine Patienten in Hamburg tröstet - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWsxZER3NHFpMjlhOUEzMFBseFRxMzhvMXRnTGItem9YQ19veVo2d1BXaHIwYnpPUjhWTVNWbVZBTElDTWJER2hHYThoY2ZpV1FDc2wyY3BXYkktSjlNVVZaTnJCYVMwcGpLdzdDemtDaEVJa3haSzhhd1l2cEZEZXhRcGVyWEtuTTFydVZUODlvWGdwSFZhbWhqWktJYzBnQ3d3UU5Pb2Z0RFU?oc=5",
+     "date": "2026-11-29T13:15:00.000Z",
+     "text": "Vom Polizeipferd zum Kindertherapeuten: Warum Wallach \"Knut\" bald kleine Patienten in Hamburg tröstet NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Wolfsburgs Robert Glatzel: \"Bitter für uns\" - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1I2NzF4U1BxRGZpa2FhRXJOQ1ZVOHU0UFVMVkF0WXZUYV9zb1RNS2YzbjhVWks2MWJyUW8xSDQ0eS1tUkxFZ0lzQXBNaGVEcDRXSERjcnhidHNyd2Y4OWlNQ0oyT1I0MWNKM3M3Mmx4TmVCOXVhV2lONEV6cERXTnFSYVdNcjJmYV9yX2xzS3pjWDZINm9Wd1dvM3FucDZVT0tMMnlnaWVaTk1LTXV4MXhJRk4?oc=5",
+     "date": "2026-11-29T14:37:00.000Z",
+     "text": "Wolfsburgs Robert Glatzel: \"Bitter für uns\" NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Hamburg Journal | 28.11.2026 - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGJrRldyUFBTM3JpWGN1ZzVZb2F2SW13eVdyLUdEaXQxV2FkbTR1RW9VTmd2TFZYTGNRZFBLeTh0YS1sQ2N2TXlIYTlpN1hwQ24yNTNCV0ZJY20wRk5Zbk9OaFktWHJvQnVPM0dBOV96RTFHRElYTlRWQVB0M21tUkh3cG9xZjE3RWZqOV9iaGlxdV9ZZHJzYzRkRQ?oc=5",
+     "date": "2026-11-29T08:08:30.000Z",
+     "text": "Hamburg Journal | 28.11.2026 NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Boy-Gobert-Preis für Schauspieler Oscar Hoppe - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUN2ME5qTV9TRnVHWEtaWm5CNW1zaVc1TEw1ZGJldWdMNDFSTExvN1lpaElWREdWWXlhbXY3RFVucW8zUWVENnlYQUJSTm4tZzRZcFdxcERiZWtvbmVzeERsSW16c1cwcnIwMGNFRUlIakI3cExRXzJyYW1ueFY5QzFVMFJMSjF2c09lalozVW93ay1qemhqVWhjOGNXT3B4OFFZSFAySTBLQjlWT1Z1RlB6eUEySDhG?oc=5",
+     "date": "2026-11-29T08:08:31.000Z",
+     "text": "Boy-Gobert-Preis für Schauspieler Oscar Hoppe NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "HC Hamburg: Auch Kapitän Kofler fällt langfristig aus - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTlnamIzSnRoM2RrbGN5RlZQYlVDemN1UFVuSUpiYWlYdVc4bjZucm82S29ibG5sMlJQMktkUkgzOW5XVUFxb2R0a0F0Z01acTZMankwNTA4Ulh2MnR4S3htamZmczRia0U0dlpNcnh5UXhqdk1xR2d1RXhrbGJJR25mQ2hEeXhEMTJ1b01ocTNCRVljOVVaN2o5d3EwZDhfTktFZzBKWXFab3M?oc=5",
+     "date": "2026-11-30T10:05:50.000Z",
+     "text": "HC Hamburg: Auch Kapitän Kofler fällt langfristig aus NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Tödlicher Unfall mit Fahrerflucht auf dem Kiez - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUNfTWpQWFZUU3lGY0dEWEh3SEVYUWMyODk4cWFPQXJQUHZEb2x4eEJFNXZoV2hFdkxSYkFLOGcxbkZEcmprT2c3bWF2X0NRZkFJWV9aSmVsZHRIcVB0eVRmS1VONmVWd2VnZVEtU1JscGRSeGNseWNOalhycnhWVHJycS1OWWtfT3dxMVoxdw?oc=5",
+     "date": "2026-11-29T08:08:34.000Z",
+     "text": "Tödlicher Unfall mit Fahrerflucht auf dem Kiez NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Demo gegen Kürzungen in der Bildung - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeWJ0aDVIVllMWU5ISl9SRVBuWFVUZDZQcWpIaVdBT1lUSzlWeFAza016NFdVd1l6Y1hEOEcwRm1QWFNFLUdVWlc0M0M4eHJhTXlGSmViZUkwMUxfMGlSS19mZDFadDZDdjlJWGRJRzBuTDlQYm51c3k5M3FxRjl5ejVSM3BYQVpYSk00TlVxNA?oc=5",
+     "date": "2026-11-29T08:08:30.000Z",
+     "text": "Demo gegen Kürzungen in der Bildung NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Flensburg-Handewitt gewinnt in Stuttgart - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnFDb3JKOEpKSzBQWlo5WTE2MHJ2dFk5MEpWT21TdDdTYlNLSFRiVXk0bG9MWkNiVTI5WjFhcEItX0VFQ0J1V3RVZTJXODFUdGduUDZYRm05Mzd6LUJyNDRQVEZTNWZvU2Z2cE1yNFVFRmRqa2ZKNEowbkd6YWRHWl80ZURmWEZGV2pwY29XYkpsdFFyOUUtUQ?oc=5",
+     "date": "2026-11-29T15:59:33.000Z",
+     "text": "Flensburg-Handewitt gewinnt in Stuttgart NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Uhlenhorster Hockeyclub feiert 125. Jubiläum - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLWktSHo3UWFwOWl3eV9JM29qeHQ3VGs1M19raXNCb1V6b3h2SEp5TzhmRUMxd0tZbTlaZFlfRU43cTloalFVX1lYRkR6OEJwRjkwcXJmemhjZ1NkWHl4RUFUSWY3XzhYOXBCb3BnM3lMTXNTWl9UZmtLOWJpaHVURk80NG9QODJ0S1Z1NXZnbWgxSHVVdkl6akpJaGhXY1Jncms3TWxlX2V4S0JHOW9QQnJ5cVZNUlpLSlE?oc=5",
+     "date": "2026-11-29T19:34:07.000Z",
+     "text": "Uhlenhorster Hockeyclub feiert 125. Jubiläum NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Hamburg damals: 120 Jahre Hamburger Hauptbahnhof - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHV3eU5xX0RkRThhUFZCMVRPMEtTT0ZxbUZwSEx2V0x2S01QSGdiOHJHdVVJY1I5UkRocjFJQWpkb3VhVU40cWs5OHAwdWRSLXJ3a2dERlhBN1N5MUdsSk40eWRVWnBJSGFDOW9qMGpTN3pkR0R4Y1Rudk9uSWNqbExTd2F5alVkM3RmUWpsUy1nVGNTM2NIcDZQcmlqX2RacERSdkEyUGRxNnhKRko2Y0t6ZDduVm5CNHc?oc=5",
+     "date": "2026-11-30T12:56:25.000Z",
+     "text": "Hamburg damals: 120 Jahre Hamburger Hauptbahnhof NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Jubiläum: Uhlenhorster Hockeyclub feiert 125-jähriges Bestehen - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbmFMLWVOdjk4M1hlcGl0WVBFTThWc3lKdnRMVFVseHRybWhweEpUVGdwWExQaHMxRVl5d3NoemVtZDVpUndVQm1NbmJhLXF5OUEweE9rM0E5eHRiaUVWZnE1MFBhYzhFVllVRHljbkkxRHgtTVBXbXlNREZjZ3lUck5RZndOSUx5V0UxWW1pcUpEUFRrVGZaZjJFbmRKQlU2UEY0RjF6azUzV180UElzRl9QQ3ZrYmdwaEdZdUc3LUZlaEl6N2RFd0hlcGoyWjg?oc=5",
+     "date": "2026-11-30T17:18:54.000Z",
+     "text": "Jubiläum: Uhlenhorster Hockeyclub feiert 125-jähriges Bestehen NDR.de",
+     "via": "NDR.de"
+    }
+   ]
   },
   {
    "name": "Sportschau (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur HSV-Meldungen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Bayern patzen erneut: Kimmich-Blackout verhilft HSV zu Remis - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa1ZaOWlJek9YOTg2c3RKYzMtWnJmLWtsZTRCa1BUX3hmSEJ5MEFhQTFwcHBlaXkxdDVpczY5bDdEbGNUYVVETkppUTBBSDdWWG5RSVk0Vmt3UTkzSC1NZ1NrYnZESXBQc1F5eEl6eXl3U1pRc2ZPRldZMjRYSTlXdVExVXlLSjFhanF3ZlRlbDdSb21iaGlaUkFpNl8tWVNFTTR5dGwtajcwVUg4eEhiQldabGZhU0UxYl9jekU4ZE9ZcEZXT1I0R01oZTB5VHZPYlFvU3RJTnpDemNOcXdxMG1vbXBGdlRLR3Yya1VfTQ?oc=5",
+     "date": "2026-11-29T23:00:14.000Z",
+     "text": "Bayern patzen erneut: Kimmich-Blackout verhilft HSV zu Remis sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Fußball-Bundesliga: Rössing-Lelesiit rassistisch beleidigt - HSV prüft rechtliche Schritte - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEVTcTZhblRpTXNuNGF0T3pPUTFMY0x0NDc0bUE3d1FMQlF4NFc0Zk1jMUpORS1raE43cXR2UnR2TjhxN19ac3VwdWMxSWdjZUo5SlZ1ZFFkRjFlbTBBM3lJa2xoVUo3VHM1d0ZOTmJ5OGkyYzh3N2NUemV5REdjbGZEd0FLRF9kTV93SWR3cEl5aTJTUENjbUE1Z0N4T21NcFRKY040a0dWa1FleXlURk5ZOGVXaGdPMjNlMU1fSHM?oc=5",
+     "date": "2026-11-29T16:35:00.000Z",
+     "text": "Fußball-Bundesliga: Rössing-Lelesiit rassistisch beleidigt - HSV prüft rechtliche Schritte sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZTgxd0RxaG1tUVo3VVZEVzdCMEM0S2hFa0lQVGZoVlpBV0lJVVYyZF9CSDF6QUNqMlFfU0dqeWpIZEdCTjhtWHdxekFfbjdXTmZOZjhFNUtkVnNQOTRTZmV0NXJtS2ZzOG01bVJaUnJoVkFSVXFyNWhmbjlCZUVYTXRkVm9vbTVrcVQ3MUVkcWJxdDZGNzF4anVrbGJESzgzcVR3S1hFbTB4bThSbTFRTjNFWENueHBPMnZ3d0tNYnRickY4T0pQZzFEeC1NcWlLMG5RcG1Nc2JfZ2s2WEt6NQ?oc=5",
+     "date": "2026-11-30T20:20:07.000Z",
+     "text": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Baumgartner sichert Leipzig späten Punkt - die Audio-Highlights - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeml2azZCUkxINU1fRktHOTAxcExuVUcwX3hIcWR5ZHRNaV9PbWJSSVBBcndKZkE2aXFQZTB5U2VIWW5iTHBvYmNwQkREWWtzZHJvWmdYMmNBTDllUklYcjBWRTJ3a1RWUmpLb0MwSG1WTThjNjJGSHVadFZpT3Ryc2xlU3dFYk9DbG9FQmstMVpnbk5hZUYxZ0p3RDhIYTBXaGhVVThCc3RLcEhUVUdsVnE1Yk0yblFIMTl3TEhNN3lCVVJKWDhoYTVQdGtIVFhLME00Z2N1YmpiVkJvOVlucmxuZEpWaFlSOXhSdHFnc1haQmVSZkN2MDFjMjJELVU?oc=5",
+     "date": "2026-11-29T16:37:55.000Z",
+     "text": "Baumgartner sichert Leipzig späten Punkt - die Audio-Highlights sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Später Ausgleich verhindert Sieg: Freiburgs Trainer Schuster - \"In den letzten Wochen war es oft andersrum\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdEtZWEZHMzFwUXB3cVhfSmw3ZGY0V3FNbGE2NndVaGlocEdtOWpSTDgxQ25rT3J3NVRXX0lEc1BPMzZHc05oVFFCS01pOTU4UXhJQ0NlMVA0cDdMLTc4dngxWjl0RGExbjJXaTNjT3lmZmtnT0ZQMFFIUUVxc3ZjUjVuTmhiR0xrRks1dUJRZlpKdXp3allSbUJxampVYzJNQ0kzSUpjOVQ4VVVUU1RRQVRqRW84dGEweGdiOEdlbGtUdkpNMnRfVGRuZWt5WG1vY2UtSjhB?oc=5",
+     "date": "2026-11-29T17:17:21.000Z",
+     "text": "Später Ausgleich verhindert Sieg: Freiburgs Trainer Schuster - \"In den letzten Wochen war es oft andersrum\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Grgic kommt - und siegt mit der SG Flensburg-Handewitt in Stuttgart - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUkpFRGtpbEtYd254dkFTQmhjcjNGM2ItZ2RtS1dWWnNaWWM0MFpkc1g5ajVBLWN4Ql9BbEM5Z2xyU21JTXQwQUk0bThVUUREdDhNNmZMbEJtNGZnNm1XbDVLTDV6Z0tSYkJFb0JFVExOZFZYeWZNNzZOYW9CbnViTmh4MTZwV0ZTcjIyRzVzQkZGWE9CYjduczRkeGM1ckxKSlk0RHBiZFA2OXcweDFLcEZRRVhxOXZNNTVld3JITU91VVFURzhVZg?oc=5",
+     "date": "2026-11-29T15:59:33.000Z",
+     "text": "Grgic kommt - und siegt mit der SG Flensburg-Handewitt in Stuttgart sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Bundesliga: Bremen-Trainer Thioune - \"Habe mich über die Comeback-Qualitäten gefreut\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTdISVRZZkZfanN0Q1lmMkswbWxUcDNwWDE3Y2xpZDhWanptWXM3bDdqdUE4RHVTVkM5R1k2cnFFSldJYXpzSTlkVVJTWnUwNzZNZFZKS3ZiRG5QWjVHdWxZZ0pIMTlDVFI0RGJCU3JORHB4aGUyRVZZbThqc0szejEtSG50X2tiVVJEdllWM3A0Wk5vU1VSN28wTm9wYS1PVXJWWjJmbw?oc=5",
+     "date": "2026-11-29T12:28:46.000Z",
+     "text": "Bundesliga: Bremen-Trainer Thioune - \"Habe mich über die Comeback-Qualitäten gefreut\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Späte Tore: Mainz gewinnt Krisenduell gegen Union - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMzZaTzZFNTJ5ajVWRTJLYVo3YkNYblNKRllsS0VXQkZKQ3oyYVZuZ0hjNHktTUJESkJFVHNrZ0lOLUttWUY5MTBlTktKREpxYk94dVJ2MFAzR1lTVmVHS3dYX0ZWbEgtWXdkYkJsV3VCbVdzWXEzVXZHMmJvamJadTg3ajFubDNFYlpKX1Jib2J1VGpUQzJySFFEdW4tOVpzUVFJR0Y2VDQ2ZEdrQ1hyVmg3VVQ1bE1fSVZWSzV1RU9ySE9PTkE?oc=5",
+     "date": "2026-11-30T23:00:38.000Z",
+     "text": "Späte Tore: Mainz gewinnt Krisenduell gegen Union sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Kölner Statement-Sieg: Bülter und El Mala schießen Elversberg ab - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLUZGcDBXOW9Xa1dEOEtZbDVoMGEzamdYY0hYRVhlX2drVFB6RVkzUXQteDg4VUN3WTAtQlhDVGZ3c2xDM1dwU3JmRFplbFZuTGVlc2NHc2lLbFRmT2xYajFKeWtlQmlGYk1CRUVZNWVsUnMwR1Rjdk5YS24zWjdSMXBEVUtOSjhrZGNTSDduQWd5cHhZQkdwbmIwTEN3bXgwSzFGY2hiOG8xWlZLSUY5N2FqaERHZ3JMeFhhLVJVVVlqa2pCVHpwT2FSdUJjb0x3UkJmOUZxb3BacWFCazVjZG9Kc2JERDlsalhiMg?oc=5",
+     "date": "2026-11-29T23:00:26.000Z",
+     "text": "Kölner Statement-Sieg: Bülter und El Mala schießen Elversberg ab sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Intensives Topspiel: Frankfurt kommt in Stuttgart zweimal zurück - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNHJrbHR4Y1JTM3NXRDMzLXg1U2Q1UnF4Y3pWX3ZEZWtVWmNXMzBuVHBpYjd4Q0ZqdjhXaW9sazVxNU4wR3RXVmJPck85R1REZUwwY0UyMVZyeEZwc084dk0xeDZMeHhtUWt4NHlHWmFocGFsb0RBUHFWX1ZwVkR4N3BveExva3Y0bDgzY0FZWGMwOVBRQVZMNkxDZ19nWUJ6U2tIdmtCUEtwaWppcDJ4NjEyaFZvUi1iNjFkSXUxSUN4Q2RpeW9nZlc4VFczVTZoRXBSVTVnbTA3eXRVSjZKWC1oMHhmd3JGS0xhZWlYQUNnVDlJYmZSY01B?oc=5",
+     "date": "2026-11-29T23:00:00.000Z",
+     "text": "Intensives Topspiel: Frankfurt kommt in Stuttgart zweimal zurück sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Vier Tore in einer Halbzeit: Augsburg dominiert dezimierte Hoffenheimer - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNDNIUXpIMVlyQ2tGdlExSUQzNndQNjJwUFBLSVlCVUJyQ0NkQnM2ZjMwLS04aDdrVTdCREc4Q21tMC1GckVKUWZKY01fc2p3VjM5VXp5MDVKMEttTG9rQmxrTE9CQmRzYU1xS1Zldm5SRHB3MlVmb3oyVmtfNllSRk84bmJJR0doVVVCTXlkODJYODM0V2w0REJMNjRwNThCRndQdVJXQzFDYWoyM3NicnRXN25hcTJPcU5XOXdOdFJITmluWFhWTWNseEJ0VW04cXBXaTFjYlBlNEtLWUNiNWVIMTdQSUN2Mjc3S2N6czNnX2dD?oc=5",
+     "date": "2026-11-29T23:00:01.000Z",
+     "text": "Vier Tore in einer Halbzeit: Augsburg dominiert dezimierte Hoffenheimer sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Gladbach gibt den Sieg her: Füllkrug rettet Bremen Remis in der Nachspielzeit - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMENiVS1iVkVQdWJadEREVEZoQzJ4aGFXWVlCUFZfNnZSVGlzWE5UUUdabFE2czdzbDd0UXc4MEU1cDVkYlpTVW9ibllxSzQ4MFFLUmxQdFp1U3lpTGJ3anAxUElpM3Zadl9HdHZEcU9uR0doUVFTWUFTcVQ4VFJsU0t1RHJvMm1WcVBHY0VfdXdxbGJaU3p4dW1Vb0J5WUVjMHVfLXBUdEpkYzd4VWQ1Y2hBWXZGSG9BaFRlTUgzTVJoWE9RVFFYVTduMVoxRlpUTDJxVExOcWZNZW5vdDVMZEV0RjF0SDgxaTM2UjFtNGhXTklFNUtsMFdYNUdSRFNCN0FYWEhFZ3hkVlRFckE?oc=5",
+     "date": "2026-11-29T23:00:13.000Z",
+     "text": "Gladbach gibt den Sieg her: Füllkrug rettet Bremen Remis in der Nachspielzeit sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Vor Herthas Pokalspiel beim FC Bayern: Heimrecht für Zweitligisten! - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekZNakNvSXphRVRmbEJKc1FySzA5RXNBdFJORjNjY3JsRjNtamNVZ25fTkhkVFpOWF94Um0tMHA3NWZMR3VoLVhzSndsYTBNY1JTaktaRDdGYVU4VlJXUnVNNk9aWUpmaXc2ZWxlWFkwaEkyOEVTcDc4NlpwT3dtLW51ZGpnYURSeV9hTlE3RXFiSWpOdDJ1T3ItX2FMVVlidlEwaV9UNUExdnVpSUotNTFxM2pqZw?oc=5",
+     "date": "2026-11-30T09:16:03.000Z",
+     "text": "Vor Herthas Pokalspiel beim FC Bayern: Heimrecht für Zweitligisten! sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Torloses Remis gegen Bielefeld: Fürths Trainer Vogel - \"Leistungsgerechtes Unentschieden\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbEQ1d0dfa3pNdkdmVGhyd05PRS1nU2NMcWxIelhZNURTRGZkUVE3cVRoV3hpWFZERDNnTUs3SV9fNVZKa0dqZjBHS1hwVGRpYnpHbmpxaHF4VG1fTDZHcXVlX2VSeElvMHpVR1lOVFd5dkJsUGhucHV6NHNNbl8wRHFianAwRDdIVG1iNVpJay1nQUFuNlJRNjB0Q292RVlMYUxMdHBqM1F5VmdtWjZuZlJqd3BFVUw2QTBJUmpzVXUwQQ?oc=5",
+     "date": "2026-11-29T15:19:03.000Z",
+     "text": "Torloses Remis gegen Bielefeld: Fürths Trainer Vogel - \"Leistungsgerechtes Unentschieden\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Real Madrids Patzer genutzt: Barcelona schlägt A Coruna und setzt sich weiter ab - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORUZrRWVmOGZ2Q2tqcVhfdm5McDQ0WXNKRFVZMEZLRUZiUllRZFZSX1BHLU1acEVPSnRxM3dlLWxEQlFfOGZaU3djd3VDeHEyWGlPVkw3LUpmaEtFbEh3UHR6Uk9adEE5M2Y4SjVOdExyMTFpN3VSRjBPN1UxT1JEOHRnajg5S3lPNi02ckNBWF90TndXOHpCRzBRMURSSDl2X2ZUVlFuenhwa2FScGZHZl9mSGhqVDlHaGhLUkd6OWtaUXpZVmNtVXNOd2tRbjVPbk1OX3ZJeVBIVEdlMkxkeVZn?oc=5",
+     "date": "2026-11-29T17:44:26.000Z",
+     "text": "Real Madrids Patzer genutzt: Barcelona schlägt A Coruna und setzt sich weiter ab sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Wirtz mit Assist: Kein Sieger im \"Merseyside-Derby\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVVlNUTBXY2lxZlNIT1U1TTIwNnp0NXBOU282STIxbk1XWVY3Ny1RVzlyeVNNYjlUTWJZdnpVSTFQWmVLN3Y5YVVVREtRWDJMTkNZX2c4UW9CNzF0VEFaNER6cTVVcUYwdTFsbWtRckFoRWZ0Q0ZzTUp4TlJuaE5vZ2tCTlhtOVBUUzJhYXZ5R0s3MmgtVDdvOExaNnFvSFJpYm93U1NzUUt0aDZVaFRUWUEyR3A?oc=5",
+     "date": "2026-11-29T14:22:15.000Z",
+     "text": "Wirtz mit Assist: Kein Sieger im \"Merseyside-Derby\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Zweierbob in Altenberg: Buckwitz - \"Super-happy mit dem zweiten Platz\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXV5ZFFNTG9Cc3JQMVNzZXBYVGlVYTViVzhZN0w3WnVvMVRPX2E3cFJsTTJtVm9WZGowWUhsQXEyQXROT2E0R1lmSVdrYks5bmdDVF9Peld1cWk1aTBmM01sWkM2dlZIbTdaWDNsOHFLWEFKQmtTY1h3aXJzVFpJekNkZ0RCNlhvZlhwcTA4RWhHQWFTeEMtVVJrQ2tjOG14aGhvanNYRTRhMVNGYUV0Q21ESUdSVUFYZlZUOQ?oc=5",
+     "date": "2026-11-29T13:28:42.000Z",
+     "text": "Zweierbob in Altenberg: Buckwitz - \"Super-happy mit dem zweiten Platz\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Auswärtssieg in Dortmund: Beherztes Leverkusen zieht dem BVB den Stecker - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3RxblBfTHEzaGw3NlItZHZIdzNJLXhQQlZkQURLcUJhRm90U3RaZUw2Mnk5MVhsY2JURkdwRHBhYzhJenZTeWNXOWZXQjdhUm9IWHM0NHQ0U3hyU0JPb3lUU3VaOXJza1lnX2M5TmhXRnZPNHVJY19md01nQk9JdUNXZDNXbVBOcTZNaVAzZnAyV21jcmNTZDNOTXlQeXM?oc=5",
+     "date": "2026-11-29T21:49:08.000Z",
+     "text": "Auswärtssieg in Dortmund: Beherztes Leverkusen zieht dem BVB den Stecker sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Magdeburg schlägt Cottbus und springt auf Rang 2: Magdeburgs Trainer Sander - \"Haben nicht die Nerven verloren\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkNXTUxWVkFzcjRNM0FQT29Bb2pkVmhvSWVFOEdjcVFzQ1hWYi1fd0lrWThoYTZpcFV2MVg4NUhJX3VPOTE5aGtTRnYwR2NibGZvTldDcXBOb0NvUzNIN1EwWURqdlA0Zkg4b0dSUzlMZnR1S3FTRlBKRE5wcGdEMkk2SE5ya3RianppdHc2X1o5dnVfVHhYTzZnek9BNU1RSEtkUS01YXFZb0d3WkZGemNpcF9pUkd1Rk1Mak5RMjNpM29TR1Aw?oc=5",
+     "date": "2026-11-29T15:23:31.000Z",
+     "text": "Magdeburg schlägt Cottbus und springt auf Rang 2: Magdeburgs Trainer Sander - \"Haben nicht die Nerven verloren\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Cottbus rutscht auf den 18. Platz ab: Cottbus Trainer Wollitz - \"Dürfen die Fehler so nicht machen\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3gydEgyRlVORGJpemRzbmFIMkFpbWhrQmV4d1llTnMtekt5OHhSRWRCdjhUUVUwMmpRaHNkdFhDY0U4NjRDd2Zjc2syLTcwenRxYTNnQzFFR2R5b3VSTVRBRXZNcUpCcDRwUUMxdnRMUk9jUXJ0N3Ffc3E2ZS1vdzNIWXROdllZVUZ2MVNrQmhVemJMQlZRX2lUS0ZHVURwemc2NFJvdy0tWU4zMVdtdDVtUlJKU2ZHdnk1Y2k4bGlNNWxfc0pfZ3ZB?oc=5",
+     "date": "2026-11-29T15:48:43.000Z",
+     "text": "Cottbus rutscht auf den 18. Platz ab: Cottbus Trainer Wollitz - \"Dürfen die Fehler so nicht machen\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Premier League: Havertz trifft - Arsenal hält City dank Remis auf Abstand - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSFMxRjVidlg4REtRdGhJRVdtend5WG42VlIzN0t5QmlsQVBHa0pIYlRnLVM4ZjZ6RVhoNEg4S1pXMkRzaHdQcnIzTUFSZGdHOTJMWWZZNS1kZm9Qd3k4LXVoX2NFT0g5dEtOZmc0NEJJazNUckVSTzhwdmJDR19uSWlCYmlNRXpBWXBmWFhzdi1vbmlPSWVYSkhza1dzNm0tWExJQUlCMTk4RmNzQ2l3blpnVkZJM0ZnbHZGZS1FUFJfeFNOeDZLSUZmNmtTNVdJTUdwZk9YZ184OU5UaGNoVHJHb0o1OElweUpoQVBwX3B6UQ?oc=5",
+     "date": "2026-11-29T19:06:11.000Z",
+     "text": "Premier League: Havertz trifft - Arsenal hält City dank Remis auf Abstand sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Langlauf : 20 Kilometer Freistil der Frauen und Männer - die Zusammenfassung - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNVhQdW5UVUVyMWIzZzNobTJpV0VGUmJtZHdhMnVqRk9aMlVEY0ZMN2RmbnY5S291R01ZLTJzOVNaR2tvdV9xSlJ3elN0UUFURzlJakVNZ0FYWXpWVXk1bUVlMDJsMVJ0ODg1WkM3cFVCTmd0UFNZdFM1WnBPa0V5RjNpbmxZYkZHTGU4bG9ieVRBcjdmcU03SXdLZjZiaUR2Z0FmZzNnVHExN29ZenV5ZGJoVkM5ZVN6ajd4MWhGcWNFZmpiX21YNGVCY1FXbXNxSUxBY3ZGUkNoMlowTUE?oc=5",
+     "date": "2026-11-29T14:32:22.000Z",
+     "text": "Langlauf : 20 Kilometer Freistil der Frauen und Männer - die Zusammenfassung sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Weltcup in Winterberg: Rodeln der Frauen im Einsitzer - 2. Lauf im Re-Live - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYWJjRXlGWHVHd2ppM1dnV2xYZ2VBZTA5Qmt1dlpQUDNISHE5V1UzUXJrUGljclVZRkVHNk9yNmZ2cXJhTWQ1UUhuamxSbEtvMFpUcHRuTmNYbWpHZzNXQmlscVhndnp4bUFrLTFkekZnRUY1Yy13d2tBTkh3N0hrODltU1VaVzYzMDFvS1kwQzFYbmsxSHNLVXpERWxra1JXWFI4S3V2NkozWnp5UTdXQlkxVGZVNV9rRnRkR05FMU9nem5sU3pFRjFWVkdvbG1jeHB1aldNRnFIQUxVRU14R3F1WFo2bms?oc=5",
+     "date": "2026-11-29T11:59:19.000Z",
+     "text": "Weltcup in Winterberg: Rodeln der Frauen im Einsitzer - 2. Lauf im Re-Live sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Schach-WM: Usbeke Sindarov geht gegen Dommaraju in Führung - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkEtT2c1S3htNVpjWWROaTVfdkJ2RUNyWXg3MGFOYjVCLTVndUtJQUk0dkZ3MDRDOFpzeXRzZkJlTTRhMFBjSEZiWGg5QklORmhpY2ZOMUlRQy1vTl9PRWRvVzI1dU9MUVJFUmw1UnJJUHV6NnFrUG9XZ1VkcWlwc1ZReVd1bVY5V2V2MnNLdjBnLTVHTjM0bTFsUjl6MEJfOHIzeEQ5eUZzZXMteUp3aXNjYlBiZVpTdFl3?oc=5",
+     "date": "2026-11-29T19:21:11.000Z",
+     "text": "Schach-WM: Usbeke Sindarov geht gegen Dommaraju in Führung sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUFLenB0Z2czQjh1cVVSTUFzM1hDWHlDdzRsZ0Y0MkNWYUt2M3YxVjZhV2RoMGdQSFVORzlaTndBYmFPM2NHUnp6LW4xZ1BEUU16d3ZxS0ZTYTEySGIzOEhHS1A1ZDBxTzhQR216VEtUZndhMEc3UzRkOTN6Z3hoS0R2dFFPRXR0dzFMZDQxR3NxcHhPX0pqMmU3Vnd2Y1R2QjRjd3ppN1ZPMFR3LWJwazZITkVXaUcwVTV2Sl9iVTZHcHpGRmlSMFo4Wm0zTWk5VW9rNXJJTHc?oc=5",
+     "date": "2026-11-29T21:51:21.000Z",
+     "text": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Nach Social-Media-Aktion pro Noko: Schmid - \"Braucht ein Wunder, um 2030 dabei zu sein\" - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOUszR1ZkX1ppODZJSkI5cWZmMDlfTUI4RWJOYzE3NkQ0aXpEYU5wRXVtczA4cjZfdGpEOEU4R3VMNHFlYmp1bUdsQWY4QWlNVDVPdllycVpxWU55VVo2LXZEUU5rZnFScWpja25fdFYzeTliY2o1SGJZckhrdU44ZzNjQ0tCU3lqdXZkNDlBcmRGYlhvTk0wems1U095VlBIT2Z0MzlYQ2ZwSWVSYkUyWU5MRWQ5ajlXUTNWa3BHZXlfM2JPQVJlbC1nQmxLMVNnLTgwRVJXakd4SG9sQ21ZWHRiM2VETksxY3lJdnR3VEVoS29MNXpYd0lGU2hIRnFKRExDTg?oc=5",
+     "date": "2026-11-29T11:37:47.000Z",
+     "text": "Nach Social-Media-Aktion pro Noko: Schmid - \"Braucht ein Wunder, um 2030 dabei zu sein\" sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWGhjcUhEd2U2NFhWTC0yZ0RDTXoxWkZLREpyeUM5UmhGWFFtUmFTYWU3dWJacWdEZlBwaExyaEFtVHl3TlNzaEdKMTNyVzJBWlFSby1WeXZZUGZIdHh4cGFUXzhFc25tNWhHRVlpYnVTV2cyQ2hCTlp1bVhUUm5ibTM3cGRoN01qVW8zaUNfb3gxcXMwUUMzSG5lcTJoV3dBd0VnS2VfU1hQRzFwbzVJU3FGVXUweTk0OWF6bVpKdWkxNkU5eDF0VXpzbnBna2RhLXNmTzQzbEJCYzJUSmRsQkl3M0lfMnNRbnFiTVJ3WmNBVVVz?oc=5",
+     "date": "2026-11-30T21:06:20.000Z",
+     "text": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Rodeln | Weltcup in Winterberg: Taubitz Zweite beim Saisonauftakt - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ21BejVpeGlzZE1OX2xBY2M5bVVQUjV4Nk42Y3lEWVd4U1hMYmV5cS1UQ3NZLUJEa0tOWTgzZWFFVWh6R0xwQkxySVZUeGVNUExvU3F0d1RJSTJjbXlUOGh5X1RCMWFhajZXUlB2NTV0RG92S09hc09fcWlIcEc3SjVuVXBxQ3ozUnRDZjlCQVB2MHd2MUhRcHpvR3ZkVDdjZTlwa0dWa2xSOGdVLWt1MV9XZzhzSHFiczNBc2Vldw?oc=5",
+     "date": "2026-11-29T13:17:00.000Z",
+     "text": "Rodeln | Weltcup in Winterberg: Taubitz Zweite beim Saisonauftakt sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "Adler Mannheim mit Heimniederlage gegen Augsburg - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRjdTMlFXQjRLVkFPcTAzemZYSEhkSERqekFGbTNOLWJIUDVjZ05wb0Nxcmx4aG5pMGpHOUJrQTQ1TnlnUmxoQ0pPYTI3bHA1cHlFUkw5U0dhal81TE9Felg1RnJFT1h6cElNYXppaGg0Z1YxcUpERHRNSDJZZklHb3gtYzRrLXBJRE52bkFSWHhqVU56d0UyZ1FJdk9QZGJHWGc?oc=5",
+     "date": "2026-11-29T17:54:32.000Z",
+     "text": "Adler Mannheim mit Heimniederlage gegen Augsburg sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "TVB Stuttgart unterliegt Flensburg nach Krimi - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWRzVVdHRjlEcTVTd0F1RW5pdjRLcWdhR3NHN3dMMDB1Q0VMWFN1T2pYMVRadHVFRS1LQzZfUjM2MnVDTkFGOUV6MDNINVdRWlM0cVhBbmF5R3BGdms2Y25BeGFGN0VuVTN1eHRkcU9oTFRXNTA4LTVFdzhQZDEzQnFyVWNjeEpaSlBGQ3dLSEg4Wm5DamJxNWh0dTFfUQ?oc=5",
+     "date": "2026-11-29T17:49:36.000Z",
+     "text": "TVB Stuttgart unterliegt Flensburg nach Krimi sportschau.de",
+     "via": "sportschau.de"
+    }
+   ]
   },
   {
    "name": "SPORT1 (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur HSV-Meldungen, keine Gerüchte ohne Quelle.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Gloria Sliskovic | Aktuelle News, Updates & Gerüchte | Hamburger SV (Frauen) - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVM1BVYzVvN1I1SE9jRk9QMF9jTHRxZzNJRjVIbVRrczlubWZYb1dyakgwRV80S25GMGVCcVpNV0NZMmtTQTdDZ1dQaXdXaC1HSzlsclVzSEZLRlAxQ3RSaHBFZGhQTWNZTkxSRnJoaw?oc=5",
+     "date": "2026-11-29T05:35:54.000Z",
+     "text": "Gloria Sliskovic | Aktuelle News, Updates & Gerüchte | Hamburger SV (Frauen) SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Bittere Diagnose: So lange dürfte Laimer dem FC Bayern fehlen - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXpwSDVqLXlueWhDRzdaOFRLSTc0d2M3ZTI4RGUydlREZ0dxS0JJeGtnTEh5V1dsbXlwMHgxRWRhQnF2UE4wRlVORmxocGdLbWdMeExQRjlMTFhkNG9kcjRxdWs0Um9rNEdDSDFQMUtPS01uaTBlM1pMY0FVNXlRMU9XaGtQYktBZXloaWpIdm9nY1JOSndOUjN1cGIzdGE3UXRYb2F5X0pXRWhTMUkwODRlWUM?oc=5",
+     "date": "2026-11-29T13:04:00.000Z",
+     "text": "Bittere Diagnose: So lange dürfte Laimer dem FC Bayern fehlen SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Ex-Bayern-Boss verteidigt Kimmich nach Platzverweis - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFh5Sl9Sc3lYOVlKTmFXR1MzNGdXN0sxd2x3VXo4ZXNmcDVXTEFLcmw1X2xscllxcld6ZFhvaGVyZ0d6b19yZEh5d3BRckhnV3FaNDEtdXV3Q2NGX1VHMnRDN0dORjJTTWRlLWhSXy1qYlNYalJJN0pVbTRDMVN0VER3SGZxVWxfTUtBTUNqOEhxWURoUzQxb1RsS0g1X3MtV0dXdk40RzVPQVAwT0g4eDQ5cXhKOXlNWkpPTw?oc=5",
+     "date": "2026-11-30T08:54:00.000Z",
+     "text": "Ex-Bayern-Boss verteidigt Kimmich nach Platzverweis SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "BVB patzt gegen Leverkusen – und sorgt sich um Karetsas - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHFtR2tHUVp2S1o1T293cjlyZWtydnVIMmpmd3A1OVhmTmpNQUc4b3I3WFFGcmNIUHNrb2dJMTVmUDN3SVl5RllBNUMyZEF6RlN3R0tvQ2wxemZUX2lmV1VxTXowc3gxWjFsNlJLd09ZLW4zT3ZWZ24yQU5WajYtTll2RzEwX2dvUGtINDdGbTAxNVNpQWhZQjIwTDlFaDlzQzF1MWF3ZWM0Umlp?oc=5",
+     "date": "2026-11-29T20:24:00.000Z",
+     "text": "BVB patzt gegen Leverkusen – und sorgt sich um Karetsas SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Vier Jahre ohne Fußball – und dann das! - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFhZVkJPdDNTYVhWeVNYOFNXOWFRT01CbkpDT2d5Zm9ZVV9ER1B2ZDQwT0FqRmZSQ0I0a1c4ZkVuZUxlUXl0VnV4a3lsT2ZKTmYyRkllVXZQblhJN2YySWdXZnVaSjRxblVDdlNzVHpEWXI1Qy1yWnRjMnF1cDhvYTVIdVNteEZpcUhmWHpsaDRBTS16SU9v?oc=5",
+     "date": "2026-11-29T12:50:00.000Z",
+     "text": "Vier Jahre ohne Fußball – und dann das! SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Kompany zu Verletzungssorgen: \"Ein Thema, aber nicht für mich\" - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0ZEc2FZWFk2SGhFSFMtMXFKNUdmQWh2ZkZCN2JPMy1CTk05YnVkbVByZGZocGlQTjd0NkJ4N0dGQVNVOWIyOGNUTEhtS28zN0lCTjU3d3NMYVBwcWU3aWRoeVVnOWlxMmtXLTJrd1haSHRuUkt2OUVpRm8yWUpIeVBRU18zZDI5Wll5bnRtcUZrbE40ZWNTY2E1bEJKSHRHdnFvV0gteHNLcmE3TkZoMll3R3c?oc=5",
+     "date": "2026-11-30T09:39:00.000Z",
+     "text": "Kompany zu Verletzungssorgen: \"Ein Thema, aber nicht für mich\" SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Hoeneß: Konkurrenz wird sich \"warm anziehen müssen\" - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU29wQ0hFVl9JclRMSE1aa253Q1ZWZFhrZ2dxcFpTMFg5Q1JjZVBpeGliZzlXU1BlUjZseEI3eTRwVWswTU1yNjdoTVpHVHRYU2dqeGJwdFhXQ0pIeExvVFNqQTN0UHFPa2tBSFNtb3dxTHg5NGgwTll4Y1UxUVNrbFplaE1iQ3pIU19nTHRhdHFXNGQ5SlNSODl2amk0V19XYTBoSlBIcG8?oc=5",
+     "date": "2026-11-29T13:09:00.000Z",
+     "text": "Hoeneß: Konkurrenz wird sich \"warm anziehen müssen\" SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "\"Eine Ehre\": Thorup startet bei Union Berlin - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOENCa0JvY1N4TzVKX1lWcm1nWVBOaU9HVXdnbXp1Wm4yeEpQTGRMSnUxQVhOTVNXRnc2eWhZbDFSTmpIWjJ4REhRX05VVUtsMU96TUQ4cGd6T0hIbFV1dm5YcWYzekZ1ZkZIY0pfNGZzdEtWMXk0emI3VW5DUzR2X1B2emdXbVVYckZfVzNoYjl0LXB4aEwtRGNEbEg?oc=5",
+     "date": "2026-11-30T15:02:00.000Z",
+     "text": "\"Eine Ehre\": Thorup startet bei Union Berlin SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Manuel Gräfe: Bayern wurde Elfmeter verwehrt! - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObk9QUEtGN01zLW5qZGxWLWE3NDFDSl9UblE2clRiNWFLM2V2X1NBeXg5RjBkdEF6dERPY2ZWUERIVm5PWXZ2aXI0M1RxOExEcHNFOXBBMWFiVDB2RXBGV084Z0Q2UkxFMC0wQURfdmZUNTlkMTRDbU1yOGloNHNrNmdpMFNKRGdtSWdMbjh4Smt0di00TlNZWTVGQnQwenI4RjdIc1Q3bXpTVy1zUWJueA?oc=5",
+     "date": "2026-11-29T08:42:00.000Z",
+     "text": "Manuel Gräfe: Bayern wurde Elfmeter verwehrt! SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Neuer Bayern-Schock: Mario Basler fordert nun \"dringend\" Konsequenzen - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaE5kcVltdXlkY0M2OWhjMVUxUS1wTzVhRzE1RDcwR01tMWtPS0N3d3VUVHJUMEZjYk4wczVJaE1leFMxOVdvdWRSV0pwcDJtbmlLSUdtUm1zQ2VJbmozTlB0WWNjMTAxRGQ4YlBsdzJ5MjE1MHRJWXVOeTlHWjkwcjlqRG5SQzB2bkNXOUtuZzdDeGhBUUhMYjBiRHdoOFZvaFp3eUlFbw?oc=5",
+     "date": "2026-11-29T11:22:00.000Z",
+     "text": "Neuer Bayern-Schock: Mario Basler fordert nun \"dringend\" Konsequenzen SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Bundesliga heute: Dortmund - Leverkusen LIVE im TV, Liveticker & Livestream - Guirassy feiert Startelf-Rückkehr - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3RTZ1lBbVdXYjFqbGZrQlZ2Z3JKYkVZN0hYcjdJTF9PbVVvNFZQN2MyVDlwdVpROWh0NTNHLTNCeS1fUm5WRkF4Tk8yREhDcVViNURndDFJTHljbUVjLXNQZ3ZNYWZsNTBHbkZCbHB1NWpUbWtPaFVUU01DNzlpZC15NXp5VVVzdUVVSFdybzhwOEV4NU5PVVc3ZXFsY29hYTVwOWtCQlgzdVQzRlFkWHZjcGFiMk11eUJuRnRwUW1OQQ?oc=5",
+     "date": "2026-11-29T17:33:00.000Z",
+     "text": "Bundesliga heute: Dortmund - Leverkusen LIVE im TV, Liveticker & Livestream - Guirassy feiert Startelf-Rückkehr SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "\"Genauso verwerflich\": Magath wundert sich im Doppelpass über Kimmich - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3I5RHl6LTQxM0h5OXpXRFY3VTNXelV5X0pkeUpqaE41aGZwTzNQWWFmS3hlT2NyT1pXdHdQNndSeG9RYWEtMUdJNlFRQVo2dEtfbTlCQi1pbzVTMFpOVnNQTkhjVHA0NUV4cGc0MGVKUUVkY3RsaEx6X1ZFQUU1VjFKUnZhMWk3c2xkTFdGVnlSRU9iODlYTTdOS3A0Ry05TTRBbUd3STF4Z3piZWpMd3lqOVhVQjJLcXR6Uk5uZw?oc=5",
+     "date": "2026-11-29T12:26:00.000Z",
+     "text": "\"Genauso verwerflich\": Magath wundert sich im Doppelpass über Kimmich SPORT1",
+     "via": "SPORT1"
+    }
+   ]
   },
   {
    "name": "Sportschau Bundesliga",
@@ -300,9 +1547,24 @@
   },
   {
    "name": "Google News: HSV Frauen & Nachwuchs",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Frauen, zweite Mannschaft, Nachwuchs. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "HSV-Splitter – der Liveticker rund um die Rothosen - HSV",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UYnZmS3AxQi1oUzNxMDdZdDdDVFItNUJiVjdHSURDbWxQbVVfVUowYm84S2l1eGNDLUctOEhWME5lS0dYbFhpTWJ4eU4?oc=5",
+     "date": "2026-12-01T04:59:42.000Z",
+     "text": "HSV-Splitter – der Liveticker rund um die Rothosen HSV",
+     "via": "HSV"
+    },
+    {
+     "title": "Platz vereist: Punktspiel von D/A gegen HSV II abgesagt - Tageblatt",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQkgtSHNIN0x6X0pzY1EzcGxzSGlCMXcxUktSOWRFUko3UXcxckNfWlM0UTRsSU1pVjRTVUgwS3BoQ1FRb3dXZWQ5bkhrbkpVdHBDQzk5VmJyVUQyOHlrM0lPWnJGdkNuVF95UWpISFpMV09RRHl1MW05Snljb1NHaEtUcXFnLUFsMl9qT3NncHBJMDFxbC1MUzVLbXZ3c2UwSXE3OA?oc=5",
+     "date": "2026-11-27T16:25:00.000Z",
+     "text": "Platz vereist: Punktspiel von D/A gegen HSV II abgesagt Tageblatt",
+     "via": "Tageblatt"
+    }
+   ]
   }
  ]
 }

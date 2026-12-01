@@ -1,12 +1,223 @@
 {
- "fetched": "2026-12-01T05:21:54.935Z",
+ "fetched": "2026-12-01T05:26:29.899Z",
  "hours": 48,
  "sources": [
   {
    "name": "Anthropic (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Neue Claude-Modelle, Funktionen, Claude Code, Produkt-Updates. Bevorzugt Einträge von anthropic.com",
+   "ok": true,
+   "items": [
+    {
+     "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhERzVydWNmUEFGN2g4LWdoTVFnSlgyVFg0WXprelF2UFd6UTZiaHpHY3hGZ0xkdUhDd3hhdkRTcnJ0YldTcGsxa3F0MnBMRkVMSTMyczFzVVFhN1JHSGxMTXoySFBSWUJwTXFnam1JbXFtRU1QQlpjY24xY3p6bUgwZFZSb05l0gGOAUFVX3lxTE9zN1hkTzRKZGIxYXFGNzFqV2lxd3YwT1ozZjJuclZ6aFA4TDl2MEE3V0huNmd2aWFNWUtuc0N5eVQ3ekJFOC12XzNWZkJqcnY2dk5nRHQtT3JrVzU4QzdCdmx1cFBIUE5fcEVFVmxPUWVvNU9aYi1ySkRRNjJORkYxdW5tSlFRUEgtQTVpY1E?oc=5",
+     "date": "2026-11-30T23:27:29.000Z",
+     "text": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5",
+     "date": "2026-12-01T00:14:00.000Z",
+     "text": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards WSJ",
+     "via": "WSJ"
+    },
+    {
+     "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption - Politico",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZlFTcVRYaXJtTkl5YVJNNFNfVncyUmxhVVpzNE8wbk5NejVlTzZ2QWZjV1hlUnJlWHEwSW01ekRidkluSHZ5WFJoUTRHSXh4VXdLQ2p1R2NqMV9LZU5DLWhxbUpfb2RMaEpoS3hiVi1rWWpKTk9QNHMxNmFrXzJyak1IeE5uYzhwRTVr?oc=5",
+     "date": "2026-12-01T01:32:00.000Z",
+     "text": "Anthropic sends ‘warning shot’ of cracks in advanced encryption Politico",
+     "via": "Politico"
+    },
+    {
+     "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+     "date": "2026-12-01T00:58:00.000Z",
+     "text": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat Bloomberg.com",
+     "via": "Bloomberg.com"
+    },
+    {
+     "title": "Anthropic’s Stock Soars 16% In Tech Rally - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm9VRERVZjRtbHYwUTVIVU4yazZvOGF6bktQMjNRdG9xUHAwSjh0NnRHUVpOVE94bzVoQmxNVlI3ZC1naDhzMzVrV3BfQldhdk1qUmJHMlUxMXZaSEwzalRzbk5ldXNlTGpvcC0wMm5ZOUtwV3I4T2F1a21TVHZmOFBJdVBsSlkwYlFBUDF2alVvMXh1YllqZDFYN0hVYTUzc1Rsd1JMTWpzaUxI?oc=5",
+     "date": "2026-11-30T21:12:00.000Z",
+     "text": "Anthropic’s Stock Soars 16% In Tech Rally Forbes",
+     "via": "Forbes"
+    },
+    {
+     "title": "Anthropic delays the training of its latest AI model over safety concerns - AP News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5",
+     "date": "2026-11-30T22:00:00.000Z",
+     "text": "Anthropic delays the training of its latest AI model over safety concerns AP News",
+     "via": "AP News"
+    },
+    {
+     "title": "Anthropic and OpenAI both want limits on AI — here's what that means for investors - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTVQRjNfN3k5bFJTY05heVFOb3ZvVk93RTNOc2taQmlWQzZKOTRrT3U2VTZyVFMzUENzLUJtdVI5UjloLUpBaEQ2TlZSTS1qZHB3WVRVcUJncnVMLXgxZUdvZmlFaEczM3VKTnBsZDBXVVFoTWd4VDRzQ0FPNEtnY2xyeG9VNE9zbnlVOEl2RUI1Q0NhblNabTNSbk5vZGRhQ0hZU1VYUzBrZkMzMzVJRnJjR2NTZkF5d0ozTlVWM0xaTFpZaTFmUGpab3RqclJqY1E4?oc=5",
+     "date": "2026-11-30T22:18:45.000Z",
+     "text": "Anthropic and OpenAI both want limits on AI — here's what that means for investors Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn - Barron's",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVBRNkVWZUxTOVhsdDN2WkV2QXZydnB2NkoyNEoxNTh0TXY1c1FDSzlPWEczQWV0dFZ3OUh3MVYyd0FjVFMtVERSTnVVMFNIeUtkbTFLc2dmbk5rOVdMLWlfaFNQS0N5Z0VqMW01cDNWcExQQzN2WjhXQng2UEx5LVFWNXJObGU2TXdR?oc=5",
+     "date": "2026-11-30T20:35:00.000Z",
+     "text": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn Barron's",
+     "via": "Barron's"
+    },
+    {
+     "title": "Anthropic AI challenges the math behind quantum-safe encryption - Scientific American",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVBLYzV3VHhxcUJqMTVVUHNqenRQQWttc2VJeXFTNUZXRjNCNTU3X0duc25DY0J1ZkQzMjFJalJuektFT190MnRGSzlOQV9Rc0Fja3lGVW82WkFjTF9DQV9jOHh0VklSS1VRakZfZ3ZzTDZmOFBOc0UyY1lMRHFDMEN0U1dmU1ZHcWJrTS11Y1BMeERiMGZaQnplTkZ3Slg5TU9ZWTc4eFd6NTg?oc=5",
+     "date": "2026-11-30T22:50:00.000Z",
+     "text": "Anthropic AI challenges the math behind quantum-safe encryption Scientific American",
+     "via": "Scientific American"
+    },
+    {
+     "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
+     "date": "2026-11-30T17:25:04.000Z",
+     "text": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Anthropic has found a theoretical way to crack advanced encryption - NPR",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5",
+     "date": "2026-11-30T20:10:35.000Z",
+     "text": "Anthropic has found a theoretical way to crack advanced encryption NPR",
+     "via": "NPR"
+    },
+    {
+     "title": "Anthropic is pausing the release of advanced AI models to improve safety - CNN",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
+     "date": "2026-11-30T16:47:07.000Z",
+     "text": "Anthropic is pausing the release of advanced AI models to improve safety CNN",
+     "via": "CNN"
+    },
+    {
+     "title": "Anthropic Stock Spiking as Rumors Fly That It’s Discovered Something Earth-Shaking - Futurism",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVFVU0xZSVFJclJKSmhjSFJYdFFGcUUwWHE0dlRtUGdXR3NKYjdaa2dOYTVrNnVCS2RqbmRyQW82RjJ3MmNCTFl5N1kwSEV3QWZvb1FiczNGRVFJSjVBRGU0RjJLYWhfTzNfbWJlekhLeHB1VU9PeEliTjBXRXdFdEdtZXNsTVZldEJqaVlNc2I5MzlsQ1ZFQ0hNWF9CQQ?oc=5",
+     "date": "2026-11-30T21:25:08.000Z",
+     "text": "Anthropic Stock Spiking as Rumors Fly That It’s Discovered Something Earth-Shaking Futurism",
+     "via": "Futurism"
+    },
+    {
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5",
+     "date": "2026-11-30T21:07:04.000Z",
+     "text": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe CoinDesk",
+     "via": "CoinDesk"
+    },
+    {
+     "title": "Anthropic's models uncover potential cybersecurity weakness - DW.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEd1QVdlZkd6Y201bk9xRUd1UjE4RS1YVGZIM0xRZHpoRGg3eHE3YWZra2JNUFlETDE0eVFFREVacy1yenZKdHJpWk1Xb0NNZkgxOU0xazlFZmk3WV9RS2JFeE9LZGNDVGdLcnV0SUoyTlhKNVdiUE9kOUdEQUpxMF9nU1hRTTJqS19hMGJwWHZONTlxWkHSAZYBQVVfeXFMTmRHdUFXZWZHemNtNW5PcUVHdVIxOEUtWFRmSDNMUWR6aERoN3hxN2Fma2tiTVBZREwxNHlRRURFWnMtcnp2SnRyaVpNV29DTWZIMTlNMWs5RWZpN1lfUUtiRXhPS2RjQ1RnS3J1dElKMk5YSjVXYlBPZDlHREFKcTBfZ1NYUU0yaktfYTBicFh2TjU5cVpB?oc=5",
+     "date": "2026-12-01T04:18:31.000Z",
+     "text": "Anthropic's models uncover potential cybersecurity weakness DW.com",
+     "via": "DW.com"
+    },
+    {
+     "title": "Anthropic's stunning stock rebound is continuing - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVm0tTUYyLUhEelZGUV9SQS1qUm9uanJQeDU3MFE2ZEFxYVN2ZndKb19PTkoyaXgzRm1DRm1aenZ3LUhxM3RmbE5PVWQyQlFnWFFNUU1RU3F4S1Z6aElMMVItNnF3Z0tveFFEOFZfbjFGaFd5VVJJS2JJZ29pLVpscFNySkhmLWM0WUJCN2JKQWJyRXlHWG9heklhUklGQ3FJdERiT05WM3IxTkFiSUZCdA?oc=5",
+     "date": "2026-11-30T18:42:44.000Z",
+     "text": "Anthropic's stunning stock rebound is continuing Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
+     "date": "2026-11-30T15:32:21.000Z",
+     "text": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "Why Anthropic Stock Is Up Today - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczhUZTZvWm9kYUZaWmQySlhkRWxQR2NqMmRpZjVMSzIxMXRzRl9UbEVIcVAxdjY4LXY5YWdMYlVSeW9aclhpV19Hc1hlMDNSUlJYaXlFMS1zRU5wMHU3bTNWajNiOXZEczdFSUp5c1BpSzVvc0wzMEZWSnFaZWtvMmhmM1pVbUNQdGJndlROYkV6aEx1?oc=5",
+     "date": "2026-11-30T18:15:02.000Z",
+     "text": "Why Anthropic Stock Is Up Today Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s2aWhGOUozUmdYSjk1ZDB1TXhzZFF4Y25PZGtnZEtJR0FMOXA2UmhCa2owT0JBTHc4VFZCUXhOYzdPRUNLZ3lzbFJnSEVNay1fdTN2UGQxak9xTndjdi03QVlhNUZHZ0I4WHpya012NWtRakNSTzRqREw4Nk5TQUNQZUlBa2VJa0JjN1M1TjZUOUhNcHRVbElQV1lDVHlKVl83QzdYZkpHakRzU0s5aDgzYVFSbHg5UTVWQW5LWVdaTDdRZ1pZNnBSZmdLREdJUTZFeXlR?oc=5",
+     "date": "2026-11-30T20:04:51.000Z",
+     "text": "Google overtakes Anthropic in AI model spending on popular AI model marketplace Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXJXVWZZWG5jZ0MtUTBPV2d6S19teVB4LXNWNnZhTVhHNEZTckZEZzRzdEtVMzJYcVdYSFItRG91Tm8wRUhVcHB6cWhVVkVhV0pCeDlhV0JxRTZpOGFLTGZiT3E2MGRJSUhHaEZleDBFQldYbVlibndLQTRnMHI4WURWekJ6Z056dnA0a2FDTk1yUmtuMGNZQ1AwUi1xSVNRWFBXQmhn?oc=5",
+     "date": "2026-12-01T03:20:00.000Z",
+     "text": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "World in Brief: Anthropic delays its next AI model; Spain’s Vox repeats deportation demands - The Economist",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2ZMb0JFQ0FiQ01VWkpnZjBIVDVVakpIZlNIZHdIQmd1eWR1dFRKTFBmTFJrZ09ZaFFDT1RFa1NnLUN1TkRxZGhQMHBxc29MZy1Kb3RlR0d2c3BqVzNuVGtNaWVQcVJVOF9wUFhCSmZEeUc1OWFMVnEwd3JJTlJsSXVYbFFLV1ZCQ0pNRFNaX084bFRvWW1z?oc=5",
+     "date": "2026-12-01T05:25:41.000Z",
+     "text": "World in Brief: Anthropic delays its next AI model; Spain’s Vox repeats deportation demands The Economist",
+     "via": "The Economist"
+    },
+    {
+     "title": "Why Anthropic Stock Is Up Today - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zdGJ3d0dOVkM1QUUwalpUNzBjYzR5UjlRWWhiT0dGbWt0VkhiYldwTzQ3RzJfbmhVRUZOLXo2X0Mxd0ZpX1piNTRHczFZcmZhekI5RW9heE9BMGtiTW8xam52TkhDbU1fWHFVcjNoZUhKb0xxNzRGWEEyX2NJelU?oc=5",
+     "date": "2026-11-30T17:55:02.000Z",
+     "text": "Why Anthropic Stock Is Up Today The Motley Fool",
+     "via": "The Motley Fool"
+    },
+    {
+     "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
+     "date": "2026-12-01T03:34:00.000Z",
+     "text": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify Investor's Business Daily",
+     "via": "Investor's Business Daily"
+    },
+    {
+     "title": "Anthropic confirms major cryptography advance, dismisses fears of immediate security threat - CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjFqdl9sZ1ZWRnRZZ2dCX3Z6SmVFZHE4T01mRU96eTFIZlgzXzlmZ0Z0aS0yOXUwaHBMTG1EUkVTWm9kZnl3WmZRMDhYcjFZY0ZZLXBKLTRwY3ljQmxPMmM4QmJPeEZFa2cxV0pQR2hPNzVlZU9XcHA4c00taVlhSEdFc3dZRUtPSm51a0xKTklPSjM3MnhOYzREWEg5TmZ2X2VoQ0o1d3FYZnFEODVZdUdCQmk2bGhYa3l0d1NUV1JUNnZveEE?oc=5",
+     "date": "2026-11-30T23:29:27.000Z",
+     "text": "Anthropic confirms major cryptography advance, dismisses fears of immediate security threat CoinDesk",
+     "via": "CoinDesk"
+    },
+    {
+     "title": "Anthropic unveils algorithm that could theoretically break post-quantum enc - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlhDeEszVHdNWF95Y0RTU0RjRVRCa0FsMXBfcnFuRndRNGU4MEViUWNKQkNGRW9aQU5ZdXUyUVdjNW9tQklaWDIzQU9kYTkxdkRkUW0tdVF1SU5GZ2JIaEZlOFV5b3c4cHFjd21LamtlYUdSX1R3WjhHMnktMVpQckJyS3pMY081VjNoVW5WbFo0c1VZWUdjbkxocUVTeXJyb1ZVbk8yR2liTm1nR0RXNFNSdmNoaUZUaUZZ0gHAAUFVX3lxTE5Dc3dQdVJhZ0xOY09OX1A0eUFWakswTUVqN2xTZE9vMUYzU0JCVUhRTURoaF91VVhQeEIxMXJrelVYZjh1d1NINlBIR0NfREpzUmtMaFVhY1dVZ2ZHRnU2ZWJCeEZEaGJJUXMtLUdXdXNkTEVneXhnLWE0YjRTOGY2WW1CTWZjUmNHdVoyeDZjaTJKZHBnSTJ6dmhhVDJCT3drVDRMS0s3WnQ2TjRIWWN6ZGJLTi1mZnItUFBxZDgxNQ?oc=5",
+     "date": "2026-12-01T04:07:15.000Z",
+     "text": "Anthropic unveils algorithm that could theoretically break post-quantum enc Al Jazeera",
+     "via": "Al Jazeera"
+    },
+    {
+     "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+     "date": "2026-11-30T17:22:46.000Z",
+     "text": "Finding and fixing an 18-year-old vulnerability in server firmware Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Anthropic CEO delays model training, urges AI guardrails - Axios",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
+     "date": "2026-11-30T22:59:53.000Z",
+     "text": "Anthropic CEO delays model training, urges AI guardrails Axios",
+     "via": "Axios"
+    },
+    {
+     "title": "Anthropic says it has cracked form of advanced data protection encryption - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1I2a3FEWXdoX0NNdFZuMk0xWi1KU0o3QTM4NGJZTGNDZWZfdHpMb2hqZGJpRTZGdmcycHFPakwyTUxzSmxyaEhQQWdiOHllLWN4SEVxQjF5cVhYQTVRWjBwSXpiNjNCSF9YQ3RncjFPQlFOOEtKTk03dWdBU0g5Ul9fLVBJSi0zNjJ1M29BS2VEQnUtYnkwTU83RF9yTGdkY1Z2ZWphNFhnNEpQQzBFRjYyMzJYZG1aVlB0WS1IVmYtZFUtTVhINFpROG4tZ0NPb0l6X0xkRjliaDRw?oc=5",
+     "date": "2026-11-30T18:30:00.000Z",
+     "text": "Anthropic says it has cracked form of advanced data protection encryption The Guardian",
+     "via": "The Guardian"
+    },
+    {
+     "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+     "date": "2026-11-30T15:01:00.000Z",
+     "text": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Anthropic discovers theoretical attack on encryption designed to resist quantum computers - NBC News",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakpzWmFaSkdoMGNpVEkwZUM2NTB4a1BaRXd6VUVNN3NRaHRrV1U0Qkhkelh5SW5nTHpIVlpZcnA5WC1YVjNXSUZna1cwM05uS1pHWVN5cHFVRFFiNnpZU09fcWdCdkdjTHNaUE9pZWRaWVBwYjdncTEzZFJWLWJWVEhaYkozMGxmTzlHdWJhQVZ3UU9YeWtPRThnYkh1RjBxbUlxUWhwYy01cGxyR2gtbWF6Q1pxaXNRV2hj?oc=5",
+     "date": "2026-11-30T21:51:00.000Z",
+     "text": "Anthropic discovers theoretical attack on encryption designed to resist quantum computers NBC News",
+     "via": "NBC News"
+    }
+   ]
   },
   {
    "name": "OpenAI News",
@@ -189,7 +400,7 @@
    "ok": true,
    "items": [
     {
-     "title": "Anthropic says its AI hasn’t broken current encryption standards",
+     "title": "A mystery cybersecurity paper is sowing panic in the AI world",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
      "date": "2026-11-30T23:06:28.000Z",
      "text": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]"
