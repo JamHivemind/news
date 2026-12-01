@@ -1,270 +1,31 @@
 {
-  "date": "2026-11-30",
-  "intro": "Spanien hat nach rechts gewählt, im Golf von Hormus spitzt sich der Streit zwischen den USA und dem Iran weiter zu, und Israel stimmt erstmals einer Friedenstruppe für Gaza zu.",
+  "date": "2026-12-01",
+  "intro": "Spanien rückt nach rechts, Estland macht die Grenze zu Russland dicht und im Iran-Krieg bleibt die Straße von Hormus der Brennpunkt. Dazu melden Mexiko, Alaska und Los Angeles Erdbeben.",
   "regionen": {
-    "Europa": "Spanien wird künftig wohl von den Konservativen mit Unterstützung der Rechtspopulisten regiert, in Albanien gibt es erneut gewaltsame Proteste, und vor Kreta greifen Küstenwache und Frontex rund 1.200 Migranten auf.",
-    "Nahost": "Israel billigt eine internationale Truppe für Gaza, die Regierungsbildung in Israel stockt, und im Golf von Hormus fängt das US-Militär nach eigenen Angaben iranische Minenlegung-Versuche ab.",
-    "Asien": "In Myanmar töten Luftangriffe des Militärs viele Zivilisten, und in Ostafghanistan sterben bei einer Explosion neben einer Schule Kinder und Jugendliche.",
-    "Amerika": "Ein Erdbeben der Stärke 5,0 erschüttert Los Angeles und beschädigt unter anderem den Flughafen.",
-    "Afrika": "In der Demokratischen Republik Kongo sind laut Regierung über 6.000 Menschen an Ebola gestorben."
+    "Europa": "Spaniens Rechte kann nach der Wahl regieren, Estland schließt alle Grenzübergänge zu Russland und Schweden bekommt eine Minderheitsregierung unter Kristersson.",
+    "Nahost": "Israels Kabinett billigt eine internationale Friedenstruppe für Gaza, im Iran-Krieg bleibt die Straße von Hormus der Brennpunkt, und Pakistan schickt Soldaten nach Saudi-Arabien.",
+    "Asien": "Kim Jong Un reist zum Staatsbesuch nach China, und Ex-Präsident Duterte plädiert in Den Haag auf nicht schuldig.",
+    "Amerika": "Mexiko und Alaska melden Erdbeben, Los Angeles zählt über 100 Nachbeben, und Nvidia-Chef Huang muss vor den US-Kongress."
   },
   "top": [
-    {
-      "title": "Spanien wählt rechts: Konservative vorn, Sánchez räumt Niederlage ein",
-      "text": "Bei der vorgezogenen Wahl liegt die konservative Volkspartei klar vorn. Ministerpräsident Pedro Sánchez von den Sozialisten hat seine Niederlage eingeräumt. Für eine Mehrheit sind die Konservativen laut Berichten auf die Rechtspopulisten von Vox angewiesen. Spanien ist damit nach acht Jahren wieder konservativ geführt.",
-      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Spanien",
-        "lat": 40.42,
-        "lon": -3.7
-      },
-      "hamburg": "Spanien ist EU-Partner, daher zählt auch für Deutschland, wie die neue Regierung in Brüssel auftritt.",
-      "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss"
-        },
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b0c794ca31ad7ed7343de32/wahl-in-spanien-rechtsbuendnis-holt-die-absolute-mehrheit-sozialist-sanchez-abgewaehlt.html"
-        }
-      ]
-    },
-    {
-      "title": "Hormus: US-Militär stoppt iranische Minenleger",
-      "text": "Der Iran hat nach Angaben der USA versucht, Seeminen in der Straße von Hormus zu legen. Das US-Militär schoss eine iranische Drohne ab. Die Meerenge ist seit Monaten ein zentrales Konfliktfeld im Iran-Krieg. Reuters meldet außerdem, die USA hätten ein Schiff außer Gefecht gesetzt, das Iran verlassen wollte.",
-      "url": "https://www.welt.de/politik/ausland/article6b0d00ac741a4ef94784d30a/drohnen-abschuss-konflikt-in-strasse-von-hormus-us-militaer-hindert-iran-am-auslegen-von-seeminen.html",
-      "source": "WELT",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Straße von Hormus",
-        "lat": 26.57,
-        "lon": 56.25
-      },
-      "hamburg": "Durch die Straße von Hormus läuft ein großer Teil des Öltransports. Spannungen dort können sich auf Öl- und Spritpreise auch in Deutschland auswirken.",
-      "stimmen": [
-        {
-          "source": "Reuters",
-          "richtung": "mitte",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Israel stimmt Friedenstruppe für Gaza zu",
-      "text": "US-Präsident Trump und sein „Friedensrat“ wollen mit internationalen Truppen die Waffenruhe im Gazastreifen absichern. Israel hat erstmals der Stationierung einer solchen Stabilisierungstruppe zugestimmt, laut Deutschlandfunk in begrenztem Umfang. Das ist ein Schritt, aber noch kein Ende der Gewalt.",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Gazastreifen",
-        "lat": 31.5,
-        "lon": 34.47
-      },
-      "stimmen": [
-        {
-          "source": "Deutschlandfunk",
-          "richtung": "mitte",
-          "url": "https://www.deutschlandfunk.de/israel-billigt-begrenzten-einsatz-internationaler-truppen-im-gazastreifen-100.html"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b0cc74da31ad7ed7343e0e6/druck-aus-usa-israels-kabinett-billigt-entsendung-einer-friedenstruppe-nach-gaza.html"
-        },
-        {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/auf-druck-der-usa-israel-billigt-entsendung-einer-friedenstruppe-nach-gaza-ld.10078244"
-        }
-      ]
-    }
+    { "title": "Spanien: Rechte Parteien gewinnen, Sánchez tritt zurück", "text": "Die konservative PP ist bei der Parlamentswahl stärkste Kraft geworden. Zusammen mit der rechtsextremen Vox kommt sie laut BBC auf eine Mehrheit. Erstmals seit dem Ende der Franco-Diktatur könnte damit die extreme Rechte in Madrid mitregieren. Ministerpräsident Pedro Sánchez, der acht Jahre regierte, tritt als Chef der Sozialisten zurück.", "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Europa", "art": "politik", "ort": { "name": "Madrid", "lat": 40.42, "lon": -3.7 }, "stimmen": [ { "source": "taz", "richtung": "links", "url": "https://taz.de/Wahlergebnis-in-Spanien/!6234529/" }, { "source": "FAZ", "richtung": "rechts", "url": "https://www.faz.net/aktuell/politik/ausland/historisch-hohe-wahlbeteiligung-in-spanien-buerger-stimmen-fuer-regierungswechsel-accg-201728153.html" }, { "source": "tagesschau", "richtung": "mitte", "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html" } ] },
+    { "title": "Estland schließt alle Grenzübergänge zu Russland", "text": "Nach mutmaßlich russischen Anschlägen in Estland sind ab sofort alle Grenzübergänge geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Estland macht laut WELT den russischen Militärgeheimdienst GRU für einen versuchten Brandanschlag verantwortlich. Der Kreml kritisiert den Schritt scharf.", "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html", "source": "tagesschau", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Estland", "lat": 59.44, "lon": 24.75 }, "hamburg": "Die Nato-Ostflanke betrifft auch die Bundeswehr: Verteidigungsminister Pistorius besucht heute die deutsche Panzerbrigade in Litauen.", "stimmen": [ { "source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f#ref=rss" }, { "source": "BBC", "richtung": "mitte", "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss" }, { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/article6b0d737d741a4ef94784e056/estland-schliesst-grenzuebergaenge-zu-russland-scharfe-kritik-vom-kreml.html" } ] },
+    { "title": "Iran-Krieg: USA zerstören iranische Seedrohne in Hormus", "text": "Die Straße von Hormus ist zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Das US-Militär meldet die Zerstörung einer iranischen Seedrohne und will so das Auslegen neuer Seeminen verhindert haben. Die Washington Post berichtet zudem, Iran habe Starlink-Terminals genutzt, die die USA für die Opposition ins Land schmuggeln ließen. SpaceX weist die Berichte laut SZ zurück.", "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html", "source": "tagesschau", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Straße von Hormus", "lat": 26.57, "lon": 56.25 }, "hamburg": "Spritpreise bleiben ein Thema: Aktuell dämpft ein Tankrabatt die Preise an der Zapfsäule, ein Spritpreisdeckel ist ab 4. Januar geplant.", "stimmen": [ { "source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/iran-nutzt-das-regime-heimlich-starlink-terminals-aus-den-usa-a-e833d455-4cf2-4795-bb82-3a751543cdf9#ref=rss" }, { "source": "tagesschau", "richtung": "mitte", "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html" }, { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/article6b0b75f57df78695bac97543/hegseth-bericht-iran-soll-starlink-bei-angriffen-auf-us-truppen-genutzt-haben.html" } ] }
   ],
   "entries": [
-    {
-      "title": "Israel: Netanjahu und Eisenkot ohne Einigung",
-      "summary": "Die Gespräche über eine Einheitsregierung in Israel enden ohne Ergebnis. Die Regierungsbildung stockt weiter.",
-      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Israel",
-        "lat": 31.77,
-        "lon": 35.22
-      }
-    },
-    {
-      "title": "Streit um Starlink: Nutzte der Iran Musks Satellitendienst im Krieg?",
-      "summary": "Ein US-Medienbericht behauptet, der Iran habe Starlink bei Angriffen auf US-Truppen genutzt. SpaceX weist das zurück und nennt den Bericht „offensichtlich falsch“.",
-      "url": "https://www.spiegel.de/ausland/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink-a-271c9733-a810-4314-9281-ad1378139573#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      }
-    },
-    {
-      "title": "Russland und Ukraine melden neue Drohnenangriffe",
-      "summary": "Russland sagt, mehr als 1.000 ukrainische Drohnen abgefangen zu haben. In Saporischschja stirbt nach ukrainischen Angaben eine Frau.",
-      "url": "https://www.spiegel.de/ausland/russland-will-mehr-als-1000-drohnen-abgefangen-haben-ukraine-meldet-tote-und-verletzte-a-8c1c2b73-92d0-42e6-a3ac-f5c8bec4f71e#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Saporischschja",
-        "lat": 47.84,
-        "lon": 35.14
-      }
-    },
-    {
-      "title": "Russische Flotte dreht nach Versenkung eines Kriegsschiffs ab",
-      "summary": "Laut Reuters-Quellen kehrte ein russischer Marineverband mit Ziel Libyen um, nachdem am 22. November ein Kriegsschiff versenkt wurde.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5",
-      "source": "Reuters",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Libyen",
-        "lat": 32.89,
-        "lon": 13.19
-      }
-    },
-    {
-      "title": "Myanmar: Luftangriffe auf Hochzeitssaal und Schule",
-      "summary": "Das Militär hat in den vergangenen Tagen bei Luftangriffen Dutzende Zivilisten getötet.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Myanmar",
-        "lat": 19.76,
-        "lon": 96.08
-      }
-    },
-    {
-      "title": "Afghanistan: Explosion nahe Schule tötet zehn Schüler",
-      "summary": "Mehr als 100 Menschen wurden verletzt. Das Innenministerium nennt Unachtsamkeit an einem nahen Sprengstofflager als Ursache.",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Ostafghanistan",
-        "lat": 34.43,
-        "lon": 70.45
-      }
-    },
-    {
-      "title": "Erdbeben der Stärke 5,0 trifft Los Angeles",
-      "summary": "Am Flughafen LAX zersprangen Scheiben, einzelne Geschäfte und Wohnungen meldeten Schäden. Es folgten mehrere Nachbeben.",
-      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Los Angeles",
-        "lat": 34.05,
-        "lon": -118.24
-      }
-    },
-    {
-      "title": "Ebola im Kongo: Mehr als 6.000 Tote",
-      "summary": "Es ist der zweitgrößte Ausbruch, der je registriert wurde. Das geht aus Regierungszahlen hervor.",
-      "url": "https://www.deutschlandfunk.de/mehr-als-6-000-tote-durch-ebola-epidemie-in-der-demokratischen-republik-kongo-104.html",
-      "source": "Deutschlandfunk",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "DR Kongo",
-        "lat": -4.44,
-        "lon": 15.27
-      }
-    },
-    {
-      "title": "Kreta: Rund 1.200 Migranten in zwei Tagen aufgegriffen",
-      "summary": "Küstenwache und Frontex retten viele Menschen aus dem Meer. Die griechische Regierung macht Libyen Vorwürfe.",
-      "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Kreta",
-        "lat": 35.24,
-        "lon": 24.81
-      },
-      "hamburg": "Die Zahl der Ankommenden an Europas Außengrenzen prägt auch die Debatte um Unterkünfte für Geflüchtete in Deutschland und Hamburg."
-    },
-    {
-      "title": "Albanien: Erneut gewaltsame Proteste gegen die Regierung",
-      "summary": "In Tirana fliegen Steine und Brandsätze, die Polizei setzt Wasserwerfer und Tränengas ein. Die Wut richtet sich gegen Regierungschef Edi Rama.",
-      "url": "https://www.spiegel.de/ausland/proteste-in-albanien-es-ist-zeit-fuer-einen-neuanfang-a-7dc43706-3630-4f3d-a39b-8f2e7211bf92#ref=rss",
-      "source": "Spiegel",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Tirana",
-        "lat": 41.33,
-        "lon": 19.82
-      }
-    },
-    {
-      "title": "Prozess gegen Duterte vor dem Weltstrafgericht beginnt",
-      "summary": "Dem früheren Präsidenten der Philippinen werden Tausende willkürliche Tötungen im „Krieg gegen die Drogen“ vorgeworfen.",
-      "url": "https://www.deutschlandfunk.de/prozess-gegen-philippinischen-ex-praesidenten-duterte-beginnt-100.html",
-      "source": "Deutschlandfunk",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Den Haag",
-        "lat": 52.08,
-        "lon": 4.31
-      }
-    },
-    {
-      "title": "Seegerichtshof lehnt Eilantrag Argentiniens gegen Ölbohrungen ab",
-      "summary": "Argentinien wollte ein britisches Ölprojekt vor den Falklandinseln stoppen. Es scheitert damit und drängt nun auf ein Schiedsgericht.",
-      "url": "https://www.welt.de/politik/ausland/article6b0ae2ed741a4ef94784b68e/falklandinseln-seegerichtshof-weist-argentiniens-antrag-gegen-oelfoerderung-ab.html",
-      "source": "WELT",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Falklandinseln",
-        "lat": -51.8,
-        "lon": -59.52
-      },
-      "hamburg": "Der Internationale Seegerichtshof, der entschieden hat, hat seinen Sitz in Hamburg."
-    },
-    {
-      "title": "HHLA zieht sich nach 19 Jahren von der Börse zurück",
-      "summary": "Der Hamburger Hafenkonzern verlässt den Kurszettel. Nach NDR-Angaben bleibt die Stadt Hamburg Mehrheitseigner, MSC übernimmt das Ruder.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEtlUFVrZjdLc1dLWllBSU9OSEtIXzA4Um5yYjNNYnN2NWtINm1tZVBfWF8zS0wtaU5PUmlDWEp3SURNMjhPX3VuNWx4R0JqUzRUQWxSQmlEa2ZoRkY5X0JqX2tIYkEwTVdoUENJdmlsMzluZzdLa3ZJNkhTQlotOVVWRl9zWnRHM2tMUTdUV19KWUljOUhlWGR6M1h2NTZicXAtX2gtaW4?oc=5",
-      "source": "Börsen-Zeitung",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Hamburg",
-        "lat": 53.55,
-        "lon": 9.99
-      },
-      "hamburg": "Beim größten Hafenbetreiber der Stadt ändert sich die Eigentümerstruktur, Hamburg behält aber die Mehrheit."
-    }
-  ],
-  "rueckblick": "Die Woche war von Krieg und Handel geprägt: Die Ukraine versenkte ein russisches Kriegsschiff vor Libyen, im Golf von Oman beschoss das US-Militär einen Frachter, und die USA kündigten neue Zölle gegen die EU, China und andere an. Beim EU-Haushaltsgipfel gab es kein Ergebnis, und die Weltklimakonferenz endete ohne Einigung. In Israel bot Netanjahu seinem Rivalen Eisenkot zunächst das Amt an, am Ende brachen die Gespräche ab."
+    { "title": "Merz: Keine ukrainischen Angriffe in der Ostsee", "summary": "Der Kanzler sagt, Deutschland wolle keine Gefährdung der Seewege. Das habe man der Ukraine deutlich mitgeteilt. Italiens Premier Meloni schließt sich an.", "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-merz-ostsee-meloni-mittelmeer-li.3585810", "source": "Süddeutsche Zeitung", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Ostsee", "lat": 58.0, "lon": 20.0 }, "hamburg": "Sichere Seewege sind auch für den Schiffsverkehr nach Hamburg wichtig." },
+    { "title": "Ukraine geht in den fünften Kriegswinter", "summary": "Russland hat die beiden wichtigsten verbliebenen Kraftwerke in Kiew in diesem Jahr mehr als 50 Mal angegriffen. Viele fürchten, dass das Land nicht gut genug vorbereitet ist.", "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html", "source": "tagesschau", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Kiew", "lat": 50.45, "lon": 30.52 } },
+    { "title": "Schweden: Kristersson bleibt Regierungschef", "summary": "Obwohl seine Partei bei der Wahl nur Zweite wurde, führt er eine neue Minderheitsregierung. Er wird von den Rechtspopulisten geduldet.", "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html", "source": "tagesschau", "category": "Europa", "art": "politik", "ort": { "name": "Stockholm", "lat": 59.33, "lon": 18.07 } },
+    { "title": "Sarkozy: Haftstrafe in der Libyen-Affäre bestätigt", "summary": "Das Berufungsgericht verurteilt Frankreichs Ex-Präsidenten zu fünf Jahren Haft. Ob er wirklich ins Gefängnis muss, ist offen.", "url": "https://www.sueddeutsche.de/politik/nicolas-sarkozy-frankreich-korruption-gaddafi-libyen-li.3588287", "source": "Süddeutsche Zeitung", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Paris", "lat": 48.86, "lon": 2.35 } },
+    { "title": "Tausende Migranten erreichen Kreta in vier Tagen", "summary": "Mehr als 3.200 Menschen kamen auf der griechischen Insel an. Die drei wichtigsten provisorischen Unterkünfte mit rund 3.300 Menschen sind an der Kapazitätsgrenze.", "url": "https://www.welt.de/politik/ausland/video6b0e54f039eb86163fa247d7/griechenland-tausende-migranten-kommen-in-kurzer-zeit-auf-kreta-an-unterkuenfte-ueberfuellt.html", "source": "WELT", "category": "Europa", "art": "politik", "ort": { "name": "Kreta", "lat": 35.24, "lon": 24.81 } },
+    { "title": "Israel billigt internationale Friedenstruppe für Gaza", "summary": "Das Kabinett stimmt dem Einsatz zu. Monatelang hatte Ministerpräsident Netanjahu das offenbar blockiert.", "url": "https://www.welt.de/politik/ausland/article6b0cc74da31ad7ed7343e0e6/druck-aus-usa-israels-kabinett-billigt-entsendung-einer-friedenstruppe-nach-gaza.html", "source": "WELT", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Gaza", "lat": 31.5, "lon": 34.47 } },
+    { "title": "Pakistan schickt Soldaten nach Saudi-Arabien", "summary": "Die Huthi-Rebellen greifen das Königreich aus dem Jemen immer härter an. Pakistan entsendet ein erstes Expeditionskorps als Bündnispartner.", "url": "https://www.spiegel.de/ausland/pakistan-sendet-erstes-expeditionskorps-nach-saudi-arabien-krieg-gegen-huthis-im-jemen-a-4702fd2f-166c-4940-ac5a-fb418eb88345#ref=rss", "source": "Spiegel", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Riad", "lat": 24.71, "lon": 46.68 } },
+    { "title": "Kim Jong Un reist zum Staatsbesuch nach China", "summary": "Xi Jinping empfängt den nordkoreanischen Machthaber erstmals protokollarisch als Staatsgast. Kim fährt im Sonderzug nach Peking.", "url": "https://www.nzz.ch/international/erstes-staatsbesuch-seit-44-jahren-kim-jong-un-ist-im-sonderzug-auf-dem-weg-nach-peking-ld.10079224", "source": "NZZ", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Peking", "lat": 39.9, "lon": 116.4 } },
+    { "title": "Duterte plädiert in Den Haag auf nicht schuldig", "summary": "Dem Ex-Präsidenten der Philippinen werden Verbrechen gegen die Menschlichkeit im sogenannten Krieg gegen Drogen vorgeworfen.", "url": "https://www.spiegel.de/ausland/rodrigo-duterte-ex-praesident-der-philippinen-weist-in-den-haag-schuldvorwurf-zurueck-a-bc5f786f-95b4-4369-8741-6810659f6803#ref=rss", "source": "Spiegel", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Den Haag", "lat": 52.08, "lon": 4.3 } },
+    { "title": "Nvidia-Chef Huang muss vor den US-Kongress", "summary": "Es geht um KI-Technik, die womöglich illegal nach China gelangt ist. Huang sagt diese Woche zweimal aus.", "url": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html", "source": "Deutschlandfunk", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": { "name": "Washington", "lat": 38.9, "lon": -77.04 } },
+    { "title": "Erdbeben der Stärke 6,8 im Süden Mexikos", "summary": "Das Beben erschütterte den Süden des Landes. Das Warnsystem GDACS stuft es als grünen Alarm ein.", "url": "https://www.deutschlandfunk.de/erdbeben-im-sueden-des-landes-106.html", "source": "Deutschlandfunk", "category": "Katastrophen & Klima", "art": "katastrophe", "ort": { "name": "Südmexiko", "lat": 17.0, "lon": -97.0 } },
+    { "title": "Schweres Beben vor Alaska, Tsunami-Warnung", "summary": "Bei den Aleuten bebte die Erde mit Stärke 7,4. Nur wenige Menschen waren laut GDACS betroffen.", "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027", "source": "GDACS", "category": "Katastrophen & Klima", "art": "katastrophe", "ort": { "name": "Aleuten", "lat": 51.8, "lon": 178.5 } },
+    { "title": "Los Angeles: Nachbeben und neuer Sturm", "summary": "Nach dem Erdbeben vom Samstag wurden über 100 Nachbeben gezählt. Experten rechnen mit ein bis zwei Wochen. Dazu droht ein heftiger Wintersturm mit Sturzfluten.", "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Katastrophen & Klima", "art": "katastrophe", "ort": { "name": "Los Angeles", "lat": 34.05, "lon": -118.24 } },
+    { "title": "Russischer Frachter möglicherweise vor Ägypten gesunken", "summary": "Reuters beruft sich auf drei Quellen. Eine Bestätigung gibt es in der Überschrift nicht.", "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5", "source": "Reuters", "category": "Hafen & Schifffahrt", "art": "wirtschaft", "ort": { "name": "Küste Ägyptens", "lat": 31.5, "lon": 30.0 } }
+  ]
 }
