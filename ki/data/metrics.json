@@ -89,6 +89,11 @@
    "cs.AI": 208,
    "cs.LG": 282,
    "cs.CL": 142
+  },
+  "2026-12-02": {
+   "cs.AI": 151,
+   "cs.LG": 189,
+   "cs.CL": 67
   }
  },
  "stocks": {
@@ -1117,42 +1122,42 @@
  },
  "hf": [
   {
+   "id": "Amazon-FMR/Ergo",
+   "likes": 1058,
+   "downloads": 41,
+   "task": "text-generation"
+  },
+  {
    "id": "thinkingmachines/Inkling-2-Mini",
-   "likes": 7175,
+   "likes": 7207,
    "downloads": 264829,
    "task": "image-text-to-text"
   },
   {
    "id": "baidu/Unlimited-SVG",
-   "likes": 957,
+   "likes": 1077,
    "downloads": 206,
    "task": "image-text-to-text"
   },
   {
-   "id": "Amazon-FMR/Ergo",
-   "likes": 856,
-   "downloads": 41,
-   "task": "text-generation"
-  },
-  {
    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "likes": 1162,
+   "likes": 1168,
    "downloads": 793413,
    "task": "text-generation"
   },
   {
-   "id": "SulphurAI/Sulphur-3",
-   "likes": 1647,
-   "downloads": 1033077,
-   "task": ""
-  },
-  {
    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "likes": 617,
+   "likes": 620,
    "downloads": 4002,
    "task": "image-to-image"
+  },
+  {
+   "id": "SulphurAI/Sulphur-3",
+   "likes": 1650,
+   "downloads": 1033077,
+   "task": ""
   }
  ],
- "updated": "2026-12-02T05:25:18.638Z",
+ "updated": "2026-12-02T10:00:51.680Z",
  "updatedDay": "2026-11-06"
 }
