@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02T05:23:04.441Z",
+ "fetched": "2026-12-02T05:24:48.943Z",
  "hours": 48,
  "sources": [
   {
@@ -72,27 +72,9 @@
   },
   {
    "name": "Gründerszene",
-   "ok": true,
-   "items": [
-    {
-     "title": "Hollywood-Star Pedro Pascal mietete ein Airbnb für zwei Wochen – sechs Jahre später lebt er noch immer dort",
-     "url": "https://www.businessinsider.de/gruenderszene/media/hollywood-star-mietete-airbnb-fuer-2-wochen-und-lebt-jetzt-seit-6-jahren-dort/def7yp7/",
-     "date": "2026-12-01T19:00:13.000Z",
-     "text": "In einem Gespräch mit der „New York Times“ hat Pedro Pascal Einblicke in seine Wohnsituation gegeben. Er erzählte, dass er noch immer in einer Airbnb-Unterkunft wohnt, die er ursprünglich 2020 für einen zweiwöchigen Aufenthalt gemietet hatte. Es muss ihm dort gefallen – denn aus den zwei Wochen wurden sechs Jahre."
-    },
-    {
-     "title": "Günstigere Produktion, weniger Bürokratie: Ist Polen das bessere Deutschland?",
-     "url": "https://www.businessinsider.de/gruenderszene/stichwort-wirtschaft-ist-polen-das-bessere-deutschland/9l6mmw9/",
-     "date": "2026-11-30T13:31:49.000Z",
-     "text": "Als Hugo Kollatay vor mehr als 20 Jahren begann, Investitionen in Polen zu begleiten, machten internationale Anleger kaum einen Unterschied zwischen den osteuropäischen Märkten. Polen, Ungarn oder Tschechien – für viele Investoren war das ein und derselbe Markt."
-    },
-    {
-     "title": "Eine Millionen Huangs: Wie KI den Gründerkult im Silicon Valley verstärkt",
-     "url": "https://www.businessinsider.de/gruenderszene/ki-macht-den-founder-mode-moeglich-warum-tech-gruender-kuenftig-mehr-kontrolle-haben/zxwg9lb/",
-     "date": "2026-11-30T07:26:00.000Z",
-     "text": "Jensen Huang ist ein Gründer, der sich in jedes Detail seines Unternehmens einmischt, kaum Verantwortung abgibt und Nvidia eng an seine eigene Person bindet. Was Management-Lehrbücher als Mikromanagement kritisieren würden, hat im Silicon Valley einen Namen: „Founder Mode“. Und kaum jemand verkörpert ihn so konsequent wie der Nvidia-Chef. Das schafft er mit KI."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 403",
+   "items": []
   },
   {
    "name": "EU-Startups",
@@ -238,6 +220,13 @@
      "date": "2026-12-01T11:53:00.000Z",
      "text": "Neues Startup-Label: Von der Forschung zum eigenen Unternehmen - Uni macht Ausgründungen sichtbar idw - Informationsdienst Wissenschaft",
      "via": "idw - Informationsdienst Wissenschaft"
+    },
+    {
+     "title": "Fish & Founders 2026 Hamburg: Termin, Ort, Programm - Gründerfreunde",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tb1RNbmExY0xZbUdaM3doMG9aZTJDV1NQQ3kxZVNzZnFJUnhGdEYtbFdNMm04WGZzWWYzLXRwbVZGLTI1Um5kcG1zXzVTX0RMblcwVk1VN0lzcnZfLUlrR1hR?oc=5",
+     "date": "2026-11-30T18:27:31.000Z",
+     "text": "Fish & Founders 2026 Hamburg: Termin, Ort, Programm Gründerfreunde",
+     "via": "Gründerfreunde"
     }
    ]
   },
