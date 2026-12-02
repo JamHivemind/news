@@ -1,6 +1,31 @@
 {
   "briefs": [
     {
+      "date": "2026-12-02",
+      "file": "2026-12-02.html",
+      "headline": "Amazon veröffentlicht sein erstes offenes KI-Modell Ergo",
+      "count": 18,
+      "sources": 10,
+      "cats": {
+        "Modelle & Releases": 2,
+        "KI im Alltag & Beruf": 4,
+        "Forschung & Deep Tech": 3,
+        "Claude & Anthropic": 2,
+        "Business & Funding": 3,
+        "Tools & Agenten": 2,
+        "Regulierung & Politik": 2
+      },
+      "ents": {
+        "Amazon": 3,
+        "Google": 3,
+        "Anthropic": 5,
+        "OpenAI": 3,
+        "Apple": 1,
+        "Mistral": 1,
+        "Microsoft": 1
+      }
+    },
+    {
       "date": "2026-12-01",
       "file": "2026-12-01.html",
       "headline": "Claude findet theoretische Schwachstelle in Verschlüsselung",
