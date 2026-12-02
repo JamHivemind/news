@@ -1,24 +1,120 @@
 {
-  "date": "2026-12-01",
-  "intro": "In Hamburg melden Makler fallende Preise in Hamburg-Mitte, und beim Elbtower will die CDU die Gespräche über das Naturkundemuseum aussetzen. Bundesweit einigen sich Union und SPD auf Energiereformen mit Folgen für Solarstrom im Gebäude.",
+  "date": "2026-12-02",
+  "intro": "Der Hamburger Wohnungsbau kommt an mehreren Stellen nur langsam voran. Bundesweit sorgt die Pleite des Projektentwicklers Pandion weiter für Gesprächsstoff, Investoren zeigen aber Interesse.",
   "top": [
-    { "title": "Holstenstraße: Haus wird abgerissen, Sozialwohnungen folgen", "text": "In der Holstenstraße hat der Abriss eines einsturzgefährdeten Wohnhauses begonnen. Der Eigentümer darf abreißen, muss aber auf dem Grundstück Sozialwohnungen bauen. Den bisherigen Mietern räumt er ein Rückkehrrecht ein. Das ist ein Beispiel dafür, wie die Stadt bei Abrissen Auflagen für bezahlbaren Wohnraum macht.", "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/wohnhaus-in-der-holstenstrasse-abriss-hat-begonnen,hamj-17036.html", "source": "NDR Hamburg", "category": "Wohnungsmarkt Hamburg" },
-    { "title": "Makler-Studie: Preise in Hamburg-Mitte fallen deutlich", "text": "Eine Studie von Maklern meldet für Hamburg-Mitte deutlich sinkende Immobilienpreise. Zahlen nennt die Überschrift nicht, die Studie selbst liegt hinter einer Bezahlschranke. Wer kaufen oder verkaufen will, sollte die Entwicklung in den Stadtteilen genau beobachten.", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUEVUUzd5emo4MG1idThpUlhqMlBYN2ZUaVhqR3phOFBvNkxsdktGYk11eXdmZGFLOUQ1Ui1ldUxweFdKOWhSRzk3aVJuSWxoaVdYcmlkbHRoM2JkRHNPQ3J1dG5ReUtxd3pnZjRzRG5wdExMemdxdlpKNE9sMlVET3FMcTRDVnRxR1RBcDhR?oc=5", "source": "DIE ZEIT", "category": "Markt Deutschland" },
-    { "title": "Elbtower: CDU will Verhandlungen vor Jahresende aussetzen", "text": "Die CDU möchte die Gespräche über das Naturkundemuseum im Elbtower noch in diesem Jahr stoppen. Sie fordert eine neue Analyse, welcher Standort passt, und stellt die Kaufsumme infrage. Der Elbtower ist ein unfertiges Hochhaus-Projekt an den Elbbrücken.", "url": "https://www.abendblatt.de/hamburg/politik/article413796285/elbtower-warum-cdu-die-verhandlungen-noch-vor-jahresende-aussetzen-will.html", "source": "Hamburger Abendblatt", "category": "Bau & Projekte" }
+    {
+      "title": "Pandion: Insolvenzverfahren eröffnet, Investoren interessiert",
+      "text": "Das Insolvenzverfahren des Projektentwicklers Pandion läuft in Eigenverwaltung: Die Firmenleitung bleibt im Amt, ein Sachwalter kontrolliert sie. Es wurde am Dienstag eröffnet. Parallel sucht das Unternehmen Geldgeber für die Gruppe und stößt nach eigener Aussage auf großes Interesse. Für Käufer laufender Projekte ist das ein Signal, dass sich Bauvorhaben eher fortsetzen lassen.",
+      "source": "Immobilien Zeitung",
+      "category": "Unternehmen & Deals",
+      "url": "https://www.iz.de/unternehmen/news/-grosses-investoreninteresse-fuer-insolventen-entwickler-pandion-2000051096"
+    },
+    {
+      "title": "Hamburgs Wohnungsbau stockt an der Sülldorfer Landstraße",
+      "text": "Die Sülldorfer Landstraße im Hamburger Westen sollte ein Vorzeigeprojekt für den Masterplan der Stadt sein. Laut Abendblatt sieht es vor Ort aber deutlich weniger meisterlich aus. Der Bericht nennt Gründe, warum der Wohnungsbau dort hakt. Mehr lässt sich ohne Bezahlzugang nicht sagen.",
+      "source": "Hamburger Abendblatt",
+      "category": "Bau & Projekte",
+      "url": "https://www.abendblatt.de/hamburg/altona/article413813763/hamburgs-wohnungsbau-stockt-suelldorfer-landstrasse-zeigt-woran-es-hakt.html"
+    },
+    {
+      "title": "Altona 93 darf länger im Stadion bleiben, Wohnungsbau verzögert sich",
+      "text": "Auf der Adolf-Jäger-Kampfbahn in Altona sind 300 neue Wohnungen geplant. Der Neubau verzögert sich, weil der Fußballverein Altona 93 länger in seinem Stadion bleiben darf. Wann gebaut wird, ist laut Bericht offen.",
+      "source": "NDR Hamburg",
+      "category": "Bau & Projekte",
+      "url": "https://www.ndr.de/nachrichten/hamburg/altona-93-darf-laenger-in-seinem-stadion-bleiben,altona-124.html"
+    }
   ],
   "entries": [
-    { "title": "Rot-Grün prüft großes Innenstadt-Projekt", "summary": "Wegen des knappen Haushalts stellen SPD und Grüne ein bedeutendes Projekt zur Stärkung der Innenstadt auf den Prüfstand. SPD-Fraktionschef Kienscherf sagt, es müsse auch finanzierbar sein.", "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413793213/hamburgs-klammer-haushalt-spd-und-gruene-stellen-bedeutendes-grossprojekt-infrage.html", "source": "Hamburger Abendblatt", "category": "Bau & Projekte" },
-    { "title": "Studierende in Harburg kämpfen mit Wuchermieten", "summary": "Der Abendblatt-Bericht beschreibt, wie Studierende in Harburg überhöhte Mieten und Ausbeutung auf dem Wohnungsmarkt erleben.", "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORFRnZ2J3VWF2T1ZiZnhkejZXZjJrWHdvRGRiWHpqamtkZC1vMlJfdi1sVGFmNFZaMzRqbHVxYkVaTmMtMmRLTjA0LW42NkxXNWIxYTVQRjNmcWsxVHFoSzlZbUNMQ2FUYmloTTI5NmlWbFpmbGxyYmd2RnBKZUhjV2NmT1JvMU02ZWhZM3hTQ3ZLYXBic3BlMTVQbWszalhsNHpIMEplU0M4dGRtZ1R3WGpDN0Zka25kWDJBV29ER19VVi1zejBkVENONlBhbllLSXA0WU80SQ?oc=5", "source": "Hamburger Abendblatt", "category": "Wohnungsmarkt Hamburg" },
-    { "title": "Liechtensteinische Landesbank eröffnet Büro in Hamburg", "summary": "Die Bank startet laut Berichten im Januar 2027 in Hamburg und plant bereits den nächsten Standort.", "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXBxcXh0cDktcWlrZzFKUDBQR0RnNmg3RVdSbWRaMUdIbmNRRmpDR2wwazVFVTZybWdyT1dXUi1SaUZ2eHpOOVZ3YlA2LTVkTlZndHZpQkFrc3pRWTliNW1GRXV1Znhpd2dtQmRZaU9xQno4TFJoSjBvUEx2UnVfLXJQQ3RjMVhlcWE0OXBfLXUwdjJGTUlCTXI5a280c1hWQ0E?oc=5", "source": "Börsen-Zeitung", "category": "Büromarkt Hamburg" },
-    { "title": "Union und SPD einigen sich bei Energiereformen", "summary": "Die Koalition hat Kompromisse bei Solarstrom, Biogas und Netzengpässen gefunden, aber mit Vorbehalt. Umweltverbände, Wirtschaft und Grüne üben Kritik.", "url": "https://www.handelsblatt.com/politik/deutschland/energie-union-und-spd-verkuenden-einigung-bei-energiereformen/100273898.html", "source": "Handelsblatt", "category": "Politik & Recht" },
-    { "title": "Solarstrom vom Dach an Mieter liefern", "summary": "Bei der gemeinschaftlichen Gebäudeversorgung liefern Eigentümer Solarstrom an Mieter, ohne diese voll versorgen zu müssen. Der Beitrag fragt, wie hoch der Aufschlag ausfällt.", "url": "https://www.immobilienmanager.de/gleiches-dach-unterschiedlich-hoher-aufschlag-30112026", "source": "Immobilien Manager", "category": "Politik & Recht" },
-    { "title": "Branicks: Verlust 2025 ähnlich hoch wie im Vorjahr", "summary": "Die angeschlagene Gewerbe-AG legt kurz vor Jahresende ihre Zahlen für 2025 vor. Der Verlust liegt etwa auf Vorjahresniveau.", "url": "https://www.iz.de/unternehmen/news/-branicks-machte-2025-etwa-so-viel-verlust-wie-im-vorjahr-2000051053", "source": "Immobilien Zeitung", "category": "Unternehmen & Deals" },
-    { "title": "Dream Industrial kauft 16 Logistikimmobilien", "summary": "Der kanadische Asset-Manager (Verwalter fremden Vermögens) will in Deutschland wachsen und erwirbt 16 Objekte.", "url": "https://www.iz.de/transaktionen/news/-dream-industrial-expandiert-mit-16-logistikimmobilien-2000051032", "source": "Immobilien Zeitung", "category": "Unternehmen & Deals" },
-    { "title": "Immobilienbranche setzt auf KI, um zu wachsen", "summary": "Viele Bau- und Immobilienfirmen wollen mehr Umsatz machen, ohne deutlich mehr Personal einzustellen. KI soll dabei helfen.", "url": "https://www.iz.de/innovationen/news/-die-branche-will-durch-ki-wachsen-2000051034", "source": "Immobilien Zeitung", "category": "Unternehmen & Deals" },
-    { "title": "GBG investiert über 130 Millionen Euro in Mannheim", "summary": "Im Stadtteil Schönau-Nordwest modernisiert die Wohnungsgesellschaft mehr als 1.100 Wohnungen und baut rund 650 neue.", "url": "https://www.iz.de/presseschau/news/-gbg-investiert-ueber-130-mio-euro-in-mannheimer-wohnquartier-2000051041", "source": "Immobilien Zeitung", "category": "Bau & Projekte" },
-    { "title": "Stadtbau Würzburg baut seriell aus Holzhybrid", "summary": "Vier Wohngebäude werden durch Neubauten in serieller Holzhybrid-Bauweise ersetzt. Dabei verdichtet sich der Wohnraum.", "url": "https://www.iz.de/projekte/news/-stadtbau-wuerzburg-baut-seriell-und-verdichtet-wohnraum-2000051050", "source": "Immobilien Zeitung", "category": "Bau & Projekte" },
-    { "title": "Bauwens startet Marke für Gewerbeparks", "summary": "Der Developer (Projektentwickler) bringt mit „BY – Bauwens Yard“ eine neue Marke für Gewerbe- und Unternehmerparks heraus.", "url": "https://www.immobilienmanager.de/bauwens-entwickelt-jetzt-auch-gewerbeparks-30112026", "source": "Immobilien Manager", "category": "Unternehmen & Deals" },
-    { "title": "Instone stellt Quartier „Lagarde 8“ in Bamberg fertig", "summary": "Der Wohnentwickler hat sein Wohnquartier in Bamberg abgeschlossen.", "url": "https://www.konii.de/news/instone-stellt-wohnquartier-lagarde-8-in-bamberg-fertig/", "source": "konii", "category": "Bau & Projekte" },
-    { "title": "JUNIQO Invest kauft zwei Berliner Mehrfamilienhäuser", "summary": "Die Käufe liegen bei rund 8,5 Millionen Euro.", "url": "https://www.konii.de/news/juniqo-invest-kauft-in-berlin/", "source": "konii", "category": "Unternehmen & Deals" }
+    {
+      "title": "Hamburg erhöht Gebühren, auch bei Erbpacht",
+      "summary": "Der Senat verteuert viele städtische Leistungen, darunter Wasser, Abfall, Erbpacht und Personalausweis. Wer online abwickelt, kommt oft günstiger davon.",
+      "source": "Hamburger Abendblatt",
+      "category": "Politik & Recht",
+      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413822414/wasser-abfall-erbpacht-personalausweis-senat-erhoeht-gebuehren-in-hamburg.html"
+    },
+    {
+      "title": "Creditreform warnt vor Folgen höherer Bauzinsen",
+      "summary": "Steigende Bauzinsen könnten laut Creditreform zu mehr Privatinsolvenzen und Zwangsverkäufen von Immobilien führen.",
+      "source": "Mittelstand Nachrichten",
+      "category": "Zinsen & Finanzierung",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMzlPaGVoZjBmZEVfbTRLQzVUTFBjMllhQWZTcjY3d3BNLXlaVDlkcEM3dW5mQWs0NHRDeUVCUXNFLThUc3NHc1dQUERCVkFCenhsVjVlcnd5cEQwNHN4UVQ0b1VWQXZ5REpDZW8xRjB5aDZzdkN0alp4aktqaV84SG15NTBWZV9pTmVLZVRadnBZMG5uLU55R1hna1cxQ05YNkd5X2lFd1U2Q3ZhQzNlYnp0MG9NNEhVUTlHa01tbVFJTTJSOUxVWl9uZThrZmxXNDZvbHRzLUhBa1FWRm5UcEdzSExoODdxa05lRUFvNUo?oc=5"
+    },
+    {
+      "title": "Zinsanstieg drückt Preise und treibt Mieten",
+      "summary": "Die FAZ erklärt, wie höhere Bauzinsen die Immobilienwerte senken und zugleich die Mieten nach oben schieben. Der Text ist nur teilweise frei lesbar.",
+      "source": "FAZ",
+      "category": "Zinsen & Finanzierung",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVFNpazdCYWJzdXBmWVgxWG5UMS1FQk5zQUFKakxGRWRwZnJYZExXcHR3SVVYMDZMb2Jva2JiSkFWcF9YSzE0XzlFR09FeHRmZGFmWHVaSFZaMWJMaW1DbG5XbnpJb2lrMzZVS1dUZXlMZHU4WWVkaThRQjFnSkdmNmh3WU9laFJaX3c0dWlMV241REFPcVcwRy04RmRNLVN5YTN6WGJuc216RzhtN25SWDF0UmVzWlZLci1WOUYzQk8xMFo0TVZhWHlmRVoyRFRsUnA5SUdhaXB5bFJkeG9oVHYyT01YVkU?oc=5"
+    },
+    {
+      "title": "Investoren wollen mehr Studentenwohnungen kaufen",
+      "summary": "Internationale Investoren und Betreiber wollen ihren Bestand stark ausbauen. Oben auf der Liste stehen Südeuropa und Großbritannien, auch Deutschland ist gefragt.",
+      "source": "Immobilien Zeitung",
+      "category": "Unternehmen & Deals",
+      "url": "https://www.iz.de/maerkte/news/-investoren-bevorzugen-studentenwohnungen-in-suedeuropa-2000051093"
+    },
+    {
+      "title": "Mailand und München locken internationale Investoren",
+      "summary": "In einer Umfrage ist Mailand der beliebteste Investmentstandort Europas. München liegt auf Rang fünf und ist damit die beste deutsche Stadt.",
+      "source": "Immobilien Zeitung",
+      "category": "Markt Deutschland",
+      "url": "https://www.iz.de/maerkte/news/-internationale-investoren-zieht-es-nach-mailand-und-muenchen-2000051089"
+    },
+    {
+      "title": "Howoge baut Büros und Bettenhäuser zu Wohnungen um",
+      "summary": "Die landeseigene Berliner Wohnungsgesellschaft will leere Gewerbegebäude in Wohnungen verwandeln, unter anderem in Karlshorst.",
+      "source": "Immobilien Zeitung",
+      "category": "Bau & Projekte",
+      "url": "https://www.iz.de/transaktionen/news/-howoge-wandelt-berliner-bueros-und-bettenhaeuser-in-188-wohnungen-um-2000051091"
+    },
+    {
+      "title": "Münchner Ten Towers sollen Start-up-Campus werden",
+      "summary": "Die Bürotürme im Münchner Osten sollen als Campus „Growtown“ für junge Firmen vermarktet werden.",
+      "source": "Immobilien Zeitung",
+      "category": "Bau & Projekte",
+      "url": "https://www.iz.de/projekte/news/-muenchner-ten-towers-sollen-zum-campus-fuer-start-ups-werden-2000051082"
+    },
+    {
+      "title": "Mähren kauft fünf Wohnhäuser in Berlin",
+      "summary": "Der Investor erwirbt Häuser in Kreuzberg, Friedrichshain und Prenzlauer Berg für rund 13,2 Millionen Euro.",
+      "source": "Immobilien Manager",
+      "category": "Unternehmen & Deals",
+      "url": "https://www.immobilienmanager.de/maehren-kauft-wohnhaeuser-in-berlin-01122026"
+    },
+    {
+      "title": "Wertgrund kauft Wohnungen in Hannover",
+      "summary": "Für einen Spezialfonds erwirbt Wertgrund vier Bestandshäuser mit 131 Wohnungen, zwei Gewerbeeinheiten und 102 Stellplätzen.",
+      "source": "Immobilien Manager",
+      "category": "Unternehmen & Deals",
+      "url": "https://www.immobilienmanager.de/wertgrund-sichert-sich-hannover-wohnportfolio-01122026"
+    },
+    {
+      "title": "Köln soll ein neues Kunstmuseum bekommen",
+      "summary": "Eine private Stiftung will am Deutzer Hafen ein Museum für ihre Kunstsammlung bauen. Das Projekt soll rund 100 Millionen Euro kosten.",
+      "source": "Immobilien Manager",
+      "category": "Bau & Projekte",
+      "url": "https://www.immobilienmanager.de/koeln-soll-neues-kunstmuseum-bekommen-30112026"
+    },
+    {
+      "title": "Alte Autobatterien als Stromspeicher für Gebäude",
+      "summary": "Ausrangierte Akkus aus Elektroautos können Strom speichern. Für manche Immobilienbetreiber lohnt sich das laut Bericht.",
+      "source": "Immobilien Manager",
+      "category": "Bau & Projekte",
+      "url": "https://www.immobilienmanager.de/altenheim-fuer-autobatterien-30112026"
+    },
+    {
+      "title": "Ardian sammelt 2,7 Milliarden Dollar für Immobilien ein",
+      "summary": "Der Investor hat frisches Geld für seine Immobilienstrategien eingeworben. Auch Anleger aus Deutschland und Österreich sind beteiligt.",
+      "source": "konii",
+      "category": "Unternehmen & Deals",
+      "url": "https://www.konii.de/news/ardian-wirbt-27-mrd-us-dollar-fuer-die-diversifizierten-strategien-seiner-globalen-real-estate-plattform-ein/"
+    },
+    {
+      "title": "Home & Co kauft 457 Studentenapartments",
+      "summary": "Je eine Wohnanlage in Karlsruhe und München wechselt den Besitzer. Studentisches Wohnen bleibt bei Investoren gefragt.",
+      "source": "konii",
+      "category": "Unternehmen & Deals",
+      "url": "https://www.konii.de/news/home-co-baut-portfolio-aus-ankauf-von-457-studentenapartments-in-karlsruhe-und-muenchen/"
+    }
   ]
 }
