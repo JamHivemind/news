@@ -1,23 +1,114 @@
 {
-  "date": "2026-12-01",
-  "intro": "Die Inflation sinkt im November auf 2,6 Prozent, vor allem dank des Tankrabatts. Die Koalition einigt sich auf ein großes Energiepaket, doch beim Rentenkonzept und bei Industriejobs bleiben Sorgen.",
+  "date": "2026-12-02",
+  "intro": "Ford beendet 2028 die Autoproduktion in Köln, 2.300 Jobs fallen weg. Die Koalition hat sich im Rentenstreit auf einen Kompromiss geeinigt, in der Eurozone sinkt die Inflation auf 3,7 Prozent.",
   "top": [
-    { "title": "Inflation sinkt im November auf 2,6 Prozent", "text": "Die Verbraucherpreise lagen im November 2,6 Prozent über dem Vorjahresmonat, nach 2,8 Prozent im Oktober. Der Tankrabatt dämpft die Teuerung im zweiten Monat in Folge. Das heißt: Der Alltag wird langsamer teurer, aber nicht billiger. Das Ifo-Institut meldet allerdings, dass viele Firmen ihre Preise anheben wollen.", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html", "source": "tagesschau Wirtschaft", "category": "Konjunktur" },
-    { "title": "Koalition einigt sich auf großes Energiepaket", "text": "Union und SPD haben sich nach Monaten auf Reformen bei Solarstrom, Biogas und Netzengpässen geeinigt. Laut Spiegel muss Wirtschaftsministerin Reiche einige Niederlagen hinnehmen, die Kommunikation lief chaotisch. Umweltverbände, Wirtschaft und Grüne üben Kritik. Der nächste Streit dreht sich um Spritpreise.", "url": "https://www.spiegel.de/wirtschaft/soziales/schwarz-rot-xxl-gesetzespaket-ein-energie-durchbruch-chaotisch-kommuniziert-a-3819963e-36bc-4ab4-9093-c99af470559d#ref=rss", "source": "Spiegel Wirtschaft", "category": "Energie" },
-    { "title": "Industrie streicht in großem Maße Jobs", "text": "Deutsche Industrieunternehmen bauen viele Arbeitsplätze ab. Eine Übersicht der F.A.Z. zeigt, welche Branche dabei besonders heraussticht. Die Details dazu liegen hinter der Bezahlschranke.", "url": "https://www.faz.net/aktuell/wirtschaft/deindustrialisierung-in-deutschland-wo-die-meisten-jobs-wegfallen-accg-201712245.html", "source": "FAZ Wirtschaft", "category": "Arbeit & Soziales" }
+    {
+      "title": "Ford beendet 2028 die Autoproduktion in Köln",
+      "text": "Der US-Autobauer stellt seine Fahrzeugproduktion in Köln 2028 ein. Rund 2.300 Stellen sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet nach etwa 100 Jahren die Ford-Produktion in Deutschland. Für Köln ist das ein harter Schlag, die Gewerkschaft fordert Ersatzproduktion.",
+      "source": "tagesschau Wirtschaft",
+      "category": "Unternehmen",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+    },
+    {
+      "title": "Rentenstreit: Koalition einigt sich auf Kompromiss",
+      "text": "Im Streit um die Rente gibt es überraschend einen Kompromiss. Der abschlagsfreie Ruhestand nach 45 Versicherungsjahren soll künftig erst später möglich sein. Ökonomen sind skeptisch: Die Chefin der Wirtschaftsweisen nennt den Kompromiss eine „Bankrotterklärung“. Ob die Lösung trägt, ist offen.",
+      "source": "Spiegel Wirtschaft",
+      "category": "Arbeit & Soziales",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502#ref=rss"
+    },
+    {
+      "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+      "text": "Die Teuerung in der Eurozone ist im November gesunken, weil sich die Energiemärkte beruhigt haben. Die Länder entwickeln sich dabei sehr unterschiedlich. Das macht der Europäischen Zentralbank (EZB) die Zinspolitik schwerer, denn ein Zins muss für alle Länder gelten. In Deutschland liegt die Rate mit 2,6 Prozent niedriger.",
+      "source": "tagesschau Wirtschaft",
+      "category": "Zinsen & Geldpolitik",
+      "tipp": "Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember vorliegen. Mieter sollten darauf achten.",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html"
+    }
   ],
   "entries": [
-    { "title": "Importpreise steigen so stark wie seit fast vier Jahren nicht", "summary": "Im Oktober wurden Einfuhren deutlich teurer, vor allem wegen der Energiepreise. Das kann später auch bei Verbrauchern ankommen.", "url": "https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-jahren-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss", "source": "Spiegel Wirtschaft", "category": "Konjunktur" },
-    { "title": "Ökonomen: Schweitzers Rentenkonzept geht nicht weit genug", "summary": "Viele Ökonomen bewerten den Reformentwurf des Arbeitsministers als zu zaghaft. Auch in der Union gibt es Verdruss.", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html", "source": "tagesschau Wirtschaft", "category": "Arbeit & Soziales" },
-    { "title": "Rentenstreit belastet die Koalition", "summary": "Eine hochrangige Runde im Kanzleramt soll den Streit um die Rentenreform entschärfen. Über die Gespräche gibt es bislang Stillschweigen.", "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-stillschweigen-ueber-rentengespraeche-im-kanzleramt/100273921.html", "source": "Handelsblatt", "category": "Politik & Handel" },
-    { "title": "DAX verabschiedet sich ruhig von spektakulärem Monat", "summary": "Trotz weiter sinkender Inflation gibt der Leitindex am Monatsende leicht nach.", "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html", "source": "tagesschau Wirtschaft", "category": "Börse & Märkte" },
-    { "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?", "summary": "Nvidia und andere Tech-Konzerne haben ein dichtes Geflecht gegenseitiger finanzieller Abhängigkeiten aufgebaut. Der Beitrag fragt, wie gefährlich das für die Märkte ist.", "url": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html", "source": "tagesschau Wirtschaft", "category": "Börse & Märkte" },
-    { "title": "Ifo: Firmen wollen Preise anheben", "summary": "Laut Ifo-Institut planen Unternehmen in Deutschland höhere Preise. Das könnte die Inflation wieder antreiben.", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWUp3MVhvU3dFVlRWTEFpRUY3ZzRfaVF2alVGZnlWbDJYcnpvM1NfN29DQ09ESHdjRk1qQU84VlQ4N3FWU21TSlZfa1pGelZpbDdkZUJNUHFOSWpRYnBoeWowTHlfSWlIQ2dGUGJaUk9JY3I5QjQzN3haZXhjZjFwd211bzVvVnBwNm5sbWV6MVNxNmFYOTZ1d3J5OXlSWmJHRlNDNFEycmo1cm1ueDFPcHRJUW9xUDBfaFBubkdxVTRhbkNC?oc=5", "source": "WirtschaftsWoche", "category": "Konjunktur" },
-    { "title": "Spritpreisdeckel soll ab 4. Januar gelten", "summary": "Offen ist noch, wie der Deckel genau aussehen soll.", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ052RkdyMngtOXBQZUNES2JnRTFmbGE2Rklhc0RwdHVNNXI5MmNUTTRKNm4zMkxud09VSHFvdW1uZ2JmSjFHUHBKbFlnLUNhTkVuYUdUdHlZeHZJZWpwQW5DSkFTVmhScHp2eU5uNnN2LTh4MC1FVFVJdmpZWV8wS2hGRnROQVNBVnd6VHFxT0luY1lGekozdldDQXVOaWRlcWc4Wk8yaTJ6N0FwSjQ2TElJVGY1NUlzQVlYM2R1OWYxbE9O?oc=5", "source": "Allgemeine Zeitung", "category": "Energie" },
-    { "title": "Allianz zahlt über vier Prozent bei Lebensversicherungen", "summary": "Die höheren Zinsen kommen bei Sparern in Lebensversicherungen an.", "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeVBYY1J6OGFnNzNCdG5NMExfMzlRd21ram80XzI2QkVKdDFMZ0dlYlg5Z2dMR0ZQOU5TenlPWnZlSnp6YW1hb0dzWWRRclltV01GM1pqUFBSVXFSYnhVZFZlUFVjUVlOcG5ud3JGeE1mbUVwQ1ZMOW9qcEZpTm9kcHNPVnRYcXYwU21BczZfZDBJY3NLUTJkeTZoZE9PZENzYlBVSDdtRHg0VEx3bkJKcjNCNVZqcV9STlFEbjlGcGhNRUs4Rk5EQU4yOFJPR2wwV0E?oc=5", "source": "Allgemeine Zeitung", "category": "Zinsen & Geldpolitik" },
-    { "title": "Klimaschutz-Investitionen steigen, Mittelstand spart", "summary": "Laut KfW-Studie haben Unternehmen 2025 wieder mehr in Klimaschutz investiert. Großunternehmen steigern ihre Ausgaben, kleinere Firmen halten sich zurück.", "url": "https://www.handelsblatt.com/politik/deutschland/kfw-studie-klimaschutzinvestitionen-steigen-aber-mittelstand-spart/100273943.html", "source": "Handelsblatt", "category": "Unternehmen" },
-    { "title": "Mercedes-Luxusvan VLE: Produktion stockt", "summary": "Seit Juli läuft die Fertigung, doch noch ist kein Fahrzeug auf der Straße. Es gibt anhaltende Produktionsprobleme.", "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-warum-die-produktion-des-neuen-luxusvans-von-mercedes-stockt/100272770.html", "source": "Handelsblatt", "category": "Unternehmen" },
-    { "title": "Rheinmetall baut Teile für den F-35-Kampfjet", "summary": "Das Unternehmen fertigt laut F.A.Z. das „Herzstück“ für das US-Flugzeug. Es ist ein Milliardenprojekt.", "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-baut-das-herzstueck-der-f-35-in-deutschland-201729564.html", "source": "FAZ Wirtschaft", "category": "Unternehmen" },
-    { "title": "Unternehmen verlieren Vertrauen in die Bundesregierung", "summary": "Nach einer Umfrage kritisieren 90 Prozent der Firmen das Reformtempo. Die Regierungsnote fällt auf 4,5.", "url": "https://nius.de/wirtschaft/enttaeuschung-unternehmen-ueber-merz-regierung", "source": "NIUS", "category": "Politik & Handel" }
+    {
+      "title": "Lufthansa und Flugbegleiter einigen sich",
+      "summary": "Nach mehreren Streiks ist der Tarifkonflikt mit der Gewerkschaft UFO beendet. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
+      "source": "tagesschau Wirtschaft",
+      "category": "Arbeit & Soziales",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html"
+    },
+    {
+      "title": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
+      "summary": "Junge Menschen haben es bei der Jobsuche schwerer. Nicht nur KI spielt dabei eine Rolle.",
+      "source": "tagesschau Wirtschaft",
+      "category": "Arbeit & Soziales",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html"
+    },
+    {
+      "title": "Peking greift in die Aktienmärkte ein",
+      "summary": "Chinas Börsenkurse fallen seit fünf Monaten. Die Führung hat nun ungewöhnlich in den Markt eingegriffen, weitere Schritte könnten folgen.",
+      "source": "tagesschau Wirtschaft",
+      "category": "Börse & Märkte",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html"
+    },
+    {
+      "title": "Lagarde soll Weltwirtschaftsforum leiten",
+      "summary": "EZB-Chefin Christine Lagarde soll laut Berichten Präsidentin des Weltwirtschaftsforums werden. Die Wahl ist am Freitag.",
+      "source": "Spiegel Wirtschaft",
+      "category": "Zinsen & Geldpolitik",
+      "url": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss"
+    },
+    {
+      "title": "Pflegeheim könnte bis 2035 bis zu 5.300 Euro im Monat kosten",
+      "summary": "Laut Barmer-Report könnte der Eigenanteil so stark steigen. Die geplante Reform bremst den Anstieg allenfalls.",
+      "source": "Spiegel Wirtschaft",
+      "category": "Arbeit & Soziales",
+      "url": "https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss"
+    },
+    {
+      "title": "IWF rät Europa zu lockererem Kündigungsschutz",
+      "summary": "Entlassungen und Insolvenzen sollten leichter werden, damit die Wirtschaft schneller wächst. Das gelte auch für die Autoindustrie.",
+      "source": "Spiegel Wirtschaft",
+      "category": "Politik & Handel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8#ref=rss"
+    },
+    {
+      "title": "Mercedes und Nissan verkaufen ihr Werk in Mexiko",
+      "summary": "Käufer ist ein neuer Konkurrent aus Vietnam. Das gemeinsame Werk hatte große Pläne, die sich offenbar nicht erfüllten.",
+      "source": "FAZ Wirtschaft",
+      "category": "Unternehmen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/mercedes-benz-und-nissan-verkaufen-werk-in-mexiko-an-vinfast-201734087.html"
+    },
+    {
+      "title": "Erste Großprojekte bekommen Netzanschluss",
+      "summary": "54 Projekte haben einen Zuschlag für einen Stromanschluss erhalten. Viele andere müssen weiter warten, Anschlüsse sind vielerorts knapp.",
+      "source": "FAZ Wirtschaft",
+      "category": "Energie",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/uebertragungsnetzbetreiber-vergeben-erste-plaetze-nach-reifegradverfahren-201732026.html"
+    },
+    {
+      "title": "Sorge um Gaspreise: Speicher niedrig gefüllt",
+      "summary": "Die Gasspeicher sind schwach gefüllt, die Wirtschaft fürchtet stark steigende Preise. Ein Covestro-Aufsichtsrat fordert Fracking. Bisherige Maßnahmen helfen laut Bericht für diesen Winter nicht.",
+      "source": "Handelsblatt",
+      "category": "Energie",
+      "url": "https://www.handelsblatt.com/politik/deutschland/gasversorgung-unglaublich-hohe-gaspreise-koennten-zu-einem-problem-werden/100273997.html"
+    },
+    {
+      "title": "Ölpreise sinken – Folgen für Sprit und Heizöl",
+      "summary": "Der Iran-Krieg hatte den Ölpreis in diesem Jahr steigen lassen. Zuletzt hat sich die Lage etwas entspannt.",
+      "source": "Handelsblatt",
+      "category": "Energie",
+      "url": "https://www.handelsblatt.com/politik/deutschland/energie-oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat/100274306.html"
+    },
+    {
+      "title": "BMW zahlt 24 Millionen Dollar wegen umgangener Zölle",
+      "summary": "Laut US-Justizministerium gab BMW Mexiko fälschlich als Herkunftsland von Teilen an und verschwieg chinesisches Aluminium.",
+      "source": "Handelsblatt",
+      "category": "Politik & Handel",
+      "url": "https://www.handelsblatt.com/mobilitaet/motor/autobauer-us-justizministerium-bmw-zahlt-knapp-24-millionen-dollar-strafe-wegen-umgangener-zoelle/100274285.html"
+    },
+    {
+      "title": "Sparkassen starten Google Pay",
+      "summary": "Kunden können ihre Sparkassen-Card jetzt in Google Wallet hinterlegen. Apple Pay gibt es dort seit 2019.",
+      "source": "Handelsblatt",
+      "category": "Unternehmen",
+      "url": "https://www.handelsblatt.com/technik/it-internet/digitales-bezahlen-jahrelanges-warten-vorbei-sparkassen-starten-google-pay/100274320.html"
+    }
   ]
 }
