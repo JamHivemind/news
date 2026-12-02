@@ -1,22 +1,106 @@
 {
-  "date": "2026-12-01",
-  "intro": "Quantencomputer, KI-Chips und Energiesoftware ziehen frisches Geld an: Riverlane, Nuvacore und Reonic melden große Runden. Aus Deutschland kommen eher kleinere Finanzierungen und neue Gründungen.",
+  "date": "2026-12-02",
+  "intro": "Große Runden bei KI-Firmen bestimmen den Tag, dazu kommen kleinere Finanzierungen aus Deutschland. Zugleich meldet die deutsche Szene eine Insolvenz und eine Einstellung.",
   "top": [
-    { "title": "Riverlane sammelt 140 Millionen Dollar für Quantentechnik ein", "text": "Das britische Startup Riverlane schließt eine Series D über 140 Millionen Dollar ab. Mit dabei sind laut Sifted die Chip-Konzerne Nvidia und AMD. Riverlane arbeitet an Quantencomputern, also Rechnern, die bestimmte Aufgaben viel schneller lösen sollen als heutige Computer. Die Runde zeigt, wie ernst große Chipfirmen die Technik nehmen.", "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/", "source": "Sifted", "category": "Deep Tech & Forschung" },
-    { "title": "Chip-Startup Nuvacore wird mit 2,2 Milliarden Dollar bewertet", "text": "Das acht Monate alte Startup Nuvacore, das Prozessoren der nächsten Generation baut, holt 200 Millionen Dollar in einer Series A. Angeführt wird die Runde von Coatue. Die Bewertung liegt damit bei 2,2 Milliarden Dollar, ein sehr hoher Wert für eine so junge Firma.", "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/", "source": "TechCrunch Startups", "category": "Finanzierungen" },
-    { "title": "Reonic: 40 Millionen Euro für KI in der Energiewende", "text": "Das Startup Reonic erhält 40 Millionen Euro in einer Series B, um den Ausbau grüner Energie mit KI zu beschleunigen. Die Finanzierung bekräftigt, dass Software für Solar- und Energietechnik gefragt ist.", "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/", "source": "Sifted", "category": "Finanzierungen" }
+    {
+      "title": "Eon: 250 Millionen Dollar bei 7 Milliarden Bewertung",
+      "text": "Das KI-Datenunternehmen Eon hat 250 Millionen Dollar eingesammelt und wird nun mit 7 Milliarden Dollar bewertet. Vor einem Jahr lag der Wert noch bei 4 Milliarden. Die Bewertung zeigt, wie stark Investoren derzeit auf Firmen rund um KI-Daten setzen.",
+      "source": "TechCrunch Startups",
+      "category": "Finanzierungen",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "title": "Indien führt 27-Millionen-Runde für KI-Start-up Soket an",
+      "text": "Soket AI hat in einer Seed-Runde 27 Millionen Dollar erhalten, angeführt von indischen Investoren. Zuvor hatten viele Geldgeber gezögert, weil das Start-up ein eigenes KI-Sprachmodell bauen will. Soket verhandelt bereits über mehr als 200 Millionen Dollar und will 2027 ein Modell mit einer Billion Parametern (Recheneinheiten) entwickeln.",
+      "source": "TechCrunch Startups",
+      "category": "Europa & Welt",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "title": "Augment sammelt 100 Millionen Dollar in Serie B ein",
+      "text": "Augment hat in einer Serie-B-Runde 100 Millionen Dollar erhalten. Das Geld soll in die Entwicklung des Produkts „Augie“ fließen. Mehr Details nennt die Quelle in der Überschrift nicht.",
+      "source": "Unite.AI",
+      "category": "Finanzierungen",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaERyMmdVV3lyNVBNeUZqRlVJYy1CRHh0Uko2UEtFRzlxNWJjOXRfX3h6ZjdQeFdYUHBjbF9tYjQ3aHRhUTdLeUdQbDhGcUJUMUdsSGh3YlhrUTVqdi1sWTFTcDVEOTIwamk3cUtvY3ZiSUwzdDh5Rl96N0pLZk43eU9DWVQ3S1NfdVE?oc=5"
+    }
   ],
   "entries": [
-    { "title": "Deepslate: Berliner Gründer bauen eigene KI-Sprachmodelle", "summary": "Zwei frühere Minecraft-Server-Programmierer fordern OpenAI und Google heraus. Zuletzt sammelten sie 7,7 Millionen Euro ein.", "url": "https://www.deutsche-startups.de/2026/11/30/zwei-minecraft-fans-greifen-die-ki-giganten-an/", "source": "deutsche-startups.de", "category": "Finanzierungen" },
-    { "title": "Quantum Systems steigt wohl zum Decacorn auf", "summary": "Laut deutsche-startups.de wird das Drohnen-Startup wohl mit über zehn Milliarden bewertet. Zudem geht es im Ticker um einen Sovereign Tech Equity Fund mit Milliarden für Europas Tech-Szene.", "url": "https://www.deutsche-startups.de/2026/11/30/reverse-pitches-nomerra-quantum-systems-a11-sovereign-tech-equity-fund/", "source": "deutsche-startups.de", "category": "Förderung & Politik" },
-    { "title": "Fünf neue Startups: Snap Fusion, RhymeQ, VIRIDION, Palary, kint", "summary": "deutsche-startups.de stellt fünf frisch gegründete Firmen vor, die man auf dem Radar haben sollte.", "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/", "source": "deutsche-startups.de", "category": "Gründungen & Produkte" },
-    { "title": "Sunrise Robotics: 40 Millionen Dollar von Atomico und Plural", "summary": "An der Runde beteiligen sich auch Atomico, Plural und Thomas Wolf.", "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/", "source": "Sifted", "category": "Finanzierungen" },
-    { "title": "Gründerszene: Ist Polen das bessere Deutschland?", "summary": "Ein Investor schildert, dass Anleger Polen heute anders sehen als andere osteuropäische Märkte. Thema sind günstigere Produktion und weniger Bürokratie.", "url": "https://www.businessinsider.de/gruenderszene/stichwort-wirtschaft-ist-polen-das-bessere-deutschland/9l6mmw9/", "source": "Gründerszene", "category": "Europa & Welt" },
-    { "title": "Rival Security sammelt 10 Millionen Dollar in Seed-Runde ein", "summary": "Das Cybersecurity-Startup verlässt den Stealth-Modus (die Phase ohne öffentliche Auftritte). Es baut KI-Agenten für erfolgsbasierte Sicherheit.", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTER3UlpnZVl1WmxRd0t1SXdyYlFZOWFIV2h1R1RTVlc3Nmd4MG5UU0tMdVlJRUtkZ2pPYTFqbzZkYXd6UnBNdmFEbzQ3U0NJVGp5OWNOMlNYMU90OXJYU3NnajN6ckc1cks5Mm5JU1pFZnVsLXpuaEVtQzdlRlVTZFRpTFdDOC0yeFh2RVRn?oc=5", "source": "Unite.AI", "category": "Finanzierungen" },
-    { "title": "Caelus Space sagt Gebäudeeinstürze aus dem All voraus", "summary": "Das Startup nutzt KI und Satellitenbilder, um winzige Verschiebungen an Gebäuden und Brücken zu erkennen.", "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/", "source": "TechCrunch Startups", "category": "Deep Tech & Forschung" },
-    { "title": "Paligo: Logistik-Startup erhält 1,5 Millionen Euro", "summary": "Das deutsche Unternehmen bekommt frisches Kapital.", "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaG5WSmZhalhNMDl6Y3hLUzhQUWk4eGdzVnhiUmZrTlJiZy1Xektvd21kdU9IQ01qZjFrSWh0RE5aVDNSdzlHUUNsdHRSVDJtRzh2R0E3YUIxaGs0Q09hZ290SlFRXzdCQjdseC00LTVadHJhVXRZakhJUWQwQ2pKcWQtZ1gyNGdXeEVXTmlRNG1UeGhK?oc=5", "source": "Trending Topics", "category": "Finanzierungen" },
-    { "title": "Signatur Biosciences: 5 Millionen Dollar für Brustkrebsdiagnostik", "summary": "Das Startup erhält Geld, um die Früherkennung weiterzuentwickeln.", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmo2V0NKeXZiNF9tLUJYZzVDZ19fN1JlZGQzUVRVVUdJNW1uWjd0czJiYWJwdHZXUW9sU1V0SGJpSW00NkNOSnYxVktELWlrc1Q2a3d3ek1MR25GZTZfSTlkSGhaRG5BbV9PZzhqdE90RENYSjVYRzI0UE5XM3QxZVV2eGVPVVV1ZDM2ZU1ndU5Kd0laX2JORmtTUGxYYi1SZHFEOEdZbEUwdw?oc=5", "source": "Startbase", "category": "Finanzierungen" },
-    { "title": "Fish & Founders 2026 in Hamburg: Termin, Ort, Programm", "summary": "Die Gründerfreunde haben Termin, Ort und Programm der Hamburger Startup-Veranstaltung veröffentlicht.", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tb1RNbmExY0xZbUdaM3doMG9aZTJDV1NQQ3kxZVNzZnFJUnhGdEYtbFdNMm04WGZzWWYzLXRwbVZGLTI1Um5kcG1zXzVTX0RMblcwVk1VN0lzcnZfLUlrR1hR?oc=5", "source": "Gründerfreunde", "category": "Hamburg & Norddeutschland" },
-    { "title": "Britische Seed-Investoren verschwinden", "summary": "Sifted beschreibt, warum in Großbritannien immer weniger Frühphasen-Investoren aktiv sind.", "url": "https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/", "source": "Sifted", "category": "Europa & Welt" }
+    {
+      "title": "Pure: 12,5 Millionen Dollar für Marktplatz für Edelmetalle",
+      "summary": "Das Start-up baut einen Online-Marktplatz für Edelmetalle, ähnlich wie es sie für Aktien gibt.",
+      "source": "TechCrunch Startups",
+      "category": "Finanzierungen",
+      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+    },
+    {
+      "title": "Khosla Ventures will mehr als 6 Milliarden Dollar einsammeln",
+      "summary": "Laut Meldungen bei der US-Börsenaufsicht plant der Investor drei neue Fonds.",
+      "source": "TechCrunch Startups",
+      "category": "Europa & Welt",
+      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    },
+    {
+      "title": "HEAT erhält 2,2 Millionen Euro",
+      "summary": "Das Start-up entwickelt industrielle Energiesysteme und bekommt neues Kapital.",
+      "source": "Startbase",
+      "category": "Finanzierungen",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT3JnZXM1dGNYVVlTWXBxREkzeWVSY2o1VjVpdnhKSFIxeUV4SmZ0MXlvYl9wdjZsNXkyV1k1N0V3V2pCQ1VLRTdNdUxLcktCand6TW5LajByQy01S2J5SUp2TXRsSGcyYUtTVXVRN1hudlIza1NhNTYwUm0xNng1a1FzRlFQWnlhWW5DeTRpdktNQWZKSDlKZUEyQQ?oc=5"
+    },
+    {
+      "title": "Nextesy schließt Seed-Runde über 10,4 Millionen Dollar ab",
+      "summary": "Das Start-up hat seine Seed-Finanzierung abgeschlossen. Die Summe liegt bei 10,4 Millionen Dollar.",
+      "source": "punkt4.info",
+      "category": "Finanzierungen",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3RsZTBkNFptY01TYjFDeENkYnI3MlhpUm1kUXhCelYwM29vNkIxNTJaOVZ3Y2hBWEJtOWdzbDVRUUZXSGVBRTZWNUtXZW1ibFBXQ3JESU01OG9yd1ZpekZVbnFHemp1dGRBT3FqbmZoY0E5TFE3Wk15eERJSVhYZ0p1TU45NHd6d1pSMGM0YWNjLXBzVnV0WmtZTlJpUWlDdGwyeUg5ZElMdnBLNFJV?oc=5"
+    },
+    {
+      "title": "Equinor-Tochter führt Serie B für Captura an",
+      "summary": "Die Risikokapital-Tochter des Energiekonzerns Equinor führt eine Runde über 20 Millionen Dollar für das US-Start-up Captura an.",
+      "source": "MarketScreener Schweiz",
+      "category": "Finanzierungen",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHlOREgwaTR4ZDhiZ0tNWkNkZFp5RmRRZGhxWTBPb3QzVmJRQTBxSXo2dEVwSmI4RmNKZVZrWlpsOS1hbWFFT2x5OEZtUENrbDE2OWZHRWdqcWV1NkFieXIxUV95R1RRMnhBS2hVSmk0cE1mbG9SS2lydEpxRUhHRTRCS0JrSXktWnJjLVE1ejQtUzI1OWttWTJiWU5FWmFKUmxVZ0N0UGl5am00NG9leE45WTF4eEk5R3JSbHRBU1IyYWZkc1NTRzlYZ1N4MG9Cc0hyTXJSQ3R1VjFuTF9YX1ZKR2Y3VjBFV1pHNUF3?oc=5"
+    },
+    {
+      "title": "Synature: Millionen für KI-Tiermonitoring",
+      "summary": "Das Start-up entwickelt KI zur Überwachung von Tieren und hat frisches Geld eingesammelt.",
+      "source": "Inside IT",
+      "category": "Finanzierungen",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnhQcEFCdUM4cjVUQWxUV3B5ZE82UHlrODJYQk1MRUVTVnNXY3FNMExVX1lfYV9IU3JpN2VidG85Ym1fN3drc3Y2V0RGVkE1ckktZzkzbmwtcUsydUtuRjlhOURHZUJiN2ZpR0tzZ2tZWTBhb0dQTWtHT2RCTXY5YjZpdDJISndqT1Ew?oc=5"
+    },
+    {
+      "title": "Initiativ: 4 Millionen Euro für Rohstoffhandel",
+      "summary": "Das Start-up will dem Rohstoffhandel seinen „Revolut-Moment“ bringen, also eine moderne Bank-App-Erfahrung.",
+      "source": "Sifted",
+      "category": "Europa & Welt",
+      "url": "https://sifted.eu/articles/initiativ-e4m-seed/"
+    },
+    {
+      "title": "Ex-DeepMind- und Meta-Forscher gründen neues KI-Labor",
+      "summary": "Ein Veteran des britischen Turing Institute baut ein neues KI-Labor auf, ehemalige Forscher von DeepMind und Meta schließen sich an.",
+      "source": "Sifted",
+      "category": "Deep Tech & Forschung",
+      "url": "https://sifted.eu/articles/devotion-labs-founding-team/"
+    },
+    {
+      "title": "JobRad-Gründer startet Veluto",
+      "summary": "Ulrich Prediger, Gründer von JobRad, hat ein neues Unternehmen namens Veluto gestartet. Außerdem meldet der Ticker die Insolvenz von Waku Robotics und das Aus für NLND bei Philip Morris.",
+      "source": "deutsche-startups.de",
+      "category": "Gründungen & Produkte",
+      "url": "https://www.deutsche-startups.de/2026/12/01/venture-capital-veluto-ulrich-prediger-waku-robotics-philip-morris-nlnd/"
+    },
+    {
+      "title": "Fünf neue Start-ups: Entrox, Echory, Vinishu, nebify, Tox-help",
+      "summary": "Die tägliche Vorstellung frisch gegründeter Firmen nennt diese fünf Namen.",
+      "source": "deutsche-startups.de",
+      "category": "Gründungen & Produkte",
+      "url": "https://www.deutsche-startups.de/2026/12/01/5-neue-startups-entrox-systems-echory-vinishu-nebify-tox-help/"
+    },
+    {
+      "title": "Uni macht Ausgründungen mit neuem Label sichtbar",
+      "summary": "Eine Hochschule führt ein Startup-Label ein, das Firmen sichtbar macht, die aus der Forschung entstanden sind.",
+      "source": "idw",
+      "category": "Förderung & Politik",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80bjRXdTdOeGNMX2JxRHZmdkM5U3hlbDU1dFFscElRX21QcVQtVXVUckx4UHRQa21YV045Q2lyaFc1M3JCR2E5NW4xMA?oc=5"
+    }
   ]
 }
