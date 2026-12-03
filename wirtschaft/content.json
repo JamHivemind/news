@@ -1,114 +1,43 @@
 {
-  "date": "2026-12-02",
-  "intro": "Ford beendet 2028 die Autoproduktion in Köln, 2.300 Jobs fallen weg. Die Koalition hat sich im Rentenstreit auf einen Kompromiss geeinigt, in der Eurozone sinkt die Inflation auf 3,7 Prozent.",
+  "date": "2026-12-03",
+  "intro": "Die Koalition einigt sich auf einen Spritpreisdeckel und auf die Rente, beide Pläne stoßen aber auf Kritik. Ford beendet 2028 die Autoproduktion in Köln, und Börsen-Legende Warren Buffett ist gestorben.",
   "top": [
     {
-      "title": "Ford beendet 2028 die Autoproduktion in Köln",
-      "text": "Der US-Autobauer stellt seine Fahrzeugproduktion in Köln 2028 ein. Rund 2.300 Stellen sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet nach etwa 100 Jahren die Ford-Produktion in Deutschland. Für Köln ist das ein harter Schlag, die Gewerkschaft fordert Ersatzproduktion.",
-      "source": "tagesschau Wirtschaft",
-      "category": "Unternehmen",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
-    },
-    {
-      "title": "Rentenstreit: Koalition einigt sich auf Kompromiss",
-      "text": "Im Streit um die Rente gibt es überraschend einen Kompromiss. Der abschlagsfreie Ruhestand nach 45 Versicherungsjahren soll künftig erst später möglich sein. Ökonomen sind skeptisch: Die Chefin der Wirtschaftsweisen nennt den Kompromiss eine „Bankrotterklärung“. Ob die Lösung trägt, ist offen.",
+      "title": "Spritpreisdeckel kommt, auch für Autobahntankstellen",
+      "text": "Die Koalition hat sich in letzter Minute auf eine Preisobergrenze für Kraftstoff geeinigt. Sie soll zum Jahresbeginn den Tankrabatt ablösen und gilt nach Spiegel-Informationen auch an Autobahntankstellen. Die Entlastung fällt klein aus: Laut Spiegel spart ein Autofahrer rechnerisch nur 10 bis 15 Euro im Jahr. Die Mineralölwirtschaft ist verärgert.",
+      "url": "https://www.spiegel.de/wirtschaft/spritpreisdeckel-nachschaerfung-bringt-autofahrern-laut-modellrechnung-10-bis-15-euro-im-jahr-a-9dff5dd6-e1be-4c86-a767-d011d13f035d#ref=rss",
       "source": "Spiegel Wirtschaft",
-      "category": "Arbeit & Soziales",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502#ref=rss"
+      "category": "Energie"
     },
     {
-      "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
-      "text": "Die Teuerung in der Eurozone ist im November gesunken, weil sich die Energiemärkte beruhigt haben. Die Länder entwickeln sich dabei sehr unterschiedlich. Das macht der Europäischen Zentralbank (EZB) die Zinspolitik schwerer, denn ein Zins muss für alle Länder gelten. In Deutschland liegt die Rate mit 2,6 Prozent niedriger.",
+      "title": "Rentenkompromiss der Koalition stößt auf scharfe Kritik",
+      "text": "Union und SPD haben sich im Streit um die „Rente mit 63“ geeinigt, die Rentenreform ist damit auf der Zielgeraden. Ökonomen kritisieren die Einigung scharf, die Arbeitgeber sprechen von einem „faulen Kompromiss“. Die Sorge: Die Reform löse die langfristigen Finanzprobleme der Rente nicht.",
+      "url": "https://www.spiegel.de/wirtschaft/rente-oekonomen-kritisieren-plaene-der-koalition-scharf-a-1940cfe6-16c2-4d12-910f-e8269f33d8a8#ref=rss",
+      "source": "Spiegel Wirtschaft",
+      "category": "Arbeit & Soziales"
+    },
+    {
+      "title": "Ford beendet 2028 die Autoproduktion in Köln",
+      "text": "Ford will ab 2028 in Köln keine Autos mehr bauen, damit endet die Fahrzeugproduktion des Konzerns in Deutschland. Rund 2.300 Stellen fallen weg. Die Politik zeigt sich bestürzt, die IG Metall kündigt Widerstand an. Für die Region Köln geht ein Stück Industriegeschichte zu Ende.",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
       "source": "tagesschau Wirtschaft",
-      "category": "Zinsen & Geldpolitik",
-      "tipp": "Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember vorliegen. Mieter sollten darauf achten.",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html"
+      "category": "Unternehmen"
     }
   ],
   "entries": [
-    {
-      "title": "Lufthansa und Flugbegleiter einigen sich",
-      "summary": "Nach mehreren Streiks ist der Tarifkonflikt mit der Gewerkschaft UFO beendet. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
-      "source": "tagesschau Wirtschaft",
-      "category": "Arbeit & Soziales",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html"
-    },
-    {
-      "title": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
-      "summary": "Junge Menschen haben es bei der Jobsuche schwerer. Nicht nur KI spielt dabei eine Rolle.",
-      "source": "tagesschau Wirtschaft",
-      "category": "Arbeit & Soziales",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html"
-    },
-    {
-      "title": "Peking greift in die Aktienmärkte ein",
-      "summary": "Chinas Börsenkurse fallen seit fünf Monaten. Die Führung hat nun ungewöhnlich in den Markt eingegriffen, weitere Schritte könnten folgen.",
-      "source": "tagesschau Wirtschaft",
-      "category": "Börse & Märkte",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html"
-    },
-    {
-      "title": "Lagarde soll Weltwirtschaftsforum leiten",
-      "summary": "EZB-Chefin Christine Lagarde soll laut Berichten Präsidentin des Weltwirtschaftsforums werden. Die Wahl ist am Freitag.",
-      "source": "Spiegel Wirtschaft",
-      "category": "Zinsen & Geldpolitik",
-      "url": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss"
-    },
-    {
-      "title": "Pflegeheim könnte bis 2035 bis zu 5.300 Euro im Monat kosten",
-      "summary": "Laut Barmer-Report könnte der Eigenanteil so stark steigen. Die geplante Reform bremst den Anstieg allenfalls.",
-      "source": "Spiegel Wirtschaft",
-      "category": "Arbeit & Soziales",
-      "url": "https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss"
-    },
-    {
-      "title": "IWF rät Europa zu lockererem Kündigungsschutz",
-      "summary": "Entlassungen und Insolvenzen sollten leichter werden, damit die Wirtschaft schneller wächst. Das gelte auch für die Autoindustrie.",
-      "source": "Spiegel Wirtschaft",
-      "category": "Politik & Handel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8#ref=rss"
-    },
-    {
-      "title": "Mercedes und Nissan verkaufen ihr Werk in Mexiko",
-      "summary": "Käufer ist ein neuer Konkurrent aus Vietnam. Das gemeinsame Werk hatte große Pläne, die sich offenbar nicht erfüllten.",
-      "source": "FAZ Wirtschaft",
-      "category": "Unternehmen",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/mercedes-benz-und-nissan-verkaufen-werk-in-mexiko-an-vinfast-201734087.html"
-    },
-    {
-      "title": "Erste Großprojekte bekommen Netzanschluss",
-      "summary": "54 Projekte haben einen Zuschlag für einen Stromanschluss erhalten. Viele andere müssen weiter warten, Anschlüsse sind vielerorts knapp.",
-      "source": "FAZ Wirtschaft",
-      "category": "Energie",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/uebertragungsnetzbetreiber-vergeben-erste-plaetze-nach-reifegradverfahren-201732026.html"
-    },
-    {
-      "title": "Sorge um Gaspreise: Speicher niedrig gefüllt",
-      "summary": "Die Gasspeicher sind schwach gefüllt, die Wirtschaft fürchtet stark steigende Preise. Ein Covestro-Aufsichtsrat fordert Fracking. Bisherige Maßnahmen helfen laut Bericht für diesen Winter nicht.",
-      "source": "Handelsblatt",
-      "category": "Energie",
-      "url": "https://www.handelsblatt.com/politik/deutschland/gasversorgung-unglaublich-hohe-gaspreise-koennten-zu-einem-problem-werden/100273997.html"
-    },
-    {
-      "title": "Ölpreise sinken – Folgen für Sprit und Heizöl",
-      "summary": "Der Iran-Krieg hatte den Ölpreis in diesem Jahr steigen lassen. Zuletzt hat sich die Lage etwas entspannt.",
-      "source": "Handelsblatt",
-      "category": "Energie",
-      "url": "https://www.handelsblatt.com/politik/deutschland/energie-oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat/100274306.html"
-    },
-    {
-      "title": "BMW zahlt 24 Millionen Dollar wegen umgangener Zölle",
-      "summary": "Laut US-Justizministerium gab BMW Mexiko fälschlich als Herkunftsland von Teilen an und verschwieg chinesisches Aluminium.",
-      "source": "Handelsblatt",
-      "category": "Politik & Handel",
-      "url": "https://www.handelsblatt.com/mobilitaet/motor/autobauer-us-justizministerium-bmw-zahlt-knapp-24-millionen-dollar-strafe-wegen-umgangener-zoelle/100274285.html"
-    },
-    {
-      "title": "Sparkassen starten Google Pay",
-      "summary": "Kunden können ihre Sparkassen-Card jetzt in Google Wallet hinterlegen. Apple Pay gibt es dort seit 2019.",
-      "source": "Handelsblatt",
-      "category": "Unternehmen",
-      "url": "https://www.handelsblatt.com/technik/it-internet/digitales-bezahlen-jahrelanges-warten-vorbei-sparkassen-starten-google-pay/100274320.html"
-    }
+    {"title": "Börsen-Legende Warren Buffett ist tot", "summary": "Der US-Investor starb mit 96 Jahren. Mit seiner Anlagestrategie „Value Investing“, dem Kauf unterbewerteter Aktien, machte er Berkshire Hathaway zu einer Rendite-Maschine.", "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html", "source": "tagesschau Wirtschaft", "category": "Börse & Märkte"},
+    {"title": "Inflation im Euroraum sinkt auf 3,7 Prozent", "summary": "Die Teuerung ist im November leicht gefallen, bleibt aber hoch. Für Verbraucher bedeutet das weiter spürbar steigende Preise.", "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html", "source": "tagesschau Wirtschaft", "category": "Konjunktur"},
+    {"title": "Deutschland boomt, Frankreich schrumpft", "summary": "Die Einkaufsmanagerindizes, eine Umfrage unter Unternehmen zur Geschäftslage, zeigen laut AktienCheck die größte Konjunktur-Kluft zwischen beiden Ländern seit sechs Jahren.", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHcwTmwwekhfQjg3VlhxVElZM0FVMmtYdnlOZEpKSXNXZEtyT19tWDhLWHVWa2dUVWJPaWVlRjJvSTBXY2loOU5LN1l2d3F4c0Z6dmZta1dMWTVrQ0dTWGRCellJWFdRTVI0YlhBUEMzQlJVX2JjZE9PUW52UEg5N2o3SGRzMEJac1VSeEtqZTBSVE4zWDNmZXMwWHFIMFpCSDJmWFkwbUMtZw?oc=5", "source": "AktienCheck.de", "category": "Konjunktur"},
+    {"title": "DAX schließt erneut im Plus", "summary": "Nach einem schwachen November hat der deutsche Aktienmarkt wieder Fahrt aufgenommen.", "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html", "source": "tagesschau Wirtschaft", "category": "Börse & Märkte"},
+    {"title": "Salesforce enttäuscht mit dem Ausblick", "summary": "Trotz Rekordquartal erwartet der Softwarekonzern ein schwächeres Schlussquartal als von Analysten erhofft. Die Anleger an der Wall Street reagieren mit deutlichen Kursverlusten.", "url": "https://www.handelsblatt.com/technik/it-internet/software-salesforce-trotz-rekordquartal-mit-enttaeuschendem-ausblick/100274598.html", "source": "Handelsblatt", "category": "Unternehmen"},
+    {"title": "Union und SPD wollen das Stromsystem umbauen", "summary": "Erneuerbare Energien sollen bald ohne Förderung auskommen, die Netze sollen effizienter genutzt werden. Das sind die Kernpunkte des Energiepakets der Koalition.", "url": "https://www.spiegel.de/wirtschaft/soziales/energie-so-wollen-cdu-csu-und-spd-das-deutsche-stromsystem-umgebauen-a-690f1210-6557-4728-a246-6687b46f0abb#ref=rss", "source": "Spiegel Wirtschaft", "category": "Energie"},
+    {"title": "Solarförderung für Dachanlagen bleibt wohl", "summary": "Die feste Einspeisevergütung über 20 Jahre für neue kleine Dachanlagen soll voraussichtlich fortgesetzt werden, allerdings nur unter Bedingungen.", "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eeg-novelle-cdu-und-spd-einigen-sich-auf-befristete-solarfoerderung-201734510.html", "source": "FAZ Wirtschaft", "category": "Energie"},
+    {"title": "Gasspeicher nur noch zur Hälfte gefüllt", "summary": "NIUS erklärt, warum die Speicher so leer sind und welche Folgen ein kalter Winter für die Preise hätte. Laut n-tv kauft Deutschland derzeit mehr Gas ein als die Nachbarn.", "url": "https://nius.de/energie/gasspeicher-aktueller-fuellstand-26-27", "source": "NIUS", "category": "Energie"},
+    {"title": "Materialmangel bremst die Elektroindustrie", "summary": "Laut n-tv wird fehlendes Material für die Branche zum Problem und gefährdet den Aufschwung.", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnBpZ0JIcUs2b2NlM1JzcF9zUlVMTXJUNVkzWGozOFVNUWJPNVNkSzkwNjdVSUlNR184Rk9SU3dRbEFuQV80WV9JcW9KUkJpVWJya2xPU1I5VVg5RzlCOUxRb3lhbHJ6d1pjS19LaUZYWkRLd3MwNTZjX01UWk16X0Q4VTRUeUdZVnlqbV9VOWV0cWNKX19oUUJHQzlpMHdJZFk0b214UUM1RjYtMEE?oc=5", "source": "n-tv.de", "category": "Konjunktur"},
+    {"title": "Pflegereform ab 2027: Das sollten Betroffene noch 2026 erledigen", "summary": "Höhere Schwellen für Pflegegrade und kein Entlastungsbetrag mehr bei Pflegegrad 1 sind zwei der geplanten Änderungen. Das Handelsblatt erklärt, was Betroffene vor dem Jahreswechsel tun sollten.", "url": "https://www.handelsblatt.com/technik/medizin/pflegeneuordnungsgesetz-reform-naht-was-pflegebeduerftige-besser-noch-2026-erledigen/100274627.html", "source": "Handelsblatt", "category": "Arbeit & Soziales"},
+    {"title": "Aurubis: Rekorddividende, aber halbierter Aktienkurs", "summary": "Seit Juni hat sich der Kurs des Hamburger Kupferkonzerns halbiert. Die FAZ fragt, ob die goldenen Zeiten vorbei sind oder nur eine Verschnaufpause bevorsteht.", "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aurubis-kursabsturz-trotz-glaenzender-kupfernachfrage-201737786.html", "source": "FAZ Wirtschaft", "category": "Unternehmen"},
+    {"title": "EU-Parlament will Industrie bei Klimavorgaben entlasten", "summary": "Energieintensive Unternehmen sollen weniger strenge Vorgaben bekommen. Hintergrund ist das Scheitern der Klimakonferenz von Antalya.", "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html", "source": "FAZ Wirtschaft", "category": "Politik & Handel"},
+    {"title": "Kreditkosten für Unternehmen im Euroraum stabil", "summary": "Laut Bundesbank blieb der Indikator für die Kosten neuer Unternehmenskredite im Oktober mit 3,91 Prozent weitgehend unverändert.", "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/mfi-zinsstatistik-fuer-den-euroraum-oktober-2026-959144", "source": "Bundesbank", "category": "Zinsen & Geldpolitik"},
+    {"title": "KfW-Verwaltungsrat lehnt Klingbeils Haushaltsplan ab", "summary": "Der Verwaltungsrat der Förderbank lehnt eine geplante Maßnahme von Finanzminister Lars Klingbeil zur Entlastung des Bundeshaushalts ab, berichtet NIUS.", "url": "https://nius.de/politik/kfw-verwaltungsrat-lehnt-geplante-haushaltsverschiebung-von-lars-klingbeil-ab", "source": "NIUS", "category": "Politik & Handel"}
   ]
 }
