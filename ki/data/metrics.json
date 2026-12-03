@@ -99,10 +99,6 @@
  "stocks": {
   "NVDA": [
    [
-    "2026-09-02",
-    224.41
-   ],
-   [
     "2026-09-03",
     228.45
    ],
@@ -349,13 +345,13 @@
    [
     "2026-12-01",
     156.67
+   ],
+   [
+    "2026-12-02",
+    151.72
    ]
   ],
   "MSFT": [
-   [
-    "2026-09-02",
-    496.82
-   ],
    [
     "2026-09-03",
     510.12
@@ -603,13 +599,13 @@
    [
     "2026-12-01",
     475.46
+   ],
+   [
+    "2026-12-02",
+    476.54
    ]
   ],
   "GOOGL": [
-   [
-    "2026-09-02",
-    337.12
-   ],
    [
     "2026-09-03",
     342.48
@@ -857,13 +853,13 @@
    [
     "2026-12-01",
     299.98
+   ],
+   [
+    "2026-12-02",
+    291.63
    ]
   ],
   "META": [
-   [
-    "2026-09-02",
-    592.85
-   ],
    [
     "2026-09-03",
     610.68
@@ -1111,6 +1107,10 @@
    [
     "2026-12-01",
     647.97
+   ],
+   [
+    "2026-12-02",
+    646.3
    ]
   ]
  },
@@ -1123,41 +1123,41 @@
  "hf": [
   {
    "id": "Amazon-FMR/Ergo",
-   "likes": 1127,
+   "likes": 1675,
    "downloads": 3035,
    "task": "text-generation"
   },
   {
-   "id": "thinkingmachines/Inkling-2-Mini",
-   "likes": 7214,
-   "downloads": 286752,
-   "task": "image-text-to-text"
-  },
-  {
    "id": "baidu/Unlimited-SVG",
-   "likes": 1106,
+   "likes": 1373,
    "downloads": 5610,
    "task": "image-text-to-text"
   },
   {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "likes": 3911,
+   "downloads": 286752,
+   "task": "image-text-to-text"
+  },
+  {
    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "likes": 1173,
+   "likes": 1085,
    "downloads": 881090,
    "task": "text-generation"
   },
   {
    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "likes": 630,
+   "likes": 568,
    "downloads": 5452,
    "task": "image-to-image"
   },
   {
-   "id": "SulphurAI/Sulphur-3",
-   "likes": 1650,
-   "downloads": 1105896,
-   "task": ""
+   "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "likes": 458,
+   "downloads": 230289,
+   "task": "text-generation"
   }
  ],
- "updated": "2026-12-02T11:27:30.731Z",
+ "updated": "2026-12-03T04:06:50.536Z",
  "updatedDay": "2026-11-06"
 }
