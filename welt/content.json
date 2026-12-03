@@ -1,290 +1,75 @@
 {
-  "date": "2026-12-02",
-  "intro": "Estland hat alle Grenzübergänge nach Russland geschlossen, Russland greift in der Ukraine gezielt Brücken an. In Spanien wirkt der Rechtsruck nach, Kim Jong Un wird in Peking empfangen.",
+  "date": "2026-12-03",
+  "intro": "Russland greift die Ukraine schwer an, in Kiew wird sogar die deutsche Botschaft beschädigt. Die Nato streitet, wie sie auf die Luftraumverletzungen reagieren soll, und am Persischen Golf eskaliert der Konflikt zwischen Iran und den USA.",
   "regionen": {
-    "Europa": "Estland riegelt die Grenze zu Russland ab, Deutschland sichert mit Eurofightern den Luftraum im Baltikum. In Spanien tritt Sánchez als Parteichef zurück, Polens Präsident blockiert ein liberaleres Abtreibungsrecht.",
-    "Nahost": "Israelische Siedler greifen im Westjordanland Kirchen an, ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Zum Iran-Krieg sieht der UN-Chef laut Reuters einen Deal als möglich.",
-    "Asien": "Kim Jong Un ist zum ersten Staatsbesuch in China und wird von Xi mit militärischen Ehren empfangen. Indiens Unterhaus billigt eine Vergrößerung des Parlaments.",
-    "Amerika": "Die US-Demokraten wählen Chuck Schumer zum künftigen Mehrheitsführer im Senat. Ein Sturm bringt Los Angeles Überschwemmungsgefahr, ein US-Gericht stoppt die Auktion von Tiefseebergbau-Lizenzen.",
-    "Afrika": "Bei einem Bootsunglück vor Mauretanien sterben mindestens 100 Migranten. Kapstadt beschränkt wegen El Niño den Wasserverbrauch."
+    "Europa": "Russische Drohnen und Raketen treffen Kiew und Charkiw, und die Nato ist uneins über die Antwort. Estland schließt seine Grenzübergänge zu Russland, Spanien steht nach der Wahl vor einem Regierungswechsel.",
+    "Nahost": "In der Straße von Hormus greift Iran laut Berichten Schiffe an, der Streit mit den USA spitzt sich zu. Im Libanon wächst der Druck auf die Hisbollah, im Westjordanland brennen Kirchen, und im Gazastreifen setzt ein Sturm Zeltlager unter Wasser.",
+    "Asien": "Kim Jong Un ist zum ersten Staatsbesuch in Peking, beide Länder versprechen engere Beziehungen. Indien will sein Parlament deutlich vergrößern, die Opposition kritisiert das.",
+    "Amerika": "In den USA wird der Nvidia-Chef im Kongress befragt, die Demokraten bestätigen Chuck Schumer als Senatsführer. Brasiliens Wirtschaft schrumpft erstmals seit 2021.",
+    "Afrika": "Vor Mauretanien ist ein Boot mit Hunderten Menschen an Bord verunglückt, nach Medienberichten sind mehr als 100 Menschen gestorben. Kenia hat mit der kommerziellen Ölförderung begonnen."
   },
   "top": [
     {
-      "title": "Russland greift ukrainische Brücken massiv an",
-      "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen zeitweise geteilt. Laut BBC trafen die Angriffe tagsüber eine wichtige Brücke, in Kiew starben fünf Menschen.",
+      "title": "Russische Drohne schlägt nahe deutscher Botschaft in Kiew ein",
+      "text": "Russland hat die Ukraine erneut schwer angegriffen. In Kiew explodierte eine Drohne in der Nähe der deutschen Botschaft, die Scheiben gingen zu Bruch, in der Botschaft wurde laut FAZ niemand verletzt. Laut tagesschau starben allein in Kiew mindestens acht Menschen, in Charkiw traf es einen Busbahnhof mit mindestens sechs Toten. Die BBC nennt unter Berufung auf Behörden 25 Tote im ganzen Land.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "source": "tagesschau",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
-      "ort": {
-        "name": "Kiew",
-        "lat": 50.45,
-        "lon": 30.52
-      },
+      "ort": { "name": "Kiew", "lat": 50.45, "lon": 30.52 },
+      "hamburg": "Deutschland stellt laut WELT zusätzlich rund 273 Millionen Euro für Luftabwehrraketen und Rüstungsgüter für die Ukraine bereit.",
       "stimmen": [
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-estland-schliesst-grenzuebergaenge-nach-russland-ld.10021245"
-        }
-      ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html"
+        { "source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/russische-drohne-stuerzt-vor-deutscher-botschaft-in-kyjiw-ab-a-ebf3c1bc-7ac5-4050-84f0-2a86859a50dc#ref=rss" },
+        { "source": "BBC", "richtung": "mitte", "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss" },
+        { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/video6b106eeb406e8c051a3bdbd9/das-zeigt-die-ruchlosigkeit-mit-der-putin-vorgeht-johann-wadephul-verurteilt-angriff-auf-kiew.html" }
+      ]
     },
     {
-      "title": "Estland schließt die Grenze zu Russland",
-      "text": "Estland hat seine letzten Grenzübergänge nach Russland für Fußgänger und Autos geschlossen. Das Land begründet den Schritt mit Sabotage und der Bedrohung aus Russland. Für Familien in der Grenzregion, etwa in Narva, hat das spürbare Folgen. Deutschland sichert bis März 2027 mit fünf Eurofightern den Luftraum über dem Baltikum.",
-      "source": "Spiegel",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Narva, Estland",
-        "lat": 59.38,
-        "lon": 28.19
-      },
-      "hamburg": "Die Bundeswehr ist mit Eurofightern in Estland im Einsatz und Verteidigungsminister Pistorius besucht die Panzerbrigade in Litauen, die Sicherheit an der Nato-Ostflanke betrifft Deutschland direkt.",
-      "stimmen": [
-        {
-          "source": "Reuters",
-          "richtung": "mitte",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/"
-        },
-        {
-          "source": "taz",
-          "richtung": "links",
-          "url": "https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/"
-        }
-      ],
-      "url": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f#ref=rss"
-    },
-    {
-      "title": "Spanien: Sánchez tritt nach Wahlniederlage als Parteichef zurück",
-      "text": "Der abgewählte Regierungschef Pedro Sánchez zieht die Konsequenzen: Er gibt den Vorsitz der Sozialisten und sein Abgeordnetenmandat ab. Wahlsieger ist die konservative Volkspartei (PP) von Alberto Núñez Feijóo. Sie braucht wohl die rechte Vox-Partei für eine Regierung, bei der die extreme Rechte erstmals seit 51 Jahren mitregieren könnte.",
+      "title": "Nato-Außenminister streiten über Abschüsse russischer Raketen",
+      "text": "Die Nato-Außenminister beraten in Brüssel über die wachsende Zahl russischer Luftraumverletzungen und Sabotageakte. Einig sind sie sich in der Sorge vor einer Ausweitung des Krieges, US-Außenminister Rubio warnt davor ausdrücklich. Uneins sind sie bei der Frage, ob russische Raketen schon über der Ukraine abgeschossen werden sollen, bevor sie Nato-Gebiet erreichen.",
+      "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
       "source": "tagesschau",
-      "category": "Europa",
+      "category": "Weltpolitik",
       "art": "politik",
-      "ort": {
-        "name": "Madrid",
-        "lat": 40.42,
-        "lon": -3.7
-      },
-      "hamburg": "Feijóo bekennt sich laut FAZ zur Ukraine-Hilfe, für Deutschland als Partner in der EU ist das ein wichtiges Signal.",
+      "ort": { "name": "Brüssel", "lat": 50.85, "lon": 4.35 },
+      "hamburg": "Deutsche Soldaten sind in Litauen stationiert, und die Luftwaffe überwacht mit fünf Eurofightern in Estland wieder den Luftraum im Baltikum.",
       "stimmen": [
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/mit-sanchez-wahlniederlage-stirbt-auch-die-letzte-bastion-der-europaeischen-sozialdemokratie-ld.10078566"
-        }
-      ],
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html"
+        { "source": "taz", "richtung": "links", "url": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/" },
+        { "source": "BBC", "richtung": "mitte", "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss" },
+        { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/article6b0fe4002b2d12c57f5d4089/ukraine-krieg-wir-sehen-anzeichen-rubio-warnt-vor-ausweitung-des-kriegs-auf-nato-gebiet.html" }
+      ]
+    },
+    {
+      "title": "Iran will die US-Seeblockade brechen",
+      "text": "Iran will nach Spiegel-Informationen die Seeblockade der USA durchbrechen. Israels Premier Netanjahu dränge auf weitere Angriffe, US-Präsident Trump scheine aber keinen neuen Irankrieg zu wollen. Die NZZ berichtet von fast täglichen Explosionen an Öltankern, und Iran droht damit, die Energieinfrastruktur in der Region zu zerstören.",
+      "url": "https://www.spiegel.de/ausland/iran-will-die-seeblockade-der-usa-brechen-es-droht-eine-neue-eskalation-a-853e795c-998f-4413-809c-dd884b28d3f8#ref=rss",
+      "source": "Spiegel",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": { "name": "Straße von Hormus", "lat": 26.57, "lon": 56.25 },
+      "hamburg": "Benzin und Diesel bleiben laut WELT teuer, obwohl wieder mehr Öl die Meerenge passiert. Ab Januar soll in Deutschland der Spritpreisdeckel den auslaufenden Tankrabatt ablösen.",
+      "stimmen": [
+        { "source": "Reuters", "richtung": "mitte", "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3?oc=5" },
+        { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/article6b10a8da901e76113b465807/bericht-der-new-york-times-kaempfe-in-der-strasse-von-hormus-eskalieren-iran-greift-schiffe-und-us-drohnen-an.html" },
+        { "source": "NZZ", "richtung": "rechts", "url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246" }
+      ]
     }
   ],
   "entries": [
-    {
-      "title": "Kim Jong Un zu Staatsbesuch in Peking",
-      "summary": "Nordkoreas Machthaber wird in China mit militärischen Ehren empfangen. Für Nordkorea ist das ein diplomatischer Erfolg, offen ist, was Peking davon hat.",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Peking",
-        "lat": 39.9,
-        "lon": 116.41
-      },
-      "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
-    },
-    {
-      "title": "Siedler greifen Kirchen im Westjordanland an",
-      "summary": "Zwei Kirchen, ein Kloster und das Auto eines Pfarrers wurden angegriffen. Israel versprach Hilfe bei der Verfolgung der Täter und Geld für Reparaturen.",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Westjordanland",
-        "lat": 31.95,
-        "lon": 35.25
-      },
-      "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html"
-    },
-    {
-      "title": "UN-Bericht: Kriegsverbrechen im Libanon",
-      "summary": "Der Bericht nennt Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel weist die Vorwürfe zurück. Laut BBC nennt der Bericht auch die Hisbollah.",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Beirut, Libanon",
-        "lat": 33.89,
-        "lon": 35.5
-      },
-      "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html"
-    },
-    {
-      "title": "UN-Chef sieht im Iran-Krieg einen Deal als möglich",
-      "summary": "UN-Generalsekretär Guterres nennt den US-Angriff auf Iran eine Fehleinschätzung, hält aber eine Einigung für möglich.",
-      "source": "Reuters",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Teheran, Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      },
-      "hamburg": "Der Iran-Krieg hat laut Handelsblatt die Ölpreise in diesem Jahr steigen lassen, zuletzt entspannte sich die Lage etwas.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3d3di1wY0lXeVEwUHVOc0JpQUQxNlp3WUFOMWlVWFdNYXgtbTFOa1lJMzB3RHhieGQ3M0N4akVnYVpNMFVNc1hMMUN3SzhOSEQ1OUNRX2hDenU1M3VyQWpBd1NNV3h4eFptX2xCNXR4SlJ4aDFrU2RzUFkyUDcxVmYzU2syaFRINjhMUnI0U0F3Zm9UejBB?oc=5"
-    },
-    {
-      "title": "Mindestens 100 Tote bei Bootsunglück vor Mauretanien",
-      "summary": "Ein Boot mit Migranten ist vor der Küste Mauretaniens gesunken. Es startete im Senegal, die Route zu den Kanaren wird stark genutzt. Die BBC nennt über 220 Tote.",
-      "source": "tagesschau",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Mauretanien",
-        "lat": 18.09,
-        "lon": -15.98
-      },
-      "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html"
-    },
-    {
-      "title": "Sturm in Los Angeles: Überschwemmungsgefahr",
-      "summary": "Es wird mehr Regen erwartet als sonst im ganzen Dezember. Erste Häuser wurden evakuiert, Stromausfälle sind möglich.",
-      "source": "tagesschau",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Los Angeles, USA",
-        "lat": 34.05,
-        "lon": -118.24
-      },
-      "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html"
-    },
-    {
-      "title": "Kapstadt spart Wasser wegen El Niño",
-      "summary": "Eine weitere südafrikanische Metropole beschränkt den Wasserverbrauch. Eine Studie sieht einen Zusammenhang zwischen „Super-El-Niño“ und dem Klimawandel.",
-      "source": "Deutschlandfunk",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Kapstadt, Südafrika",
-        "lat": -33.92,
-        "lon": 18.42
-      },
-      "url": "https://www.deutschlandfunk.de/auch-kapstadt-beschraenkt-verbrauch-von-wasser-wegen-el-ni-o-102.html"
-    },
-    {
-      "title": "Polens Präsident blockiert liberaleres Abtreibungsrecht",
-      "summary": "Karol Nawrocki legt Veto gegen ein Gesetz zur teilweisen Entkriminalisierung ein. Polens Abtreibungsgesetze zählen zu den strengsten in Europa.",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Warschau, Polen",
-        "lat": 52.23,
-        "lon": 21.01
-      },
-      "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html"
-    },
-    {
-      "title": "US-Demokraten wählen Schumer zum Senats-Mehrheitsführer",
-      "summary": "Der 76-Jährige setzt sich in einer Kampfabstimmung durch und führt ab Januar die Mehrheit im Senat.",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Washington, USA",
-        "lat": 38.91,
-        "lon": -77.04
-      },
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html"
-    },
-    {
-      "title": "US-Gericht stoppt Auktion für Tiefseebergbau",
-      "summary": "Eine Richterin in Hawaii untersagt den Verkauf von Lizenzen zum Abbau von Manganknollen im Pazifik. Trump hatte sich zuvor über ein Verbot hinweggesetzt.",
-      "source": "tagesschau",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Honolulu, USA",
-        "lat": 21.31,
-        "lon": -157.86
-      },
-      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html"
-    },
-    {
-      "title": "Über 3.200 Migranten in vier Tagen auf Kreta",
-      "summary": "Die wichtigsten Unterkünfte sind voll, Behörden müssen kurzfristig neue Plätze schaffen.",
-      "source": "WELT",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Kreta, Griechenland",
-        "lat": 35.24,
-        "lon": 24.81
-      },
-      "url": "https://www.welt.de/politik/ausland/video6b0e54f039eb86163fa247d7/griechenland-tausende-migranten-kommen-in-kurzer-zeit-auf-kreta-an-unterkuenfte-ueberfuellt.html"
-    },
-    {
-      "title": "Zypern erfüllt Bedingungen für Schengen-Beitritt",
-      "summary": "Nach Einschätzung der EU-Kommission kann die Insel in den grenzkontrollfreien Schengen-Raum aufgenommen werden.",
-      "source": "Deutschlandfunk",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Nikosia, Zypern",
-        "lat": 35.19,
-        "lon": 33.38
-      },
-      "url": "https://www.deutschlandfunk.de/eu-kommission-zypern-erfuellt-bedingungen-fuer-schengen-beitritt-102.html"
-    },
-    {
-      "title": "Äthiopien und Eritrea: droht Krieg am Roten Meer?",
-      "summary": "Äthiopiens Regierung liebäugelt laut NZZ damit, das Nachbarland anzugreifen, um einen Meereszugang zu bekommen. Die Gefechte konzentrieren sich auf einen Ort, der schon einmal Zentrum eines Grenzkriegs war.",
-      "source": "NZZ",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Asmara, Eritrea",
-        "lat": 15.34,
-        "lon": 38.93
-      },
-      "hamburg": "Das Rote Meer gehört zu den wichtigen Schifffahrtsrouten nach Europa, auch für den Hamburger Hafen.",
-      "url": "https://www.nzz.ch/international/aethiopien-und-eritrea-hat-der-neue-krieg-am-roten-meer-begonnen-ld.10078440"
-    },
-    {
-      "title": "Rotterdam rüstet auf, der Druck auf Hamburg wächst",
-      "summary": "Der Hafen Rotterdam baut stark aus. Das erhöht laut Abendblatt den Wettbewerbsdruck auf den Hamburger Hafen.",
-      "source": "Hamburger Abendblatt",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Rotterdam, Niederlande",
-        "lat": 51.92,
-        "lon": 4.48
-      },
-      "hamburg": "Der Hamburger Hafen steht im direkten Wettbewerb mit Rotterdam um Ladung und Reedereien.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWDFaUXZGclZOdDNKSUJNeGFISFAwaVdkZV9Qb09sWm1WeDhJcnhLcmtaQVQyTDdmbFVVSXVMVUJteGZhNDZyYXhsUkZGcVE1aExKYWtsZHN1T1JsdWF4cjFIYjhzTE1jaHRVcmV3VHIwNklicDAxZ2NhTDdHLVBmT1RFM0pfQ3ZoMnZfaDRBeG5fTkU4R1RqckRUb2pnQ3R5ZWVDN1c2MTdOeUU4YlY3UWJWTm4zOHpYZlpCd2RzaGk5R2JXeVpHMg?oc=5"
-    },
-    {
-      "title": "Drohnen überfliegen Häfen fast täglich",
-      "summary": "Laut einem Bericht überfliegen Drohnen Häfen so gut wie täglich.",
-      "source": "Pforzheimer Zeitung",
-      "category": "Hafen & Schifffahrt",
-      "art": "konflikt",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMHRCdFFQckVCTXBSYklydm8yVXBVcEp2QmpqRmtiUTNaUVctWWo5SjU4Q1JvU3dPREdMUzRTdW0zVzFFd0c2OGZJeWRsWUEyOTFJNE95cm0xUjRjWVNDVE5ZTHI3MlVMUnQteUs2T0l3Znp6RTNPLTBod2x1dkU5dExYNkZHUDB1aXN3elhtVTllY1M3RnFLbjI2RVhtSDQyeXVaRmJROTRDT0NXYThRdDBZdmpESWwtQXFVbk1PU0lnSUlIbzNxNA?oc=5"
-    }
+    {"title": "Libanon: Streit um Sprengstoff verschärft die Lage", "summary": "In Beirut eskaliert ein Streit um beschlagnahmten Sprengstoff. Erstmals könnte die Hisbollah als Organisation strafrechtlich belangt werden. Die NZZ berichtet von Straßensperren und Ausschreitungen.", "url": "https://taz.de/Hisbollah-im-Libanon/!6235147/", "source": "taz", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Libanon", "lat": 33.89, "lon": 35.50}},
+    {"title": "Brandanschläge auf Kirchen im Westjordanland", "summary": "Zwei Kirchen wurden beschädigt, die Täter hinterließen laut BBC Graffiti mit dem Schriftzug „religiöser Krieg“. Es besteht der Verdacht, dass israelische Extremisten dahinterstecken.", "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Westjordanland", "lat": 31.95, "lon": 35.25}},
+    {"title": "Sturm setzt Flüchtlingscamps im Gazastreifen unter Wasser", "summary": "Starkregen überflutete Zelte und beschädigte Gebäude, die Not der Menschen wächst.", "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html", "source": "tagesschau", "category": "Katastrophen & Klima", "art": "katastrophe", "ort": {"name": "Gazastreifen", "lat": 31.50, "lon": 34.47}},
+    {"title": "Kim Jong Un besucht Xi Jinping in Peking", "summary": "Zum ersten offiziellen Staatsbesuch in China versprachen Nordkorea und China der BBC zufolge engere Beziehungen. Die USA werben seit Längerem um ein Treffen mit Kim.", "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Peking", "lat": 39.90, "lon": 116.40}},
+    {"title": "Indien will sein Parlament deutlich vergrößern", "summary": "Bis zu 50 Prozent mehr Abgeordnete sollen ins Parlament. Die Opposition und die Zivilgesellschaft kritisieren die Wahlkreisreform.", "url": "https://taz.de/Parlamente-in-Indien/!6235151/", "source": "taz", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Neu-Delhi", "lat": 28.61, "lon": 77.21}},
+    {"title": "Bootsunglück vor Mauretanien: mehr als 100 Tote", "summary": "Das Boot startete im Senegal mit Hunderten Menschen an Bord. Die FAZ meldet mehr als 100 Tote, die Zahl kann noch steigen.", "url": "https://www.faz.net/aktuell/politik/ausland/bootsunglueck-vor-mauretanien-mehr-als-100-migranten-ertrunken-201734824.html", "source": "FAZ", "category": "Katastrophen & Klima", "art": "katastrophe", "ort": {"name": "Mauretanien", "lat": 18.08, "lon": -15.98}},
+    {"title": "Eiseskälte in Bulgarien: Tausende ohne Heizung", "summary": "Allein in Sofia haben rund 22.500 Haushalte keine Heizung und kein Warmwasser, bei eisigen Temperaturen.", "url": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html", "source": "tagesschau", "category": "Katastrophen & Klima", "art": "katastrophe", "ort": {"name": "Sofia", "lat": 42.70, "lon": 23.32}},
+    {"title": "Estland schließt seine Grenzübergänge zu Russland", "summary": "Die Regierung in Tallinn macht Moskau für Sabotage verantwortlich. Seit Dienstag sind die Übergänge geschlossen.", "url": "https://www.faz.net/aktuell/politik/ausland/warum-estland-seine-grenzuebergaenge-zu-russland-schliesst-accg-201690186.html", "source": "FAZ", "category": "Europa", "art": "politik", "ort": {"name": "Tallinn", "lat": 59.44, "lon": 24.75}},
+    {"title": "Spanien vor Regierungswechsel: Feijóo steht zur Ukraine-Hilfe", "summary": "Der konservative Wahlsieger Alberto Núñez Feijóo bekennt sich zur Unterstützung der Ukraine. Spanien steht nach der Wahl vor einem Wechsel an der Regierungsspitze.", "url": "https://www.spiegel.de/ausland/spanien-wahlsieger-alberto-nunez-feijoo-bekennt-sich-zu-ukrainehilfe-a-3777c248-e143-4d59-a5a3-b2796b250eca#ref=rss", "source": "Spiegel", "category": "Europa", "art": "politik", "ort": {"name": "Madrid", "lat": 40.42, "lon": -3.70}},
+    {"title": "EU-Kommission will keine festen Füllziele für Gasspeicher mehr", "summary": "Die Staaten sollen künftig nicht mehr fest vorgeschrieben bekommen, wie viel Gas sie für den Winter einlagern.", "url": "https://www.deutschlandfunk.de/eu-kommission-will-keine-festen-fuellziele-mehr-fuer-gasspeicher-106.html", "source": "Deutschlandfunk", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Brüssel", "lat": 50.85, "lon": 4.35}, "hamburg": "Die deutschen Gasspeicher sind laut NIUS nur noch zur Hälfte gefüllt, ein kalter Winter könnte die Preise treiben."},
+    {"title": "Warnstreik im Hamburger Hafen", "summary": "Beschäftigte von enport legen die Arbeit nieder, um in den laufenden Tarifverhandlungen Druck zu machen.", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTNUNHBkcVhGX3Zjbzg0MzdQUEpKSExIRWg5eU5WLXJxZkFSem45NllpMXVDbDM4dGozdlY1RHhuZzM0Vk5zZUhCZkxySXpyTTZRVFFIS3N1UFp0SVhiWDZQVHctNXpqcFhPX25hTlRjQ281MXFRcUxyTG54NTFOVldkWHUxOHp3TDhTMklYWElPbW9oSnloczJ4Q2NJQ3VLdVZBRUlzMzhrVFM2UGRSd2pSd0hkTzExSVR5aQ?oc=5", "source": "Hafen Hamburg (Google News)", "category": "Hafen & Schifffahrt", "art": "wirtschaft", "ort": {"name": "Hamburg", "lat": 53.55, "lon": 9.99}, "hamburg": "Der Streik betrifft den Hamburger Hafen direkt."},
+    {"title": "Nvidia-Chef räumt Wissen über Chip-Umleitung nach China ein", "summary": "Nach zwölf Stunden Befragung im US-Kongress kritisieren Abgeordnete Jensen Huang scharf. Er gab zu, von der Umleitung von Chips nach China gewusst zu haben.", "url": "https://www.welt.de/politik/ausland/article6b0fa4fd741a4ef94785b9f6/12-stuendige-anhoerung-nvidia-chef-raeumt-wissen-ueber-chip-umleitung-nach-china-ein-25-mio-spende-fuer-ballsaal.html", "source": "WELT", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Washington", "lat": 38.90, "lon": -77.04}},
+    {"title": "Brasiliens Wirtschaft schrumpft erstmals seit 2021", "summary": "Die hohen Zinsen bremsen die größte Volkswirtschaft Südamerikas.", "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQU90ZTF4c1U2dGhaNTUyQ1A4VWY3OFgtWmlPTjVBY3pkS0ZCV2ZPc1UtMnRSZXNVMTE0TEtvYzMybllNYl9XdTZOVTV2RVN1X0tReFp6SUVBYktmTVNLa2tWdFk0dmE1R05xMnkyVTR0aW9QMExoZ3dmYnlDRHpaMTJJSUFiZkgzZ1RFb1BkWUozX0lwQ21HX18yX3l1M1l3UUUxOHlPX2liQy1Cdkk4cC15QUlzT0RReVNR?oc=5", "source": "Reuters", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Brasília", "lat": -15.79, "lon": -47.88}},
+    {"title": "Investor Warren Buffett stirbt mit 96 Jahren", "summary": "Der Börsenstar war laut Forbes der siebtreichste Mensch der Welt. Er versprach, den Großteil seines Vermögens zu spenden.", "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Omaha", "lat": 41.26, "lon": -95.93}},
+    {"title": "Kenia fördert erstmals kommerziell Erdöl", "summary": "Das ostafrikanische Land hat die kommerzielle Ölförderung begonnen.", "url": "https://www.deutschlandfunk.de/kenia-beginnt-mit-kommerzieller-erdoelfoerderung-106.html", "source": "Deutschlandfunk", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Nairobi", "lat": -1.29, "lon": 36.82}}
   ]
 }
