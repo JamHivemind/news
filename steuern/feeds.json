@@ -1,33 +1,12 @@
 {
- "fetched": "2026-12-03T05:04:41.842Z",
+ "fetched": "2026-12-03T05:18:10.745Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Schenkungsteuer bei Immobilien: BFH schafft Rechtssicherheit - FAZ",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNldCdTJXRnhfenRVOVFBY2M3Rjd6ODMwU21mVUJ4RkpUTjBBaXpwcm1nWnBxdk9rV1M3SkNWczRGclpwVktjY3BMMDFkUVV6VGQ3dEItTy1ENURoOHlOSWg5OU9EVG4zQlRUamRhTlVFM3dqa1FNNHZrRTJEMkh4bUVNVWJPZ1hCWThKSnhjUlVCWklUY09RcFFXWVYxNUk0ZlBHUEZZMk9wLUMxS0JfSWxvNDhka08ydXVOdmFKMGtDcWh1VGZydmRxWQ?oc=5",
-     "date": "2026-12-01T06:35:45.000Z",
-     "text": "Schenkungsteuer bei Immobilien: BFH schafft Rechtssicherheit FAZ",
-     "via": "FAZ"
-    },
-    {
-     "title": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen - Augsburger Allgemeine",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVNEN0xtU21BbFRqVnRSdHoyR0VZd2FDLUVMcXNkNnFZeFJHMGlkRUF0V1MwemQxWk1NaE9RcDVLbS1qTmstNE1PN3BzbzRhRGtqLXVJRU9ENGNodmJvd3d5WXlYWFRQTWZfUmVfb3dMQ3ZwLVFrdmtiRWNzV3pMVXBmMENReHFUWGFxenNOWldxTS1aUmFEQXdUODZEQ0h0aXpXQmE0a3I3dXI2c3luNE1NU0lGRVM0bjNONGw1MGpPNTlSRjllWTVR?oc=5",
-     "date": "2026-12-03T05:00:00.000Z",
-     "text": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen Augsburger Allgemeine",
-     "via": "Augsburger Allgemeine"
-    },
-    {
-     "title": "Nullfestsetzung bei Schenkungsteuer kann nicht angefochten werden - NTG24",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdjY1Z2M3UGtQT1h4cTBTVHNUcF9kRFFtR2hpbEc2R0tSUk0tT0Y0SDJwUktxbVAwVXBJY3NTdWZRZEVNSXZfYzZhaGwwMnVqaWxscUFhbU1VVzRTa3lqQTM4T1ZiTlk?oc=5",
-     "date": "2026-12-02T10:17:10.000Z",
-     "text": "Nullfestsetzung bei Schenkungsteuer kann nicht angefochten werden NTG24",
-     "via": "NTG24"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -61,13 +40,6 @@
      "date": "2026-12-02T03:55:00.000Z",
      "text": "Kommunen in Franken müssen sparen: Droht nun erneut Anhebung der Grundsteuer-Hebesätze? NN.de",
      "via": "NN.de"
-    },
-    {
-     "title": "Grundsteuer B in Perl: Hebesatz soll auf 430 Prozent steigen - saarnews",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnRtNEhHMERxTWVDQVZ1TmV3LU9uQ2sxbF9EOWZEemF2T2dTTWJVVTZ5RDlkWEpxRjB6RHpGZktCNENOdWxHN2h1WFAyd0lQNnp0dmpLRFVtOXlOd0hIWktqUTVacEFrWjAyMDNrYXVpU1ZqZ0FQLWliTnZVTDNTbkw1eU9Uakk0X0pGemh1VkpEelpkcUJxVjFtZjVWd9IBowFBVV95cUxQRmVGSlUxUEZzcFdPVXQ3RERSbW1DRllQcy1wY1VHQVJKdDUzZWtVWkFWTFJxMVNnSFhtWDB5UU51dGRIM3ZDNDRDdUVxS3RkZkZldzV0YzNycmJXSWZvZkVCTWRraDU2SGltUFpNbXctZDU0TFZjcmpfWmM1MlBqYkFxbmJjeHVFZmRkNlRlcVhZNm1YcDY0V3FVTWo3dl8wcEFJ?oc=5",
-     "date": "2026-12-01T21:04:49.000Z",
-     "text": "Grundsteuer B in Perl: Hebesatz soll auf 430 Prozent steigen saarnews",
-     "via": "saarnews"
     },
     {
      "title": "Bis zu 113 Euro mehr fürs Einfamilienhaus: Würselen will Grundsteuer B erhöhen - Aachener Zeitung",
@@ -134,7 +106,7 @@
     {
      "title": "Grunderwerbsteuer soll reformiert werden: Was das für private Hauskäufer bedeutet - CHIP",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ29INGJLalVfQVUtRDFJd1RKdEh1RmhQdzlTTTNtTDhjNFhMalZYOFM5WVdfeVVteXVOeUp6RENJRHgyLVVHcTdZdVBTX0t5R1hDV29jVG9NR01lNEpfTl85SkFXenQzNWNKSm9udWp1MURMbWdCMFAwdVZTbFJ5OGxjSWpEVDhPV3VjTF8talUzOS1sR2R1SFhsenBycDNjYjl6c2dDXy1MQVdtQVZROEtJX0Fva3ZrWEkwTHVZcHRWVVh6WDJuOVFlbjdWNlJ2T0UtdHBPUHE5MzFQbUNJaW1KSmpld3ZTSDVxSnpsZTBrUk45endCWHBvWHpaQQ?oc=5",
-     "date": "2026-12-01T15:25:00.000Z",
+     "date": "2026-12-02T14:25:00.000Z",
      "text": "Grunderwerbsteuer soll reformiert werden: Was das für private Hauskäufer bedeutet CHIP",
      "via": "CHIP"
     },
@@ -160,7 +132,15 @@
   {
    "name": "Google News: BFH und BVerfG",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Erbschaftsteuer: Kein höherer Freibetrag für Enkel bei Verzicht des Elternteils - Steuertipps",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTRJRXgwX1ViZ0kxdWhqeGlYaWZsS1pRa3lwVVJsRzVXSlVpTkdzNTB2T1hjaUhSazF0NmRlSkR0MjhrNGlCeUpBell2RUtnVDg2WW80OXhpakJ3WXpUU1dLMzRSNzVESzllU01CZGdnSThaSFNHMktrY2JfT0FiMFR6N0Jhc3VUY002THhoc0I0NG9pWm9mdTBuZ2Y5WnljWUJWTXU4NzdQUGVaeDhoNVZ1eHVjSzFRVnVpMDNuUDhLQ2htYWJ0RFMwcXJrajFySWQ0Z2xpTGJJQjY3ZVNXNmdqRERQMEVa?oc=5",
+     "date": "2026-12-03T02:01:23.000Z",
+     "text": "Erbschaftsteuer: Kein höherer Freibetrag für Enkel bei Verzicht des Elternteils Steuertipps",
+     "via": "Steuertipps"
+    }
+   ]
   },
   {
    "name": "Google News: Steuergesetze",
@@ -220,6 +200,12 @@
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Eine Million Euro für ein Klo – jetzt kommt es fast ein Jahr später",
+     "url": "https://nius.de/nachrichten/bremen-millionen-klo-toilette",
+     "date": "2026-12-03T05:14:35.000Z",
+     "text": "Bremens Millionen-Toilette in der Obernstraße kommt erst im Oktober 2027. Die Verzögerung kostet zusätzlich rund 105.000 Euro."
+    },
     {
      "title": "Einigung bei „Rente mit 63“ kostet 65 Milliarden Euro",
      "url": "https://nius.de/analyse/einigung-rente-mit-63-kostet-65-milliarden",
@@ -393,12 +379,6 @@
      "url": "https://nius.de/politik/afd-jugend-appelliert-rentenrebellen-union",
      "date": "2026-12-02T10:17:16.000Z",
      "text": "AfD-Jugendchef Jean-Pascal Hohm fordert Johannes Winkel und Pascal Reddig auf, den Rentenkompromiss der Koalition zu stoppen."
-    },
-    {
-     "title": "Ulrich Siegmund will Ex-CDU-Finanzsenator zu seinem Finanzminister machen",
-     "url": "https://nius.de/politik/ulrich-siegmund-will-ex-cdu-finanzsenator-zu-seinem-finanzminister-machen",
-     "date": "2026-12-02T09:34:07.000Z",
-     "text": "Peter Kurth soll Finanzminister in einer möglichen AfD-geführten Landesregierung in Sachsen-Anhalt werden."
     }
    ]
   }
