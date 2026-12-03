@@ -1,12 +1,33 @@
 {
- "fetched": "2026-12-03T05:18:10.745Z",
+ "fetched": "2026-12-03T05:19:57.343Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen - Augsburger Allgemeine",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVNEN0xtU21BbFRqVnRSdHoyR0VZd2FDLUVMcXNkNnFZeFJHMGlkRUF0V1MwemQxWk1NaE9RcDVLbS1qTmstNE1PN3BzbzRhRGtqLXVJRU9ENGNodmJvd3d5WXlYWFRQTWZfUmVfb3dMQ3ZwLVFrdmtiRWNzV3pMVXBmMENReHFUWGFxenNOWldxTS1aUmFEQXdUODZEQ0h0aXpXQmE0a3I3dXI2c3luNE1NU0lGRVM0bjNONGw1MGpPNTlSRjllWTVR?oc=5",
+     "date": "2026-12-03T05:00:00.000Z",
+     "text": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen Augsburger Allgemeine",
+     "via": "Augsburger Allgemeine"
+    },
+    {
+     "title": "Schenkungsteuer bei Immobilien: BFH schafft Rechtssicherheit - FAZ",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNldCdTJXRnhfenRVOVFBY2M3Rjd6ODMwU21mVUJ4RkpUTjBBaXpwcm1nWnBxdk9rV1M3SkNWczRGclpwVktjY3BMMDFkUVV6VGQ3dEItTy1ENURoOHlOSWg5OU9EVG4zQlRUamRhTlVFM3dqa1FNNHZrRTJEMkh4bUVNVWJPZ1hCWThKSnhjUlVCWklUY09RcFFXWVYxNUk0ZlBHUEZZMk9wLUMxS0JfSWxvNDhka08ydXVOdmFKMGtDcWh1VGZydmRxWQ?oc=5",
+     "date": "2026-12-01T06:35:45.000Z",
+     "text": "Schenkungsteuer bei Immobilien: BFH schafft Rechtssicherheit FAZ",
+     "via": "FAZ"
+    },
+    {
+     "title": "Nullfestsetzung bei Schenkungsteuer kann nicht angefochten werden - NTG24",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdjY1Z2M3UGtQT1h4cTBTVHNUcF9kRFFtR2hpbEc2R0tSUk0tT0Y0SDJwUktxbVAwVXBJY3NTdWZRZEVNSXZfYzZhaGwwMnVqaWxscUFhbU1VVzRTa3lqQTM4T1ZiTlk?oc=5",
+     "date": "2026-12-02T10:17:10.000Z",
+     "text": "Nullfestsetzung bei Schenkungsteuer kann nicht angefochten werden NTG24",
+     "via": "NTG24"
+    }
+   ]
   },
   {
    "name": "Google News: Grundsteuer",
@@ -40,6 +61,13 @@
      "date": "2026-12-02T03:55:00.000Z",
      "text": "Kommunen in Franken müssen sparen: Droht nun erneut Anhebung der Grundsteuer-Hebesätze? NN.de",
      "via": "NN.de"
+    },
+    {
+     "title": "Grundsteuer B in Perl: Hebesatz soll auf 430 Prozent steigen - saarnews",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnRtNEhHMERxTWVDQVZ1TmV3LU9uQ2sxbF9EOWZEemF2T2dTTWJVVTZ5RDlkWEpxRjB6RHpGZktCNENOdWxHN2h1WFAyd0lQNnp0dmpLRFVtOXlOd0hIWktqUTVacEFrWjAyMDNrYXVpU1ZqZ0FQLWliTnZVTDNTbkw1eU9Uakk0X0pGemh1VkpEelpkcUJxVjFtZjVWd9IBowFBVV95cUxQRmVGSlUxUEZzcFdPVXQ3RERSbW1DRllQcy1wY1VHQVJKdDUzZWtVWkFWTFJxMVNnSFhtWDB5UU51dGRIM3ZDNDRDdUVxS3RkZkZldzV0YzNycmJXSWZvZkVCTWRraDU2SGltUFpNbXctZDU0TFZjcmpfWmM1MlBqYkFxbmJjeHVFZmRkNlRlcVhZNm1YcDY0V3FVTWo3dl8wcEFJ?oc=5",
+     "date": "2026-12-01T21:04:49.000Z",
+     "text": "Grundsteuer B in Perl: Hebesatz soll auf 430 Prozent steigen saarnews",
+     "via": "saarnews"
     },
     {
      "title": "Bis zu 113 Euro mehr fürs Einfamilienhaus: Würselen will Grundsteuer B erhöhen - Aachener Zeitung",
@@ -145,22 +173,7 @@
   {
    "name": "Google News: Steuergesetze",
    "ok": true,
-   "items": [
-    {
-     "title": "Kassengesetz 2, E-Rechnung & Co.: DStV-Steuerrechtsausschuss tagte in Berlin - Deutscher Steuerberaterverband e.V.",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejJBcGNXd0dSblRTNzFjUm9mNDZ2NUYwcjItU250S2ZlSjFhNGlCM2djZ2dNYnJSdnVoYnRYaVNyU0pQQlk4eFFvQTFyYTJsUkF2QkVxY0pwejQtdGlZTklLU041U2hDLXY1SDJOQUlqOThXMWwxU3VVTGF1Ni1CaVdhZWpudEthQTBIOXJvbHh2OWs?oc=5",
-     "date": "2026-12-01T10:40:38.000Z",
-     "text": "Kassengesetz 2, E-Rechnung & Co.: DStV-Steuerrechtsausschuss tagte in Berlin Deutscher Steuerberaterverband e.V.",
-     "via": "Deutscher Steuerberaterverband e.V."
-    },
-    {
-     "title": "Ältere Mietshäuser schneller abschreiben: Katharina Heid von Heid Immobilienbewertung erklärt, was für Vermieter gilt - Braunschweiger Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQU0ttSDVzamt0QmZULWdsb3dfYk1rVDhIbEFEN3g2a1RONkk3Y3I0Y3RMTDVqNVlUSHpycXhtXzVpRDJmZU93Znk1VjBEbkotb2tSZWw2TVdvX1JjOW9EMVdMdWxuY29xWlc5Nkl1aExhOFp5RWU2NTN5STc0LUIyWDM4d3k4aXhCZXg1ZFEzODRZWDVydzlhMDVGcTIwbS1MU2IyZFAzeUk1NGF5MUh1NXE5UnZCSU4yZENXbWF2M05Yc1NWZjkzbXlqd05MVzEwcFk5U212eERpNTdGMGN5MC12UlM0RmhmN2l4cG42VEpJUU9LVHFvMnVkZjBfQTBiSXp3eVBFb2lDYzBub0VNdjhpTjY4N1doYkwzRXVvNWs2T2xIYndkX0hOTQ?oc=5",
-     "date": "2026-12-02T07:35:00.000Z",
-     "text": "Ältere Mietshäuser schneller abschreiben: Katharina Heid von Heid Immobilienbewertung erklärt, was für Vermieter gilt Braunschweiger Zeitung",
-     "via": "Braunschweiger Zeitung"
-    }
-   ]
+   "items": []
   },
   {
    "name": "LTO (Google News)",
