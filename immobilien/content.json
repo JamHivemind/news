@@ -1,120 +1,42 @@
 {
-  "date": "2026-12-02",
-  "intro": "Der Hamburger Wohnungsbau kommt an mehreren Stellen nur langsam voran. Bundesweit sorgt die Pleite des Projektentwicklers Pandion weiter für Gesprächsstoff, Investoren zeigen aber Interesse.",
+  "date": "2026-12-03",
+  "intro": "In Hamburg geben die Immobilienpreise leicht nach, nur Bergedorf legt zu. Bundesweit sorgt der Entwurf zum „Gebäudetyp E“ für Streit, und der Fördertopf EH55-Plus läuft aus.",
   "top": [
     {
-      "title": "Pandion: Insolvenzverfahren eröffnet, Investoren interessiert",
-      "text": "Das Insolvenzverfahren des Projektentwicklers Pandion läuft in Eigenverwaltung: Die Firmenleitung bleibt im Amt, ein Sachwalter kontrolliert sie. Es wurde am Dienstag eröffnet. Parallel sucht das Unternehmen Geldgeber für die Gruppe und stößt nach eigener Aussage auf großes Interesse. Für Käufer laufender Projekte ist das ein Signal, dass sich Bauvorhaben eher fortsetzen lassen.",
+      "title": "Hamburger Immobilienpreise geben leicht nach",
+      "text": "Laut NDR sind die Immobilienpreise in Hamburg insgesamt leicht rückläufig. Besonders deutlich fallen sie im Bezirk Hamburg-Mitte, wie die FAZ berichtet. Dagegen verzeichnet Bergedorf nach einem Preisvergleich den stärksten Anstieg aller Bezirke. Wer kaufen will, findet in der Mitte der Stadt also etwas mehr Spielraum.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR29mYXI5Wmt2WjRPcTRKbDUtNkNCV0tmZXM0NGhiV1dUM1FxRnJsN09OUWNhdVRiUXBjWlFNRWFLTzE3OExkdldST2NZcm51UWkyc2lMdXBNdEdmREZNZTRBaXU0YW4tODZtUEplZlVTTmk3OGp3VVpGNmZuSWJFV0I0Y3IxMFpLVUJGa0VCZGQ3Sk5hWF9lUjJmNV9TMDBEcVlFdV9KUE01N1pxYjItdzdR?oc=5",
+      "source": "NDR.de",
+      "category": "Wohnungsmarkt Hamburg"
+    },
+    {
+      "title": "Kabinett beschließt Gesetz zum einfacheren Bauen (Gebäudetyp E)",
+      "text": "Die Bundesregierung hat den Entwurf zum „Gebäudetyp E“ beschlossen. Er soll einfacheres und günstigeres Bauen erlauben. Für die Branche geht er nicht weit genug. Neu ist eine Absicherung im Mietrecht: Der Wohnungsverband GdW begrüßt sie, der Immobilienverband ZIA kritisiert, dass einfaches Bauen nur auf ausdrücklichen Wunsch gilt („Opt-in“).",
+      "url": "https://www.iz.de/politik/news/-kabinett-bleibt-weitgehend-beim-gebaeudetyp-e-entwurf-2000051193",
       "source": "Immobilien Zeitung",
-      "category": "Unternehmen & Deals",
-      "url": "https://www.iz.de/unternehmen/news/-grosses-investoreninteresse-fuer-insolventen-entwickler-pandion-2000051096"
+      "category": "Politik & Recht"
     },
     {
-      "title": "Hamburgs Wohnungsbau stockt an der Sülldorfer Landstraße",
-      "text": "Die Sülldorfer Landstraße im Hamburger Westen sollte ein Vorzeigeprojekt für den Masterplan der Stadt sein. Laut Abendblatt sieht es vor Ort aber deutlich weniger meisterlich aus. Der Bericht nennt Gründe, warum der Wohnungsbau dort hakt. Mehr lässt sich ohne Bezahlzugang nicht sagen.",
+      "title": "Diekmoor-Quartier in Langenhorn wächst auf 1.100 Wohnungen",
+      "text": "Das Plangebiet in Langenhorn wurde um 400 Saga-Wohnungen erweitert und umfasst jetzt 1.100 Wohnungen. Gegner sehen viele offene Fragen. Der Senat hat zu den Fragen der Linken Stellung genommen. Für Hamburgs Neubauziele ist das Quartier ein wichtiges Projekt.",
+      "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413835122/diekmoor-quartier-in-hamburg-umfasst-nun-1100-wohnungen-gegner-sehen-offene-fragen.html",
       "source": "Hamburger Abendblatt",
-      "category": "Bau & Projekte",
-      "url": "https://www.abendblatt.de/hamburg/altona/article413813763/hamburgs-wohnungsbau-stockt-suelldorfer-landstrasse-zeigt-woran-es-hakt.html"
-    },
-    {
-      "title": "Altona 93 darf länger im Stadion bleiben, Wohnungsbau verzögert sich",
-      "text": "Auf der Adolf-Jäger-Kampfbahn in Altona sind 300 neue Wohnungen geplant. Der Neubau verzögert sich, weil der Fußballverein Altona 93 länger in seinem Stadion bleiben darf. Wann gebaut wird, ist laut Bericht offen.",
-      "source": "NDR Hamburg",
-      "category": "Bau & Projekte",
-      "url": "https://www.ndr.de/nachrichten/hamburg/altona-93-darf-laenger-in-seinem-stadion-bleiben,altona-124.html"
+      "category": "Bau & Projekte"
     }
   ],
   "entries": [
-    {
-      "title": "Hamburg erhöht Gebühren, auch bei Erbpacht",
-      "summary": "Der Senat verteuert viele städtische Leistungen, darunter Wasser, Abfall, Erbpacht und Personalausweis. Wer online abwickelt, kommt oft günstiger davon.",
-      "source": "Hamburger Abendblatt",
-      "category": "Politik & Recht",
-      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413822414/wasser-abfall-erbpacht-personalausweis-senat-erhoeht-gebuehren-in-hamburg.html"
-    },
-    {
-      "title": "Creditreform warnt vor Folgen höherer Bauzinsen",
-      "summary": "Steigende Bauzinsen könnten laut Creditreform zu mehr Privatinsolvenzen und Zwangsverkäufen von Immobilien führen.",
-      "source": "Mittelstand Nachrichten",
-      "category": "Zinsen & Finanzierung",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMzlPaGVoZjBmZEVfbTRLQzVUTFBjMllhQWZTcjY3d3BNLXlaVDlkcEM3dW5mQWs0NHRDeUVCUXNFLThUc3NHc1dQUERCVkFCenhsVjVlcnd5cEQwNHN4UVQ0b1VWQXZ5REpDZW8xRjB5aDZzdkN0alp4aktqaV84SG15NTBWZV9pTmVLZVRadnBZMG5uLU55R1hna1cxQ05YNkd5X2lFd1U2Q3ZhQzNlYnp0MG9NNEhVUTlHa01tbVFJTTJSOUxVWl9uZThrZmxXNDZvbHRzLUhBa1FWRm5UcEdzSExoODdxa05lRUFvNUo?oc=5"
-    },
-    {
-      "title": "Zinsanstieg drückt Preise und treibt Mieten",
-      "summary": "Die FAZ erklärt, wie höhere Bauzinsen die Immobilienwerte senken und zugleich die Mieten nach oben schieben. Der Text ist nur teilweise frei lesbar.",
-      "source": "FAZ",
-      "category": "Zinsen & Finanzierung",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVFNpazdCYWJzdXBmWVgxWG5UMS1FQk5zQUFKakxGRWRwZnJYZExXcHR3SVVYMDZMb2Jva2JiSkFWcF9YSzE0XzlFR09FeHRmZGFmWHVaSFZaMWJMaW1DbG5XbnpJb2lrMzZVS1dUZXlMZHU4WWVkaThRQjFnSkdmNmh3WU9laFJaX3c0dWlMV241REFPcVcwRy04RmRNLVN5YTN6WGJuc216RzhtN25SWDF0UmVzWlZLci1WOUYzQk8xMFo0TVZhWHlmRVoyRFRsUnA5SUdhaXB5bFJkeG9oVHYyT01YVkU?oc=5"
-    },
-    {
-      "title": "Investoren wollen mehr Studentenwohnungen kaufen",
-      "summary": "Internationale Investoren und Betreiber wollen ihren Bestand stark ausbauen. Oben auf der Liste stehen Südeuropa und Großbritannien, auch Deutschland ist gefragt.",
-      "source": "Immobilien Zeitung",
-      "category": "Unternehmen & Deals",
-      "url": "https://www.iz.de/maerkte/news/-investoren-bevorzugen-studentenwohnungen-in-suedeuropa-2000051093"
-    },
-    {
-      "title": "Mailand und München locken internationale Investoren",
-      "summary": "In einer Umfrage ist Mailand der beliebteste Investmentstandort Europas. München liegt auf Rang fünf und ist damit die beste deutsche Stadt.",
-      "source": "Immobilien Zeitung",
-      "category": "Markt Deutschland",
-      "url": "https://www.iz.de/maerkte/news/-internationale-investoren-zieht-es-nach-mailand-und-muenchen-2000051089"
-    },
-    {
-      "title": "Howoge baut Büros und Bettenhäuser zu Wohnungen um",
-      "summary": "Die landeseigene Berliner Wohnungsgesellschaft will leere Gewerbegebäude in Wohnungen verwandeln, unter anderem in Karlshorst.",
-      "source": "Immobilien Zeitung",
-      "category": "Bau & Projekte",
-      "url": "https://www.iz.de/transaktionen/news/-howoge-wandelt-berliner-bueros-und-bettenhaeuser-in-188-wohnungen-um-2000051091"
-    },
-    {
-      "title": "Münchner Ten Towers sollen Start-up-Campus werden",
-      "summary": "Die Bürotürme im Münchner Osten sollen als Campus „Growtown“ für junge Firmen vermarktet werden.",
-      "source": "Immobilien Zeitung",
-      "category": "Bau & Projekte",
-      "url": "https://www.iz.de/projekte/news/-muenchner-ten-towers-sollen-zum-campus-fuer-start-ups-werden-2000051082"
-    },
-    {
-      "title": "Mähren kauft fünf Wohnhäuser in Berlin",
-      "summary": "Der Investor erwirbt Häuser in Kreuzberg, Friedrichshain und Prenzlauer Berg für rund 13,2 Millionen Euro.",
-      "source": "Immobilien Manager",
-      "category": "Unternehmen & Deals",
-      "url": "https://www.immobilienmanager.de/maehren-kauft-wohnhaeuser-in-berlin-01122026"
-    },
-    {
-      "title": "Wertgrund kauft Wohnungen in Hannover",
-      "summary": "Für einen Spezialfonds erwirbt Wertgrund vier Bestandshäuser mit 131 Wohnungen, zwei Gewerbeeinheiten und 102 Stellplätzen.",
-      "source": "Immobilien Manager",
-      "category": "Unternehmen & Deals",
-      "url": "https://www.immobilienmanager.de/wertgrund-sichert-sich-hannover-wohnportfolio-01122026"
-    },
-    {
-      "title": "Köln soll ein neues Kunstmuseum bekommen",
-      "summary": "Eine private Stiftung will am Deutzer Hafen ein Museum für ihre Kunstsammlung bauen. Das Projekt soll rund 100 Millionen Euro kosten.",
-      "source": "Immobilien Manager",
-      "category": "Bau & Projekte",
-      "url": "https://www.immobilienmanager.de/koeln-soll-neues-kunstmuseum-bekommen-30112026"
-    },
-    {
-      "title": "Alte Autobatterien als Stromspeicher für Gebäude",
-      "summary": "Ausrangierte Akkus aus Elektroautos können Strom speichern. Für manche Immobilienbetreiber lohnt sich das laut Bericht.",
-      "source": "Immobilien Manager",
-      "category": "Bau & Projekte",
-      "url": "https://www.immobilienmanager.de/altenheim-fuer-autobatterien-30112026"
-    },
-    {
-      "title": "Ardian sammelt 2,7 Milliarden Dollar für Immobilien ein",
-      "summary": "Der Investor hat frisches Geld für seine Immobilienstrategien eingeworben. Auch Anleger aus Deutschland und Österreich sind beteiligt.",
-      "source": "konii",
-      "category": "Unternehmen & Deals",
-      "url": "https://www.konii.de/news/ardian-wirbt-27-mrd-us-dollar-fuer-die-diversifizierten-strategien-seiner-globalen-real-estate-plattform-ein/"
-    },
-    {
-      "title": "Home & Co kauft 457 Studentenapartments",
-      "summary": "Je eine Wohnanlage in Karlsruhe und München wechselt den Besitzer. Studentisches Wohnen bleibt bei Investoren gefragt.",
-      "source": "konii",
-      "category": "Unternehmen & Deals",
-      "url": "https://www.konii.de/news/home-co-baut-portfolio-aus-ankauf-von-457-studentenapartments-in-karlsruhe-und-muenchen/"
-    }
+    {"title": "Berenberg kauft am Gänsemarkt von HIH", "summary": "Die Bank Berenberg kauft am Hamburger Gänsemarkt von HIH eine Immobilie. Weitere Angaben sind in der frei lesbaren Meldung nicht enthalten.", "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWm5sS2I3aTFfZ2c3bFAtNGdOc0piRWRzUjIybTZwSE9uTVU5VXRFTzE2ZDl1Nk5VMDg2YWZwV0FQT3BGQXEtTDRITVJUcHlKUTJIc2l1cTNpSllxY3kyT2VSWUtlbVZlSy1mbnJ4ckV6WDY1bjlOQXBLVDl2cUphSTQ0djJGV0E2SmIwZ18wdmZlNGZDb3VjM0ZZNUVHQQ?oc=5", "source": "Immobilien Zeitung", "category": "Büromarkt Hamburg"},
+    {"title": "Hamburgs Wohnungsbau stockt: Beispiel Sülldorfer Landstraße", "summary": "Das Abendblatt zeigt am Projekt Sülldorfer Landstraße, woran der Wohnungsbau in Hamburg hakt.", "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMU1hX29iZHpQbXNNVnYtdGstV29pT2c0ZS1Ma0owczBxVU01SVAtSUlzam1ZWHlFLUlkQ1FjNHV4YUpGR2VjUmFaVGVINGhHOUliTDVNQkYzckQ2RG5mMDRZWmRnTGFFcXRldVQ4U1R2RE0wcmhnX25PaG9vZmgtaUtNM0w1bnZsTEg3Nng4al96dWh1dWFqY2hZMnZwM0p0OXRDanRHN1hzQ3ZYWFA2dGk3MlZKdWd5WlE2UEd0TFAzVFgzTkRUUVl0Z052R3M?oc=5", "source": "Hamburger Abendblatt", "category": "Wohnungsmarkt Hamburg"},
+    {"title": "Personalmangel bei der Justiz lässt Wohnungen leer stehen", "summary": "Laut Vermietern stehen in Hamburg hunderte Wohnungen leer, weil sich Nachlassfragen und Räumungsklagen viele Monate hinziehen. Die Gerichte reagieren auf die Kritik.", "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413772257/750-wohnungen-in-hamburg-stehen-leer-weil-gerichte-ueberlastet-sind-1.html", "source": "Hamburger Abendblatt", "category": "Wohnungsmarkt Hamburg"},
+    {"title": "Liechtensteinische Landesbank eröffnet Büro in Hamburg", "summary": "Die Bank eröffnet im Januar 2027 ein Büro in der Stadt und plant laut Finanz-Szene bereits den nächsten Standort.", "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHgtWVJpeGNUbUJEM2ZHLVNyRGdZX2tWS2dPVThHWGNKSHVEYzlqbGdfUDRmaXVzUmNXRkhhVUlWRjRFVnRfcWJuZy1SVTd4R1ljZWVpY19LZ1JBakQzTzdrVGcxb3J2QkRQOWRyYVNXUzVIdlFwSUFZMVNFcUFPTDZBQm9aNmFhcHpKaFlkS2kzSEZTLWpHWFFxMlVuMDRHLVNJZA?oc=5", "source": "Finanz-Szene.de", "category": "Büromarkt Hamburg"},
+    {"title": "Vonovia ergänzt Heizungen in Hamburg mit Windstrom", "summary": "Als bundesweit erstes Unternehmen versorgt Vonovia in mehreren Hamburger Quartieren die Wärme zusätzlich mit Windstrom nach dem Prinzip „Nutzen statt Abregeln“. Standardmäßig kommt die Lösung in die Heizungsanlagen.", "url": "https://www.immobilienmanager.de/windenergie-nicht-verpuffen-lassen-02122026", "source": "Immobilien Manager", "category": "Bau & Projekte"},
+    {"title": "Betriebskosten für Bürogebäude steigen um 4 Prozent", "summary": "Höhere Kosten für Personal, Steuern und Versicherung treiben 2025 die Betriebskosten von Bürogebäuden weiter nach oben. Das zeigt eine Auswertung zu Bürogebäuden.", "url": "https://www.iz.de/maerkte/news/-betriebskosten-fuer-buerogebaeude-steigen-um-4-2000051197", "source": "Immobilien Zeitung", "category": "Markt Deutschland"},
+    {"title": "Neue Büroprojekte rechnen sich kaum noch", "summary": "Laut Cushman & Wakefield liegt die Zahl neuer Büroprojekte in Europa 42 Prozent unter dem Höchststand von 2020. Der Grund sei mangelnde Rentabilität.", "url": "https://www.iz.de/maerkte/news/-entwicklung-von-bueros-rentiert-sich-cw-zufolge-gerade-nicht-2000051191", "source": "Immobilien Zeitung", "category": "Markt Deutschland"},
+    {"title": "Förderstopp bei EH55-Plus gefährdet bezahlbaren Wohnungsbau", "summary": "Der Wohnungsverband GdW warnt vor dem abrupten Ende der Förderung für Effizienzhäuser des Standards EH55-Plus. Das könne den bezahlbaren Wohnungsbau gefährden.", "url": "https://www.konii.de/news/wohnungswirtschaft-begruesst-durchbruch-beim-gebaeudetyp-e-abrupter-foerderstopp-bei-eh55-plus-gefaehrdet-aber-den-bezahlbaren-wohnungsbau/", "source": "konii", "category": "Politik & Recht"},
+    {"title": "Bauzinsen: Droht ein Crash?", "summary": "Die WirtschaftsWoche fragt, ob höhere Bauzinsen die Immobilienfinanzierung ins Wanken bringen können.", "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnpSYUNSallhV3hIN3NTWVcwYklpVWczaGFHWkJRSlpWWTd3YnpVNUNpQmxua0sybGZDOWE5Ym5hWTZvendBTkJvbTJXUFNubXA2c0JMN2U0THJNQ25nd3JtN3o4QlZNZ21qd3RZQXo1aFI5WWg1d010dEVHQjVuSTN3dWR3QnhweEZGdnZTektTenRHLS01YUo2dGZHS3BBSU8zcnhxVjYyQWlaTkdFM3Z3VEdZcGJD?oc=5", "source": "WirtschaftsWoche", "category": "Zinsen & Finanzierung"},
+    {"title": "DKB ändert ihre Bauzinsen", "summary": "Die Bank hat ihre Bauzinsen angepasst. Die Berliner Morgenpost rechnet an einem Beispiel die Folgen für Kreditnehmer vor.", "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSkFMT2EyZXBaOUNDaU5FVHAtMnI5cmM4d3dyczdTNzhXeDdFVFdGRlQ0d3IyNUtNTE5MTmpwVGVNbkpScUVTdGdCRUhqTnNUWEVCRnBjb0c3X2N5OUNQa0xmajE3elZrb3ppSklWeTZXUUVZdXE3TmRBSzF5RjZYSWVpblJtZnctYVFON3ZzZ3E1eEk4aVI5Wk5qY2tHWUF1c09mSFVLTEYwd0hUSnEtallucGtVS0poQkxTMFhOVzIzaWw2dWJlYzJodlliSnczZ3ZJ?oc=5", "source": "Berliner Morgenpost", "category": "Zinsen & Finanzierung"},
+    {"title": "Insolvenzverfahren bei Projektentwickler Pandion eröffnet", "summary": "Der Geschäftsbetrieb läuft weiter. Für einen Verkauf des Unternehmens gibt es laut Immobilien Manager großes Interesse von Investoren.", "url": "https://www.immobilienmanager.de/pandion-insolvenzverfahren-eroeffnet-02122026", "source": "Immobilien Manager", "category": "Unternehmen & Deals"},
+    {"title": "B&B übernimmt zehn Hotels, auch in Hamburg", "summary": "B&B übernimmt zehn Häuser der Revo Hospitality Group. Sie liegen unter anderem in Hamburg, Berlin und München.", "url": "https://www.konii.de/news/bb-uebernimmt-zehn-hotels-aus-dem-portfolio-der-revo-hospitality-group/", "source": "konii", "category": "Unternehmen & Deals"},
+    {"title": "Ökologisches Bauen unter Druck", "summary": "Hohe Zinsen und Baukosten drängen Nachhaltigkeit am Bau zurück, berichtet das Handelsblatt. Zwei Unternehmer erklären, warum sie dennoch daran festhalten.", "url": "https://www.handelsblatt.com/unternehmen/industrie/immobilien-nachhaltiges-bauen-ist-definitiv-nicht-out/100271518.html", "source": "Handelsblatt", "category": "Bau & Projekte"}
   ]
 }
