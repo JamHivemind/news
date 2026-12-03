@@ -1,33 +1,12 @@
 {
- "fetched": "2026-12-03T05:24:45.929Z",
+ "fetched": "2026-12-03T10:11:01.795Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen - Augsburger Allgemeine",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVNEN0xtU21BbFRqVnRSdHoyR0VZd2FDLUVMcXNkNnFZeFJHMGlkRUF0V1MwemQxWk1NaE9RcDVLbS1qTmstNE1PN3BzbzRhRGtqLXVJRU9ENGNodmJvd3d5WXlYWFRQTWZfUmVfb3dMQ3ZwLVFrdmtiRWNzV3pMVXBmMENReHFUWGFxenNOWldxTS1aUmFEQXdUODZEQ0h0aXpXQmE0a3I3dXI2c3luNE1NU0lGRVM0bjNONGw1MGpPNTlSRjllWTVR?oc=5",
-     "date": "2026-12-03T05:00:00.000Z",
-     "text": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen Augsburger Allgemeine",
-     "via": "Augsburger Allgemeine"
-    },
-    {
-     "title": "Schenkungsteuer bei Immobilien: BFH schafft Rechtssicherheit - FAZ",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNldCdTJXRnhfenRVOVFBY2M3Rjd6ODMwU21mVUJ4RkpUTjBBaXpwcm1nWnBxdk9rV1M3SkNWczRGclpwVktjY3BMMDFkUVV6VGQ3dEItTy1ENURoOHlOSWg5OU9EVG4zQlRUamRhTlVFM3dqa1FNNHZrRTJEMkh4bUVNVWJPZ1hCWThKSnhjUlVCWklUY09RcFFXWVYxNUk0ZlBHUEZZMk9wLUMxS0JfSWxvNDhka08ydXVOdmFKMGtDcWh1VGZydmRxWQ?oc=5",
-     "date": "2026-12-01T06:35:45.000Z",
-     "text": "Schenkungsteuer bei Immobilien: BFH schafft Rechtssicherheit FAZ",
-     "via": "FAZ"
-    },
-    {
-     "title": "Nullfestsetzung bei Schenkungsteuer kann nicht angefochten werden - NTG24",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdjY1Z2M3UGtQT1h4cTBTVHNUcF9kRFFtR2hpbEc2R0tSUk0tT0Y0SDJwUktxbVAwVXBJY3NTdWZRZEVNSXZfYzZhaGwwMnVqaWxscUFhbU1VVzRTa3lqQTM4T1ZiTlk?oc=5",
-     "date": "2026-12-02T10:17:10.000Z",
-     "text": "Nullfestsetzung bei Schenkungsteuer kann nicht angefochten werden NTG24",
-     "via": "NTG24"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -63,6 +42,13 @@
      "via": "NN.de"
     },
     {
+     "title": "Grundsteuer B in Perl: Hebesatz soll auf 430 Prozent steigen - saarnews",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnRtNEhHMERxTWVDQVZ1TmV3LU9uQ2sxbF9EOWZEemF2T2dTTWJVVTZ5RDlkWEpxRjB6RHpGZktCNENOdWxHN2h1WFAyd0lQNnp0dmpLRFVtOXlOd0hIWktqUTVacEFrWjAyMDNrYXVpU1ZqZ0FQLWliTnZVTDNTbkw1eU9Uakk0X0pGemh1VkpEelpkcUJxVjFtZjVWd9IBowFBVV95cUxQRmVGSlUxUEZzcFdPVXQ3RERSbW1DRllQcy1wY1VHQVJKdDUzZWtVWkFWTFJxMVNnSFhtWDB5UU51dGRIM3ZDNDRDdUVxS3RkZkZldzV0YzNycmJXSWZvZkVCTWRraDU2SGltUFpNbXctZDU0TFZjcmpfWmM1MlBqYkFxbmJjeHVFZmRkNlRlcVhZNm1YcDY0V3FVTWo3dl8wcEFJ?oc=5",
+     "date": "2026-12-01T21:04:49.000Z",
+     "text": "Grundsteuer B in Perl: Hebesatz soll auf 430 Prozent steigen saarnews",
+     "via": "saarnews"
+    },
+    {
      "title": "Bis zu 113 Euro mehr fürs Einfamilienhaus: Würselen will Grundsteuer B erhöhen - Aachener Zeitung",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYzhIbG54X2dQV2YtV2xFNXVZVldsdmtqM0RGd2pCMWppZ2dJYmxia0FWMzJOT3lvZHQyN0VZRWdCMEZFbng2WHp1VzRBUEFLb0ZSRWtDUGI1VmNpVnlVYzdLSXEyQWkzVzcydHFscnFPcEhSOTQtNGs5OVdIcmxvTkttaTVDdFBwUDdNbDRIQ201c2ZRWlRaV2t4aWdJZUNTQTB5LUxsdHFMZ0o3UHlmSXp1MENmSk9GU18yZzNWZ2syVWthVkZvRGkxQTNqZHlqMDBBbnpWZnY3LUtrSkd0RkNCNEJPOTEyclQ5S01TMWU?oc=5",
      "date": "2026-12-01T11:30:00.000Z",
@@ -75,13 +61,6 @@
      "date": "2026-12-01T16:36:41.000Z",
      "text": "Grundsteuer in Breitungen: Hebesatz steigt, Steuer nicht unbedingt inSüdthüringen",
      "via": "inSüdthüringen"
-    },
-    {
-     "title": "Haushaltsloch: Stadt Bornheim will Grundsteuer erhöhen - Radio Bonn / Rhein-Sieg",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTEyc3dBUi1HQVA0OGQ5ZF91OVhfMms2WmtqTGVhQkJaY04zc2tXbl9qVWpSOXBFTUFCRUIwTzEtTU5iSFdZelNGMW1LTWs5dm1IWHVPZVc1ZE1YNTJacUp5LVZXQWpSQWNsbnZtRnZTc0Z1MC1hMmJ3RkhxZUUzVnVockxZZW03UXpjanJPLU9rU3pyVGZ4VE5JQQ?oc=5",
-     "date": "2026-12-01T06:34:00.000Z",
-     "text": "Haushaltsloch: Stadt Bornheim will Grundsteuer erhöhen Radio Bonn / Rhein-Sieg",
-     "via": "Radio Bonn / Rhein-Sieg"
     },
     {
      "title": "Hülben führt Grundsteuer C ein: Bauplatzbesitzer werden zur Kasse gebeten - swp.de",
@@ -112,6 +91,13 @@
      "via": "Wochenblatt Reporter"
     },
     {
+     "title": "Gemeinde Untermeitingen erhöht Gebühren: So viel müssen Bürger bald mehr zahlen - Augsburger Allgemeine",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdVFuejM1c2U4OXZqWUFyWHo1RHJoSEhBT1NYRk56Mm5uOThKX2swZUpGX3pkcmYtVmlTRHZybllZZ3hqODZCRWxnY0ItX0pkXzFFSGlBM1hkNUs0VEk0NTZIZjF3YzRPSWpIdUE4b0VYOE9kcjQtNTVzbC1rODcwb3haZ0NmV3JxekxUNThpMDV2RVVDYUZTWk9XN1c4OFJzU2RSN3JuVEQwS3dSZDFybmJuSGJlQmRpeFJzR2hFbk9qSTlxYkhsUlBoTWFMbk9FcjJUckc0ZnVUenRiZ3RGUFdrNkdEa2o4OGhDQm5VSUxfR3BPd3VvVjBB?oc=5",
+     "date": "2026-12-01T13:01:09.000Z",
+     "text": "Gemeinde Untermeitingen erhöht Gebühren: So viel müssen Bürger bald mehr zahlen Augsburger Allgemeine",
+     "via": "Augsburger Allgemeine"
+    },
+    {
      "title": "Hebesatz und Hundesteuer: Was sich 2027 in Roßdorf ändert - inSüdthüringen",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzZlTS1FM2xTNm13SEFYRW91VTNPRVYzenNYMWtkdmg4UU9aY3BHMTUyc0ZyOWtGX01IMkVtaWx1WW1xUXhLanN2RFFJekpYaFVLVXVETjNnTGx1cTBzanJ2Ynpjc191cGhHd1VSNTVIUm93eVFmRzZoMzN0cGdDa1BDVU1MSTJEMkJkN3BldWlHUlBJS0hWX3JhVVAwQVo1LUVEV0UxVjN2V1NwSDYtOTd4T3ZYNnI1b192RlBuOF9FbGVRdUxmTk5IOFVPRVY2UnVhalFn?oc=5",
      "date": "2026-12-01T13:50:41.000Z",
@@ -130,6 +116,13 @@
      "date": "2026-12-02T14:25:00.000Z",
      "text": "Grunderwerbsteuer soll reformiert werden: Was das für private Hauskäufer bedeutet CHIP",
      "via": "CHIP"
+    },
+    {
+     "title": "BFH: Alle am 3.12.2026 veröffentlichten Entscheidungen | Steuern - Haufe. Intelligenz, die bewegt.",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnYwOC1DZU1TV3lweXZfU005MUJaTkNzbUJmcmQ3QnRvb3ZjMTVLaG5rNk8zUi12LTJOZFBwZ08xNi1nVEcwZEpLcUM5YkJmZHR1WVNlR2trN1dkUEl1MXpzRDZHSzNlLXJJaDFKRmF4Nkd4MmY5Vy1RR2kzQUlGZUZWN1dzM2pnTVRqNm9jNmxQUVB4Y2ZVcUVvdXN2cnNSYmJYdC1SUDJ2SDV2ZHNSbWhB?oc=5",
+     "date": "2026-12-03T09:02:52.000Z",
+     "text": "BFH: Alle am 3.12.2026 veröffentlichten Entscheidungen | Steuern Haufe. Intelligenz, die bewegt.",
+     "via": "Haufe. Intelligenz, die bewegt."
     }
    ]
   },
@@ -140,41 +133,72 @@
   },
   {
    "name": "Google News: Sonderwirtschaftszonen",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
    "name": "Google News: BFH und BVerfG",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Erbschaftsteuer: Kein höherer Freibetrag für Enkel bei Verzicht des Elternteils - Steuertipps",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTRJRXgwX1ViZ0kxdWhqeGlYaWZsS1pRa3lwVVJsRzVXSlVpTkdzNTB2T1hjaUhSazF0NmRlSkR0MjhrNGlCeUpBell2RUtnVDg2WW80OXhpakJ3WXpUU1dLMzRSNzVESzllU01CZGdnSThaSFNHMktrY2JfT0FiMFR6N0Jhc3VUY002THhoc0I0NG9pWm9mdTBuZ2Y5WnljWUJWTXU4NzdQUGVaeDhoNVZ1eHVjSzFRVnVpMDNuUDhLQ2htYWJ0RFMwcXJrajFySWQ0Z2xpTGJJQjY3ZVNXNmdqRERQMEVa?oc=5",
+     "date": "2026-12-03T02:01:23.000Z",
+     "text": "Erbschaftsteuer: Kein höherer Freibetrag für Enkel bei Verzicht des Elternteils Steuertipps",
+     "via": "Steuertipps"
+    }
+   ]
   },
   {
    "name": "Google News: Steuergesetze",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Kassengesetz 2, E-Rechnung & Co.: DStV-Steuerrechtsausschuss tagte in Berlin - Deutscher Steuerberaterverband e.V.",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejJBcGNXd0dSblRTNzFjUm9mNDZ2NUYwcjItU250S2ZlSjFhNGlCM2djZ2dNYnJSdnVoYnRYaVNyU0pQQlk4eFFvQTFyYTJsUkF2QkVxY0pwejQtdGlZTklLU041U2hDLXY1SDJOQUlqOThXMWwxU3VVTGF1Ni1CaVdhZWpudEthQTBIOXJvbHh2OWs?oc=5",
+     "date": "2026-12-01T10:40:38.000Z",
+     "text": "Kassengesetz 2, E-Rechnung & Co.: DStV-Steuerrechtsausschuss tagte in Berlin Deutscher Steuerberaterverband e.V.",
+     "via": "Deutscher Steuerberaterverband e.V."
+    },
+    {
+     "title": "Jahressteuergesetz 2026 plant drastische Verdopplung der Nachzahlungszinsen - PressNetwork",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTJVOU5rOV83RmNrSW5VVEZsWVNjTjhDNUZpVFVFdGw5QUxFTnk5RDk5bjJReEthTzRpaUZqNnBDSG43WTljRFpKX2RpNG0xdk0tTDVjZENyMmFNTThlWm5XeVdWQU82bVR0OW9UWU5tNkR3YWcxMzNoT2NNYmlUVkpNaS15LV9XUmZPRkw3czBaUGlhNEVCRHZpVHBsdlFyWWc?oc=5",
+     "date": "2026-12-03T09:16:03.000Z",
+     "text": "Jahressteuergesetz 2026 plant drastische Verdopplung der Nachzahlungszinsen PressNetwork",
+     "via": "PressNetwork"
+    },
+    {
+     "title": "Ältere Mietshäuser schneller abschreiben: Katharina Heid von Heid Immobilienbewertung erklärt, was für Vermieter gilt - Braunschweiger Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQU0ttSDVzamt0QmZULWdsb3dfYk1rVDhIbEFEN3g2a1RONkk3Y3I0Y3RMTDVqNVlUSHpycXhtXzVpRDJmZU93Znk1VjBEbkotb2tSZWw2TVdvX1JjOW9EMVdMdWxuY29xWlc5Nkl1aExhOFp5RWU2NTN5STc0LUIyWDM4d3k4aXhCZXg1ZFEzODRZWDVydzlhMDVGcTIwbS1MU2IyZFAzeUk1NGF5MUh1NXE5UnZCSU4yZENXbWF2M05Yc1NWZjkzbXlqd05MVzEwcFk5U212eERpNTdGMGN5MC12UlM0RmhmN2l4cG42VEpJUU9LVHFvMnVkZjBfQTBiSXp3eVBFb2lDYzBub0VNdjhpTjY4N1doYkwzRXVvNWs2T2xIYndkX0hOTQ?oc=5",
+     "date": "2026-12-02T07:35:00.000Z",
+     "text": "Ältere Mietshäuser schneller abschreiben: Katharina Heid von Heid Immobilienbewertung erklärt, was für Vermieter gilt Braunschweiger Zeitung",
+     "via": "Braunschweiger Zeitung"
+    }
+   ]
   },
   {
    "name": "LTO (Google News)",
-   "ok": true,
-   "items": [
-    {
-     "title": "Rechtsanwalt (m/w/d) Wirtschafts- und Steuerstrafrecht - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZjFVVEZxcG1sSF9QRkJfQl9JSF9pRTNFRERPOFJSV3cySGVPdEl4d1VxUkVfVU5ZRUFnYk53YzZPWmR0U2dEQk5FSzRFcHFxU2lNMWJYN0RfR0lGbzk0SERobmlEMVFFQmFaTjRYei1ZS0RNdndkMVdWVHEwdjZuX2Z6RHZ1aS1IV1A0OTE1NkJRcTYxU0QteHRfeHJTaGlGd3Vfb3pYVHlvclQxVHhkV2RZNFVnY3JXSnNZVHBkTVowaC1z?oc=5",
-     "date": "2026-12-02T04:16:19.000Z",
-     "text": "Rechtsanwalt (m/w/d) Wirtschafts- und Steuerstrafrecht LTO.de",
-     "via": "LTO.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Haufe Steuern (Google News)",
    "ok": true,
    "items": [
     {
-     "title": "Ausgleich für zurückgezahlte Corona-Soforthilfen - Haufe. Intelligenz, die bewegt.",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGpHQ3hsVVhFTWVhN0xKd3dFcmVQaFk5Q0VVNzMtZHBuR0JiOEF5OWJVY2cxalBVTjIyYkZBTzhQSjl6cVdjbEF2YTBJRlhIRVdnQ19zclNuN2ZNUjRCR0VhWWRfZzRHQ3lDRF9fWG4yLUJSUzVTeGpfRVVUeFU0RF9kQ2tra1RSM05qRlJmTlJlNlN4STQ0ZVN4SkNkU0s0RUl0VHRJTVJacmZ6anJmTkN1Q3NXOHc?oc=5",
-     "date": "2026-12-01T06:30:00.000Z",
-     "text": "Ausgleich für zurückgezahlte Corona-Soforthilfen Haufe. Intelligenz, die bewegt.",
+     "title": "BFH: Alle am 3.12.2026 veröffentlichten Entscheidungen | Steuern - Haufe. Intelligenz, die bewegt.",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnYwOC1DZU1TV3lweXZfU005MUJaTkNzbUJmcmQ3QnRvb3ZjMTVLaG5rNk8zUi12LTJOZFBwZ08xNi1nVEcwZEpLcUM5YkJmZHR1WVNlR2trN1dkUEl1MXpzRDZHSzNlLXJJaDFKRmF4Nkd4MmY5Vy1RR2kzQUlGZUZWN1dzM2pnTVRqNm9jNmxQUVB4Y2ZVcUVvdXN2cnNSYmJYdC1SUDJ2SDV2ZHNSbWhB?oc=5",
+     "date": "2026-12-03T09:02:52.000Z",
+     "text": "BFH: Alle am 3.12.2026 veröffentlichten Entscheidungen | Steuern Haufe. Intelligenz, die bewegt.",
+     "via": "Haufe. Intelligenz, die bewegt."
+    },
+    {
+     "title": "Kommunen sollen an Steuern von Rechenzentren verdienen - Haufe. Intelligenz, die bewegt.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnotX0NNMmRzNUFGSUhZa1FvMTF5TnhIZUhoS0l5QmVGVkoxRUI4TndGaUFhQXl3eVRScGxtenNCY2dKVkR1QmtBdll6bm9MMmFnSURJZGhzLUhyZDFRMjlFMnBrV3NFQnJZUGFxQW9DTTFBZzczVjBOc09xSDFEcHNLTFc0ZjJfZFBzX19yVkE2ckcwdVBjbHVTMWJCOXo5WGlzZHF0bzhaa2hpakd0VlVqUXhhQVRUTnNaZA?oc=5",
+     "date": "2026-12-03T07:59:12.000Z",
+     "text": "Kommunen sollen an Steuern von Rechenzentren verdienen Haufe. Intelligenz, die bewegt.",
      "via": "Haufe. Intelligenz, die bewegt."
     },
     {
@@ -191,6 +215,72 @@
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "CDU liegt in Schleswig-Holstein vorn – AfD gewinnt hinzu",
+     "url": "https://nius.de/politik/umfrage-schleswig-holstein-afd-cdu",
+     "date": "2026-12-03T09:53:12.000Z",
+     "text": "Die CDU bleibt in Schleswig-Holstein einer aktuellen Umfrage zufolge mit deutlichem Abstand stärkste Kraft."
+    },
+    {
+     "title": "Die NIUS Live Weihnachtsshow am 21. und 22.12. in Stollberg: Seien Sie live dabei",
+     "url": "https://nius.de/nius-live/nius-live-weihnachtsshow-stollberg",
+     "date": "2026-12-03T09:22:55.000Z",
+     "text": "Am 21. und 22. Dezember sendet NIUS Live vor Publikum aus dem Bürgergarten Stollberg."
+    },
+    {
+     "title": "Ausreisepflichtiger Algerier zückt Messer auf Weihnachtsmarkt",
+     "url": "https://nius.de/kriminalitaet/weihnachtsmarkt-duisburg-ausreisepflichtiger-algerier-messer",
+     "date": "2026-12-03T09:14:24.000Z",
+     "text": "Auf dem Weihnachtsmarkt in der Duisburger Altstadt hat ein 20-jähriger Algerier ein Messer gezogen. Nach einer vorläufigen Festnahme kam der Mann wieder auf freien Fuß."
+    },
+    {
+     "title": "Merkel warnt vor Siegmund-Wahl",
+     "url": "https://nius.de/politik/merkel-warnt-vor-siegmund-wahl",
+     "date": "2026-12-03T08:47:07.000Z",
+     "text": "Altkanzlerin Angela Merkel (CDU) hat vor einer Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewarnt."
+    },
+    {
+     "title": "Nach Vorwürfen um AfD-Politikerin: Mitarbeiter sollen „im Interesse des Unternehmens“ schweigen",
+     "url": "https://nius.de/gesellschaft/nach-vorwuerfen-um-afd-politikerin-mitarbeiter-sollen-im-interesse-des-unternehmens-schweigen",
+     "date": "2026-12-03T07:13:51.000Z",
+     "text": "Nach Vorwürfen um Behandlung von AfD-Politikerin: Klinik-Mitarbeiter sollen sich „im Interesse des Unternehmens“ nicht äußern"
+    },
+    {
+     "title": "Alle Berliner Wasserstoff-Müllwagen stehen still",
+     "url": "https://nius.de/nachrichten/alle-berliner-wasserstoff-muellwagen-stehen-still",
+     "date": "2026-12-03T07:09:09.000Z",
+     "text": "Alle 14 Wasserstoff-Müllwagen der Berliner Stadtreinigung sind außer Betrieb. Der Bund förderte die Anschaffung mit 4,5 Millionen Euro."
+    },
+    {
+     "title": "20-Jähriger mit Schutzweste getroffen",
+     "url": "https://nius.de/nachrichten/20-jaehriger-mit-schutzweste-getroffen",
+     "date": "2026-12-03T06:45:58.000Z",
+     "text": "In Berlin-Tegel wird ein 20-Jähriger angeschossen. Er trug offenbar eine Schutzweste, war der Polizei wegen Schusswaffenkriminalität bekannt und wurde per Haftbefehl gesucht."
+    },
+    {
+     "title": "AfD und CDU jetzt gleichauf bei 18 Prozent",
+     "url": "https://nius.de/news/afd-und-cdu-jetzt-gleichauf-bei-18-prozent",
+     "date": "2026-12-03T06:35:47.000Z",
+     "text": "AfD und CDU liegen in der neuen rbb-Umfrage mit jeweils 18 Prozent gleichauf. Die Linke bleibt mit 23 Prozent stärkste Kraft in Berlin."
+    },
+    {
+     "title": "Bill Kaulitz bei „Wetten, dass..?“: Reichelt nennt es „Autounfall-TV“",
+     "url": "https://nius.de/nius-live/kaulitz-wetten-dass-autounfall-tv",
+     "date": "2026-12-03T06:21:36.000Z",
+     "text": "Vor der ZDF-Premiere kritisiert Julian Reichelt bei NIUS Live, dass die Kaulitz-Brüder auf ihr Publikum herabblicken."
+    },
+    {
+     "title": "WDR stellt Carolin-Kebekus-Show ein",
+     "url": "https://nius.de/news/wdr-stellt-carolin-kebekus-show-ein",
+     "date": "2026-12-03T05:49:21.000Z",
+     "text": "Der WDR beendet die Carolin-Kebekus-Show in ihrer bisherigen Form. Am 14. Januar 2027 läuft die letzte Ausgabe."
+    },
+    {
+     "title": "EU stellt Berliner Verwaltung verheerendes Zeugnis aus",
+     "url": "https://nius.de/politik/berliner-verwaltung-107-millionen-eu",
+     "date": "2026-12-03T05:39:04.000Z",
+     "text": "Schon 2021 kritisierte der Rechnungshof Berlins Fördermanagement. Jetzt hält die EU-Kommission 107 Millionen Euro zurück – die Frist endet im Dezember."
+    },
     {
      "title": "Eine Million Euro für ein Klo – jetzt kommt es fast ein Jahr später",
      "url": "https://nius.de/nachrichten/bremen-millionen-klo-toilette",
@@ -244,12 +334,6 @@
      "url": "https://nius.de/analyse/siegmunds-regierungsmannschaft-steht-bereits-fest",
      "date": "2026-12-02T15:42:03.000Z",
      "text": "Für besondere Sprengkraft dürfte das Kabinett eines möglichen AfD-Ministerpräsidenten Ulrich Siegmund sorgen. Nach NIUS-Informationen hat Siegmund bereits eine komplette Regierungsmannschaft für die Posten der Minister und Staatssekretäre zusammengestellt und die Vorstellung für kommenden Dienstag auf die Tagesordnung des Landtags setzen lassen."
-    },
-    {
-     "title": "Die NIUS Live Weihnachtsshow am 21. und 22.12. in Stollberg: Seien Sie live dabei",
-     "url": "https://nius.de/nius-live/nius-live-weihnachtsshow-stollberg",
-     "date": "2026-12-02T14:37:14.000Z",
-     "text": "Am 21. und 22. Dezember sendet NIUS Live vor Publikum aus dem Bürgergarten Stollberg."
     },
     {
      "title": "Kinderwarnung für „Der kleine Lord“: ARD vermiest uns den schönsten Weihnachtsfilm",
@@ -310,66 +394,6 @@
      "url": "https://nius.de/politik/ford-koeln-lauterbach-aus",
      "date": "2026-12-02T12:28:30.000Z",
      "text": "Ford beendet die Produktion in Köln. Kissler wirft Karl Lauterbach Unwissen über die Autoindustrie vor."
-    },
-    {
-     "title": "Chemie-Präsident warnt: CO2-Preis beschleunigt die Deindustrialisierung Deutschlands",
-     "url": "https://nius.de/wirtschaft/chemie-praesident-co2preis-deindustrialisierung-deutschland",
-     "date": "2026-12-02T12:21:27.000Z",
-     "text": "Chemiepräsident Markus Steilemann warnt: Der CO2-Emissionshandel beschleunigt die Abwanderung deutscher Industrie."
-    },
-    {
-     "title": "Hawala-Netz: Schleuser nutzen Geldwege am Bankensystem vorbei",
-     "url": "https://nius.de/kriminalitaet/hawala-kriminelle-geldwaesche-schleuser-razzia",
-     "date": "2026-12-02T11:58:42.000Z",
-     "text": "Nach einer Großrazzia zeigt eine ARD-Recherche, wie Schleuser das Untergrund-Finanzsystem Hawala nutzen sollen."
-    },
-    {
-     "title": "„Es war hirnrissig, funktionsfähige Kernkraftwerke abzuschalten“",
-     "url": "https://nius.de/interview/thomas-mayer-radikal-liberale-politik",
-     "date": "2026-12-02T11:51:43.000Z",
-     "text": "Im Gespräch mit NIUS warnt der ehemalige Chefvolkswirt der Deutschen Bank, Prof. Dr. Thomas Mayer, vor einem schuldenfinanzierten Scheinaufschwung, kritisiert die Energie- und Bildungspolitik und erklärt, warum er eine neue, glaubwürdig liberale politische Kraft für notwendig hält."
-    },
-    {
-     "title": "Ärztepräsident: Wer ständig zu Ärzten rennt, soll zahlen",
-     "url": "https://nius.de/nachrichten/aerztebesuche-eigenbeteiligung-patienten",
-     "date": "2026-12-02T11:34:41.000Z",
-     "text": "Ärztepräsident Klaus Reinhardt schlägt Gebühren für Patienten vor, die zusätzliche Ärzte außerhalb des vorgesehenen Behandlungswegs aufsuchen."
-    },
-    {
-     "title": "Gewalt in Deutschland: Das NIUS Protokoll",
-     "url": "https://nius.de/kriminalitaet/gewalt-in-deutschland-datenbank-nius",
-     "date": "2026-12-02T11:18:49.000Z",
-     "text": "Gewalt in Deutschland im Überblick: Das NIUS-Protokoll dokumentiert tagesaktuell Messerangriffe, Sexualdelikte und Tötungsdelikte in einer Datenbank."
-    },
-    {
-     "title": "Wie sicher ist der Weihnachtsmarkt?",
-     "url": "https://nius.de/kriminalitaet/weihnachtsmarkt-ticker",
-     "date": "2026-12-02T11:13:42.000Z",
-     "text": "NIUS dokumentiert in diesem Ticker fortlaufend, was aus der Zeit der Besinnung auf den Weihnachtsmärkten geworden ist: von Pollern und Betonblöcken über ein Weihnachtsmarktverbot für Islamisten bis zur Schließung wegen einer Bedrohungslage."
-    },
-    {
-     "title": "Lars Klingbeil redet plötzlich wie ein Guru: Dieser Finanzminister ist am Ende",
-     "url": "https://nius.de/kissler-kompakt/lars-klingbeil-redet-wie-guru",
-     "date": "2026-12-02T10:46:25.000Z",
-     "text": "Der Finanzminister redet zum Volk, als wäre er Motivationstrainer für Begriffsstutzige. Lars Klingbeil blamiert sich."
-    },
-    {
-     "title": "Siegmund: „ARD dreht jetzt völlig durch und baut mein Mittagessen nach“",
-     "url": "https://nius.de/medien/ard-siegmund-mittagessen-nudel-verschwoerung",
-     "date": "2026-12-02T10:42:36.000Z",
-     "text": "AfD-Spitzenkandidat Ulrich Siegmund hat die ARD scharf kritisiert, weil der Sender ein Mittagessen am Wahltag in Sachsen-Anhalt nachgestellt hatte."
-    },
-    {
-     "title": "Nachruf auf Sir Michael Caine: Ein Mann, der König sein sollte",
-     "url": "https://nius.de/unterhaltung/nachruf-auf-sir-michael-caine",
-     "date": "2026-12-02T10:33:21.000Z",
-     "text": "Im Gegensatz zu anderen Schauspielern, die den Scheck kassierten und nur die Hälfte in Gegenleistung ablieferten, war Michael Caine immer das Beste an jedem Film. Und oft der einzige Darsteller, an den man sich erinnert, auch wenn man den Rest des Streifens längst vergessen hat."
-    },
-    {
-     "title": "AfD-Jugend appelliert an Rentenrebellen der Union: „Stoppen Sie diese Nicht-Reform!“",
-     "url": "https://nius.de/politik/afd-jugend-appelliert-rentenrebellen-union",
-     "date": "2026-12-02T10:17:16.000Z",
-     "text": "AfD-Jugendchef Jean-Pascal Hohm fordert Johannes Winkel und Pascal Reddig auf, den Rentenkompromiss der Koalition zu stoppen."
     }
    ]
   }
