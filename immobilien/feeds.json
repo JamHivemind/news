@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-04T13:36:02.288Z",
+ "fetched": "2026-12-04T13:46:09.585Z",
  "hours": 48,
  "sources": [
   {
    "name": "Immobilien Zeitung",
    "ok": true,
    "items": [
+    {
+     "title": "Banken drängen auf Verkauf des Forums Köpenick in Berlin",
+     "url": "https://www.iz.de/transaktionen/news/-banken-draengen-auf-verkauf-des-forums-koepenick-in-berlin-2000051286",
+     "date": "2026-12-04T13:38:00.000Z",
+     "text": "Beim Berliner Center Forum Köpenick ist das Geld knapp. Die finanziellen Reserven der Eigentumsgesellschaft sind aufgebraucht, dringend notwendige Bauarbeiten muss wider Willen die Bank bezahlen. Die drängt die Eigentümer zu einem Verkauf."
+    },
     {
      "title": "Steigende Baugenehmigungszahlen in Hamburg seit 2024",
      "url": "https://www.iz.de/maerkte/news/-steigende-baugenehmigungszahlen-in-hamburg-seit-2024-2000051285",
@@ -23,6 +29,12 @@
      "url": "https://www.iz.de/transaktionen/news/-bb-uebernimmt-intercity-hotel-in-mannheim-2000051284",
      "date": "2026-12-04T12:09:00.000Z",
      "text": "B&B Hotels wird das ehemalige Intercity-Hotel am Mannheimer Hauptbahnhof aus dem Portfolio der Revo Hospitality Group betreiben. Damit wächst die Zahl der B&B Hotels in Mannheim auf vier an."
+    },
+    {
+     "title": "Ratisbona und Edeka eröffnen Cradle-to-Cradle-Markt bei München",
+     "url": "https://www.iz.de/projekte/news/-ratisbona-und-edeka-eroeffnen-cradle-to-cradle-markt-bei-muenchen-2000051283",
+     "date": "2026-12-04T11:22:00.000Z",
+     "text": "Der von Ratisbona lange geplante kreislauffähige Supermarkt in Haimhausen hat diesen Freitag eröffnet. Geführt wird er von der Edeka-Kaufmannsfamilie Birol."
     },
     {
      "title": "Bima plant knapp 100 Wohnungen in Murnau",
@@ -143,18 +155,6 @@
      "url": "https://www.iz.de/transaktionen/news/-the-flag-meldet-vollvermietung-im-koelner-stadtteil-nippes-2000051247",
      "date": "2026-12-03T12:18:00.000Z",
      "text": "Das ehemalige Bürogebäude der Generalzolldirektion in Köln-Nippes ist zu einem Apartmenthaus von The Flag umgewandelt worden. Das Familienunternehmen gab nun die Vollvermietung der 137 Wohneinheiten bekannt."
-    },
-    {
-     "title": "Verifort verkauft Quartier Neutor in Bocholt",
-     "url": "https://www.iz.de/transaktionen/news/-verifort-verkauft-quartier-neutor-in-bocholt-2000051246",
-     "date": "2026-12-03T11:37:00.000Z",
-     "text": "Das Büro- und Einzelhandelsensemble Quartier Neutor im nordrhein-westfälischen Bocholt wechselt den Besitzer. Verifort Capital hatte die Immobilie mit rund 12.200 qm vor knapp drei Jahren erworben."
-    },
-    {
-     "title": "KI-Bauantrag von Syte ist genehmigt",
-     "url": "https://www.iz.de/innovationen/news/-ki-bauantrag-von-syte-ist-genehmigt-2000051245",
-     "date": "2026-12-03T11:13:00.000Z",
-     "text": "Das Landratsamt des Neckar-Odenwald-Kreises hat erstmals einen KI-Bauantrag genehmigt. Eingereicht hat diesen der Softwareanbieter Syte."
     }
    ]
   },
@@ -894,16 +894,46 @@
    "ok": true,
    "items": [
     {
+     "title": "+++ Ukraine-Krieg +++: Bundesregierung sieht nach Explosion in Atomanlage keine Gefahr",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-bundesregierung-sieht-nach-explosion-in-atomanlage-keine-gefahr/27982126.html",
+     "date": "2026-12-04T13:34:00.000Z",
+     "text": "EU zahlt Kiew weitere Milliarden für Abwehrkampf aus+++ Westen sucht härtere Gangart gegen Russlands Schattenflotte +++ Ukraine hat wohl Sprengstoffhersteller attackiert +++ Der Newsblog."
+    },
+    {
+     "title": "Sachsen-Anhalt: Der Lehrer, der nicht schweigen will – „sehr reich, frei von Moral oder nicht bei klarem Verstand“",
+     "url": "https://www.handelsblatt.com/politik/deutschland/afd-in-sachsen-anhalt-der-lehrer-der-nicht-schweigen-will/100272345.html",
+     "date": "2026-12-04T13:32:00.000Z",
+     "text": "Max Heckel hatte die AfD im Unterricht kritisiert und dafür eine Abmahnung kassiert, die nun zurückgenommen wurde. Was dürfen Lehrer politisch äußern – und was nicht? Ein Besuch in Stendal."
+    },
+    {
+     "title": "Biscoff: „Es ist ein Trend, kein Hype“ – Wie hat dieser belgische Karamellkeks die Welt erobert?",
+     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/biscoff-wie-hat-dieser-belgische-karamellkeks-die-welt-erobert/100271545.html",
+     "date": "2026-12-04T13:31:00.000Z",
+     "text": "Einst war Biscoff bloß der Keks, den es zum Kaffee gab. Nun ist er Liebling der Gen Z und steckt auch in deutschen Schokoweihnachtsmännern. Wie ist Hersteller Lotus Bakeries das gelungen?"
+    },
+    {
+     "title": "Rossmann: „Ich bin ein Egoist“ – Dirk Roßmann über Geld, Angst und die AfD",
+     "url": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmer/rossmann-ich-finde-die-arbeit-von-friedrich-merz-bewundernswert-gut/100273988.html",
+     "date": "2026-12-04T13:29:00.000Z",
+     "text": "Der Rossmann-Gründer bezeichnet sich im Interview als „geldgeiler“ Humanist, lobt Kanzler Merz, hält nichts vom Handaufhalten in Deutschland und ist bei einem Thema den Tränen nahe."
+    },
+    {
+     "title": "Deep Read: „Aus dem Schandfleck wird wieder ein Treffpunkt“ – Wie eine Familie Galeria-Warenhäuser retten will",
+     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/kaufhof-co.-wie-eine-familie-galeria-warenhaeuser-retten-will-1/100272312.html",
+     "date": "2026-12-04T13:28:00.000Z",
+     "text": "Die Unternehmer Maas haben ein Verfahren entwickelt, mit dem sie ehemalige Warenhäuser für eine neue Nutzung umbauen. Sie haben große Pläne im ganzen Land – auch für den Kaufhof Düsseldorf."
+    },
+    {
      "title": "Geld. Leben. Looman.: Warum Sie sich den Kauf einer Ferienwohnung dreimal überlegen sollten",
      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/immobilien-wann-die-eigene-ferienwohnung-fuer-kaeufer-zur-kostenfalle-wird/100258261.html",
      "date": "2026-12-04T13:25:00.000Z",
      "text": "Der Kauf einer Ferienwohnung erscheint verlockend. Doch eine Beispielrechnung zeigt: Die Investition lohnt sich fast nie. Worauf Anleger achten müssen."
     },
     {
-     "title": "+++ Ukraine-Krieg +++: Selenskyj: Ukraine hat russischen Sprengstoffhersteller attackiert",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-attackiert-laut-selenskyj-russischen-sprengstoffhersteller/27982126.html",
-     "date": "2026-12-04T13:23:00.000Z",
-     "text": "EU zahlt Kiew weitere Milliardensumme für Abwehrkampf aus+++ Bundesregierung: Keine Gefahr nach Explosion in Russland+++ Westen sucht härtere Gangart gegen Schattenflotte +++ Der Newsblog."
+     "title": "Nuklearforschung: Fünf Tote bei Explosion in russischem Atom-Institut",
+     "url": "https://www.handelsblatt.com/politik/international/nuklearforschung-fuenf-tote-bei-explosion-in-russischem-atom-institut/100275039.html",
+     "date": "2026-12-04T13:20:41.000Z",
+     "text": "Sarow gilt als russisches Gegenstück zu Los Alamos und wird streng abgeschirmt. Nach einem tödlichen Brand versichern Behörden, es sei keine Strahlung ausgetreten - doch vieles bleibt offen."
     },
     {
      "title": "Innenministerkonferenz: Innenminister einigen sich zu Drohnenabwehr und Schutzräumen",
@@ -940,12 +970,6 @@
      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/2027-wird-er-eroeffnet-pilgerweg-verbindet-schwedens-groesste-seen/100275144.html",
      "date": "2026-12-04T13:11:41.000Z",
      "text": "Vom Vättern zum Vänern geht es zu Fuß quer durch eine historische Provinz in Westschweden. Wer den ganzen Weg wandern will, muss ausreichend Urlaubstage einplanen."
-    },
-    {
-     "title": "Nuklearforschung: Fünf Tote bei Explosion in russischem Atom-Institut",
-     "url": "https://www.handelsblatt.com/politik/international/nuklearforschung-fuenf-tote-bei-explosion-in-russischem-atom-institut/100275039.html",
-     "date": "2026-12-04T13:05:43.000Z",
-     "text": "Sarow gilt als russisches Gegenstück zu Los Alamos und wird streng abgeschirmt. Nach einem tödlichen Brand versichern Behörden, es sei keine Strahlung ausgetreten - doch vieles bleibt offen."
     },
     {
      "title": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
@@ -1048,30 +1072,6 @@
      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-der-branche-haftet-noch-immer-das-image-des-schmuddelkindes-an/100274119.html",
      "date": "2026-12-04T12:12:01.000Z",
      "text": "Der Berliner Baurechtler Mathias Hellriegel wünscht sich eine selbstbewusstere Immobilienbranche und plädiert dafür, sich mutige Stadtentwicklungspolitik aus dem Ausland zum Vorbild zu nehmen."
-    },
-    {
-     "title": "+++ Politik +++: DGB attackiert Ministerin Reiche in Streit um EEG-Reform",
-     "url": "https://www.handelsblatt.com/politik/deutschland/politik-dgb-attackiert-ministerin-reiche-in-streit-um-eeg-reform/100137034.html",
-     "date": "2026-12-04T12:12:00.000Z",
-     "text": "SPD-Frau tritt bei Ministerpräsidentenwahl in Magdeburg an ++ BSW lehnt SPD-Kandidatin Grimm-Benne ab +++ Außenminister Wadephul reist zu Dialog nach China +++ Der Newsblog."
-    },
-    {
-     "title": "Im Zweifel nie: So gefährlich ist das Überholen auf der Landstraße",
-     "url": "https://www.handelsblatt.com/mobilitaet/motor/im-zweifel-nie-so-gefaehrlich-ist-das-ueberholen-auf-der-landstrasse/100275117.html",
-     "date": "2026-12-04T12:06:02.000Z",
-     "text": "Ein Lastwagen schleicht gefühlt mit rund 70 km/h voraus, die Landstraße scheint frei – trotzdem kann ein Überholmanöver gefährlich werden. Wie viel Strecke für sicheres Überholen nötig ist."
-    },
-    {
-     "title": "Führungskräfte: Das hilft gegen auffällig häufige Krankmeldungen im Team",
-     "url": "https://www.handelsblatt.com/karriere/unternehmen-so-senken-arbeitgeber-den-hohen-krankenstand-ihrer-belegschaft/100197584.html",
-     "date": "2026-12-04T11:59:00.000Z",
-     "text": "Niemand darf Beschäftigten unterstellen, dass sie blaumachen. Was aber tun, wenn Teammitglieder auffällig oft fehlen? Ein Experiment zeigt, welche überraschend simple Methode hilft."
-    },
-    {
-     "title": "Rohstoffe: Ausverkauf am Rohstoffmarkt – nur ein Preis steigt deutlich",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
-     "date": "2026-12-04T11:52:37.000Z",
-     "text": "Der Crash bei KI-Aktien reißt den Großteil der Rohstoffe im November mit nach unten. Einer der wenigen Gewinner ist ein Energieträger – dessen europäisches Pendant zählt zu den Verlierern."
     }
    ]
   },
@@ -1101,11 +1101,39 @@
      "via": "FAZ"
     },
     {
+     "title": "Die Liechtensteinische Landesbank eröffnet Büro in Hamburg - Börsen-Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXBxcXh0cDktcWlrZzFKUDBQR0RnNmg3RVdSbWRaMUdIbmNRRmpDR2wwazVFVTZybWdyT1dXUi1SaUZ2eHpOOVZ3YlA2LTVkTlZndHZpQkFrc3pRWTliNW1GRXV1Znhpd2dtQmRZaU9xQno4TFJoSjBvUEx2UnVfLXJQQ3RjMVhlcWE0OXBfLXUwdjJGTUlCTXI5a280c1hWQ0E?oc=5",
+     "date": "2026-11-30T08:15:00.000Z",
+     "text": "Die Liechtensteinische Landesbank eröffnet Büro in Hamburg Börsen-Zeitung",
+     "via": "Börsen-Zeitung"
+    },
+    {
      "title": "Immobilienpreise in Hamburg-Mitte fallen deutlich – Harburg günstigster Bezirk - Tageblatt",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOGk3V2pKZ1VKcVJFejB1VmZhdU9WcVFPWEdSNk1kZU1tTHRKRGRacEdPMk5TWHZKZXVDLWdmRURsSHRqZlZEOXV3enlIWmF3Ty1oQVRTX2E2aTkyN3RLRG44WnhDQ2VhR2xuVG1GN3QyeEFLTjVjS2xERUxHaTJZS3o4Sko5TTlUbTBZdU1BaXZzS1ZxZW0zWWRzN185OG8?oc=5",
      "date": "2026-12-01T09:50:00.000Z",
      "text": "Immobilienpreise in Hamburg-Mitte fallen deutlich – Harburg günstigster Bezirk Tageblatt",
      "via": "Tageblatt"
+    },
+    {
+     "title": "LLB eröffnet Büro in Hamburg – und plant schon den nächsten Standort - Finanz-Szene.de",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHgtWVJpeGNUbUJEM2ZHLVNyRGdZX2tWS2dPVThHWGNKSHVEYzlqbGdfUDRmaXVzUmNXRkhhVUlWRjRFVnRfcWJuZy1SVTd4R1ljZWVpY19LZ1JBakQzTzdrVGcxb3J2QkRQOWRyYVNXUzVIdlFwSUFZMVNFcUFPTDZBQm9aNmFhcHpKaFlkS2kzSEZTLWpHWFFxMlVuMDRHLVNJZA?oc=5",
+     "date": "2026-11-30T04:25:00.000Z",
+     "text": "LLB eröffnet Büro in Hamburg – und plant schon den nächsten Standort Finanz-Szene.de",
+     "via": "Finanz-Szene.de"
+    },
+    {
+     "title": "HIH Invest verkauft Büro- und Geschäftshaus am Hamburger Gänsemarkt - Konii",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DQkJvd3JZSXRVTVg1aDNEQ2Y1eXhEYk55bXlCWWFrZzlPOU9UcmxyLWVuSG1lZ1ZQUmFkWUFMb25GbjRWVkhaaDNOd1RSQlRD?oc=5",
+     "date": "2026-12-02T06:53:53.000Z",
+     "text": "HIH Invest verkauft Büro- und Geschäftshaus am Hamburger Gänsemarkt Konii",
+     "via": "Konii"
+    },
+    {
+     "title": "HafenCity, Innenstadt oder Hammerbrook: Wo Hamburger Unternehmen 2026 Büros suchen - businessportal24",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTG1hc0hUS0lYOW1WNXI3MXczdnZib2FkVEE5ZTlfaFExZnpLTnROZDhpUTkxdXY3R2lMZzlWMkxocXFBdHlfUTY4c1dXZzBYVGhRb1VCdUd4d0hSYk95NWFNVURrOGpBOW5jWElsOXFxSVVYVlM1cGQ2X09kcng2MnRmaUpCcE4xb281X2JYTUE5X2U5cV9heTRUWTh1ZFhNcnMxaHZaekIxUzFUc1Z0UWt6SGtXZkFPV29TNmpvRURFbUI0?oc=5",
+     "date": "2026-12-01T12:16:57.000Z",
+     "text": "HafenCity, Innenstadt oder Hammerbrook: Wo Hamburger Unternehmen 2026 Büros suchen businessportal24",
+     "via": "businessportal24"
     },
     {
      "title": "HafenCity, Innenstadt oder Hammerbrook: Wo Hamburger Unternehmen 2026 Büros suchen - openPR.de",
@@ -1115,11 +1143,11 @@
      "via": "openPR.de"
     },
     {
-     "title": "Hamburg: Nur in zwei von sieben Bezirken steigen die Immobilienpreise - upday News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2hyMFRGOXBUdTVtb3ZnSzA5RGM5SS1CZ0dWVEVzeE1iRTMtT1dLY3ZzYkhZQV9VZzJhQnJSYlRUMWlmMmRMTzg0NU5MZkVMcjZRTnp4N01HWnF0Q3RuSWx2YTJSeXBfRnNGUzFxbTFEUVVrMnk3UFk2NWlhVTlsMFZBVU5aODk5S1d6WFdGcnIzQTVDanNkZVZTSDhkTWhFY0lsVzRtb1VUZw?oc=5",
-     "date": "2026-12-01T11:22:09.000Z",
-     "text": "Hamburg: Nur in zwei von sieben Bezirken steigen die Immobilienpreise upday News",
-     "via": "upday News"
+     "title": "Liechtensteinische Landesbank eröffnet im Januar 2027 ein Büro in Hamburg - Aktie schwächelt - Finanzen.ch",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmZYOFI5NFMtQTRjMzFnZHFjeDRKa0FnYU1IbUJBNEtBNVJJUVVfd0dqOTdyVy1ZQU1KZ0NBcXM0YWEzWWprSU9nRDlja0JhcGllQy1IdEtHY0QtT1NYcU5fekh4LW9FM3hWbUVyLUZpdnd3WXM1ZTFHSFJKSkNhQ25ZaUZLVnNnS0R5X1FMS241STFreXFlZlBIZUZhWER6OGd0bXhGNHRZWFlRamJHNVFfX1JJdF9NVXgtODlYSG1CclNabktLSjV0MEhJYWhBUG5iZ0NxdF82UDZPRTlZ?oc=5",
+     "date": "2026-11-30T12:30:00.000Z",
+     "text": "Liechtensteinische Landesbank eröffnet im Januar 2027 ein Büro in Hamburg - Aktie schwächelt Finanzen.ch",
+     "via": "Finanzen.ch"
     }
    ]
   },
