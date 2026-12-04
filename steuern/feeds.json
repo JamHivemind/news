@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04T05:19:21.385Z",
+ "fetched": "2026-12-04T05:20:58.749Z",
  "hours": 48,
  "sources": [
   {
@@ -142,7 +142,8 @@
   },
   {
    "name": "Google News: Gewerbesteuer",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
@@ -152,42 +153,14 @@
   },
   {
    "name": "Google News: BFH und BVerfG",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
    "name": "Google News: Steuergesetze",
    "ok": true,
-   "items": [
-    {
-     "title": "Finanzministerium will umfassende Kfz-Steuer-Reform - Oldenburger Online Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZzJudGpTRDdxeUQ3aW5RM3liWVEtclU1WWFnVnFJVWQ1TGlIWGxBRHJIT3JzQUZXbzJ1d0c2WXBaekNZd21TSENwRlA3SGlwVFdwWldJY3diV21EYmFzNTBTSVZjdkNMQXpMSnJ1dndPckZrRTJLTHBSMnVTa2dwNEZBUmVwUUQzNnhkSkRkcnlKMWRNMDdrbWg1TmJNVWFVTFpPNFRFZzM1cnRkNlBaNks3S2ppYzA?oc=5",
-     "date": "2026-12-03T23:01:00.000Z",
-     "text": "Finanzministerium will umfassende Kfz-Steuer-Reform Oldenburger Online Zeitung",
-     "via": "Oldenburger Online Zeitung"
-    },
-    {
-     "title": "Kfz-Steuer-Reform: Elektroautos sollen zahlen - Hasepost",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HWXl0N3dHZFplODhNWHhHbEI3N3ROTFgzMUQtOHNCUXhMak5nNk8wbThnSWQ2cWVKTDdWVTNjbEpoV2xnYTFkZ0FrVWk5UHFHdTN1Zl96aXdyNlU0dkUzVTRBUndybEdweHZlRTZ3cU5fTFNDRmZ3eTJEcXE?oc=5",
-     "date": "2026-12-03T23:22:13.000Z",
-     "text": "Kfz-Steuer-Reform: Elektroautos sollen zahlen Hasepost",
-     "via": "Hasepost"
-    },
-    {
-     "title": "Jahressteuergesetz 2026 plant drastische Verdopplung der Nachzahlungszinsen - PressNetwork",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTJVOU5rOV83RmNrSW5VVEZsWVNjTjhDNUZpVFVFdGw5QUxFTnk5RDk5bjJReEthTzRpaUZqNnBDSG43WTljRFpKX2RpNG0xdk0tTDVjZENyMmFNTThlWm5XeVdWQU82bVR0OW9UWU5tNkR3YWcxMzNoT2NNYmlUVkpNaS15LV9XUmZPRkw3czBaUGlhNEVCRHZpVHBsdlFyWWc?oc=5",
-     "date": "2026-12-03T09:16:03.000Z",
-     "text": "Jahressteuergesetz 2026 plant drastische Verdopplung der Nachzahlungszinsen PressNetwork",
-     "via": "PressNetwork"
-    },
-    {
-     "title": "Ältere Mietshäuser schneller abschreiben: Katharina Heid von Heid Immobilienbewertung erklärt, was für Vermieter gilt - Braunschweiger Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQU0ttSDVzamt0QmZULWdsb3dfYk1rVDhIbEFEN3g2a1RONkk3Y3I0Y3RMTDVqNVlUSHpycXhtXzVpRDJmZU93Znk1VjBEbkotb2tSZWw2TVdvX1JjOW9EMVdMdWxuY29xWlc5Nkl1aExhOFp5RWU2NTN5STc0LUIyWDM4d3k4aXhCZXg1ZFEzODRZWDVydzlhMDVGcTIwbS1MU2IyZFAzeUk1NGF5MUh1NXE5UnZCSU4yZENXbWF2M05Yc1NWZjkzbXlqd05MVzEwcFk5U212eERpNTdGMGN5MC12UlM0RmhmN2l4cG42VEpJUU9LVHFvMnVkZjBfQTBiSXp3eVBFb2lDYzBub0VNdjhpTjY4N1doYkwzRXVvNWs2T2xIYndkX0hOTQ?oc=5",
-     "date": "2026-12-02T07:35:00.000Z",
-     "text": "Ältere Mietshäuser schneller abschreiben: Katharina Heid von Heid Immobilienbewertung erklärt, was für Vermieter gilt Braunschweiger Zeitung",
-     "via": "Braunschweiger Zeitung"
-    }
-   ]
+   "items": []
   },
   {
    "name": "LTO (Google News)",
@@ -248,6 +221,12 @@
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Brandenburgs Innenminister will Abschiebungen erleichtern",
+     "url": "https://nius.de/kriminalitaet/brandenburgs-innenminister-will-abschiebungen-erleichtern",
+     "date": "2026-12-04T05:20:04.000Z",
+     "text": "Nach der Jugendgewalt in Potsdam fordert Jan Redmann, bei ausreisepflichtigen Mehrfachtätern die Rückführung stärker in den Vordergrund zu stellen."
+    },
     {
      "title": "Fast 9 Angriffe am Tag! Bahn gibt Zugbegleiterinnen Halstuch, das reißt",
      "url": "https://nius.de/kriminalitaet/deutsche-bahn-zugbegleiterinnen-halstuch",
@@ -421,12 +400,6 @@
      "url": "https://nius.de/nachrichten/bremen-millionen-klo-toilette",
      "date": "2026-12-03T05:14:35.000Z",
      "text": "Bremens Millionen-Toilette in der Obernstraße kommt erst im Oktober 2027. Die Verzögerung kostet zusätzlich rund 105.000 Euro."
-    },
-    {
-     "title": "Einigung bei „Rente mit 63“ kostet 65 Milliarden Euro",
-     "url": "https://nius.de/analyse/einigung-rente-mit-63-kostet-65-milliarden",
-     "date": "2026-12-03T04:22:49.000Z",
-     "text": "Allein das massive Aufweichen der Abschaffung dieser abschlagsfreien Frührente nach 45 Beitragsjahren verursacht in den kommenden beiden Jahrzehnten Mehrkosten."
     }
    ]
   }
