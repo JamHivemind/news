@@ -1,45 +1,93 @@
 {
-  "date": "2026-12-03",
-  "intro": "OpenAIs persönliche KI-Assistenten starten in Deutschland, und Google macht seine Sprach-KI deutlich schneller. Um Anthropics Forschung zur Verschlüsselung gibt es viel Aufregung, Fachleute raten aber zur Ruhe.",
+  "date": "2026-12-04",
+  "intro": "Große KI-Firmen und die US-Behörde NSA drängen darauf, Verschlüsselung schnell auf neue Verfahren umzustellen. Außerdem bekommen mehr Menschen KI-Assistenten und eine schnellere Sprach-KI von Google.",
   "top": [
     {
-      "title": "OpenAI bringt seine KI-Agenten „Dots“ nach Deutschland",
-      "text": "Dots sind persönliche KI-Assistenten, die Aufgaben über längere Zeit verfolgen und von sich aus aktiv werden. Sie sind jetzt für Nutzer von ChatGPT Plus und Pro im Europäischen Wirtschaftsraum verfügbar, zunächst ab 18 Jahren. Neu ist der Preis: Laut The Verge sind Dots nun schon im Plus-Tarif für 20 Dollar im Monat enthalten und kosten damit 80 Dollar weniger als bisher.",
-      "url": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/",
+      "title": "Tech-Konzerne fordern raschen Umstieg auf neue Verschlüsselung",
+      "text": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI und weitere Firmen unterstützen den Aufruf der US-Regierung, schneller auf neue Verschlüsselungsstandards umzusteigen. „Post-Quanten-Kryptografie“ heißt: Verfahren, die auch künftige, sehr leistungsfähige Rechner nicht knacken können. Auslöser ist eine Warnung der NSA zu KI-Risiken. Laut heise sind konkrete Risiken mangels Details noch unklar; auch das deutsche BSI rät zum Umstieg.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI News",
+      "category": "Regulierung & Politik",
+      "tipp": "Wer eigene IT betreut: beim Dienstleister nachfragen, ob ein Umstiegsplan auf Post-Quanten-Verfahren existiert."
+    },
+    {
+      "title": "OpenAIs KI-Agenten „Dots“ starten in Deutschland",
+      "text": "Dots sind persönliche KI-Assistenten, die Aufgaben im Alltag und Job übernehmen. Sie sind nun für Nutzer von ChatGPT Plus und Pro erhältlich, zunächst ab 18 Jahren. Laut The Verge sinkt der Einstiegspreis damit auf die 20-Dollar-Stufe Plus.",
+      "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630",
+      "source": "t3n",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Google: Gemini 4 Live antwortet dreimal schneller",
+      "text": "Google bringt mit Gemini 4 Live ein neues Sprachmodell für Gespräche in Echtzeit. Es reagiert laut Google rund dreimal schneller als der Vorgänger. Dazu kommt Gemini 4 Live Translate für Übersetzungen.",
+      "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/",
       "source": "The Decoder",
-      "category": "KI im Alltag & Beruf",
-      "tipp": "Wer ChatGPT Plus nutzt, kann Dots jetzt ausprobieren, etwa für wiederkehrende Aufgaben wie Terminabstimmung oder Recherche."
-    },
-    {
-      "title": "Anthropics Krypto-Forschung löst Wirbel um Verschlüsselung aus",
-      "text": "Anthropic hat neue Ergebnisse zu einer Form der Kryptografie veröffentlicht, die Daten gegen Angriffe durch Quantencomputer schützen soll. Danach kursierte das Gerücht, die Verschlüsselung im Internet sei geknackt. Die MIT Technology Review ordnet ein, die Ergebnisse seien „eigentlich ziemlich unproblematisch“. Die US-Behörde NSA fordert trotzdem, auf quantensichere Verfahren umzusteigen, und mehrere Tech-Konzerne unterstützen das.",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Google macht Sprach-KI mit Gemini 4 Live deutlich schneller",
-      "text": "Google startet mit Gemini 4 Live und Gemini 4 Live Translate zwei neue Audio-Modelle für Gespräche in Echtzeit. Gemini 4 Live antwortet nach Googles Angaben in 0,39 Sekunden und damit dreimal schneller als der Vorgänger. Die Stimme soll auch natürlicher klingen. Das Übersetzungsmodell ist für Gespräche in mehreren Sprachen gedacht.",
-      "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html",
-      "source": "heise online",
       "category": "Modelle & Releases"
     }
   ],
   "entries": [
-    {"title": "Claude zieht in die Rechenzentren der Kunden", "summary": "Amazons Cloud-Sparte AWS bietet Anthropics Claude erstmals auch vor Ort an. Firmen können das Modell so in ihren eigenen Rechenzentren betreiben, Daten bleiben im Haus.", "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/", "source": "TechCrunch AI", "category": "Claude & Anthropic"},
-    {"title": "Anthropic-Studie: Wie zufrieden sind KI-Nutzer?", "summary": "Anthropic hat rund 2.000 Claude-Nutzer zu ihrem Wohlbefinden untersucht. Laut Al Jazeera sind KI-Nutzer mit ihrem Leben ähnlich zufrieden wie die Allgemeinheit.", "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5", "source": "Anthropic News", "category": "Claude & Anthropic"},
-    {"title": "KI-Beweis zur Riemannschen Vermutung: Wer bekommt das Preisgeld?", "summary": "Eine KI hat wohl eines der größten Rätsel der Mathematik gelöst. Das Clay Mathematics Institute prüft nun, ob überhaupt Anspruch auf die ausgelobte Million Dollar besteht.", "url": "https://the-decoder.de/riemann-beweis-ki-loest-wohl-eines-der-groessten-raetsel-der-mathematik-doch-wer-bekommt-die-million/", "source": "The Decoder", "category": "Forschung & Deep Tech"},
-    {"title": "Gemini steuert den Mac, Claude kommt auf die Apple Watch", "summary": "Googles Mac-App kann jetzt mehrstufige Aufgaben am Rechner selbst erledigen, mit Live-Vorschau. Anthropic hat außerdem eine App für die Apple Watch gebaut.", "url": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html", "source": "heise online", "category": "KI im Alltag & Beruf"},
-    {"title": "Google will die Suche zum persönlichen Assistenten machen", "summary": "Laut einem Bericht von Business Insider plant Google, die Suche zu einem „persönlichen Wissens-Agenten“ umzubauen. Er soll die Interessen der Nutzer kennen und in ihrem Namen handeln. Bestätigt hat Google das bisher nicht.", "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report", "source": "The Verge AI", "category": "KI im Alltag & Beruf"},
-    {"title": "Google: KI-Training ablehnen, ohne den Suchverlauf zu verlieren", "summary": "Eine neue Einstellung erlaubt es, Googles KI-Modelle nicht mit den eigenen Aktivitäten zu trainieren. Der Suchverlauf bleibt dabei gespeichert.", "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history", "source": "The Verge AI", "category": "Regulierung & Politik"},
-    {"title": "Nvidia-Chef Huang muss im US-Kongress Fehler einräumen", "summary": "In einer zwölfstündigen nichtöffentlichen Anhörung gab Jensen Huang laut TechCrunch zu, dass Nvidia-Chips nach China umgeleitet wurden. Die Aussagen werfen neue Fragen zu Exportregeln für KI-Chips auf.", "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/", "source": "TechCrunch AI", "category": "Regulierung & Politik"},
-    {"title": "Autonomer KI-Hacker greift Perplexity an", "summary": "Perplexity hat einen Angriff abgewehrt, bei dem eine KI selbstständig versuchte, Zugangs-Token (digitale Schlüssel) zu stehlen. Die Angreifer nutzten ein offenes Werkzeug namens Cairn.", "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/", "source": "TechCrunch AI", "category": "Tools & Agenten"},
-    {"title": "AWS zeigt neuen KI-Chip und kauft zwei Millionen Nvidia-GPUs", "summary": "Auf der Messe re:Invent stellt Amazon den Chip-Verbund Trainium3SR vor. Zusätzlich sollen bis Ende 2028 zwei Millionen weitere Nvidia-Grafikprozessoren (GPUs) dazukommen.", "url": "https://the-decoder.de/aws-stellt-neuen-beschleuniger-chip-vor-und-plant-zwei-millionen-zusaetzliche-nvidia-gpus/", "source": "The Decoder", "category": "Business & Funding"},
-    {"title": "Ora sammelt 75 Millionen Dollar für KI-taugliches Web", "summary": "Das Start-up will das Internet besser für KI-Agenten nutzbar machen. Es ist sechs Monate nach der Gründung mit 435 Millionen Dollar bewertet und arbeitet mit Google, Anthropic und OpenAI zusammen.", "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/", "source": "TechCrunch AI", "category": "Business & Funding"},
-    {"title": "Deepmind simuliert Medikamentenwirkung auf Zellen", "summary": "Das offene Modell Cellgemma sagt virtuell voraus, wie menschliche Zellen auf Medikamente reagieren. Es baut auf Gemma 4 auf.", "url": "https://the-decoder.de/neues-ki-modell-von-deepmind-simuliert-wirkung-tausender-medikamente-auf-menschliche-zellen/", "source": "The Decoder", "category": "Forschung & Deep Tech"},
-    {"title": "KI verdrängt Jobs am Bohrturm", "summary": "Auch körperliche Arbeit galt als sicher vor KI. In der US-Ölindustrie schrumpfen laut t3n aber schon die Teams auf den Bohrtürmen.", "url": "https://t3n.de/news/ki-us-oelindustrie-bohrturm-knochenjobs-1775916", "source": "t3n", "category": "KI im Alltag & Beruf"},
-    {"title": "CrowdGPT: KI-Training mit Freiwilligen-GPUs", "summary": "Ein 17-jähriger Franzose will ein KI-Modell ohne Rechenzentren trainieren. Freiwillige stellen dafür freie Grafikprozessoren (GPUs) zur Verfügung.", "url": "https://t3n.de/news/crowdgpt-ki-modell-heimcomputer-1776439", "source": "t3n", "category": "Forschung & Deep Tech"},
-    {"title": "Metas KI-Anhänger Muse Charm startet in den USA", "summary": "Das Gerät im Tamagotchi-Stil erledigt Alltagsaufgaben und funktioniert ohne Smartphone. Es kostet ab 299 US-Dollar.", "url": "https://www.heise.de/news/KI-Agent-fuer-die-Hosentasche-Metas-KI-Gadget-Muse-Charm-startet-in-den-USA-11545725.html", "source": "heise online", "category": "KI im Alltag & Beruf"},
-    {"title": "OpenAI und Salesforce vertiefen ihre Partnerschaft", "summary": "Arbeitsabläufe für Vertrieb und Marketing aus Salesforce lassen sich künftig in ChatGPT und den Dots nutzen. Grundlage ist ein aktualisiertes Plugin.", "url": "https://openai.com/index/expanding-our-salesforce-partnership", "source": "OpenAI News", "category": "Tools & Agenten"}
+    {
+      "title": "Siri mit KI: Apple plant offenbar enge Limits für Nichtzahler",
+      "summary": "Im Code der iOS-27-Beta 3 stehen Hinweise auf Nutzungsgrenzen. Wer nicht zahlt, darf demnach nur wenige „Token“ (Textbausteine) verbrauchen.",
+      "url": "https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html",
+      "source": "heise online",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "OpenAI behält Cursor nach neuem Deal mit SpaceX",
+      "summary": "OpenAI nimmt den geplanten Stopp für das Coding-Tool Cursor zurück. Grundlage ist ein neuer Deal mit SpaceX.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch AI",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Instagram kennzeichnet KI-Bilder strenger",
+      "summary": "Realistische KI-Inhalte ohne Kennzeichnung werden Nutzern nicht mehr empfohlen. Meta will so unbeschriftete Fälschungen aus dem Feed halten.",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge AI",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "KI findet 5.000 mögliche Lücken in der Fritzbox",
+      "summary": "Eine KI hat die Firmware der Router untersucht. Ein Teil der Lücken soll mit dem jüngsten Update behoben sein.",
+      "url": "https://t3n.de/news/ki-luecken-fritzbox-1776660",
+      "source": "t3n",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Meta verkauft KI-Gadget Muse Charm in den USA",
+      "summary": "Das handflächengroße Gerät kostet 299 Dollar. Es hat ein OLED-Display und 5G und soll per KI-Agent etwa Essen bestellen oder Termine buchen.",
+      "url": "https://the-decoder.de/meta-startet-ki-gadget-muse-charm-in-den-usa/",
+      "source": "The Decoder",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "AWS erweitert Werkzeuge für KI-Agenten in der Entwicklung",
+      "summary": "Mit Kiro Crew, Project C2 und Amplify richtet sich AWS an Entwickler, die mit KI-Agenten arbeiten. Dazu gehören geteilte Agenten-Teams und eine neue Fehlersuche.",
+      "url": "https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html",
+      "source": "heise online",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Neues Bild-Modell aus Deutschland für Mode-Fotos",
+      "summary": "Black Forest Labs und Graswald AI wollen mit Textur 1 feine Stoffmuster, Nähte und Logos besser darstellen, woran gängige Bildgeneratoren oft scheitern.",
+      "url": "https://t3n.de/news/black-forest-labs-textur-1-ki-modefotos-1776565",
+      "source": "t3n",
+      "category": "Modelle & Releases"
+    },
+    {
+      "title": "Jensen-Huang-Affäre: Zeitleiste aktualisiert",
+      "summary": "TechCrunch fasst die Ereignisse um den Nvidia-Chef nach Rücktritt und Wiedereinsetzung zusammen. Es geht um eine Beziehung zu einer mutmaßlichen chinesischen Spionin.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Hacker George Hotz: „KI ist jetzt klüger als ich“",
+      "summary": "Er räumt ein, dass aktuelle Modelle wie Fable 5.2 besseren Code schreiben als er selbst.",
+      "url": "https://the-decoder.de/erst-belaechelt-jetzt-ueberholt-us-hacker-george-hotz-sagt-ki-ist-jetzt-klueger-als-ich/",
+      "source": "The Decoder",
+      "category": "Claude & Anthropic"
+    }
   ]
 }
