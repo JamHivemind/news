@@ -1,6 +1,32 @@
 {
   "briefs": [
     {
+      "date": "2026-12-04",
+      "file": "2026-12-04.html",
+      "headline": "Tech-Konzerne fordern raschen Umstieg auf neue Verschlüsselung",
+      "count": 12,
+      "sources": 6,
+      "cats": {
+        "Regulierung & Politik": 2,
+        "Tools & Agenten": 2,
+        "Modelle & Releases": 2,
+        "KI im Alltag & Beruf": 2,
+        "Business & Funding": 2,
+        "Forschung & Deep Tech": 1,
+        "Claude & Anthropic": 1
+      },
+      "ents": {
+        "Anthropic": 1,
+        "OpenAI": 3,
+        "Google": 2,
+        "Microsoft": 1,
+        "Apple": 2,
+        "Amazon": 2,
+        "Meta": 2,
+        "Nvidia": 1
+      }
+    },
+    {
       "date": "2026-12-03",
       "file": "2026-12-03.html",
       "headline": "OpenAI bringt seine KI-Agenten „Dots“ nach Deutschland",
