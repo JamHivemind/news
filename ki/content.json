@@ -1,93 +1,45 @@
 {
-  "date": "2026-12-04",
-  "intro": "Große KI-Firmen und die US-Behörde NSA drängen darauf, Verschlüsselung schnell auf neue Verfahren umzustellen. Außerdem bekommen mehr Menschen KI-Assistenten und eine schnellere Sprach-KI von Google.",
+  "date": "2026-12-05",
+  "intro": "Ein Thema dominiert: Behörden und große KI-Firmen drängen auf neue Verschlüsselung, weil KI-Forschung heutige Verfahren gefährden könnte. Daneben zieht Anthropic in den Börsenindex Nasdaq-100 ein, und Alibaba legt ein offenes Modell nach.",
   "top": [
     {
-      "title": "Tech-Konzerne fordern raschen Umstieg auf neue Verschlüsselung",
-      "text": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI und weitere Firmen unterstützen den Aufruf der US-Regierung, schneller auf neue Verschlüsselungsstandards umzusteigen. „Post-Quanten-Kryptografie“ heißt: Verfahren, die auch künftige, sehr leistungsfähige Rechner nicht knacken können. Auslöser ist eine Warnung der NSA zu KI-Risiken. Laut heise sind konkrete Risiken mangels Details noch unklar; auch das deutsche BSI rät zum Umstieg.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI News",
+      "title": "Warnung vor KI-Folgen für Verschlüsselung",
+      "text": "Die US-Behörde NSA und große Tech-Konzerne raten dazu, jetzt auf „post-quantensichere“ Verschlüsselung umzusteigen. Das sind Verfahren, die auch künftigen, sehr leistungsfähigen Angriffen standhalten sollen. Laut Berichten hat unveröffentlichte Forschung von OpenAI und Anthropic die Warnung ausgelöst; die NSA soll um eine Veröffentlichungspause gebeten haben. Für Firmen heißt das: Prüfen, wo veraltete Verschlüsselung läuft. Der Bitcoin-Kurs fiel nach den Meldungen auf einen Zwei-Jahres-Tiefstand.",
+      "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html",
+      "source": "heise online",
       "category": "Regulierung & Politik",
-      "tipp": "Wer eigene IT betreut: beim Dienstleister nachfragen, ob ein Umstiegsplan auf Post-Quanten-Verfahren existiert."
+      "tipp": "Wer eine eigene Website oder IT betreibt: Beim Hoster oder Dienstleister nachfragen, ob ein Umstieg auf post-quantensichere Verschlüsselung geplant ist."
     },
     {
-      "title": "OpenAIs KI-Agenten „Dots“ starten in Deutschland",
-      "text": "Dots sind persönliche KI-Assistenten, die Aufgaben im Alltag und Job übernehmen. Sie sind nun für Nutzer von ChatGPT Plus und Pro erhältlich, zunächst ab 18 Jahren. Laut The Verge sinkt der Einstiegspreis damit auf die 20-Dollar-Stufe Plus.",
-      "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630",
-      "source": "t3n",
-      "category": "Tools & Agenten"
+      "title": "Anthropic zieht in den Nasdaq-100 ein",
+      "text": "Die Anthropic-Aktie soll am 21. Dezember in den Nasdaq-100 aufgenommen werden, einen wichtigen US-Börsenindex. Möglich macht das eine Schnellregel für neu an die Börse gekommene Firmen. Fonds, die den Index nachbilden, müssen dann die Aktie kaufen. Anleger sollten wissen: Der Kurs schwankt seit dem Börsengang stark.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
+      "source": "CNBC",
+      "category": "Business & Funding"
     },
     {
-      "title": "Google: Gemini 4 Live antwortet dreimal schneller",
-      "text": "Google bringt mit Gemini 4 Live ein neues Sprachmodell für Gespräche in Echtzeit. Es reagiert laut Google rund dreimal schneller als der Vorgänger. Dazu kommt Gemini 4 Live Translate für Übersetzungen.",
-      "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/",
-      "source": "The Decoder",
+      "title": "Alibaba macht Qwen4-Modell frei verfügbar",
+      "text": "Alibaba hat mit Qwen4 das erste Modell der neuen Reihe mit offenen Gewichten veröffentlicht. „Offene Gewichte“ heißt: Jeder kann das Modell herunterladen und selbst betreiben. Es nutzt die Bauweise „Mixture of Experts“, bei der pro Anfrage nur ein kleiner Teil des Modells arbeitet, und kann Aufgaben mit mehr oder weniger Nachdenken lösen. Für Firmen ist das eine günstige Alternative zu bezahlten Diensten.",
+      "url": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html",
+      "source": "heise online",
       "category": "Modelle & Releases"
     }
   ],
   "entries": [
-    {
-      "title": "Siri mit KI: Apple plant offenbar enge Limits für Nichtzahler",
-      "summary": "Im Code der iOS-27-Beta 3 stehen Hinweise auf Nutzungsgrenzen. Wer nicht zahlt, darf demnach nur wenige „Token“ (Textbausteine) verbrauchen.",
-      "url": "https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html",
-      "source": "heise online",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "OpenAI behält Cursor nach neuem Deal mit SpaceX",
-      "summary": "OpenAI nimmt den geplanten Stopp für das Coding-Tool Cursor zurück. Grundlage ist ein neuer Deal mit SpaceX.",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch AI",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Instagram kennzeichnet KI-Bilder strenger",
-      "summary": "Realistische KI-Inhalte ohne Kennzeichnung werden Nutzern nicht mehr empfohlen. Meta will so unbeschriftete Fälschungen aus dem Feed halten.",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge AI",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "KI findet 5.000 mögliche Lücken in der Fritzbox",
-      "summary": "Eine KI hat die Firmware der Router untersucht. Ein Teil der Lücken soll mit dem jüngsten Update behoben sein.",
-      "url": "https://t3n.de/news/ki-luecken-fritzbox-1776660",
-      "source": "t3n",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Meta verkauft KI-Gadget Muse Charm in den USA",
-      "summary": "Das handflächengroße Gerät kostet 299 Dollar. Es hat ein OLED-Display und 5G und soll per KI-Agent etwa Essen bestellen oder Termine buchen.",
-      "url": "https://the-decoder.de/meta-startet-ki-gadget-muse-charm-in-den-usa/",
-      "source": "The Decoder",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "AWS erweitert Werkzeuge für KI-Agenten in der Entwicklung",
-      "summary": "Mit Kiro Crew, Project C2 und Amplify richtet sich AWS an Entwickler, die mit KI-Agenten arbeiten. Dazu gehören geteilte Agenten-Teams und eine neue Fehlersuche.",
-      "url": "https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html",
-      "source": "heise online",
-      "category": "Tools & Agenten"
-    },
-    {
-      "title": "Neues Bild-Modell aus Deutschland für Mode-Fotos",
-      "summary": "Black Forest Labs und Graswald AI wollen mit Textur 1 feine Stoffmuster, Nähte und Logos besser darstellen, woran gängige Bildgeneratoren oft scheitern.",
-      "url": "https://t3n.de/news/black-forest-labs-textur-1-ki-modefotos-1776565",
-      "source": "t3n",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Jensen-Huang-Affäre: Zeitleiste aktualisiert",
-      "summary": "TechCrunch fasst die Ereignisse um den Nvidia-Chef nach Rücktritt und Wiedereinsetzung zusammen. Es geht um eine Beziehung zu einer mutmaßlichen chinesischen Spionin.",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Hacker George Hotz: „KI ist jetzt klüger als ich“",
-      "summary": "Er räumt ein, dass aktuelle Modelle wie Fable 5.2 besseren Code schreiben als er selbst.",
-      "url": "https://the-decoder.de/erst-belaechelt-jetzt-ueberholt-us-hacker-george-hotz-sagt-ki-ist-jetzt-klueger-als-ich/",
-      "source": "The Decoder",
-      "category": "Claude & Anthropic"
-    }
+    { "title": "OpenAI wächst langsamer als geplant", "summary": "Laut einem Bericht liegt OpenAI fast 20 Prozent unter der eigenen Umsatzprognose. Der hochgerechnete Jahresumsatz stagniert bei rund 50 Milliarden US-Dollar.", "url": "https://the-decoder.de/vor-moeglichem-boersengang-openai-liegt-laut-bericht-fast-20-prozent-unter-der-eigenen-umsatzprognose/", "source": "The Decoder", "category": "Business & Funding" },
+    { "title": "Japanischer Versicherer setzt Anthropics Mythos ein", "summary": "Die Daiichi Life will das Anthropic-Modell Mythos zur Abwehr von Cyberangriffen nutzen, berichtet die Nikkei.", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0FRdlJyaGJfWnBkbXZhUjRhN01aRTJVejNLdFc4anlKQVVwbzZQb3c1UW1NX2VCQnRPQmhuQUEtTUZkdVotUVM0azVYSm0tcFQ5bGV1ODd6U2I1UWt5cWdtNHBERGk0U1RjdU5JYW9Zdmpfa3pQUllWODlYekpkZnJ0UENqelQwS2E2bEZ0d0NJbnBXc1hzTjBBanoyNkNCczhfa1E5M0p2VFlqcHdjVDBhNngtalNEeUNzeDRpT2g1eUdV?oc=5", "source": "Reuters", "category": "Claude & Anthropic" },
+    { "title": "FLUX 3.1 Image bearbeitet Bilder in Sekunden", "summary": "Black Forest Labs bringt ein neues Bildmodell. Ein Bild mit einem Megapixel entsteht in etwa drei Sekunden, höhere Auflösungen sind möglich.", "url": "https://the-decoder.de/black-forest-labs-bringt-flux-3-1-image-fuer-schnelle-und-guenstige-ki-bildbearbeitung/", "source": "The Decoder", "category": "Modelle & Releases" },
+    { "title": "EU und acht Konzerne planen Chip- und KI-Projekte", "summary": "Auf einem Gipfel in Paris stellten die EU und Firmen wie ASML, SAP, Siemens und Mistral gemeinsame Vorhaben vor. Ziel ist, bei KI und Chips näher an die USA und China heranzukommen.", "url": "https://the-decoder.de/eu-und-acht-konzerne-wollen-mit-chip-und-ki-offensive-zu-usa-und-china-aufschliessen/", "source": "The Decoder", "category": "Regulierung & Politik" },
+    { "title": "Instagram empfiehlt unmarkierte KI-Bilder nicht mehr", "summary": "Meta nimmt nicht gekennzeichnete, fotorealistische KI-Inhalte aus den Empfehlungen und weitet die Kennzeichnungspflicht aus.", "url": "https://the-decoder.de/meta-schliesst-nicht-gekennzeichnete-ki-inhalte-auf-instagram-von-empfehlungen-aus/", "source": "The Decoder", "category": "KI im Alltag & Beruf" },
+    { "title": "KI findet 5.000 mögliche Lücken in der Fritzbox", "summary": "Eine KI hat die Firmware der Router geprüft und 5.000 mögliche Schwachstellen gemeldet. Ein Teil soll mit dem jüngsten Update behoben sein.", "url": "https://t3n.de/news/fritzbox-sicherheitsluecken-ki-update-1776660", "source": "t3n", "category": "KI im Alltag & Beruf" },
+    { "title": "Bankenverband: KI macht Online-Betrug gefährlicher", "summary": "Mehr als ein Drittel der Befragten hatte in ein bis zwei Jahren mit Online-Betrug zu tun. Der Verband warnt, dass KI Betrüger schneller macht.", "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903", "source": "t3n", "category": "KI im Alltag & Beruf" },
+    { "title": "China will Regeln für Gefühle bei Robotern", "summary": "Menschenähnliche Roboter kommen in Pflege und Kinderbetreuung zum Einsatz. Peking will den Herstellern nun Vorgaben für den Umgang mit Emotionen machen.", "url": "https://t3n.de/news/pflege-kinderbetreuung-intimitaet-warum-china-seinen-robotern-jetzt-regeln-fuer-gefuehle-verpasst-1776930", "source": "t3n", "category": "Regulierung & Politik" },
+    { "title": "Greenpeace kritisiert KI-Rechenzentren in Deutschland", "summary": "Die Umweltorganisation bewertet 22 von 33 Projekten als „mangelhaft“ oder „untragbar“. Branchenverbände widersprechen, fordern aber mehr Transparenz.", "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html", "source": "heise online", "category": "Regulierung & Politik" },
+    { "title": "Meta und Blindenverband testen KI-Brillen", "summary": "Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.", "url": "https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html", "source": "heise online", "category": "KI im Alltag & Beruf" },
+    { "title": "Amazon verbannt KI-Spielzeug ohne Schutzvorkehrungen", "summary": "Forscher fanden bei mehreren KI-Spielzeugen unpassende Antworten gegenüber Kindern. Amazon geht nun gegen den Verkauf solcher Produkte vor.", "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns", "source": "The Verge AI", "category": "KI im Alltag & Beruf" },
+    { "title": "Google testet Spielebau mit KI: Pillowfort", "summary": "Das neue Experiment soll das gemeinsame Entwickeln von Spielen mit KI ermöglichen. Es läuft auf Googles Modellfamilie Gemini 4.", "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming", "source": "The Verge AI", "category": "Tools & Agenten" },
+    { "title": "DoorDash: Hacker nutzten automatisierte KI-Werkzeuge", "summary": "Bei einem Angriff im November wurden Adressen und Kontaktdaten von Nutzern abgegriffen. DoorDash spricht von „automatisierten KI-Tools“ der Angreifer.", "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach", "source": "The Verge AI", "category": "KI im Alltag & Beruf" },
+    { "title": "Nvidia-Chef Huang gerät im US-Senat unter Druck", "summary": "Senatoren beider Parteien befragten ihn zu Chip-Schmuggel nach China. Senatorin Warren erwägt, den Fall ans Justizministerium zu geben.", "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/", "source": "TechCrunch AI", "category": "Regulierung & Politik" },
+    { "title": "OpenAI bietet Behörden in Kalifornien ChatGPT Enterprise an", "summary": "Staatliche und kommunale Stellen zahlen keine monatliche Grundgebühr pro Nutzer und erhalten 50 Prozent Rabatt auf die Nutzung.", "url": "https://openai.com/index/expanding-ai-access-california-government", "source": "OpenAI News", "category": "KI im Alltag & Beruf" }
   ]
 }
