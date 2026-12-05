@@ -1,106 +1,40 @@
 {
-  "date": "2026-12-04",
-  "intro": "Im Hafen wird die beschädigte Freihafenelbbrücke abgebaut, und die Ganztagsschulen behalten ihr Nachmittagsprogramm. Außerdem testen Hochbahn und Moia mehr selbstfahrende Busse.",
+  "date": "2026-12-05",
+  "intro": "Die Innenministerkonferenz in Hamburg ist zu Ende, in Harburg gibt es das erste Böllerverbot-Votum, und die Stadt kämpft mit Haushaltsproblemen. Dazu kommen Zugausfälle in Rahlstedt und ein Test für neue HVV-Tickets.",
   "top": [
     {
-      "title": "Abbau der Freihafenelbbrücke hat begonnen",
-      "text": "Vor gut einem Jahr rammte ein Binnenschiff die 100 Jahre alte Brücke im Hafen. Jetzt wird sie für die Sanierung abgebaut. Ein provisorischer Ersatz soll laut MOPO 134 Millionen Euro kosten.",
-      "url": "https://www.ndr.de/nachrichten/hamburg/abriss-der-hamburger-freihafenelbbruecke-hat-begonnen,freihafenelbbruecke-120.html",
-      "source": "NDR Hamburg",
-      "category": "Verkehr"
-    },
-    {
-      "title": "Ganztagsgrundschulen behalten ihr Nachmittagsprogramm",
-      "text": "Die Bildungsbehörde hat Sparpläne für die Ganztagsgrundschulen zurückgenommen. Das Nachmittagsprogramm bleibt laut NDR erhalten. Für Eltern heißt das: Das Angebot bleibt wie gewohnt.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTE02dDZaUTcweXZfVExaWnhQRDdGQ3h0WmJmaXZUSWRZRUZ4emlSTUhxV0lnSWxPNkZZS1VrbkVlSEJlaEEyRU5YY2k0ZTBWVTdMMHh6TWV1eUx5ZGRhSFlCNDhMUFNhbGUyRnRSWk12U3lUZW92ODYwOTk4d1VHZUFkVGdtOUpxNVpPOGIxTnNlcnBfMHl0UkRSb2V0b1E3U1RCUzRaOEl0RVN0Vm9tUzFPeGFJem1WZXhzWQ?oc=5",
-      "source": "NDR.de",
+      "title": "Innenminister einigen sich in Hamburg auf Drohnenabwehr",
+      "text": "Nach drei Tagen Innenministerkonferenz in Hamburg sprechen die Beteiligten von einem „Meilenstein“ bei der Drohnenabwehr. Die Minister wollen außerdem Betreiber kritischer Infrastruktur stärker einbinden und obdachlose EU-Bürger leichter abschieben können. Ein bundesweites Böllerverbot zu Silvester kommt vorerst nicht. In zwei wichtigen Punkten bleibt der Streit bestehen.",
+      "url": "https://www.abendblatt.de/hamburg/politik/article413854304/meilenstein-in-hamburg-bei-drohnenabwehr-boellerverbot-kommt-noch-nicht.html",
+      "source": "Hamburger Abendblatt",
       "category": "Stadt & Politik"
     },
     {
-      "title": "Hochbahn und Moia weiten Tests mit autonomen Bussen aus",
-      "text": "Beide setzen je zehn Busse ein. Noch sitzen Sicherheitsfahrer an Bord. Laut MOPO können immer mehr Hamburger Fahrten mit autonomen Moia-Bussen buchen.",
-      "url": "https://www.ndr.de/nachrichten/hamburg/hochbahn-und-moia-weiten-tests-zum-autonomen-fahren-in-hamburg-aus,kurzehh-5086.html",
+      "title": "Bund schaut auf Hamburgs Schulden",
+      "text": "Der Stabilitätsrat, der die Haushalte von Bund und Ländern überwacht, sieht bei Hamburg „Auffälligkeiten“. Laut Abendblatt leitet er eine Prüfung wegen einer drohenden Haushaltsnotlage ein. Auch Bremen, Berlin und der Bund stehen kritisch im Blick. Für die Stadt kann das bedeuten, dass sie ihre Ausgaben stärker begründen muss.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/stabilitaetsrat-beobachtet-hamburgs-schulden-und-sieht-auffaelligkeiten,schulden-174.html",
       "source": "NDR Hamburg",
-      "category": "Verkehr"
+      "category": "Stadt & Politik"
+    },
+    {
+      "title": "Harburg beschließt als erster Bezirk ein Böllerverbot",
+      "text": "Bezirksabgeordnete aller Fraktionen fordern das Harburger Bezirksamt auf, Knallkörper zum Jahreswechsel zu untersagen. Das Amt reagiert nach Abendblatt-Angaben prompt. Ob das Verbot hält, ist offen: Berichten zufolge liegt die Entscheidung für Hamburg insgesamt jetzt bei Berlin.",
+      "url": "https://www.abendblatt.de/hamburg/harburg/article413846914/boellerverbot-in-hamburg-harburg-darum-geht-es-bei-beschluss-der-bezirksversammlung.html",
+      "source": "Hamburger Abendblatt",
+      "category": "Stadt & Politik"
     }
   ],
   "entries": [
-    {
-      "title": "Rot-Grün will rund 40 Millionen Euro mehr für Soziales",
-      "summary": "Das zusätzliche Geld für die kommenden zwei Jahre soll die Lebensqualität in den Stadtteilen verbessern.",
-      "url": "https://www.ndr.de/nachrichten/hamburg/rot-gruen-plant-mehr-geld-fuer-soziale-angebote-in-hamburg,doppelhaushalt-108.html",
-      "source": "NDR Hamburg",
-      "category": "Stadt & Politik"
-    },
-    {
-      "title": "Hamburg plant teurere Personalausweise",
-      "summary": "Laut NIUS will der Senat die Gebühren für Personalausweise deutlich anheben. Radio Hamburg meldet allgemein angepasste Gebühren für Serviceleistungen.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhRUZlUlFvRmhwcW1PQ3RvVUF4MVh5VF9qMUxJTFFWQ2x6dHl5VHkxU3JDLTlLWmctcGplZUsyTEhiY3hzSmFyR002QmRIbnZJU01zM2VwYWt1SFZFRE9uNFl6ckEyLTNvWXlGRVE4Qm4wNTFzUllYaHl4YjM3MUU?oc=5",
-      "source": "NIUS",
-      "category": "Stadt & Politik"
-    },
-    {
-      "title": "Feuerwerksverbot: Gutachten hält bundesweites Verbot für möglich",
-      "summary": "Die Grünen diskutieren, wie weit ein Verbot in Hamburg gehen könnte. DUH und Polizeigewerkschaft werfen dem Innenminister Untätigkeit vor.",
-      "url": "https://www.abendblatt.de/hamburg/politik/article413823119/feuerwerksverbot-in-ganz-hamburg-wie-weit-die-gruenen-gehen-wuerden.html",
-      "source": "Hamburger Abendblatt",
-      "category": "Stadt & Politik"
-    },
-    {
-      "title": "Kritik an Plänen zur Abschiebung obdachloser EU-Bürger",
-      "summary": "Die Innenminister beraten in Hamburg. Das Straßenmagazin Hinz&Kunzt nennt die Pläne „unmenschlich“.",
-      "url": "https://www.abendblatt.de/hamburg/politik/article413844690/unmenschlich-scharfe-kritik-an-geplanten-abschiebungen-obdachloser-euE28091buerger.html",
-      "source": "Hamburger Abendblatt",
-      "category": "Stadt & Politik"
-    },
-    {
-      "title": "Schulbegleitung: Betroffene sprechen von Kürzungen",
-      "summary": "Die Schulbehörde nennt es Verfahrensänderungen. Eltern erleben es als schwieriger, eine Begleitung für ihr Kind zu bekommen.",
-      "url": "https://www.ndr.de/nachrichten/info/tag-der-menschen-mit-behinderung-kaspars-kampf-um-schulbegleitung,schulbegleitung-138.html",
-      "source": "NDR Hamburg",
-      "category": "Stadt & Politik"
-    },
-    {
-      "title": "Abrisskran frisst sich durch das Lighthouse in der HafenCity",
-      "summary": "Der Wohnturm wird abgerissen, berichtet das Abendblatt.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ0cyREt1c2xlZTJmNXFsbUZNVHRjRXdBZ3NRMGxsZGs1RWJiYUZHUXR6dVZfUGVGREM3WTNuVnBnNDhCTk5zM1VUdVJNSThqRVktbmg5VGNycDE4TEFvalVQczUweFNmUENTZGxMOVl1NnZSWVR0OWlsbTU5Q2xFZzdWYVFPT2xqbFJ3YndBdjhvMGpDejhkRGhSYVB5ekZhbzdJOEVBWDBieEpwTWZ5Qzgzc1N6SnZTVUJzRW0xdDlUQzdWNWplOUVEVWhoLURVNHdhSlVmTXl1NlNiZHk0NzVhRW4?oc=5",
-      "source": "Hamburger Abendblatt",
-      "category": "Bauen & Wohnen"
-    },
-    {
-      "title": "Brand beim NDR an der Rothenbaumchaussee",
-      "summary": "Die Redaktionen mussten die Räume verlassen, NDR 2, NDR Kultur und N-Joy liefen im Notbetrieb. Niemand wurde verletzt.",
-      "url": "https://www.ndr.de/nachrichten/hamburg/brand-beim-ndr-an-der-rothenbaumchaussee-sender-im-notbetrieb,kurzehh-5084.html",
-      "source": "NDR Hamburg",
-      "category": "Polizei & Sicherheit"
-    },
-    {
-      "title": "Phosphor-Recycling: Hamburgs neue Anlage erfüllt Erwartungen noch nicht",
-      "summary": "Ab 2029 muss die Asche aus der Klärschlammverbrennung recycelt werden. Die neue Anlage hat laut NDR bisher Probleme.",
-      "url": "https://www.ndr.de/nachrichten/hamburg/phosphor-recycling-probleme-bei-hamburgs-neuer-anlage,phosphor-102.html",
-      "source": "NDR Hamburg",
-      "category": "Wirtschaft & Hafen"
-    },
-    {
-      "title": "25 Jahre „König der Löwen“ im Hafen",
-      "summary": "Das Musical feiert Jubiläum in Hamburg, mit Promis.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXNRZFh4YjR6ZFZtNU9QeVJoWGtPWnBFMWlLcjY5aHJvdVJwYndQb2tYRkFqLTc1MnVxb05rOUNZTkIyelZFZHI1TFFpU1dldnZNUUNIeDVIam0xdkQ3bmp3QkJ5OHBPVGtOT1piVi1adkhrZ2ZUMEI5ZTdwUndfNndmQzhNUFB3Y3dQVlBHU0owSFJpam91Qy1fS1k4NFdGVzFCcVRkOEhVSDNueHFXMXpyQUlqQQ?oc=5",
-      "source": "MOPO",
-      "category": "Kultur & Freizeit"
-    },
-    {
-      "title": "Sternschnuppen über Hamburg",
-      "summary": "Kurz nach Neumond sind die Sichtbedingungen im Dezember besonders gut. Das Abendblatt nennt es die Nacht für Wünsche.",
-      "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413776619/sternschnuppen-spektakel-ueber-hamburg-diese-nacht-ist-fuer-weihnachtswuensche.html",
-      "source": "Hamburger Abendblatt",
-      "category": "Kultur & Freizeit"
-    },
-    {
-      "title": "Fan-Proteste nach Razzia in Dresden erwartet",
-      "summary": "Nach einem umstrittenen Polizeieinsatz nach St. Paulis Spiel rechnet ein Fan-Forscher mit nachhaltigen Protesten, womöglich auch am Millerntor.",
-      "url": "https://www.mopo.de/sport/fc-st-pauli/nach-razzia-in-dresden-bundesweite-fan-proteste-erwartet-auch-am-millerntor/5118282",
-      "source": "Hamburger Morgenpost",
-      "category": "Sport"
-    }
+    { "title": "Rahlstedt: Jeder sechste Zug der RB 81 fällt aus", "summary": "Für viele Menschen aus Rahlstedt ist die Regionalbahn 81 die einzige Bahnverbindung in die Innenstadt.", "url": "https://www.ndr.de/nachrichten/hamburg/jeder-sechste-zug-zwischen-hamburg-hbf-und-rahlstedt-faellt-aus,rahlstedt-126.html", "source": "NDR Hamburg", "category": "Verkehr" },
+    { "title": "HVV testet Ticketkauf per Handy und Karte", "summary": "Das Handy oder die Kreditkarte könnte künftig das klassische Ticket ersetzen. Getestet wird die Technik unter anderem nach dem Vorbild von London und Stockholm.", "url": "https://www.mopo.de/hamburg/wie-in-london-und-stockholm-hvv-testet-voellig-neues-ticketsystem/5120497", "source": "Hamburger Morgenpost", "category": "Verkehr" },
+    { "title": "Abstimmung über Namen neuer U5-Haltestellen", "summary": "Drei künftige Haltestellen der U5 brauchen einen Namen. Fahrgäste können online mitentscheiden.", "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGl5LTBkTUFEeVVnT3U2emhCQWVmVFR2M3ZCN3hCM1haWGhGWFNEOVc0SmFJQkhkNERwa3d5YXNLWDBKZ3d0MUk3WUR0OFRGam5DMDFkdC1aU1Fld0htTmlMSWQ5Y1JBWTdkcWo2Q1h2OHBNN1A5RS10cVB2NmRRck80SWVuWDBGRkZYVmk2V29GUzZwRk1kTnBKT3ZvZVEx?oc=5", "source": "Hamburg.de", "category": "Verkehr" },
+    { "title": "Hamburgs 100 Jahre alte Elbbrücke soll abgerissen werden", "summary": "Laut Mopo gibt es für den Abriss einen Plan. Details nennt die Überschrift nicht.", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZG1jSU1iUk5SM0RmSHpRcVZfUGVocjNqcXpYSWJuTmd2SVc0M201T0hoX1hHcW13alVtUGlIbS1JelUzWWE4cWhlU1F2R19waVZvMGdEQ2EwLTdfQkh2VXBFb18xZHp5X3dCcDVUTVphX2JSUC1US0lRUW9FeHRjSjdkUlc1dS1OdWlWcnYtUDBGajVUOGFDU18wT21Ra01xSzNoRlk0b0pmdGE1ajVn?oc=5", "source": "MOPO", "category": "Verkehr" },
+    { "title": "Geomatikum schließt wegen Brandschutzmängeln", "summary": "Das Uni-Gebäude wird ab Montag vorübergehend geschlossen. Die Baumängel waren dem Senat schon länger bekannt.", "url": "https://www.ndr.de/nachrichten/hamburg/probleme-beim-brandschutz-geomatikum-schliesst-voruebergehend,geomatikum-100.html", "source": "NDR Hamburg", "category": "Bauen & Wohnen" },
+    { "title": "180 Bomben im größten Neubaugebiet gefunden", "summary": "Die Kampfmittelbergung fand Sprenggranaten und Munitionsreste unter einem Meerrettichfeld.", "url": "https://www.mopo.de/hamburg/hier-explodierte-ein-nazi-zug-180-bomben-in-hamburgs-groesstem-neubaugebiet-gefunden/5120532", "source": "Hamburger Morgenpost", "category": "Bauen & Wohnen" },
+    { "title": "Größere Grundschulklassen, aber ohne die Kürzung, gegen die protestiert wurde", "summary": "Nach Protesten von Eltern, Lehrern und Schülern ist eine wichtige Kürzung vom Tisch. Gespart wird trotzdem an anderer Stelle.", "url": "https://www.abendblatt.de/hamburg/politik/article413831550/ueberraschende-wende-in-der-schulpolitik-diese-kuerzung-wird-zurueckgenommen-1.html", "source": "Hamburger Abendblatt", "category": "Stadt & Politik" },
+    { "title": "Senat nimmt Kürzungen im Ganztag teilweise zurück", "summary": "Die Stadt rudert bei geplanten Einsparungen im Ganztag ein Stück zurück.", "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjZQb1BnU3V3ajZvVzUydllNaVpEZ1BCWDBtaXpMZExORW1OX1FydzJNaW5YNFBDU1BZcTV2MWlJTld0U1VsVFNtajJRd2tQbll5MzZtajVnbHB4TW1TdE5NbzQwWmNreGNQYU8xQ3RrT0p4akxZQzRjUWNjY015QTd6ODBMUnp5bjh0aFY2Um1pNFpwSXM3bUFR?oc=5", "source": "Table.Briefings", "category": "Stadt & Politik" },
+    { "title": "Enerparc: Jobabbau trotz Übernahme", "summary": "TotalEnergies übernimmt das insolvente Hamburger Solarunternehmen und will expandieren. Dennoch droht eine Entlassungswelle.", "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413854282/enerparc-insolvenz-hamburger-solarpionier-muss-mehr-als-100-jobs-abbauen.html", "source": "Hamburger Abendblatt", "category": "Wirtschaft & Hafen" },
+    { "title": "HSV im Kellerduell bei Union Berlin", "summary": "Mario Vuskovic ist wohl fit, Trainer Merlin Polzin kränkelt. Mit einem Sieg kann der HSV die Berliner weiter distanzieren.", "url": "https://www.ndr.de/sport/fussball/hsv-vor-union-berlin-vuskovic-wohl-fit-trainer-polzin-kraenkelt,hsv-2478.html", "source": "NDR Hamburg", "category": "Sport", "tipp": "Am 6. Dezember laden NDR 90,3 und der HSV zum Weihnachtssingen ins Volksparkstadion." },
+    { "title": "„White Tiger“-Urteil am Montag", "summary": "Das Hanseatische Oberlandesgericht verkündet das Urteil am Montag. Die Staatsanwaltschaft fordert die Höchststrafe.", "url": "https://www.ndr.de/nachrichten/hamburg/white-tiger-prozess-urteil-wird-am-montag-verkuendet,white-tiger-126.html", "source": "NDR Hamburg", "category": "Polizei & Sicherheit" }
   ]
 }
