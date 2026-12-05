@@ -158,15 +158,15 @@
    {
     "day": 12,
     "utc": "2026-12-05T14:30:00Z",
-    "done": false,
+    "done": true,
     "home": "1. FC Union Berlin",
     "homeShort": "Union Berlin",
     "homeId": 80,
     "away": "Hamburger SV",
     "awayShort": "HSV",
     "awayId": 100,
-    "g1": null,
-    "g2": null,
+    "g1": 1,
+    "g2": 2,
     "stadium": "Alte Försterei"
    },
    {
@@ -495,6 +495,34 @@
    },
    {
     "pos": 2,
+    "id": 6,
+    "team": "Bayer 04 Leverkusen",
+    "short": "Leverkusen",
+    "pts": 25,
+    "sp": 12,
+    "w": 8,
+    "d": 1,
+    "l": 3,
+    "g": 29,
+    "o": 19,
+    "diff": 10
+   },
+   {
+    "pos": 3,
+    "id": 112,
+    "team": "SC Freiburg",
+    "short": "Freiburg",
+    "pts": 24,
+    "sp": 12,
+    "w": 7,
+    "d": 3,
+    "l": 2,
+    "g": 24,
+    "o": 13,
+    "diff": 11
+   },
+   {
+    "pos": 4,
     "id": 7,
     "team": "Borussia Dortmund",
     "short": "Dortmund",
@@ -508,46 +536,18 @@
     "diff": 9
    },
    {
-    "pos": 3,
-    "id": 112,
-    "team": "SC Freiburg",
-    "short": "Freiburg",
-    "pts": 23,
-    "sp": 11,
-    "w": 7,
-    "d": 2,
-    "l": 2,
-    "g": 23,
-    "o": 12,
-    "diff": 11
-   },
-   {
-    "pos": 4,
+    "pos": 5,
     "id": 1635,
     "team": "RB Leipzig",
     "short": "Leipzig",
     "pts": 22,
-    "sp": 11,
+    "sp": 12,
     "w": 7,
     "d": 1,
-    "l": 3,
-    "g": 34,
-    "o": 16,
-    "diff": 18
-   },
-   {
-    "pos": 5,
-    "id": 6,
-    "team": "Bayer 04 Leverkusen",
-    "short": "Leverkusen",
-    "pts": 22,
-    "sp": 11,
-    "w": 7,
-    "d": 1,
-    "l": 3,
-    "g": 26,
-    "o": 18,
-    "diff": 8
+    "l": 4,
+    "g": 35,
+    "o": 19,
+    "diff": 16
    },
    {
     "pos": 6,
@@ -565,6 +565,34 @@
    },
    {
     "pos": 7,
+    "id": 95,
+    "team": "FC Augsburg",
+    "short": "Augsburg",
+    "pts": 18,
+    "sp": 12,
+    "w": 5,
+    "d": 3,
+    "l": 4,
+    "g": 29,
+    "o": 21,
+    "diff": 8
+   },
+   {
+    "pos": 8,
+    "id": 81,
+    "team": "1. FSV Mainz 05",
+    "short": "Mainz",
+    "pts": 16,
+    "sp": 12,
+    "w": 5,
+    "d": 1,
+    "l": 6,
+    "g": 24,
+    "o": 24,
+    "diff": 0
+   },
+   {
+    "pos": 9,
     "id": 91,
     "team": "Eintracht Frankfurt",
     "short": "Frankfurt",
@@ -578,21 +606,21 @@
     "diff": -4
    },
    {
-    "pos": 8,
-    "id": 95,
-    "team": "FC Augsburg",
-    "short": "Augsburg",
-    "pts": 15,
-    "sp": 11,
-    "w": 4,
-    "d": 3,
-    "l": 4,
-    "g": 27,
-    "o": 21,
-    "diff": 6
+    "pos": 10,
+    "id": 100,
+    "team": "Hamburger SV",
+    "short": "HSV",
+    "pts": 16,
+    "sp": 12,
+    "w": 5,
+    "d": 1,
+    "l": 6,
+    "g": 12,
+    "o": 25,
+    "diff": -13
    },
    {
-    "pos": 9,
+    "pos": 11,
     "id": 16,
     "team": "VfB Stuttgart",
     "short": "Stuttgart",
@@ -606,21 +634,21 @@
     "diff": 0
    },
    {
-    "pos": 10,
+    "pos": 12,
     "id": 65,
     "team": "1. FC Köln",
     "short": "Köln",
     "pts": 13,
-    "sp": 11,
+    "sp": 12,
     "w": 3,
     "d": 4,
-    "l": 4,
+    "l": 5,
     "g": 16,
-    "o": 15,
-    "diff": 1
+    "o": 17,
+    "diff": -1
    },
    {
-    "pos": 11,
+    "pos": 13,
     "id": 31,
     "team": "SC Paderborn 07",
     "short": "Paderborn",
@@ -634,21 +662,21 @@
     "diff": -1
    },
    {
-    "pos": 12,
-    "id": 81,
-    "team": "1. FSV Mainz 05",
-    "short": "Mainz",
+    "pos": 14,
+    "id": 175,
+    "team": "TSG Hoffenheim",
+    "short": "Hoffenheim",
     "pts": 13,
-    "sp": 11,
+    "sp": 12,
     "w": 4,
     "d": 1,
-    "l": 6,
-    "g": 21,
+    "l": 7,
+    "g": 17,
     "o": 23,
-    "diff": -2
+    "diff": -6
    },
    {
-    "pos": 13,
+    "pos": 15,
     "id": 198,
     "team": "SV 07 Elversberg",
     "short": "Elversberg",
@@ -660,34 +688,6 @@
     "g": 17,
     "o": 24,
     "diff": -7
-   },
-   {
-    "pos": 14,
-    "id": 100,
-    "team": "Hamburger SV",
-    "short": "HSV",
-    "pts": 13,
-    "sp": 11,
-    "w": 4,
-    "d": 1,
-    "l": 6,
-    "g": 10,
-    "o": 24,
-    "diff": -14
-   },
-   {
-    "pos": 15,
-    "id": 175,
-    "team": "TSG Hoffenheim",
-    "short": "Hoffenheim",
-    "pts": 12,
-    "sp": 11,
-    "w": 4,
-    "d": 0,
-    "l": 7,
-    "g": 16,
-    "o": 22,
-    "diff": -6
    },
    {
     "pos": 16,
@@ -709,13 +709,13 @@
     "team": "1. FC Union Berlin",
     "short": "Union Berlin",
     "pts": 7,
-    "sp": 11,
+    "sp": 12,
     "w": 1,
     "d": 4,
-    "l": 6,
-    "g": 9,
-    "o": 28,
-    "diff": -19
+    "l": 7,
+    "g": 10,
+    "o": 30,
+    "diff": -20
    },
    {
     "pos": 18,
@@ -723,13 +723,13 @@
     "team": "Borussia Mönchengladbach",
     "short": "Gladbach",
     "pts": 5,
-    "sp": 11,
+    "sp": 12,
     "w": 1,
     "d": 2,
-    "l": 8,
-    "g": 15,
-    "o": 29,
-    "diff": -14
+    "l": 9,
+    "g": 16,
+    "o": 32,
+    "diff": -16
    }
   ],
   "progress": {
@@ -777,6 +777,10 @@
     [
      11,
      22
+    ],
+    [
+     12,
+     25
     ]
    ],
    "7": [
@@ -1061,6 +1065,10 @@
     [
      11,
      13
+    ],
+    [
+     12,
+     13
     ]
    ],
    "80": [
@@ -1106,6 +1114,10 @@
     ],
     [
      11,
+     7
+    ],
+    [
+     12,
      7
     ]
    ],
@@ -1153,6 +1165,10 @@
     [
      11,
      13
+    ],
+    [
+     12,
+     16
     ]
    ],
    "87": [
@@ -1198,6 +1214,10 @@
     ],
     [
      11,
+     5
+    ],
+    [
+     12,
      5
     ]
    ],
@@ -1291,6 +1311,10 @@
     [
      11,
      15
+    ],
+    [
+     12,
+     18
     ]
    ],
    "100": [
@@ -1337,6 +1361,10 @@
     [
      11,
      13
+    ],
+    [
+     12,
+     16
     ]
    ],
    "112": [
@@ -1383,6 +1411,10 @@
     [
      11,
      23
+    ],
+    [
+     12,
+     24
     ]
    ],
    "134": [
@@ -1475,6 +1507,10 @@
     [
      11,
      12
+    ],
+    [
+     12,
+     13
     ]
    ],
    "198": [
@@ -1567,10 +1603,14 @@
     [
      11,
      22
+    ],
+    [
+     12,
+     22
     ]
    ]
   },
-  "fetched": "2026-12-05T11:38:34.945Z"
+  "fetched": "2026-12-05T16:30:19.174Z"
  },
- "updated": "2026-12-05T11:38:34.945Z"
+ "updated": "2026-12-05T16:30:19.174Z"
 }
