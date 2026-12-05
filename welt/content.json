@@ -1,258 +1,74 @@
 {
-  "date": "2026-12-04",
-  "intro": "Der Krieg in der Ukraine rückt näher an Deutschland heran: Eine russische Drohne stürzte nahe der deutschen Botschaft in Kiew ab, Berlin liefert mehr Flugabwehr. Im Gazastreifen soll in den nächsten Wochen eine internationale Truppe ankommen.",
+  "date": "2026-12-05",
+  "intro": "Ein tödlicher Unfall in einem russischen Atomforschungszentrum und der Absturz eines US-Kampfjets nahe der Straße von Hormus bestimmen die Nachrichtenlage. In der Ukraine drängen Europa und die Nato auf Verhandlungen, während Russland weiter massiv angreift.",
   "regionen": {
-    "Europa": "Nach dem Drohnenvorfall in Kiew schickt Deutschland weitere Flugabwehrraketen; Estland droht Russland mit einer Sperre der Ostsee im Angriffsfall, und Dänemark setzt bei der atomaren Abschreckung auch auf Frankreich.",
-    "Nahost": "Eine internationale Friedenstruppe soll binnen 60 Tagen in Gaza eintreffen, in Israel steht laut FAZ eine Regierungsbildung bevor, und im Westjordanland nimmt die Gewalt von Siedlern zu.",
-    "Asien": "Nordkoreas Machthaber Kim ist zu seinem ersten Staatsbesuch in China.",
-    "Amerika": "In Washington wird Nvidia-Chef Huang im Senat zu Chip-Schmuggel nach China befragt; Kanada rückt von seinem 2030-Klimaziel ab, und der Oppositionspolitiker González ist nach Venezuela zurückgekehrt.",
-    "Afrika": "In Südafrika ringt die Regierungskoalition um ihre Zukunft, in Libyen bringt sich Saddam Haftar für das Präsidentenamt in Stellung."
+    "Europa": "Russland greift die Ukraine weiter an, Europa erhöht den Druck auf Moskaus Schattenflotte. In Spanien zeichnet sich ein Bündnis aus Konservativen und Rechtsaußen ab, in Serbien boykottiert die Ex-Regierungspartei die Präsidentenwahl.",
+    "Nahost": "Nahe der Straße von Hormus ist ein US-Kampfjet abgestürzt, der Pilot wurde gerettet. Im Libanon und im Westjordanland bleibt die Lage angespannt.",
+    "Asien": "In Indonesiens Papua-Region sind bei Unruhen 62 Menschen gestorben. In Pakistan haben Militante eine Goldmine angegriffen und ausländische Geiseln genommen.",
+    "Amerika": "In den USA steht Nvidia-Chef Huang nach seiner Senatsanhörung unter Druck, Ex-Sicherheitsberater Bolton muss in Haft. Das G20-Treffen in Miami findet ohne Putin statt.",
+    "Afrika": "In Südafrika sind manche Wähler unzufrieden, dass der ANC wieder an der Regierung ist."
   },
   "top": [
     {
-      "title": "Drohne nahe deutscher Botschaft in Kiew: Berlin liefert mehr Flugabwehr",
-      "text": "Eine russische Drohne stürzte nahe der deutschen Botschaft in Kiew ab. Außenminister Wadephul wirft Moskau vor, Schäden an Botschaften bewusst in Kauf zu nehmen. Das Verteidigungsministerium kündigt zusätzliche Flugabwehrraketen für die Ukraine an. Russland kommentiert, es gebe keine Beweise für die Verursachung der Schäden.",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
-      "source": "Süddeutsche Zeitung",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Kiew",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "hamburg": "Der Krieg trifft damit auch deutsche Einrichtungen; Berlin wägt zugleich ab, wie scharf es etwa auf russische Tanker in deutschen Gewässern reagiert.",
+      "title": "Tote bei Unfall im russischen Atomforschungszentrum Sarow",
+      "text": "Im russischen Atomzentrum Sarow, wo an Nukleartechnik und Waffen geforscht wird, sind fünf Menschen ums Leben gekommen. Russland spricht von einem Unfall mit Sprengstoff und versichert, es bestehe keine Gefahr. Überprüfen lässt sich das von außen nicht, und Beobachter hegen Zweifel. Die Bundesregierung nennt den Vorfall schwerwiegend, sieht aber keine Gefahr für die Bevölkerung in Deutschland.",
+      "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+      "source": "tagesschau",
+      "category": "Weltpolitik",
+      "art": "katastrophe",
+      "ort": { "name": "Sarow, Russland", "lat": 54.93, "lon": 43.32 },
+      "hamburg": "Nach Angaben der Bundesregierung besteht keine Gefahr für die Bevölkerung in Deutschland.",
       "stimmen": [
-        {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b1237d5d08af517bfabcb8b/nach-drohnenangriffen-bundesregierung-will-zusaetzliche-luftabwehrraketen-an-die-ukraine-liefern.html"
-        }
+        { "source": "taz", "richtung": "links", "url": "https://taz.de/Ausserplanmaessige-Lage/!6236126/" },
+        { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/video6b12e17566480c799eaa5135/vorfall-in-russischer-atomanlage-fuer-die-bevoelkerung-in-deutschland-besteht-sicherlich-keine-gefahr.html" }
       ]
     },
     {
-      "title": "Internationale Truppe für Gaza steht vor dem ersten Einsatz",
-      "text": "Nach mehr als einem Jahr Vorbereitung soll die Stabilisierungstruppe in den Gazastreifen einrücken. Laut Spiegel kommen binnen 60 Tagen bis zu 500 Soldaten an. Sie sollen das Gebiet entmilitarisieren und sichern, werden aber nicht alles leisten können.",
-      "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+      "title": "US-Kampfjet nahe der Straße von Hormus abgestürzt",
+      "text": "Ein amerikanischer F-16-Kampfjet ist vor der Küste der Straße von Hormus abgestürzt. Der Pilot überlebte und wurde offenbar von einem Drohnenboot gerettet. Ob Iran den Jet abgeschossen hat oder ein Defekt vorlag, ist unklar. Die Meerenge liegt mitten im Kriegsgebiet um Iran und gilt als wichtige Route für den Ölhandel.",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
       "source": "tagesschau",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
-      "ort": {
-        "name": "Gazastreifen",
-        "lat": 31.5,
-        "lon": 34.47
-      },
+      "ort": { "name": "Straße von Hormus", "lat": 26.57, "lon": 56.25 },
+      "hamburg": "Die Meerenge ist eine wichtige Route für Öl, daher können Spannungen dort die Energie- und Spritpreise in Deutschland beeinflussen.",
       "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/gaza-internationale-truppe-entsendet-bis-zu-500-soldaten-a-d4408ff8-f3d2-4466-b776-8af61e2b9608#ref=rss"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-regierungsbildung-in-israel-steht-offenbar-unmittelbar-bevor-faz-200583539.html"
-        }
+        { "source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c#ref=rss" },
+        { "source": "FAZ", "richtung": "rechts", "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-f-16-nahe-strasse-von-hormus-abgestuerzt-drohnenboot-rettet-piloten-faz-200583539.html" }
       ]
     },
     {
-      "title": "Nvidia-Chef Huang im US-Senat: Chips wurden nach China geschmuggelt",
-      "text": "Jensen Huang wurde im Senat zu Chip-Schmuggel, seiner Beziehung zu einer mutmaßlichen chinesischen Spionin und zur nationalen Sicherheit befragt. Er räumt ein, von Schmuggel auszugehen. Präsident Trump signalisiert Grenzen für seine Unterstützung.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Washington",
-        "lat": 38.91,
-        "lon": -77.04
-      },
+      "title": "Europa und Nato fordern Verhandlungen, Russland greift weiter an",
+      "text": "Deutschland und seine Nato- und EU-Partner haben Russland aufgefordert, ernsthaft zu verhandeln. Zugleich greift Russland die Ukraine massiv an. Die EU zahlt Kiew weitere Hilfsgelder, die Bundesregierung will zusätzliche Luftabwehrraketen liefern. US-Außenminister Rubio zweifelt laut Berichten an Moskaus Friedensbereitschaft.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+      "source": "tagesschau",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": { "name": "Ukraine", "lat": 50.45, "lon": 30.52 },
+      "hamburg": "Deutschland liefert zusätzliche Luftabwehrraketen; der Generalinspekteur der Bundeswehr nennt die Phase die „gefährlichste Zeit“ seiner Laufbahn.",
       "stimmen": [
-        {
-          "source": "Deutschlandfunk",
-          "richtung": "mitte",
-          "url": "https://www.deutschlandfunk.de/us-senatoren-befragen-nvidia-chef-huang-geht-von-schmuggel-von-chips-aus-102.html"
-        },
-        {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/nvidia-chef-jensen-huang-stellt-sich-den-fragen-des-kongresses-ld.10082197"
-        },
-        {
-          "source": "Süddeutsche Zeitung",
-          "richtung": "links",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754"
-        }
+        { "source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/ukraine-krieg-marco-rubio-zweifelt-an-russlands-friedensbereitschaft-a-ca938165-0407-4d1a-b74f-51b2ddee1dcd#ref=rss" },
+        { "source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/article6b138526d08af517bfabea24/ukraine-krieg-wir-fordern-russland-auf-ernsthaft-in-verhandlungen-einzutreten-schreiben-nato-und-eu.html" }
       ]
     }
   ],
   "entries": [
-    {
-      "title": "Estland will Ostsee bei russischem Angriff abriegeln",
-      "summary": "Der estnische Außenminister droht, die Ostsee zu sperren, falls Russland einen Nato- oder EU-Staat angreift. Estland hat seine Grenze zu Russland seit 1. Dezember geschlossen.",
-      "url": "https://www.spiegel.de/ausland/estland-will-ostsee-bei-russischem-angriff-abriegeln-a-f18205c3-4f19-4db0-a3c8-bceec0c3d648#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Tallinn",
-        "lat": 59.44,
-        "lon": 24.75
-      },
-      "hamburg": "Die Ostsee ist eine wichtige Handelsroute; Störungen könnten auch Schiffsverkehr von und nach Hamburg betreffen."
-    },
-    {
-      "title": "USA beraten mit Berlin, London und Paris über Ende des Ukraine-Kriegs",
-      "summary": "Vertreter der vier Länder trafen sich in Washington. Der US-Sondergesandte Witkoff äußerte sich dazu.",
-      "url": "https://www.deutschlandfunk.de/ukraine-krieg-usa-beraten-mit-vertretern-aus-berlin-london-und-paris-102.html",
-      "source": "Deutschlandfunk",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Washington",
-        "lat": 38.91,
-        "lon": -77.04
-      }
-    },
-    {
-      "title": "Dänemark kooperiert mit Frankreich bei atomarer Abschreckung",
-      "summary": "Ob Europa ohne die USA auskommt, ist offen. Dänemark setzt vorsorglich auch auf französische Atomwaffen, wie schon andere Länder.",
-      "url": "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819#ref=rss",
-      "source": "Spiegel",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Kopenhagen",
-        "lat": 55.68,
-        "lon": 12.57
-      },
-      "hamburg": "Die Debatte um Europas Sicherheit ohne die USA betrifft auch Deutschland als Nachbar."
-    },
-    {
-      "title": "Israel: Regierungsbildung offenbar kurz vor Abschluss",
-      "summary": "Laut FAZ-Liveblog einigen sich Oppositionsführer Eisenkot und Parteichefs seines Blocks. Zuvor hatte Ex-Premier Bennett Gegenwind aus der eigenen Partei erhalten.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-regierungsbildung-in-israel-steht-offenbar-unmittelbar-bevor-faz-200583539.html",
-      "source": "FAZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Jerusalem",
-        "lat": 31.77,
-        "lon": 35.21
-      }
-    },
-    {
-      "title": "Siedlergewalt im Westjordanland nimmt zu",
-      "summary": "Der Spiegel berichtet von toten Palästinensern und Brandanschlägen auf Kirchen. Demokraten in den USA drängen laut FAZ auf Sanktionen.",
-      "url": "https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch-a-67869296-2558-4c93-a700-0587a9a3f34d#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Westjordanland",
-        "lat": 31.9,
-        "lon": 35.2
-      }
-    },
-    {
-      "title": "EU einigt sich auf Umverteilung von Migranten ab 2027",
-      "summary": "Deutschland dürfte erstmals Geld in den EU-Solidaritätspool zahlen, will den größten Teil aber mit früheren Lasten verrechnen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/eu-innenminister-einig-deutschland-zahlt-in-den-solidaritaetspool-201741801.html",
-      "source": "FAZ",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Brüssel",
-        "lat": 50.85,
-        "lon": 4.35
-      },
-      "hamburg": "Deutschland zahlt künftig womöglich erstmals in den Pool ein; Länder und Städte wie Hamburg betrifft das bei der Unterbringung von Geflüchteten."
-    },
-    {
-      "title": "EU-Innenminister wollen Visa für russische Touristen stark einschränken",
-      "summary": "Frankreich, Italien, Spanien und Griechenland lenken nach monatelanger Kritik ein.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/eu-schraenkt-visa-fuer-russische-touristen-drastisch-ein-201740779.html",
-      "source": "FAZ",
-      "category": "Europa",
-      "art": "politik"
-    },
-    {
-      "title": "EU alarmiert über US-Druck bei Chip-Exportbeschränkungen",
-      "summary": "Ein US-Gesetz könnte Europas Rolle in der Chipindustrie unter Druck setzen, weil Washington Export und Wartung europäischer Produkte kontrollieren will.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
-      "source": "tagesschau",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft"
-    },
-    {
-      "title": "Kim besucht erstmals China zum Staatsbesuch",
-      "summary": "Reuters fasst die wichtigsten Punkte des Besuchs des nordkoreanischen Machthabers zusammen.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTAyWjhCMjJkYkJVVTR3Skl5d3RSWkRKZ09qRXd6RTlrUWZMWC1XQnNZa2NTaU5Md3F1bU90Q3luaDZkTGExT2pnLXcyUW5nNFo5enVodm9vNnJFVjBTV0xXZHlmaVlOWUo4Qm0zbEhtc2d3ZlJRc2l6Vl83UmRqbkloNXN4UzhSQ3R3Q2YzN1FZUllIbGJqLVBiOGZVbGticEhsRFpGNHptUQ?oc=5",
-      "source": "Reuters",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Peking",
-        "lat": 39.9,
-        "lon": 116.41
-      }
-    },
-    {
-      "title": "Kanada gibt Klimaziel für 2030 auf",
-      "summary": "Premier Carney sagt, die alten Ziele passten nicht mehr zu den aktuellen Herausforderungen. Ein Gesetz für schnellere Großprojekte besteht eine wichtige Abstimmung.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Katastrophen & Klima",
-      "art": "politik",
-      "ort": {
-        "name": "Ottawa",
-        "lat": 45.42,
-        "lon": -75.7
-      }
-    },
-    {
-      "title": "Oppositionspolitiker González kehrt nach Venezuela zurück",
-      "summary": "Nach mehr als zwei Jahren im Exil in Spanien ist er wieder in Caracas. Viele sehen ihn als wahren Sieger der umstrittenen Wahl 2024.",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Caracas",
-        "lat": 10.48,
-        "lon": -66.9
-      }
-    },
-    {
-      "title": "Südafrikas Ramaphosa: Der Ball liegt bei der DA",
-      "summary": "Der Präsident sagt, die Partei DA müsse über die Zukunft der Koalition entscheiden.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFlnTWFrOTdsSjlHOFFFRzRRd2JjV1VUaXJGeE84dG5WWFlWV3AtVGlyTTFxZm1walVWa2o2S0RqLXlwby02QUFiNVVNOVo3UlZPWWMxX1RWTmRVQjdEY1JGdFF3djBkMzN3ckJiUTE2TndWRWdwaDRxcmllZVdrSmY4aWVjMG0tRlpCQlhXNWJYRmxURTBzNWkzcmtoenpGOHcwOEwzTmVxTXQ2dEtET05n?oc=5",
-      "source": "Reuters",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Pretoria",
-        "lat": -25.75,
-        "lon": 28.19
-      }
-    },
-    {
-      "title": "Libyen: Saddam Haftar will an die Spitze",
-      "summary": "Der jüngste Sohn des ostlibyschen Machthabers bringt sich für die Präsidentschaft eines vereinten Libyens in Stellung. Es gibt Widerstand.",
-      "url": "https://www.nzz.ch/international/libyen-wer-ist-khalifa-haftars-sohn-saddam-ld.10082055",
-      "source": "NZZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Tripolis",
-        "lat": 32.89,
-        "lon": 13.19
-      }
-    }
+    { "title": "G20 in Miami ohne Putin", "summary": "Russlands Präsident bleibt dem Gipfel fern, obwohl die USA ihn eingeladen hatten. Außenminister Lawrow führt die Delegation an.", "url": "https://www.spiegel.de/ausland/g20-in-miami-wladimir-putin-kommt-nicht-sergej-lawrow-fuehrt-russlands-delegation-an-a-c87b5740-967c-4661-8941-ab9a3c2fe461#ref=rss", "source": "Spiegel", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Miami, USA", "lat": 25.76, "lon": -80.19 } },
+    { "title": "Spanien: Bündnis aus Konservativen und Rechtsaußen wahrscheinlich", "summary": "Die Mitte-links-Koalition von Sánchez ist abgewählt. Nach der Wahl zeichnet sich eine Regierung aus PP und Vox ab.", "url": "https://taz.de/Rechtes-Buendnis-von-PP-und-VOX/!6236141/", "source": "taz", "category": "Europa", "art": "politik", "ort": { "name": "Madrid, Spanien", "lat": 40.42, "lon": -3.70 } },
+    { "title": "Serbien: Vucics Partei boykottiert Präsidentenwahl", "summary": "Nach der Niederlage bei der Parlamentswahl will die SNS keinen Kandidaten aufstellen. Vucic ruft dazu auf, am Wahltag zu Hause zu bleiben.", "url": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html", "source": "tagesschau", "category": "Europa", "art": "politik", "ort": { "name": "Belgrad, Serbien", "lat": 44.79, "lon": 20.45 } },
+    { "title": "EU einigt sich auf Verteilung von Asylbewerbern 2027", "summary": "Deutschland dürfte erstmals Geld in den Solidaritätspool einzahlen. Den größten Teil will der Bund mit früheren Lasten verrechnen.", "url": "https://www.faz.net/aktuell/politik/ausland/eu-einigt-sich-auf-solidarische-umverteilung-von-migranten-201741801.html", "source": "FAZ", "category": "Europa", "art": "politik", "ort": { "name": "Brüssel, Belgien", "lat": 50.85, "lon": 4.35 }, "hamburg": "Deutschland dürfte 2027 erstmals Geld zum EU-Solidaritätspool beisteuern, will aber kaum zusätzliche Asylbewerber aufnehmen." },
+    { "title": "Europa will Druck auf Russlands Schattenflotte erhöhen", "summary": "Frankreich und Großbritannien wollen schärfer gegen russische Ölexporte vorgehen. Moskau setzt inzwischen auch Kriegsschiffe zum Schutz seiner Tanker ein.", "url": "https://www.nzz.ch/international/europa-will-den-druck-auf-russlands-schattenflotte-erhoehen-ld.10083181", "source": "NZZ", "category": "Hafen & Schifffahrt", "art": "politik", "ort": { "name": "Paris, Frankreich", "lat": 48.86, "lon": 2.35 }, "hamburg": "In Berlin ist man uneins über den Umgang mit der Schattenflotte; Politiker fordern einen schnellen Gesetzentwurf." },
+    { "title": "Keine schärferen Klimaregeln für die Schifffahrt", "summary": "Über hundert Staaten haben sich in London nicht auf strengere Regeln für die internationale Schifffahrt einigen können.", "url": "https://www.deutschlandfunk.de/kein-verschaerftes-klimaschutz-regelwerk-fuer-schifffahrt-104.html", "source": "Deutschlandfunk", "category": "Hafen & Schifffahrt", "art": "politik", "ort": { "name": "London, Großbritannien", "lat": 51.51, "lon": -0.13 }, "hamburg": "Für Reedereien und den Hamburger Hafen bleiben verschärfte globale Klimavorgaben damit vorerst aus." },
+    { "title": "62 Tote bei Unruhen in Papua", "summary": "Nach dem Jahrestag der Unabhängigkeitserklärung ist im indonesischen Teil Neuguineas die Gewalt eskaliert. Tausende mussten ihre Häuser verlassen.", "url": "https://www.faz.net/aktuell/politik/ausland/indonesien-62-tote-bei-unruhen-in-region-papua-accg-201743798.html", "source": "FAZ", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Papua, Indonesien", "lat": -2.53, "lon": 140.72 } },
+    { "title": "Militante greifen Goldmine in Pakistan an", "summary": "Bei dem Angriff auf eine Mine des Konzerns Barrick wurden laut Reuters ausländische Geiseln genommen.", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5", "source": "Reuters", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Islamabad, Pakistan", "lat": 33.69, "lon": 73.05 } },
+    { "title": "Libanon: Krieg zwischen Israel und Hisbollah zermürbt die Menschen", "summary": "Den Menschen geht die Kraft aus, zusätzlich droht dem Land eine Zerreißprobe im Inneren.", "url": "https://www.faz.net/aktuell/politik/ausland/hizbullah-unter-druck-libanon-droht-eine-zerreissprobe-201743918.html", "source": "FAZ", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Beirut, Libanon", "lat": 33.89, "lon": 35.50 } },
+    { "title": "Jericho: Unsicherheit nach Übernahme durch Siedler", "summary": "Anfang November haben israelische Siedler Häuser und Land am Rand der Stadt übernommen. Palästinenser berichten von massiven Schikanen.", "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html", "source": "tagesschau", "category": "Krieg & Konflikte", "art": "konflikt", "ort": { "name": "Jericho, Westjordanland", "lat": 31.86, "lon": 35.46 } },
+    { "title": "Huang sagte über 250 Mal „Ich erinnere mich nicht“", "summary": "In nicht öffentlichen Befragungen des US-Kongresses wich der Nvidia-Chef immer wieder aus. Präsident Trump verteidigte ihn einen Tag nach der Anhörung.", "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": { "name": "Washington, USA", "lat": 38.91, "lon": -77.04 } },
+    { "title": "OECD hebt Prognose für das Weltwachstum an", "summary": "Die Weltwirtschaft kommt laut OECD besser durch den Energieschock als erwartet.", "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5", "source": "Reuters", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": { "name": "Paris, Frankreich", "lat": 48.86, "lon": 2.35 } },
+    { "title": "Lagarde soll das Weltwirtschaftsforum leiten", "summary": "Die EZB-Präsidentin wechselt nach Reuters-Angaben an die Spitze des Veranstalters des Davoser Gipfels.", "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5", "source": "Reuters", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": { "name": "Davos, Schweiz", "lat": 46.80, "lon": 9.84 } },
+    { "title": "Bolton muss sechs Monate in Haft", "summary": "Der frühere Sicherheitsberater von Trump hatte geheime Dokumente für seine Memoiren behalten und mit Verwandten geteilt.", "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Washington, USA", "lat": 38.91, "lon": -77.04 } },
+    { "title": "Kuba: Flugzeug wirft Flugblätter über Havanna ab", "summary": "Die regierungskritischen Botschaften forderten freie Wahlen. Kuba verurteilt die Verletzung seines Luftraums.", "url": "https://www.faz.net/aktuell/politik/ausland/flugzeug-wirft-kritische-flugblaetter-ueber-havanna-ab-accg-201746855.html", "source": "FAZ", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Havanna, Kuba", "lat": 23.11, "lon": -82.37 } },
+    { "title": "Südafrika: Unmut über Rückkehr des ANC", "summary": "Manche Wähler, die auf Veränderung gehofft hatten, sind unzufrieden, dass der ANC wieder an der Regierung ist.", "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Weltpolitik", "art": "politik", "ort": { "name": "Pretoria, Südafrika", "lat": -25.75, "lon": 28.19 } },
+    { "title": "Russland erfindet Telefonat von Burnham und Macron", "summary": "Großbritannien und Frankreich weisen die Behauptung über ein geleaktes Gespräch als „neuen Tiefpunkt“ zurück.", "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Europa", "art": "politik", "ort": { "name": "London, Großbritannien", "lat": 51.51, "lon": -0.13 } }
   ]
 }
