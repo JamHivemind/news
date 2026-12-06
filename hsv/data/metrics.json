@@ -554,17 +554,31 @@
     "id": 134,
     "team": "SV Werder Bremen",
     "short": "Bremen",
-    "pts": 22,
+    "pts": 19,
     "sp": 12,
-    "w": 6,
+    "w": 5,
     "d": 4,
-    "l": 2,
+    "l": 3,
     "g": 25,
-    "o": 18,
-    "diff": 7
+    "o": 20,
+    "diff": 5
    },
    {
     "pos": 7,
+    "id": 91,
+    "team": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "pts": 19,
+    "sp": 12,
+    "w": 5,
+    "d": 4,
+    "l": 3,
+    "g": 20,
+    "o": 23,
+    "diff": -3
+   },
+   {
+    "pos": 8,
     "id": 95,
     "team": "FC Augsburg",
     "short": "Augsburg",
@@ -578,7 +592,7 @@
     "diff": 8
    },
    {
-    "pos": 8,
+    "pos": 9,
     "id": 81,
     "team": "1. FSV Mainz 05",
     "short": "Mainz",
@@ -590,20 +604,6 @@
     "g": 24,
     "o": 24,
     "diff": 0
-   },
-   {
-    "pos": 9,
-    "id": 91,
-    "team": "Eintracht Frankfurt",
-    "short": "Frankfurt",
-    "pts": 16,
-    "sp": 12,
-    "w": 4,
-    "d": 4,
-    "l": 4,
-    "g": 18,
-    "o": 23,
-    "diff": -5
    },
    {
     "pos": 10,
@@ -1265,6 +1265,10 @@
     [
      11,
      16
+    ],
+    [
+     12,
+     19
     ]
    ],
    "95": [
@@ -1461,6 +1465,10 @@
     [
      11,
      19
+    ],
+    [
+     12,
+     19
     ]
    ],
    "175": [
@@ -1610,7 +1618,7 @@
     ]
    ]
   },
-  "fetched": "2026-12-05T18:00:13.002Z"
+  "fetched": "2026-12-06T05:17:45.508Z"
  },
- "updated": "2026-12-05T18:00:13.002Z"
+ "updated": "2026-12-06T05:17:45.508Z"
 }
