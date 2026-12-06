@@ -1,44 +1,107 @@
 {
-  "date": "2026-12-05",
-  "intro": "Bitcoin fällt auf ein Zwei-Jahres-Tief, der Großhandelsstrom ist so teuer wie selten, und die OECD dämpft ihre Erwartungen für Deutschland. In Berlin einigt sich die Koalition bei Pflege und Baurecht.",
-  "top": [
-    {
-      "title": "OECD senkt Wachstumsprognose für Deutschland leicht",
-      "text": "Die OECD, ein Zusammenschluss der Industrieländer, rechnet für Deutschland mit etwas weniger Wachstum als zuvor. Als Gründe nennen Berichte die anhaltende Teuerung und schwindende Vorräte. Für 2027 ist von nur rund 1,0 Prozent Wachstum die Rede. Die Weltwirtschaft soll laut OECD-Chefökonom deutlich stärker zulegen als die deutsche. Für Beschäftigte und Firmen heißt das: kein kräftiger Aufschwung in Sicht.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSUdBV2FiWlp1VWJCMGZla1J1a3d5ZnE5dExMZ2lxQURrbTN1TjAxV0QxLTR5UFJLak9BN2R5VXVGT1JLME1nMmxnOXQ0YjNVRXo4ZzVNMUZkMXJMbkRiWVFVNDVKRGNfRFRPMWFnNkY0RXFYaE45U2t0MjJQbHRXR19GRzQ3MXl1Njl2YVgtTThJbU5HZl9vakRtMlRKYVBt?oc=5",
-      "source": "n-tv.de",
-      "category": "Konjunktur"
-    },
-    {
-      "title": "Bitcoin fällt auf Zwei-Jahres-Tief",
-      "text": "Der Bitcoin ist zwischenzeitlich auf 50.074 US-Dollar gefallen, den tiefsten Stand seit zwei Jahren. Auslöser war eine gemeinsame Warnung großer US-Techkonzerne vor Risiken für Verschlüsselungssysteme. Verschlüsselung schützt Kryptowährungen vor Diebstahl, daher sorgt jeder Zweifel daran für Verkäufe. Wer Bitcoin hält, muss mit weiter hohen Kursschwankungen rechnen.",
-      "url": "https://www.handelsblatt.com/video/finanzen/sicherheitsbedenken-bitcoin-kurz-vor-dem-fall-unter-die-marke-von-50000-dollar/100275124.html",
-      "source": "Handelsblatt",
-      "category": "Börse & Märkte"
-    },
-    {
-      "title": "Dunkelflaute treibt Strompreis im Großhandel hoch",
-      "text": "Wenn Wind und Sonne kaum Strom liefern, spricht man von Dunkelflaute. Am Donnerstag kostete Strom an der Börse in der Spitze fast 1.000 Euro je Megawattstunde, also rund 99 Cent je Kilowattstunde. Das ist der höchste Wert seit Jahren. Der Großhandelspreis ist nicht der Preis auf der Haushaltsrechnung, kann aber auf Dauer Verträge und Industriekosten verteuern.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html",
-      "source": "FAZ Wirtschaft",
-      "category": "Energie"
-    }
-  ],
-  "entries": [
-    { "title": "Ultranet geht symbolisch in Betrieb", "summary": "Die 340 Kilometer lange Stromleitung soll Strom von NRW nach Baden-Württemberg bringen, später auch Windstrom von der Küste.", "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html", "source": "tagesschau Wirtschaft", "category": "Energie" },
-    { "title": "Schattenflotte: Ölpreise könnten 2027 sinken", "summary": "Der Westen will Russlands Tanker unter fremder Flagge stärker bekämpfen. Ein Überangebot an Öl würde Moskaus Einnahmen schmälern und Benzin, Diesel und Heizöl günstiger machen.", "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html", "source": "tagesschau Wirtschaft", "category": "Energie" },
-    { "title": "Koalition ändert Pflegereform", "summary": "Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub: Pflegekassen zahlen bis Juli 2028 weiter Haushaltshilfen.", "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html", "source": "tagesschau Wirtschaft", "category": "Arbeit & Soziales" },
-    { "title": "Facharzttermin binnen sieben Tagen geplant", "summary": "Gesundheitsminister Linnemann will für dringende Fälle eine gesetzliche Garantie. Offen ist noch, ab wann sie gelten würde.", "url": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html", "source": "tagesschau Wirtschaft", "category": "Arbeit & Soziales" },
-    { "title": "Lagarde soll Weltwirtschaftsforum leiten", "summary": "Die EZB-Präsidentin zieht sich im Februar vorzeitig von ihrem Posten zurück. Danach führt sie das Weltwirtschaftsforum in Davos.", "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/weltwirtschaftsforum-kuert-lagarde-zur-kuenftigen-chefin-201746319.html", "source": "FAZ Wirtschaft", "category": "Zinsen & Geldpolitik" },
-    { "title": "Wohnungsbau bekommt bundesweit Vorrang", "summary": "Union und SPD haben sich auf eine Baurechtsreform geeinigt. Neue Wohnungen sollen schneller entstehen, Schrottimmobilien können enteignet werden.", "url": "https://www.spiegel.de/wirtschaft/wohnungsbau-bekommt-bundesweit-vorrang-auch-vor-naturschutz-a-ededdea0-5a9d-46d8-ae41-92a27cd955f5#ref=rss", "source": "Spiegel Wirtschaft", "category": "Politik & Handel" },
-    { "title": "Kfz-Steuer für E-Autos im Visier", "summary": "Laut Bericht erwägt das Finanzministerium, E-Autos ab 2031 zu besteuern. Das Ministerium selbst sagt, eine Reform stehe nicht an.", "url": "https://www.spiegel.de/wirtschaft/kfz-steuer-finanzministerium-denkt-ueber-abschaffung-des-steuerprivilegs-fuer-e-autos-nach-a-6459a820-63f6-42e4-99b5-ff118170cf60#ref=rss", "source": "Spiegel Wirtschaft", "category": "Politik & Handel" },
-    { "title": "Einspeisevergütung für private Solaranlagen bleibt vorerst", "summary": "Sie sollte zunächst wegfallen, bleibt nun aber bestehen. Ein Solarhändler erklärt, wie Kunden mit den Kurswechseln umgehen.", "url": "https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss", "source": "Spiegel Wirtschaft", "category": "Energie" },
-    { "title": "Rentenversicherung warnt vor steigenden Beiträgen", "summary": "Der Bund greift zur Haushaltssanierung in die Rentenkasse. Die Rentenversicherung erwartet dadurch bald Folgen für die Versicherten.", "url": "https://www.spiegel.de/wirtschaft/deutsche-rentenversicherung-warnt-buerger-vor-steigenden-beitraegen-a-4694a614-77c5-4b2f-be7f-07d1a3c1b35c#ref=rss", "source": "Spiegel Wirtschaft", "category": "Arbeit & Soziales" },
-    { "title": "2027 beginnt mit zu hoher Lohnsteuer", "summary": "Das Gesetz zur neuen Einkommensteuer verzögert sich. Bis auf Weiteres gilt deshalb der alte Tarif.", "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/lohnsteuer-2027-arbeitgeber-muessen-zunaechst-alten-tarif-nutzen-201745097.html", "source": "FAZ Wirtschaft", "category": "Arbeit & Soziales" },
-    { "title": "RWE baut Gaskraftwerk gegen Dunkelflauten", "summary": "In Weisweiler entsteht ein Kraftwerk, das bei Stromengpässen einspringen soll.", "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rwe-baut-ein-kraftwerk-das-uns-vor-dunkelflauten-schuetzen-soll-accg-201739078.html", "source": "FAZ Wirtschaft", "category": "Energie" },
-    { "title": "EU plant neue Ausgleichszölle gegen China", "summary": "Brüssel entwickelt neue Mittel gegen Dumping, also Verkäufe unter Preis. Betroffen sind unter anderem Autos, Maschinenbau und Chemie.", "url": "https://www.handelsblatt.com/politik/international/handel-eu-plant-neue-ausgleichszoelle-gegen-billig-exporte-aus-china/100274111.html", "source": "Handelsblatt", "category": "Politik & Handel" },
-    { "title": "Nvidia-Aktie fällt um mehr als acht Prozent", "summary": "An der Wall Street belasten Sorgen rund um Künstliche Intelligenz die Stimmung.", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-minus-nvidia-aktie-faellt/100275073.html", "source": "Handelsblatt", "category": "Börse & Märkte" },
-    { "title": "US-Arbeitsmarkt überraschend schwach", "summary": "Im November fielen 6.000 Stellen außerhalb der Landwirtschaft weg. Die Märkte hatten mit 90.000 neuen Stellen gerechnet.", "url": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-wall-street-experte-koch-us-arbeitsmarkt-unerwartet-schwach/100275199.html", "source": "Handelsblatt", "category": "Konjunktur" },
-    { "title": "Gießerei in Brandenburg stellt Produktion ein", "summary": "Die Ortrander Gusstechnik legt die Produktion still. NIUS nennt hohe Stromkosten als Grund.", "url": "https://nius.de/news/brandenburg-guss-metall-strompreise", "source": "NIUS", "category": "Unternehmen" }
-  ]
+ "date": "2026-12-06",
+ "intro": "Mercedes und die Beschäftigten einigen sich im Streit um Arbeitskosten, die OECD sieht Deutschland nur mit schwachem Wachstum, und der Bitcoin fällt weiter.",
+ "top": [
+  {
+   "title": "Mercedes: 37,5-Stunden-Woche gegen Werkserhalt",
+   "text": "Mercedes-Benz und die Arbeitnehmerseite haben sich nach Monaten Streit geeinigt. Die Beschäftigten arbeiten vorübergehend 37,5 statt 35 Stunden pro Woche, ohne mehr Lohn. Dafür sichert der Konzern zu, die deutschen Werke zu erhalten. Das Signal reicht über Mercedes hinaus: Auch andere Industriefirmen verhandeln über Arbeitskosten.",
+   "source": "Handelsblatt",
+   "category": "Arbeit & Soziales",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/autobranche-mercedes-verabschiedet-sich-voruebergehend-von-der-35-stunden-woche/100275302.html"
+  },
+  {
+   "title": "OECD: Weltwirtschaft wächst deutlich stärker als Deutschland",
+   "text": "Die OECD, ein Zusammenschluss der Industrieländer, hat ihre Prognose für Deutschland nach unten korrigiert. Für 2027 nennt ein Bericht rund 1,0 Prozent Wachstum, die Weltwirtschaft wächst laut FAZ etwa dreimal so schnell. Auch die Inflation bleibt ein Problem. Für Beschäftigte heißt das: wenig Spielraum für kräftige Lohnsprünge und neue Stellen.",
+   "source": "FAZ Wirtschaft",
+   "category": "Konjunktur",
+   "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/oecd-hebt-wachstumsprognose-an-weltwirtschaft-waechst-dreimal-so-stark-wie-deutschland-accg-201743874.html"
+  },
+  {
+   "title": "Bitcoin fällt unter 42.000 Dollar",
+   "text": "Der Bitcoin ist zeitweise unter 42.000 Dollar gerutscht und verliert damit binnen eines Jahres deutlich an Wert. Anleger sind verunsichert, auch wegen Sorgen um die Datenverschlüsselung. Wer Bitcoin hält, muss mit starken Schwankungen rechnen.",
+   "source": "Spiegel Wirtschaft",
+   "category": "Börse & Märkte",
+   "url": "https://www.spiegel.de/wirtschaft/bitcoin-kurs-rauscht-noch-weiter-in-die-tiefe-a-e17252b0-2979-4ea0-b979-ff6ef84b47f2#ref=rss"
+  }
+ ],
+ "entries": [
+  {
+   "title": "Nvidia legt Quartalsbericht später vor",
+   "summary": "Der Chipkonzern will zuerst die Wirksamkeit seiner internen Kontrollen prüfen. Auslöser sind Vorwürfe gegen Konzernchef Jensen Huang.",
+   "source": "Spiegel Wirtschaft",
+   "category": "Unternehmen",
+   "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss"
+  },
+  {
+   "title": "Bayer erwartet Ausnahme bei US-Zöllen",
+   "summary": "Durch ein neues Werk im US-Bundesstaat Ohio sieht sich der Pharmakonzern gegen die Zölle gewappnet.",
+   "source": "Spiegel Wirtschaft",
+   "category": "Politik & Handel",
+   "url": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss"
+  },
+  {
+   "title": "Erste Stromautobahn Nord-Süd geht in Betrieb",
+   "summary": "Die Leitung Ultranet verbindet Nordrhein-Westfalen und Baden-Württemberg. Sie soll Strom aus dem Norden besser in den Süden bringen.",
+   "source": "Spiegel Wirtschaft",
+   "category": "Energie",
+   "url": "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss"
+  },
+  {
+   "title": "Klingbeil dementiert Pläne zur Kfz-Steuer für E-Autos",
+   "summary": "Zuvor hatte ein Medienbericht gemeldet, E-Autos sollten ab 2031 Kfz-Steuer zahlen. Das Finanzministerium sagt, eine Reform stehe nicht an.",
+   "source": "Allgemeine Zeitung",
+   "category": "Politik & Handel",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2VocG9Pa0tTb29LVWp5MFliQXNCaGt2eWpWMlQ1cjI2bnhlcUhMMnRsYlZCU29MVkpMVHJ2TkFha25RbDRCbGRSQWdYTVpTQlZZYjFOTzhjaGNEU1lzRXA5UFJnZW1NMFE5cS1jd1VoV3ZHRUh5dkRCdnk3aVZ2Zm5qNjdlTXdGOUNTd1prQkJGV2NQd2VDX3VJVmFtMGp5S3kwVFVuWGlzVlFBY3FRWHB3Zmg5eGdqVkpEdW10OVpvdE9VT1E?oc=5"
+  },
+  {
+   "title": "Rente mit 63: Kompromiss kostet",
+   "summary": "Die abschlagsfreie Frührente soll nicht abgeschafft werden, das Eintrittsalter aber bis 2047 auf 66 steigen. Der Beitrag fragt nach den Kosten.",
+   "source": "FAZ Wirtschaft",
+   "category": "Arbeit & Soziales",
+   "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/rente-mit-63-kompromiss-kostet-die-rentenversicherung-dreimal-mehr-201740494.html"
+  },
+  {
+   "title": "Grüne wollen Preisdeckel in Krisen und Vermögenssteuer",
+   "summary": "Der Parteitag will bei Krisen Preisgrenzen für Nahrung und Energie und eine Vermögenssteuer ab 100 Millionen Euro. Beschlüsse einer Partei sind noch kein Gesetz.",
+   "source": "Handelsblatt",
+   "category": "Politik & Handel",
+   "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-wollen-krisen-preisdeckel-und-vermoegenssteuer/100273880.html"
+  },
+  {
+   "title": "Wohnungsbau bekommt bundesweit Vorrang",
+   "summary": "Laut Meldung wird der Wohnungsbau im Baurecht künftig bundesweit bevorzugt behandelt. Genaueres nennt die Überschrift nicht.",
+   "source": "Allgemeine Zeitung",
+   "category": "Politik & Handel",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnNqdjc3d3JwU01kRXVLQWRoZUNqSlljNW9ONmVuRW1lTDQwRi0zUklxWnRRWG5pRVh1OW9KdC1SaS1TaE1LaGtIQjJBc3lXNkhVQTZKMDJvQ2lEek00eG1oNnMyaTduZ0hLM3d2a1dsblh0ekROQU5jV1Nnc002aDFFdGRHWE0tZjhtc1pNRW8ycWdiTGh0RVROcnNyajVBbHJfOXlsV2x2YTNkczJpRE1FOExvLVB6SXNTaFB0Sm4?oc=5"
+  },
+  {
+   "title": "Fast zwei Drittel des Stroms aus erneuerbarer Energie",
+   "summary": "Der Anteil von Wind, Sonne und Co. am Strom hat laut Überschrift fast zwei Drittel erreicht.",
+   "source": "Allgemeine Zeitung",
+   "category": "Energie",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWY2OTRhU2ZkdlM4cllscHROd2l2MGxrY0Q2UlgxZzJtNllOV0xPc2kwOXJhZ3FkZDNocmpJbWtLRDhTbE9SVjFUbURNc05uNmdQSE5McHEwNjlzQWhvS1VneVBha05uN2ViR2NtclctM19IalN1eTFSSUVEY0l4TXFZNmlZNWloeFlrdnptNjRPOHVWVDRsUEhndC1EYy1tTFItbEFIblkxSmFja21xelpkbjVXbkg1c0ZBVFplcXlEQkxNY1BBdg?oc=5"
+  },
+  {
+   "title": "EU und Großbritannien wollen Sanktionen gegen Russlands Schattenflotte ausweiten",
+   "summary": "Russland verdient mit maroden Tankern unter fremder Flagge Milliarden. Damit finanziert es den Krieg gegen die Ukraine.",
+   "source": "tagesschau Wirtschaft",
+   "category": "Politik & Handel",
+   "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
+  },
+  {
+   "title": "Irrtümer beim Stromsparen",
+   "summary": "Im Winter steigt der Verbrauch. Wer sparen will, sollte vor allem den Verbrauch seiner Haushaltsgeräte senken.",
+   "source": "tagesschau Wirtschaft",
+   "category": "Energie",
+   "tipp": "Geräte-Verbrauch prüfen und alte Stromfresser zuerst austauschen.",
+   "url": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html"
+  },
+  {
+   "title": "Hohe Heizkosten: Forscher fordern Sanierungen",
+   "summary": "Die Heizkosten sind stark gestiegen. Besonders oft wohnen Haushalte mit wenig Einkommen in Gebäuden mit hohem Heizenergieverbrauch.",
+   "source": "FAZ Wirtschaft",
+   "category": "Energie",
+   "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/energie-heizung/diw-fordert-mehr-gebaeudesanierungen-einkommensschwache-tragen-groesste-last-accg-201740527.html"
+  }
+ ]
 }
