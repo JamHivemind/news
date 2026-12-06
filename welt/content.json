@@ -1,291 +1,306 @@
 {
-  "date": "2026-12-05",
-  "intro": "Ein tödlicher Unfall in einem russischen Atomforschungszentrum und der Absturz eines US-Kampfjets nahe der Straße von Hormus bestimmen die Nachrichtenlage. In der Ukraine drängen Europa und die Nato auf Verhandlungen, während Russland weiter massiv angreift.",
-  "regionen": {
-    "Europa": "Russland greift die Ukraine weiter an, Europa erhöht den Druck auf Moskaus Schattenflotte. In Spanien zeichnet sich ein Bündnis aus Konservativen und Rechtsaußen ab, in Serbien boykottiert die Ex-Regierungspartei die Präsidentenwahl.",
-    "Nahost": "Nahe der Straße von Hormus ist ein US-Kampfjet abgestürzt, der Pilot wurde gerettet. Im Libanon und im Westjordanland bleibt die Lage angespannt.",
-    "Asien": "In Indonesiens Papua-Region sind bei Unruhen 62 Menschen gestorben. In Pakistan haben Militante eine Goldmine angegriffen und ausländische Geiseln genommen.",
-    "Amerika": "In den USA steht Nvidia-Chef Huang nach seiner Senatsanhörung unter Druck, Ex-Sicherheitsberater Bolton muss in Haft. Das G20-Treffen in Miami findet ohne Putin statt.",
-    "Afrika": "In Südafrika sind manche Wähler unzufrieden, dass der ANC wieder an der Regierung ist."
+ "date": "2026-12-06",
+ "intro": "Im Iran-Krieg bleibt die Straße von Hormus Brennpunkt: Öltanker brennen, ein US-Kampfjet stürzt ab. In der Ukraine sieht die CIA erst im Frühjahr Chancen auf Verhandlungen, und in den USA gab es die erste Militärhinrichtung seit 65 Jahren.",
+ "regionen": {
+  "Europa": "Russland greift die Ukraine weiter an, die EU zahlt 1,79 Milliarden Euro Militärhilfe aus, und die Karlspreis-Entscheidung geht an Kanadas Premier Carney.",
+  "Nahost": "Rund um die Straße von Hormus eskaliert der Iran-Krieg weiter, zugleich startet die Hisbollah im Libanon eine politische Kampagne und im Jemen verschärft sich die Lage in Taiz.",
+  "Asien": "In Pakistan endet eine Geiselnahme an einer Mine mit acht toten Arbeitern, in Südchina sterben 26 Menschen bei einem Tunnelbrand.",
+  "Amerika": "Die USA richten erstmals seit 65 Jahren einen Verurteilten per Militär-Erschießungskommando hin, und in Venezuela wird der Konvoi der Oppositionsführerin Machado angegriffen.",
+  "Afrika": "In Gambia wird ein Präsident gewählt, Amtsinhaber Barrow will eine dritte Amtszeit."
+ },
+ "top": [
+  {
+   "title": "Hormus: Öltanker in Flammen, US-Kampfjet abgestürzt",
+   "text": "Rund um die Straße von Hormus spitzt sich der Iran-Krieg zu. Die iranischen Revolutionsgarden sagen, mehrere Öltanker hätten ohne Ortung eine nicht genehmigte Route genommen und stünden nun in Flammen. Zudem ist ein US-Kampfjet vom Typ F-16 nahe der Meerenge abgestürzt, der Pilot wurde von einem unbemannten Boot gerettet. Die Ursache ist laut Insidern noch unklar.",
+   "source": "WELT",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Straße von Hormus",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "hamburg": "Die Meerenge ist eine wichtige Route für Öl, Störungen dort können sich auf Sprit- und Heizölpreise in Deutschland auswirken.",
+   "stimmen": [
+    {
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-iran-news-israel-gaza-absturz-li.3591188"
+    },
+    {
+     "source": "BBC",
+     "richtung": "mitte",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NZZ",
+     "richtung": "rechts",
+     "url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246"
+    }
+   ],
+   "url": "https://www.welt.de/politik/ausland/article6b14b3b0d08af517bfabffce/iran-krieg-fuenf-oeltanker-stehen-in-flammen-revolutionsgarden-sprechen-von-nicht-genehmigter-route.html"
   },
-  "top": [
+  {
+   "title": "CIA-Chef: Putin wohl erst im Frühjahr zu Diplomatie bereit",
+   "text": "Laut CIA-Chef Ratcliffe will Russlands Präsident Putin den Winter über weiter gegen die Ukraine kämpfen. Erst im Frühjahr sieht er Chancen auf Verhandlungen, Russland stehe zunehmend schlecht da. Moskau nennt Gespräche mit den Europäern derweil sinnlos und bezieht sich dabei auf ein Dokument zweifelhafter Herkunft.",
+   "source": "tagesschau",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "hamburg": "Deutschland unterstützt die Ukraine weiter, ein langer Krieg betrifft Sicherheit und Energiepreise auch hier.",
+   "stimmen": [
     {
-      "title": "Tote bei Unfall im russischen Atomforschungszentrum Sarow",
-      "text": "Im russischen Atomzentrum Sarow, wo an Nukleartechnik und Waffen geforscht wird, sind fünf Menschen ums Leben gekommen. Russland spricht von einem Unfall mit Sprengstoff und versichert, es bestehe keine Gefahr. Überprüfen lässt sich das von außen nicht, und Beobachter hegen Zweifel. Die Bundesregierung nennt den Vorfall schwerwiegend, sieht aber keine Gefahr für die Bevölkerung in Deutschland.",
-      "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Sarow, Russland",
-        "lat": 54.93,
-        "lon": 43.32
-      },
-      "hamburg": "Nach Angaben der Bundesregierung besteht keine Gefahr für die Bevölkerung in Deutschland.",
-      "stimmen": [
-        {
-          "source": "taz",
-          "richtung": "links",
-          "url": "https://taz.de/Ausserplanmaessige-Lage/!6236126/"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/video6b12e17566480c799eaa5135/vorfall-in-russischer-atomanlage-fuer-die-bevoelkerung-in-deutschland-besteht-sicherlich-keine-gefahr.html"
-        }
-      ]
+     "source": "taz",
+     "richtung": "links",
+     "url": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6236414/"
     },
     {
-      "title": "US-Kampfjet nahe der Straße von Hormus abgestürzt",
-      "text": "Ein amerikanischer F-16-Kampfjet ist vor der Küste der Straße von Hormus abgestürzt. Der Pilot überlebte und wurde offenbar von einem Drohnenboot gerettet. Ob Iran den Jet abgeschossen hat oder ein Defekt vorlag, ist unklar. Die Meerenge liegt mitten im Kriegsgebiet um Iran und gilt als wichtige Route für den Ölhandel.",
-      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Straße von Hormus",
-        "lat": 26.57,
-        "lon": 56.25
-      },
-      "hamburg": "Die Meerenge ist eine wichtige Route für Öl, daher können Spannungen dort die Energie- und Spritpreise in Deutschland beeinflussen.",
-      "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c#ref=rss"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-f-16-nahe-strasse-von-hormus-abgestuerzt-drohnenboot-rettet-piloten-faz-200583539.html"
-        }
-      ]
+     "source": "Deutschlandfunk",
+     "richtung": "mitte",
+     "url": "https://www.deutschlandfunk.de/russland-nennt-gespraeche-mit-europa-sinnlos-106.html"
     },
     {
-      "title": "Europa und Nato fordern Verhandlungen, Russland greift weiter an",
-      "text": "Deutschland und seine Nato- und EU-Partner haben Russland aufgefordert, ernsthaft zu verhandeln. Zugleich greift Russland die Ukraine massiv an. Die EU zahlt Kiew weitere Hilfsgelder, die Bundesregierung will zusätzliche Luftabwehrraketen liefern. US-Außenminister Rubio zweifelt laut Berichten an Moskaus Friedensbereitschaft.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "hamburg": "Deutschland liefert zusätzliche Luftabwehrraketen; der Generalinspekteur der Bundeswehr nennt die Phase die „gefährlichste Zeit“ seiner Laufbahn.",
-      "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/ukraine-krieg-marco-rubio-zweifelt-an-russlands-friedensbereitschaft-a-ca938165-0407-4d1a-b74f-51b2ddee1dcd#ref=rss"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b138526d08af517bfabea24/ukraine-krieg-wir-fordern-russland-auf-ernsthaft-in-verhandlungen-einzutreten-schreiben-nato-und-eu.html"
-        }
-      ]
+     "source": "WELT",
+     "richtung": "rechts",
+     "url": "https://www.welt.de/politik/ausland/plus6b141de7979da0a9446ee440/ukraine-gespraeche-es-liegt-jetzt-an-putin-das-ist-das-verhandlungsangebot-an-russland.html"
     }
-  ],
-  "entries": [
+   ],
+   "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html"
+  },
+  {
+   "title": "USA vollstrecken erste Militärhinrichtung seit 65 Jahren",
+   "text": "Das US-Militär hat den Fort-Hood-Attentäter Nidal Hasan, einen 56-jährigen früheren Major und Militärpsychiater, per Erschießungskommando hingerichtet. Es ist die erste Militärhinrichtung seit 65 Jahren. Zuvor hatte der Supreme Court einen Aufschub abgelehnt. Der Fall wird in den USA kontrovers diskutiert.",
+   "source": "Deutschlandfunk",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Fort Hood, Texas",
+    "lat": 31.13,
+    "lon": -97.78
+   },
+   "stimmen": [
     {
-      "title": "G20 in Miami ohne Putin",
-      "summary": "Russlands Präsident bleibt dem Gipfel fern, obwohl die USA ihn eingeladen hatten. Außenminister Lawrow führt die Delegation an.",
-      "url": "https://www.spiegel.de/ausland/g20-in-miami-wladimir-putin-kommt-nicht-sergej-lawrow-fuehrt-russlands-delegation-an-a-c87b5740-967c-4661-8941-ab9a3c2fe461#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Miami, USA",
-        "lat": 25.76,
-        "lon": -80.19
-      }
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-hinrichtung-ice-li.3588754"
     },
     {
-      "title": "Spanien: Bündnis aus Konservativen und Rechtsaußen wahrscheinlich",
-      "summary": "Die Mitte-links-Koalition von Sánchez ist abgewählt. Nach der Wahl zeichnet sich eine Regierung aus PP und Vox ab.",
-      "url": "https://taz.de/Rechtes-Buendnis-von-PP-und-VOX/!6236141/",
-      "source": "taz",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Madrid, Spanien",
-        "lat": 40.42,
-        "lon": -3.7
-      }
+     "source": "Reuters",
+     "richtung": "mitte",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
     },
     {
-      "title": "Serbien: Vucics Partei boykottiert Präsidentenwahl",
-      "summary": "Nach der Niederlage bei der Parlamentswahl will die SNS keinen Kandidaten aufstellen. Vucic ruft dazu auf, am Wahltag zu Hause zu bleiben.",
-      "url": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Belgrad, Serbien",
-        "lat": 44.79,
-        "lon": 20.45
-      }
-    },
-    {
-      "title": "EU einigt sich auf Verteilung von Asylbewerbern 2027",
-      "summary": "Deutschland dürfte erstmals Geld in den Solidaritätspool einzahlen. Den größten Teil will der Bund mit früheren Lasten verrechnen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/eu-einigt-sich-auf-solidarische-umverteilung-von-migranten-201741801.html",
-      "source": "FAZ",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Brüssel, Belgien",
-        "lat": 50.85,
-        "lon": 4.35
-      },
-      "hamburg": "Deutschland dürfte 2027 erstmals Geld zum EU-Solidaritätspool beisteuern, will aber kaum zusätzliche Asylbewerber aufnehmen."
-    },
-    {
-      "title": "Europa will Druck auf Russlands Schattenflotte erhöhen",
-      "summary": "Frankreich und Großbritannien wollen schärfer gegen russische Ölexporte vorgehen. Moskau setzt inzwischen auch Kriegsschiffe zum Schutz seiner Tanker ein.",
-      "url": "https://www.nzz.ch/international/europa-will-den-druck-auf-russlands-schattenflotte-erhoehen-ld.10083181",
-      "source": "NZZ",
-      "category": "Hafen & Schifffahrt",
-      "art": "politik",
-      "ort": {
-        "name": "Paris, Frankreich",
-        "lat": 48.86,
-        "lon": 2.35
-      },
-      "hamburg": "In Berlin ist man uneins über den Umgang mit der Schattenflotte; Politiker fordern einen schnellen Gesetzentwurf."
-    },
-    {
-      "title": "Keine schärferen Klimaregeln für die Schifffahrt",
-      "summary": "Über hundert Staaten haben sich in London nicht auf strengere Regeln für die internationale Schifffahrt einigen können.",
-      "url": "https://www.deutschlandfunk.de/kein-verschaerftes-klimaschutz-regelwerk-fuer-schifffahrt-104.html",
-      "source": "Deutschlandfunk",
-      "category": "Hafen & Schifffahrt",
-      "art": "politik",
-      "ort": {
-        "name": "London, Großbritannien",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "hamburg": "Für Reedereien und den Hamburger Hafen bleiben verschärfte globale Klimavorgaben damit vorerst aus."
-    },
-    {
-      "title": "62 Tote bei Unruhen in Papua",
-      "summary": "Nach dem Jahrestag der Unabhängigkeitserklärung ist im indonesischen Teil Neuguineas die Gewalt eskaliert. Tausende mussten ihre Häuser verlassen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/indonesien-62-tote-bei-unruhen-in-region-papua-accg-201743798.html",
-      "source": "FAZ",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Papua, Indonesien",
-        "lat": -2.53,
-        "lon": 140.72
-      }
-    },
-    {
-      "title": "Militante greifen Goldmine in Pakistan an",
-      "summary": "Bei dem Angriff auf eine Mine des Konzerns Barrick wurden laut Reuters ausländische Geiseln genommen.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "source": "Reuters",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Islamabad, Pakistan",
-        "lat": 33.69,
-        "lon": 73.05
-      }
-    },
-    {
-      "title": "Libanon: Krieg zwischen Israel und Hisbollah zermürbt die Menschen",
-      "summary": "Den Menschen geht die Kraft aus, zusätzlich droht dem Land eine Zerreißprobe im Inneren.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/hizbullah-unter-druck-libanon-droht-eine-zerreissprobe-201743918.html",
-      "source": "FAZ",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Beirut, Libanon",
-        "lat": 33.89,
-        "lon": 35.5
-      }
-    },
-    {
-      "title": "Jericho: Unsicherheit nach Übernahme durch Siedler",
-      "summary": "Anfang November haben israelische Siedler Häuser und Land am Rand der Stadt übernommen. Palästinenser berichten von massiven Schikanen.",
-      "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Jericho, Westjordanland",
-        "lat": 31.86,
-        "lon": 35.46
-      }
-    },
-    {
-      "title": "Huang sagte über 250 Mal „Ich erinnere mich nicht“",
-      "summary": "In nicht öffentlichen Befragungen des US-Kongresses wich der Nvidia-Chef immer wieder aus. Präsident Trump verteidigte ihn einen Tag nach der Anhörung.",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Washington, USA",
-        "lat": 38.91,
-        "lon": -77.04
-      }
-    },
-    {
-      "title": "OECD hebt Prognose für das Weltwachstum an",
-      "summary": "Die Weltwirtschaft kommt laut OECD besser durch den Energieschock als erwartet.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5",
-      "source": "Reuters",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Paris, Frankreich",
-        "lat": 48.86,
-        "lon": 2.35
-      }
-    },
-    {
-      "title": "Lagarde soll das Weltwirtschaftsforum leiten",
-      "summary": "Die EZB-Präsidentin wechselt nach Reuters-Angaben an die Spitze des Veranstalters des Davoser Gipfels.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5",
-      "source": "Reuters",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Davos, Schweiz",
-        "lat": 46.8,
-        "lon": 9.84
-      }
-    },
-    {
-      "title": "Bolton muss sechs Monate in Haft",
-      "summary": "Der frühere Sicherheitsberater von Trump hatte geheime Dokumente für seine Memoiren behalten und mit Verwandten geteilt.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Washington, USA",
-        "lat": 38.91,
-        "lon": -77.04
-      }
-    },
-    {
-      "title": "Südafrika: Unmut über Rückkehr des ANC",
-      "summary": "Manche Wähler, die auf Veränderung gehofft hatten, sind unzufrieden, dass der ANC wieder an der Regierung ist.",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Pretoria, Südafrika",
-        "lat": -25.75,
-        "lon": 28.19
-      }
+     "source": "NZZ",
+     "richtung": "rechts",
+     "url": "https://www.nzz.ch/international/us-militaer-richtet-nidal-hasan-per-erschiessungskommando-hin-ld.10083767"
     }
-  ]
+   ],
+   "url": "https://www.deutschlandfunk.de/erste-militaerhinrichtung-in-den-usa-seit-65-jahren-108.html"
+  }
+ ],
+ "entries": [
+  {
+   "title": "Pakistan: Armee beendet Geiselnahme an Mine, acht Tote",
+   "summary": "Separatisten hatten in Belutschistan ein Bergbauprojekt angegriffen. Acht Arbeiter, darunter laut BBC drei Ausländer, wurden getötet; die Regierung macht Indien verantwortlich.",
+   "source": "tagesschau",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Belutschistan (Quetta)",
+    "lat": 30.18,
+    "lon": 67.01
+   },
+   "hamburg": "Außenminister Wadephul reist heute nach Pakistan und China.",
+   "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html"
+  },
+  {
+   "title": "Venezuela: Konvoi von Oppositionsführerin Machado angegriffen",
+   "summary": "Regierungsanhänger bewarfen auf dem Weg zu einer Wallfahrt die Wagenkolonne der Friedensnobelpreisträgerin.",
+   "source": "Süddeutsche Zeitung",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Venezuela (Caracas)",
+    "lat": 10.48,
+    "lon": -66.9
+   },
+   "url": "https://www.sueddeutsche.de/politik/suedamerika-opposition-trump-maduro-delcy-rodriguez-gonzalez-li.3591476"
+  },
+  {
+   "title": "MI6-Chefin warnt vor „katastrophalen“ KI-Risiken",
+   "summary": "Die Chefin des britischen Auslandsgeheimdienstes sieht Gefahren durch KI, etwa bei Angriffen auf wichtige Infrastruktur und bei Chemiewaffen. Laut Spiegel rät sie, Vorräte anzulegen.",
+   "source": "Deutschlandfunk",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Großbritannien (London)",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "url": "https://www.deutschlandfunk.de/mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-108.html"
+  },
+  {
+   "title": "Nordzypern wählt ein neues Parlament",
+   "summary": "Die Opposition liegt vor dem Wahlsieg. Das könnte Rückenwind für Befürworter einer Wiedervereinigung der geteilten Insel bedeuten.",
+   "source": "Deutschlandfunk",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Nordzypern (Nikosia)",
+    "lat": 35.19,
+    "lon": 33.38
+   },
+   "url": "https://www.deutschlandfunk.de/parlamentswahl-in-nordzypern-opposition-vor-wahlsieg-moeglicher-rueckenwind-fuer-befuerworter-einer--100.html"
+  },
+  {
+   "title": "EU zahlt Kiew weitere 1,79 Milliarden Euro für Militärhilfe",
+   "summary": "Das Geld fließt laut WELT unter anderem in Drohnen und Munition für die Ukraine.",
+   "source": "WELT",
+   "category": "Europa",
+   "art": "konflikt",
+   "ort": {
+    "name": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "url": "https://www.welt.de/politik/ausland/article6b12bc0266480c799eaa4c7f/militaerhilfe-eu-zahlt-kiew-weitere-milliardensumme-fuer-abwehrkampf-aus.html"
+  },
+  {
+   "title": "Atomunfall in Sarow: Keine erhöhte Radioaktivität in Deutschland",
+   "summary": "Nach dem Sprengstoffunglück in einem russischen Atomforschungszentrum mit fünf Toten misst das Bundesamt für Strahlenschutz keinen Anstieg.",
+   "source": "Deutschlandfunk",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Sarow, Russland",
+    "lat": 54.93,
+    "lon": 43.32
+   },
+   "hamburg": "Das Bundesamt misst laut Bericht keinen Anstieg der Radioaktivität in Deutschland.",
+   "url": "https://www.deutschlandfunk.de/bundesamt-misst-keinen-anstieg-von-radioaktivitaet-104.html"
+  },
+  {
+   "title": "26 Tote bei Brand in Autobahntunnel in Südchina",
+   "summary": "Ein Sattelzug fing in einem Tunnel in der Provinz Fujian Feuer. Laut BBC sind 26 Menschen gestorben.",
+   "source": "tagesschau",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Fujian, China",
+    "lat": 26.07,
+    "lon": 119.3
+   },
+   "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html"
+  },
+  {
+   "title": "USA verlieren im November überraschend Arbeitsplätze",
+   "summary": "Der Arbeitsmarkt zeigt laut Reuters Schwäche, bricht aber nicht zusammen.",
+   "source": "Reuters",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "USA (Washington)",
+    "lat": 38.91,
+    "lon": -77.04
+   },
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
+  },
+  {
+   "title": "Jemen: Huthi-Belagerung verschärft die Lage in Taiz",
+   "summary": "Seit Oktober kommen kaum noch Hilfsgüter in die Stadt, die die Huthi-Miliz seit Jahren erobern will.",
+   "source": "tagesschau",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Taiz, Jemen",
+    "lat": 13.58,
+    "lon": 44.02
+   },
+   "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html"
+  },
+  {
+   "title": "Hisbollah startet politische Kampagne im Libanon",
+   "summary": "Nach Tagen von Protesten ihrer Anhänger will die Miliz ihre Existenz verteidigen. Das verschärft die politischen Spannungen im Land.",
+   "source": "BBC",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Libanon (Beirut)",
+    "lat": 33.89,
+    "lon": 35.5
+   },
+   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Heizen und Sprit werden zum Jahreswechsel deutlich teurer",
+   "summary": "Die taz berichtet, dass die Preise für Heizen und Sprit stark steigen und die Bundesregierung wenig dagegen tue.",
+   "source": "taz",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Deutschland (Berlin)",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "hamburg": "Auch Hamburger Haushalte müssen laut Bericht mit höheren Heiz- und Spritkosten rechnen.",
+   "url": "https://taz.de/Steigende-Energiekosten/!6234819/"
+  },
+  {
+   "title": "Hamburger Hafen: Lkw-Bremsen liefern Strom",
+   "summary": "Im Hafen soll die Bremsenergie von Lastwagen genutzt werden, die Straße wird zum Kraftwerk.",
+   "source": "Euronews",
+   "category": "Hafen & Schifffahrt",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Hamburg",
+    "lat": 53.55,
+    "lon": 10
+   },
+   "hamburg": "Das Projekt läuft im Hamburger Hafen.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVBZd3htN2NaZ2VhZTMwd2pPWHdSMF9TeE16TElldE92WkFncm5WNHNqNDFfNWRhNU5HY3pnMEJzVnFTNnpjdTRxZVQzODFfekhoeGJ2OV9sS2s5U05jam1XMjhmWVRFN3VlbC01NGI1TjFiYUpqWjdPTGJrZ3BaU1VNTXBwbURRbnJCSFRvejltaTZKbDJteDdLZi1FZHUzeFV0REFpQUJLVnhWRy1N?oc=5"
+  },
+  {
+   "title": "Gambia wählt: Barrow will dritte Amtszeit",
+   "summary": "Amtsinhaber Adama Barrow tritt bei der Präsidentenwahl erneut an. Laut Spiegel wählt das Land traditionell mit Glasmurmeln.",
+   "source": "Reuters",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Gambia (Banjul)",
+    "lat": 13.45,
+    "lon": -16.58
+   },
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5"
+  },
+  {
+   "title": "Spanien: Regierungschef Sánchez verliert die Wahl",
+   "summary": "Pedro Sánchez unterliegt den Rechten. Die taz sieht damit Europas letzte große linke Regierungsfigur verloren.",
+   "source": "taz",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Spanien (Madrid)",
+    "lat": 40.42,
+    "lon": -3.7
+   },
+   "url": "https://taz.de/Spaniens-Regierungschef-abgewaehlt/!6231899/"
+  },
+  {
+   "title": "Kanadas Premier Carney erhält Karlspreis 2027",
+   "summary": "Mark Carney wird für seinen Beitrag zur Zusammenarbeit zwischen Kanada und der EU geehrt.",
+   "source": "Spiegel",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Aachen",
+    "lat": 50.78,
+    "lon": 6.08
+   },
+   "url": "https://www.spiegel.de/ausland/kanadas-mark-carney-karlspreis-als-zeichen-gegen-us-praesident-trump-a-63029b6c-e32b-498c-b063-b777dc0955ce#ref=rss"
+  }
+ ]
 }
