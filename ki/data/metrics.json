@@ -104,6 +104,11 @@
    "cs.AI": 113,
    "cs.LG": 114,
    "cs.CL": 71
+  },
+  "2026-12-07": {
+   "cs.AI": 89,
+   "cs.LG": 128,
+   "cs.CL": 45
   }
  },
  "stocks": {
@@ -1133,41 +1138,41 @@
  "hf": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 5680,
+   "likes": 5960,
    "downloads": 102783,
    "task": "image-text-to-text"
   },
   {
    "id": "Amazon-FMR/Ergo",
-   "likes": 2458,
+   "likes": 2546,
    "downloads": 22534,
    "task": "text-generation"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 2032,
+   "likes": 2200,
    "downloads": 11246009,
    "task": "image-text-to-text"
   },
   {
    "id": "baidu/Unlimited-SVG",
-   "likes": 2443,
+   "likes": 2548,
    "downloads": 25432,
    "task": "image-text-to-text"
   },
   {
    "id": "thinkingmachines/Inkling-2-Mini",
-   "likes": 4007,
+   "likes": 4062,
    "downloads": 350195,
    "task": "image-text-to-text"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 996,
+   "likes": 1163,
    "downloads": 1876298,
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-06T17:53:27.270Z",
+ "updated": "2026-12-07T05:18:00.273Z",
  "updatedDay": "2026-11-06"
 }

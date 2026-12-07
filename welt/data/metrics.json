@@ -252,6 +252,10 @@
    [
     "2026-12-04",
     91.63
+   ],
+   [
+    "2026-12-07",
+    92.97
    ]
   ],
   "GC=F": [
@@ -506,6 +510,10 @@
    [
     "2026-12-04",
     3783.3
+   ],
+   [
+    "2026-12-07",
+    3793.9
    ]
   ],
   "^GDAXI": [
@@ -929,14 +937,6 @@
  },
  "quakes": [
   {
-   "mag": 7.4,
-   "place": "295 km ESE of Attu Station, Alaska",
-   "time": "2026-11-30T03:07:41.480Z",
-   "lon": 177.1494,
-   "lat": 51.7693,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
-  },
-  {
    "mag": 6.8,
    "place": "4 km ESE of Nueva Palestina, Mexico",
    "time": "2026-11-30T13:36:01.024Z",
@@ -959,16 +959,8 @@
    "lon": -124.3657,
    "lat": -56.0877,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
-  },
-  {
-   "mag": 6,
-   "place": "287 km ESE of Attu Station, Alaska",
-   "time": "2026-11-30T03:12:50.907Z",
-   "lon": 177.1265,
-   "lat": 51.9239,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
   }
  ],
  "gdacs": [],
- "updated": "2026-12-06T17:53:32.155Z"
+ "updated": "2026-12-07T05:18:10.998Z"
 }
