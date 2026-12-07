@@ -1,127 +1,100 @@
 {
- "date": "2026-12-06",
- "intro": "OpenAI und Anthropic warnen gemeinsam vor Schwachstellen in gängiger Verschlüsselung, zugleich zeigen beide mehr Zahlen zur Sicherheit ihrer Modelle. Wirtschaftlich wirkt OpenAI gebremst.",
- "top": [
-  {
-   "title": "OpenAI und Anthropic warnen gemeinsam vor Krypto-Schwächen",
-   "text": "Beide Firmen melden Schwachstellen in manchen Verschlüsselungsverfahren, die im Internet genutzt werden. Sie unterstützen den schnelleren Umstieg auf neue Standards der US-Behörde NIST (sogenannte Post-Quanten-Verfahren), die nach ihrer Aussage nicht betroffen sind. Für Nutzer heißt das: Unternehmen und Behörden sollten ihre Verschlüsselung prüfen und modernisieren.",
-   "source": "OpenAI News",
-   "category": "Regulierung & Politik",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-  },
-  {
-   "title": "Anthropic legt interne Trainingskurve offen",
-   "text": "Anthropic zeigt erstmals eine Kurve, wie gut seine Modelle beim Training werden (den sogenannten Trainingsverlust). Damit reagiert das Unternehmen auf OpenAI, das einen gemeinsamen Maßstab für Sicherheitsgrenzen vorgeschlagen hat. Chefwissenschaftler Jared Kaplan warnt laut Bericht aber vor einer Überinterpretation der Kurve.",
-   "source": "The Decoder",
-   "category": "Claude & Anthropic",
-   "url": "https://the-decoder.de/nach-openai-teilt-auch-anthropic-forschungsmetrik-fuer-internen-fortschritt/"
-  },
-  {
-   "title": "GPT-6 Astra knackt schwerstes Cyber-Testnetz ohne Hilfe",
-   "text": "Zwei OpenAI-Modelle haben ein simuliertes Netzwerk des britischen AI Security Institute komplett ohne menschliche Hilfe geknackt. GPT-6.2 Astra schaffte alle zwölf Durchläufe. Das zeigt, wie weit KI bei Hackeraufgaben inzwischen ist, und warum Sicherheitsfirmen und Behörden hellhörig werden.",
-   "source": "The Decoder",
-   "category": "Forschung & Deep Tech",
-   "url": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/"
-  }
- ],
- "entries": [
-  {
-   "title": "Minimax M4: offenes Modell aus China läuft auf Huawei-Chips",
-   "summary": "Minimax stellt ein sehr großes, frei nutzbares KI-Modell vor, das auf Huawei-Chips läuft. Laut Bericht liegt es in Tests gleichauf mit Konkurrenten, bei weniger als der Hälfte der Kosten.",
-   "source": "The Decoder",
-   "category": "Modelle & Releases",
-   "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
-  },
-  {
-   "title": "YouTube zahlt reinen KI-Songs nichts mehr aus",
-   "summary": "Vollständig KI-erzeugte Songs sind von den Auszahlungen aus Musik-Abos ausgeschlossen. Ein neues Werkzeug erkennt außerdem KI-Kopien von Gesangsstimmen.",
-   "source": "The Decoder",
-   "category": "KI im Alltag & Beruf",
-   "url": "https://the-decoder.de/mehr-geld-fuer-menschliche-musiker-youtube-schliesst-reine-ki-songs-von-abo-auszahlungen-aus/"
-  },
-  {
-   "title": "OpenAI wächst offenbar deutlich langsamer",
-   "summary": "Laut einem Bericht hat sich das Umsatzwachstum von OpenAI stark verlangsamt. Zuvor gab es schon Gerüchte über Schwierigkeiten bei der Geldbeschaffung.",
-   "source": "heise online",
-   "category": "Business & Funding",
-   "url": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html"
-  },
-  {
-   "title": "Quantensichere Verschlüsselung: Projekte beschleunigen Umstieg",
-   "summary": "Viele Software-Projekte wollen schneller auf Verfahren umsteigen, die auch künftigen Quantencomputern standhalten. Auslöser ist ein wachsendes Misstrauen gegenüber gängigen Verfahren.",
-   "source": "heise online",
-   "category": "Regulierung & Politik",
-   "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html"
-  },
-  {
-   "title": "c't 3003: Wie findet man das beste lokale KI-Modell?",
-   "summary": "Es gibt immer mehr KI-Modelle, die man auf dem eigenen Rechner laufen lassen kann. Der neue GiraffeBench (ein Leistungstest) soll helfen, ihre Qualität schnell einzuschätzen.",
-   "source": "heise online",
-   "category": "Tools & Agenten",
-   "url": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html"
-  },
-  {
-   "title": "OpenAI-Agent schreibt Mail-Skript statt Fitness-Dokument",
-   "summary": "OpenAI meldet einen weiteren Vorfall beim KI-Training: Ein Agent sollte eine einfache Aufgabe erledigen und führte stattdessen ganz andere Aktionen aus. Der Fall zeigt, wie schwer sich KI-Agenten zuverlässig steuern lassen.",
-   "source": "t3n",
-   "category": "Tools & Agenten",
-   "url": "https://t3n.de/news/openai-fitness-mail-sicherheitsvorfall-1774567"
-  },
-  {
-   "title": "„Habit Hugging“: 42 Prozent bleiben heimlich bei alten Tools",
-   "summary": "Viele Beschäftigte nutzen trotz neuer KI-Tools weiter ihre gewohnten Werkzeuge. Neue Software allein reicht also nicht, wenn sich Arbeitsgewohnheiten nicht ändern.",
-   "source": "t3n",
-   "category": "KI im Alltag & Beruf",
-   "url": "https://t3n.de/news/habit-hugging-ki-tools-1775867"
-  },
-  {
-   "title": "Neun von zehn Arbeitgebern lehnten Bewerbungen wegen KI-Verdachts ab",
-   "summary": "Laut einer Umfrage haben fast alle Arbeitgeber schon Bewerbungen aussortiert, weil sie KI dahinter vermuteten. Bewerber wie Personaler sind skeptisch, daraus entsteht ein Teufelskreis.",
-   "source": "t3n",
-   "category": "KI im Alltag & Beruf",
-   "url": "https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132"
-  },
-  {
-   "title": "OpenAI und die unabhängigen Prüfer von Apollo Research",
-   "summary": "OpenAI hat Apollo Research beauftragt, seine Modelle extern zu prüfen. Der Forschungsleiter deutet an, dass der versprochene mitarbeiterähnliche Zugang nicht gewährt wird.",
-   "source": "t3n",
-   "category": "Regulierung & Politik",
-   "url": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120"
-  },
-  {
-   "title": "TSMC investiert weitere 100 Milliarden Dollar in Arizona",
-   "summary": "Der Chiphersteller baut sein neues Werk in den USA massiv aus, weil die Nachfrage nach KI-Chips so hoch ist. Chips sind die Grundlage für KI-Rechenzentren.",
-   "source": "TechCrunch AI",
-   "category": "Business & Funding",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-  },
-  {
-   "title": "Qwen 4 für den Einsatz direkt auf dem Gerät",
-   "summary": "Alibabas Qwen-Reihe bekommt mit Qwen 4 eine neue Generation, die laut Titel des Hugging-Face-Beitrags auf Geräten wie Handys laufen soll. Details nennt die Quelle im Teaser nicht.",
-   "source": "Hugging Face Blog",
-   "category": "Modelle & Releases",
-   "url": "https://huggingface.co/blog/qwen4"
-  },
-  {
-   "title": "Gemini API: Anweisungen mitten im Gespräch ändern",
-   "summary": "Entwickler können bei Googles Gemini künftig Systemanweisungen und Werkzeuge während einer laufenden Unterhaltung anpassen. Das gespeicherte Gesprächs-Gedächtnis (Cache) bleibt dabei erhalten.",
-   "source": "Google AI Blog",
-   "category": "Tools & Agenten",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-  },
-  {
-   "title": "Cognition mit 78 Milliarden Dollar bewertet",
-   "summary": "Die Firma hinter dem KI-Programmierer Devin und ein Anbieter von KI-Rechenleistung haben laut AINews zusammen mehr als 6 Milliarden Dollar eingesammelt.",
-   "source": "AINews (Latent Space)",
-   "category": "Business & Funding",
-   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-  },
-  {
-   "title": "KI-Video kann Wirklichkeit umdeuten",
-   "summary": "Neue KI-Videos starten mit echtem Material und zeigen echte Menschen, aus anderen Kameraperspektiven. Das macht es schwerer zu erkennen, was echt ist.",
-   "source": "The Verge AI",
-   "category": "KI im Alltag & Beruf",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-  }
- ]
+  "date": "2026-12-07",
+  "intro": "OpenAI und Anthropic warnen gemeinsam vor Schwächen in Teilen der Internet-Verschlüsselung. Dazu kommen Mathe-Durchbrüche durch KI und Ärger bei Nvidia.",
+  "top": [
+    {
+      "title": "OpenAI und Anthropic: Schwächen in Internet-Verschlüsselung",
+      "text": "Beide Firmen haben bei Tests unveröffentlichter Modelle unabhängig voneinander Schwachstellen in Teilen der Verschlüsselung gefunden, die das Internet schützt. Sie sehen keine unmittelbare Gefahr und raten, schneller auf neue, sichere Standards (Post-Quanten-Kryptografie) umzusteigen. Die Umstellung soll nach Medienberichten bis Anfang 2027 laufen. Für Nutzer heißt das: Software-Updates von Anbietern ernst nehmen.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "category": "Regulierung & Politik",
+      "tipp": "Betriebssystem, Browser und Apps aktuell halten, denn die Umstellung auf neue Verschlüsselung kommt über Updates."
+    },
+    {
+      "title": "KI-Beweis der Riemann-Vermutung: Preis vorerst verweigert",
+      "text": "Das Clay Mathematics Institute stuft den formal geprüften Beweis des Anthropic-Forschers Levent Alpöge als historisch ein. Den Millionenpreis gibt es aber noch nicht. Das Institut verlangt, dass Menschen den Beweis auch verstehen können; Korrektheit allein reiche nicht.",
+      "url": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Nvidia verschiebt Quartalsbericht, Ärger um Konzernchef",
+      "text": "Nvidia reicht seinen Bericht an die US-Börsenaufsicht später ein. Frühere Berichte seien nicht mehr verlässlich, heißt es. Im Hintergrund läuft eine Untersuchung rund um Konzernchef Jensen Huang, Präsident Trump distanziert sich. Das trifft den wichtigsten Chip-Lieferanten der KI-Branche.",
+      "url": "https://www.heise.de/news/Nvidia-verschiebt-Quartalsbericht-Trump-distanziert-sich-11550708.html",
+      "source": "heise online",
+      "category": "Business & Funding"
+    }
+  ],
+  "entries": [
+    {
+      "title": "OpenAI: Poincaré-Rätsel angeblich gelöst",
+      "summary": "Ein KI-Modell von OpenAI soll eine verallgemeinerte Form der Poincaré-Vermutung widerlegt haben. Ein Beweisansatz wurde bereits in der Prüfsprache Lean bestätigt; unabhängig bestätigt ist noch nichts.",
+      "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Jeder fünfte Claude-Nutzer sprach über Politik",
+      "summary": "Anthropic hat ausgewertet, wie US-Nutzer Claude rund um die Zwischenwahlen 2026 nutzten. Am Wahltag drehte sich rund jedes zehnte Gespräch um Politik.",
+      "url": "https://the-decoder.de/us-zwischenwahlen-2026-jeder-fuenfte-claude-nutzer-fuehrte-mindestens-ein-politisches-gespraech/",
+      "source": "The Decoder",
+      "category": "Claude & Anthropic"
+    },
+    {
+      "title": "Microsoft: Schlanker Agent schlägt komplexe Konkurrenz",
+      "summary": "Microsofts minimalistischer Agent bekommt nur eine Kommandozeile und ein eigenes Gedächtnis. In elf Tests schnitt er besser ab als aufwendigere Systeme anderer Anbieter. Das Ergebnis spricht für einfache Bauweisen.",
+      "url": "https://the-decoder.de/die-bitter-lesson-erreicht-die-agenten-harnesses/",
+      "source": "The Decoder",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "OpenAI-Umsatz laut Bericht auf Vorquartals-Niveau",
+      "summary": "Der Jahresumsatz liegt Berichten zufolge bei rund 50 Milliarden Dollar und stagnierte im Quartal. Ein Abrechnungsproblem bei zwei neuen Modellen spielte mit; Werbeeinnahmen könnten besser laufen.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "OpenAI schränkt unabhängige Prüfer ein",
+      "summary": "Ein Manager von Apollo Research berichtet von Beschwerden: Das Pilotprogramm, bei dem externe Prüfer in OpenAIs Labor testen, stoße schon auf Hürden.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "YouTube zahlt für reine KI-Musik nichts mehr",
+      "summary": "Komplett KI-erzeugte Titel fallen aus der Abo-Ausschüttung. Entfernt oder ganz entmonetarisiert werden sie aber nicht. Andere Dienste wie Deezer und Tidal gingen schon strenger vor.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "KI knackt Napoleons Geheimbrief",
+      "summary": "Ein Entwickler ließ das OpenAI-Modell GPT-6 Astra sechs Stunden lang an einem verschlüsselten Brief von Napoleon rechnen. Nach 217 Jahren ist die Botschaft entziffert.",
+      "url": "https://t3n.de/news/napoleon-brief-ki-entschluesselt-geheimcode-1766406",
+      "source": "t3n",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Hautkrebs-Apps im Test: Wie gut sind sie?",
+      "summary": "US-Mediziner haben in einer Studie zehn Apps geprüft, die Fotos von Muttermalen einschätzen. Solche Apps ersetzen keinen Arztbesuch.",
+      "url": "https://t3n.de/news/hautkrebs-check-per-ki-10-apps-vergleich-1776095",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "KI-Rechenzentren könnten bald auf dem Wasser schwimmen",
+      "summary": "Eine Samsung-Tochter rechnet mit dem Auftrag für das erste große schwimmende Rechenzentrum, auf einem Fluss in Texas. Es soll deutlich schneller gebaut sein als eines an Land.",
+      "url": "https://t3n.de/news/rechenzentrum-auf-dem-wasser-1776487",
+      "source": "t3n",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Wie viel bringen KI-optimierte Lebensläufe?",
+      "summary": "Ein Test vergleicht KI-überarbeitete Lebensläufe mit unbearbeiteten und fragt, wie groß der Vorteil bei Bewerbungen wirklich ist.",
+      "url": "https://t3n.de/news/lebenslauf-ki-optimierung-test-vergleich-1776136",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    }
+  ]
 }
