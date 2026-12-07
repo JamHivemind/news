@@ -1,18 +1,89 @@
 {
- "fetched": "2026-12-07T05:21:05.430Z",
+ "fetched": "2026-12-07T05:22:58.383Z",
  "hours": 80,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen - Augsburger Allgemeine",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1BOYTh4bmx5TDJWTUdqTUIwUS1hZTZ4WjZaYUVVaUs3UjhOY2pCS25HdHpPZzRMMmxWeXMtWVhMX1VRemVxQ3ZFekRlZlNjQlhuOUlVc0U3dmNKb2EwYi0ySzhOYjZrZnpMcW9YOGtDaTl6SW50Y0hrVENUdlAyalFKOXFVLUxxai1McHZqcUdxMndCZGFabjhPMTdGV2g3Y0JGTFVfejJnWTFPUGVYV3VtY0g5TGNoQ0N3OHdqV3hVUERPRjFXVVRQSFM?oc=5",
+     "date": "2026-12-04T04:49:46.000Z",
+     "text": "Dumm ist, wer zahlt: Wie die Reichsten der Schenkungsteuer entkommen Augsburger Allgemeine",
+     "via": "Augsburger Allgemeine"
+    },
+    {
+     "title": "Angehörigenmiete kann Schenkungsteuer auslösen - openPR.de",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUp2NTBnMzQ3c2dSNzZ6azF3b29HcnpLM3VQejIwcUdxa0FnNnpPbl84NjlBc1RXYmFEMVJGaG5EbEIwV1R0eHgtYmdkZnJtQjZLOXFULWpkajUyLVBxWHVkNVlwc1dBRC12OXN4Z0o2UEpIWHcyOS1WZDBNNERDRnpvTm9fZVNBNzc1cGV5ekFkQQ?oc=5",
+     "date": "2026-12-04T11:38:00.000Z",
+     "text": "Angehörigenmiete kann Schenkungsteuer auslösen openPR.de",
+     "via": "openPR.de"
+    }
+   ]
   },
   {
    "name": "Google News: Grundsteuer",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Länder- und bundesweite Meldungen, keine Einzelfall-Ratgeber",
+   "ok": true,
+   "items": [
+    {
+     "title": "Stadtlohn plant höhere Grundsteuer: Was Hausbesitzer zahlen - Münsterland Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR196d0VtSTd6TWxSejduUGJsMXFwN1lkdFl5YVA2Y2w1RWJOWlQxT0FmX19pSzY5WUhBVzNKVGdaOVRfMXRJNFpJbXVWQlZDRHpWNjJQWWxvSDhBcFV4RVVjUWswdjk0Sk85N01rOVl2ZThnSmVsd2dEWVYzQUlNVWs0MFA0eWVVTFUzcWZQZVE1VktIemNNQTJHd1E0Q3p5bG9PTUROaFpVOWdhYzd0TVdUX19uQ0lUdVcwTmlsMFZNYmMybHBB?oc=5",
+     "date": "2026-12-06T11:00:00.000Z",
+     "text": "Stadtlohn plant höhere Grundsteuer: Was Hausbesitzer zahlen Münsterland Zeitung",
+     "via": "Münsterland Zeitung"
+    },
+    {
+     "title": "Deutliche Erhöhung: So viel mehr Grundsteuer sollen die Rheinbacher ab 2027 zahlen - General-Anzeiger Bonn",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDJHQWZCYWlRZzhUcVB1UERaUGlENzZET0NhTHZVWU1aR01GRGd6cHlxWEhSMkhlSGhnVzBmX1liVGcyRDdaZG9PQTB0M2h3LUNpa1FnbG11bnE2MW9jdnVYQVRsZkRSalZuZU9SUWNoYjE4aWcyTEw0UUtqOFhOQnpkcUt0MXlGT3Q2M2VCV2FDTk1LNGNZbDRsdWpoUmRtRmpFSGdiUzZxU3JWeGdfbGVzcldOS28yQUxhYXJSODNCaFRQdjEwVQ?oc=5",
+     "date": "2026-12-05T05:00:00.000Z",
+     "text": "Deutliche Erhöhung: So viel mehr Grundsteuer sollen die Rheinbacher ab 2027 zahlen General-Anzeiger Bonn",
+     "via": "General-Anzeiger Bonn"
+    },
+    {
+     "title": "Grundsteuer in Offenau verdoppelt: Warum der Hebesatz allein nichts aussagt - Stimme",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVBLT0tCcEdrbmxvWFdmc1NpSjU3M2xJZUFCSDNoeFVTMVlfbWhycHRwR0ZzVWdsTEJxV2tlcVNPaDlTMDU3eUd3NVdsUjJLXzZjNEZzUDFjQXJ0ZXhwc1VKTTNBVU0yanBlRUU3ZFZMVW9XNTdhZm9QSWNKWjlRakJTbkFaVzRHeG81VWhjbjZ2WXZJZHRBLVdlWEd0aEdWcHNPVFJHSjdJZjhrdl84NGxvbklRdTBjSWlKbUU0d2prOVdVcVVDRzcxXzF4SU8xUTVrNA?oc=5",
+     "date": "2026-12-03T23:00:00.000Z",
+     "text": "Grundsteuer in Offenau verdoppelt: Warum der Hebesatz allein nichts aussagt Stimme",
+     "via": "Stimme"
+    },
+    {
+     "title": "CDU läuft Sturm – Grundsteuer steigt trotzdem deutlich - Come-on",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlpob0x5S2x5VzlOTWIzcjVReVNFci1kUHRVY1lUNDZ4TWVzNHA2dmhHYmdmQ3EyY21CTk1pMVc2UVZlcm8zNVJIY1dnUU1FbEk4UklCTjZmMnMyck1POXIzVGI5Z0ZhQkFfMlN3SUx6bFlVT0FIZkRxaUNuREM0WjRwUmY2Tzc1VjJTYmJQOU1yb1RodnE0WUNWVmQwQlBNdUQ5Ukw3VzNWN3J1V3FfbmQ1dHRGNDJDTnpXT1JNR0JLX2t5enNCRHh2UmU5emsxa18tMzR3bmQ?oc=5",
+     "date": "2026-12-04T07:30:00.000Z",
+     "text": "CDU läuft Sturm – Grundsteuer steigt trotzdem deutlich Come-on",
+     "via": "Come-on"
+    },
+    {
+     "title": "Grundsteuer-Streit in NRW: 1.190 gegen 715 Prozent – kippt das Gericht den Gewerbe-Aufschlag? - AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZzNEN2Vsd2JXQ0J3bWs3eFJyVHFjN01SajBwRmpzcGRFby04U2hiaDdrd0FqMnVFd2JsZ2E5QnN0djBTQ3dBd3ZhZ0Jzci1qSmxkSXJlVFRWRXR3cmt3eGt5OFNNdzYyemdUQjFSSVFVemQ1TGQtQ01VMl9lSEFlRXN6b3BrQ3lVOFlyV2JLbnp1dHhkZzRnTmJpV0NBUmVNRGJNT084VUctcl94a1E?oc=5",
+     "date": "2026-12-04T06:12:03.000Z",
+     "text": "Grundsteuer-Streit in NRW: 1.190 gegen 715 Prozent – kippt das Gericht den Gewerbe-Aufschlag? AktienCheck.de",
+     "via": "AktienCheck.de"
+    },
+    {
+     "title": "Diese zehn Kommunen erhöhen die Grundsteuer in Limburg-Weilburg – der Vergleich zeigt Unterschiede - Mittelhessen",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaC1wdmdpblBuRy15T0FxMGdHV09fOVBOeUZyN3RkRS1DWXlvMGJUWjYwVjNfY0c0WTdaRHF4X3VwRWE1M2FValZqU1dVV0NFU09wa040VndsaWp6VW0ySDd3dE9OWTh1Nk8yR0JNUkZzZ2VBNGxZVkZZd183T3QydXo1MmJsNjYtT19xemNCN0VOOUNNY3IzeGp4VC0za0M1WjNpRlhUS2VjQ0FuZF9FamJJdDB2WW1melpwZVdfUUFLVjJQMS05U0NfT3VNYWNibVZrdWRTclpyd1ltdDJvcjdGQXBSNzBFMnJjelJQLVdsMnpwbVU4T2NabFAyRHlDRFYwT0lsdFVCdw?oc=5",
+     "date": "2026-12-04T08:00:00.000Z",
+     "text": "Diese zehn Kommunen erhöhen die Grundsteuer in Limburg-Weilburg – der Vergleich zeigt Unterschiede Mittelhessen",
+     "via": "Mittelhessen"
+    },
+    {
+     "title": "2,15 Euro pro Monat für einen ausgeglichenen Haushalt - Aachener Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFRRZFV1UTFrQzl4ZXYxMjl0aGY5TEN4VWxMQi03ZFlOQm55bFBMLXh0eWtkRWFhXzNXanJxMjR3aDgzeWY5OHlIbk16WjhrRlc4ZVFiNTFYSjBRTU12bmpVMmlSX2xobnNEcHVPYkp3Rms0cV9TTUNvN240RWdEbmtBS05BTGIwakhvT0lzT1ZpelBnNG4zRFF0cWdPckRTU2dEWERsUlNDNUVxemZuN01xdnNwejBidXNZdmFBMF9GX0JYN2dLYTE4M2NoUmZ4?oc=5",
+     "date": "2026-12-04T15:55:00.000Z",
+     "text": "2,15 Euro pro Monat für einen ausgeglichenen Haushalt Aachener Zeitung",
+     "via": "Aachener Zeitung"
+    },
+    {
+     "title": "Gemeinde muss sparen: Grundsteuer steigt – Parkgebühr soll kommen - Soester Anzeiger",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVCSVJ3ZjNmNkJ5cXNZV0h4bHVPQllZZk85c0Z6RE93OU91V0RtSmx1NHRPYUd6MVBzWTBTYlJVaUZtODU3Z0l3Z0dPMXozcFczZEo0WU5SMGFtZVJWa0pJVzdTTU1mT045V2pkY2tPbWdzQUFEVUdrUTNFeVo3eEY2NHpWOVVsVHdVbXhVYnRaaVZ5WGgwTW1uOXZOUDNwbUx5ZDgteF94Qjcza2FlZkJOay1JOWF6akgwRVpNckhELWFHeVJEOGNFTmNFYTA?oc=5",
+     "date": "2026-12-04T04:30:00.000Z",
+     "text": "Gemeinde muss sparen: Grundsteuer steigt – Parkgebühr soll kommen Soester Anzeiger",
+     "via": "Soester Anzeiger"
+    }
+   ]
   },
   {
    "name": "Google News: Grunderwerbsteuer",

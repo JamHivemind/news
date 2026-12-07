@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T05:21:02.615Z",
+ "fetched": "2026-12-07T05:22:56.174Z",
  "hours": 80,
  "sources": [
   {
@@ -34,15 +34,29 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Bei EyeEm gelten andere Regeln (und mehr) - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkQxSUFyeEloT2hLZDFSR3J5am5jMG9wdlBZcjluVHJxNG5ZYUJQRUtSNno5VWw5ZHVGTlBZaHkxazJCVWtaTnpKbGJQTngycjVLdWlSSzVLZm1KODNHM2J0cXlBX1dIVlI3bXpnbUIzTTBKNkdqODB1c202ZE03UzdQck91Mnl1akFOclp3cw?oc=5",
+     "date": "2026-12-04T18:46:45.000Z",
+     "text": "Bei EyeEm gelten andere Regeln (und mehr) deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    }
+   ]
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Er will Deutschlands größten Gründer-Podcast aufbauen: Zu Besuch bei Feliks Eysers „Founder Mode\"",
+     "url": "https://www.businessinsider.de/gruenderszene/so-produziert-feliks-eyser-seinen-podcast-founder-mode/7bsk0xs/",
+     "date": "2026-12-04T10:39:43.000Z",
+     "text": "Donnerstag, 10 Uhr am Holzmarkt in Berlin-Friedrichshain. Hier, direkt an der Spree zwischen Holzplanken, nimmt Feliks Eyser seinen „Founder Mode“-Podcast auf. Der Holzmarkt, ein Zentrum der Berliner Kreativ- und Kulturszene, bietet neben Cafés, Restaurants und dem Technoclub Kater Blau auch ein Tonstudio. Das mietet Eyser tageweise für seinen Podcast an – neben weiteren Studios in München und auf Mallorca."
+    }
+   ]
   },
   {
    "name": "EU-Startups",
