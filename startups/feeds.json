@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-08T12:17:11.768Z",
+ "fetched": "2026-12-08T14:02:08.063Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
    "ok": true,
    "items": [
+    {
+     "title": "#Brandneu - 5 neue Startups: Kontier, ohoya, InstaDesk, simHEART, Polytender",
+     "url": "https://www.deutsche-startups.de/2026/12/08/5-neue-startups-kontier-ohoya-instadesk-simheart-polytender/",
+     "date": "2026-12-08T12:55:00.000Z",
+     "text": "Es ist wieder soweit – neue Startups stehen in den Startlöchern! Hier sind einige spannende junge Unternehmen, die man kennen sollte. Heute werfen wir einen Blick auf diese Neugründungen: Kontier, ohoya, InstaDesk, simHEART und Polytender."
+    },
     {
      "title": "#Interview - „Den perfekten Moment gibt es nicht“",
      "url": "https://www.deutsche-startups.de/2026/12/08/den-perfekten-moment-gibt-es-nicht/",
@@ -46,31 +52,9 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Startups und die Schufa – was Gründer wissen müssen - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkNUVjNpRV9PTU15UHp3b3dVVkNrd3Q2UnY1X0lmNFR1VWpEV3F6UjV5RmFYZ0hwMXBLN0tSLTB0SUxheWc5ZEVfWVdIVy10M3VyZV9oMVRtczRwS1VkUS0yNG5nVjRac2xqWmFQLTVyeXAtZjc2dk1NZ2RmUjFzcUdObHFEd3h5Nk9pTmpxdw?oc=5",
-     "date": "2026-12-07T21:43:31.000Z",
-     "text": "Startups und die Schufa – was Gründer wissen müssen deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    },
-    {
-     "title": "„Statt eines Einhorns haben wir ein Kamel gebaut“ - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTzE3WFl0bUFLR3RqZXRqdktueG91NVhkSFhhZXRXR05aT19SeEw4bW05a0szVmJia1FaSHRBNmRrMDRiZ1ljYUdLZUotYmw0UUpDb3dFS2lIdUlhT2JyR1ZQOTdPSzA3TWRiV09veU1FNEdDcnVBUHR4UWd1UXQxMTU3OUE0RXNrdEJZOFk0Nmp2ejhGOGM4?oc=5",
-     "date": "2026-12-07T10:57:20.000Z",
-     "text": "„Statt eines Einhorns haben wir ein Kamel gebaut“ deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    },
-    {
-     "title": "Ressort: Software & IT - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92cGFPYXdOUDJzV2FIcjNrR1BoNG5rdHRsTGZNaGJydnQ0QTY4VHJNbVNxUHZSMThMc1lKWlRMUlB5bDJLZWloZFZiZ09lV19XdzZ5QWtFdW9US05ybXFFcjNKVXpwclZveWhNZG1lbjI?oc=5",
-     "date": "2026-12-07T20:07:37.000Z",
-     "text": "Ressort: Software & IT deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Gründerszene",
@@ -119,7 +103,7 @@
      "text": ""
     },
     {
-     "title": "The Sifted Future 50: Istanbul-based Grand Games leads ranking of Europe's fastest-growing young startups",
+     "title": "The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups",
      "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
      "date": "2026-12-08T05:00:34.000Z",
      "text": ""
@@ -174,6 +158,12 @@
    "ok": true,
    "items": [
     {
+     "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+     "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+     "date": "2026-12-08T14:00:00.000Z",
+     "text": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+    },
+    {
      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
      "date": "2026-12-06T21:42:49.000Z",
@@ -189,24 +179,9 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Mallorca: Engel & Völkers-Gründer eröffnet Hotel mit Pferden, Suiten und Wellness - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjJ0WGQ2M08yMHZ4NWdaV2hOU1J0VUJyZWxQZmNaYXFiWGF0ajJaV3F1amhpT21IYmlMMU8xSFMwbkEybThxQ1QxeUFwSnFOdUpxSEhIUDZVS2hLZUNrVENxTldFOUxPQVlLVWU1cW9tR0paZE5wWHNhQ3hxUFFKeHNoTTlyRjUyUG1LSU9hWndQYkpNbl8ybnR3U0RDU0xHYVhfcGI5dnJWaEVuTDZQTlpaTE1tcm5nb24zOEtHczVxT0VQcHc?oc=5",
-     "date": "2026-12-07T17:15:00.000Z",
-     "text": "Mallorca: Engel & Völkers-Gründer eröffnet Hotel mit Pferden, Suiten und Wellness Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
-    },
-    {
-     "title": "Insolventer Solarpionier Enerparc an TotalEnergies verkauft – das sagt ein Gründer - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa1Q1VUtoRTFleUFLemY5dkRIRVhwQTVWR2QtemVnVGxWSG9qZE45ZHV0U3lRdU5rel9Ob2FPM2N6MVB1SjhvXzczbTVYM1BBVC1DcWY1TGhIUzlJdHNzajlzalktOGM2c3JHU2ZfSzdwbnpHUVQyT2RqTGFPVEUxVHhJVGtvZ2g1UEh6QnFZXzVqV2YtOWNlaUFEQmtieFBjRHNxWmhjeGo3OHhSLTFqdDl4cUU1YUlXNlNGVE5FNVlCVDFyeFlsSXVvd0VHc2gwQUJOSnBJU1VuZUVJbFE?oc=5",
-     "date": "2026-12-04T07:20:00.000Z",
-     "text": "Insolventer Solarpionier Enerparc an TotalEnergies verkauft – das sagt ein Gründer Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
