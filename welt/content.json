@@ -1,19 +1,16 @@
 {
-  "date": "2026-12-07",
-  "intro": "In Israel zeichnet sich ein Machtwechsel ab, und über der Straße von Hormus schossen die USA offenbar ihren eigenen Kampfjet ab. Im Ukraine-Krieg rechnet der CIA-Chef mit Kämpfen über den Winter.",
+  "intro": "Israel steht vor einem möglichen Regierungswechsel, und in den USA droht Trump im Haushaltsstreit mit einem Truppenabzug aus Europa. Im Hafen Rotterdam legte ein Pipeline-Brand den Landverkehr lahm.",
   "regionen": {
-    "Europa": "Im Ukraine-Krieg erwartet die CIA, dass Russland den Winter über weiterkämpft. Putin kommt nicht zum G20-Gipfel in Florida, Moskau schickt Außenminister Lawrow. In Nordzypern gewinnt die Opposition die Wahl.",
-    "Nahost": "Oppositionsführer Eisenkot will Israel mit einer Minderheitsregierung führen. Die USA räumen ein, bei Hormus den eigenen Kampfjet getroffen zu haben. Die Huthi greifen Ziele in Saudi-Arabien an, und im Libanon spitzt sich der Streit mit der Hisbollah zu.",
-    "Asien": "In Pakistan endete eine Geiselnahme an einer Mine mit acht Toten. In Südchina starben 26 Menschen bei einem Tunnelbrand.",
-    "Amerika": "Nach einem schweren Wintersturm in Südkalifornien sind zwei Menschen tot, die Schäden gehen in die Hunderte Millionen Dollar.",
-    "Afrika": "In Nigeria gab es bei Angriffen auf Dörfer mindestens 80 Tote. Im Kongo werden Ebola-Helfer Opfer von Gewalt. In Gambia wurde Präsident Barrow knapp wiedergewählt."
+    "Europa": "Trump droht mit Truppenabzug, Meloni und Le Pen suchen in Rom Nähe, Großbritannien liefert weitere Marschflugkörper an die Ukraine; in Rotterdam stoppte ein Pipeline-Brand den Warenabtransport.",
+    "Nahost": "In Israel will Ex-General Gadi Eisenkot Netanjahu mit einer Minderheitsregierung ablösen, hat aber noch keine Mehrheit im Parlament.",
+    "Asien": "In Bangladesch sorgt die mögliche Rückkehr der zum Tode verurteilten Ex-Premierministerin Hasina für Proteste; Außenminister Wadephul reist von Pakistan weiter nach China.",
+    "Amerika": "Im US-Haushaltsstreit läuft die Finanzierung am Wochenende aus; zugleich wird eine Rechnung zu den Kosten des Iran-Kriegs für US-Haushalte diskutiert.",
+    "Afrika": "In der DR Kongo breitet sich Ebola laut WHO-Experte weiter aus, er sieht aber auch Hoffnungszeichen."
   },
   "top": [
     {
-      "title": "Israel: Eisenkot will Regierung ohne Netanjahu bilden",
-      "text": "Oppositionsführer Gadi Eisenkot, früher Armeechef, hat kurz vor Fristende gemeldet, eine Koalition geschmiedet zu haben. Es wäre eine Minderheitsregierung, die ein Vertrauensvotum im Parlament gewinnen muss. Gelingt das, endet die Ära Netanjahu.",
-      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-      "source": "tagesschau",
+      "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+      "text": "Der frühere Armeechef Gadi Eisenkot will Regierungschef Netanjahu ersetzen, hat im Parlament aber keine eigene Mehrheit. Er hofft, eine Vertrauensabstimmung (Abstimmung, ob das Parlament die Regierung akzeptiert) trotzdem zu überstehen. Er verhandelt mit früheren Koalitionspartnern Netanjahus. Der Ausgang ist offen.",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
@@ -21,61 +18,98 @@
         "lat": 31.77,
         "lon": 35.22
       },
-      "hamburg": "Bundespräsident Steinmeier warb während seines Besuchs in Israel für eine Zweistaatenlösung; ein Regierungswechsel könnte Berlins Nahost-Politik beeinflussen.",
+      "hamburg": "Eine neue Regierung in Israel könnte auch Deutschlands Nahost-Politik und die Sicherheitslage jüdischer Einrichtungen in Deutschland berühren.",
       "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/eisenkot-will-israel-mit-minderheitsregierung-fuehren-a-b1750150-7372-4e23-8e8c-f378ec6cf0ac#ref=rss"
-        },
         {
           "source": "BBC",
           "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/wahlen-in-israel-gadi-eisenkot-steht-kurz-vor-der-regierungsbildung-ld.10084598"
-        }
-      ]
-    },
-    {
-      "title": "US-Kampfjet bei Hormus: Eigener Beschuss",
-      "text": "Der am Freitag über der Straße von Hormus abgestürzte F-16-Jet wurde laut US-Militär von den eigenen Streitkräften getroffen. Der Pilot konnte sich retten. Das hatte zuvor schon der Iran vermutet. Die Meerenge bleibt Brennpunkt im Iran-Krieg.",
-      "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-      "source": "tagesschau",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Straße von Hormus",
-        "lat": 26.57,
-        "lon": 56.25
-      },
-      "hamburg": "Durch die Meerenge läuft viel Öl; Spannungen dort können Ölpreis und damit Sprit- und Heizkosten in Deutschland beeinflussen.",
-      "stimmen": [
-        {
-          "source": "Spiegel",
+          "source": "taz",
           "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/bei-strasse-von-hormus-absturz-von-us-kampfjet-durch-eigene-streitkraefte-verursacht-a-764194bd-728e-46c5-a4c7-749ef629781e#ref=rss"
-        },
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+          "url": "https://taz.de/Regierungsbildung-in-Israel/!6236650/"
         },
         {
           "source": "WELT",
           "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b149d92d08af517bfabff90/iran-krieg-friendly-fire-us-militaer-bestaetigt-abschuss-des-eigenen-kampfjets.html"
+          "url": "https://www.welt.de/politik/ausland/video6b16ae6db7d040826c923236/gadi-eisenkot-kurz-vor-der-machtuebernahme-in-israel-hier-kann-immer-noch-alles-passieren.html"
         }
-      ]
+      ],
+      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
+      "source": "tagesschau"
     },
     {
-      "title": "CIA-Chef: Russland kämpft über den Winter weiter",
-      "text": "Laut CIA-Chef John Ratcliffe ist der Kreml darauf eingestellt, den Winter über weiterzukämpfen. Putin sei wohl erst 2027 ernsthaft zu Gesprächen bereit. Das Institut ISW sieht die Front im November kaum verschoben. Das heißt: Ein schnelles Kriegsende ist nicht in Sicht.",
-      "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss",
-      "source": "Spiegel",
+      "title": "Trump droht im Haushaltsstreit mit Truppenabzug aus Europa",
+      "text": "Die Finanzierung der US-Regierung läuft am Wochenende aus. Trump kündigt außenpolitische Folgen an, falls die Demokraten der Anschlussfinanzierung nicht zustimmen. Nach WELT-Bericht spricht er sogar von einem weltweiten Abzug.",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "USA",
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "hamburg": "Ein Abzug von US-Truppen aus Europa würde auch Deutschland als Nato-Partner betreffen.",
+      "stimmen": [
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b171dce5f60270cb382223b/donald-trump-wenn-demokraten-shutdown-erzwingen-us-praesident-droht-mit-weltweitem-truppenabzug.html"
+        }
+      ],
+      "url": "https://www.spiegel.de/ausland/donald-trump-droht-demokraten-im-haushaltsstreit-mit-truppenabzug-aus-europa-a-9fcce520-1220-4b6c-b74b-c2b87bb7ec0e#ref=rss",
+      "source": "Spiegel"
+    },
+    {
+      "title": "Meloni und Le Pen suchen in Rom den Schulterschluss",
+      "text": "Die französische Rechtspopulistin Marine Le Pen und Italiens Regierungschefin Giorgia Meloni wollen enger zusammenarbeiten. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis. Beobachter sehen darin eine mögliche Verschiebung der Machtverhältnisse in Europa.",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Rom",
+        "lat": 41.9,
+        "lon": 12.5
+      },
+      "hamburg": "Eine engere Allianz rechter Parteien in Frankreich und Italien könnte die Verhandlungen in der EU, etwa zu Migration und Haushalt, verändern.",
+      "stimmen": [
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/plus6b168ea904572873b6dd58d8/meloni-trifft-le-pen-neue-rechte-achse-in-suedeuropa-so-tragfaehig-waere-die-allianz-wirklich.html"
+        },
+        {
+          "source": "FAZ",
+          "richtung": "rechts",
+          "url": "https://www.faz.net/aktuell/politik/ausland/treffen-in-rom-warum-meloni-und-le-pen-jetzt-enger-zusammenruecken-201752195.html"
+        },
+        {
+          "source": "NZZ",
+          "richtung": "rechts",
+          "url": "https://www.nzz.ch/international/marine-le-pen-und-giorgia-meloni-europas-selbst-ernannte-lichttraegerinnen-ld.10085218"
+        }
+      ],
+      "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+      "source": "tagesschau"
+    }
+  ],
+  "entries": [
+    {
+      "title": "Pipeline-Brand legt Rotterdamer Hafen teilweise lahm",
+      "summary": "Große Teile des wichtigsten Hafens Europas wurden abgesperrt. Schiffe waren kaum betroffen, aber Lkw und Züge konnten keine Waren abtransportieren.",
+      "category": "Hafen & Schifffahrt",
+      "art": "katastrophe",
+      "ort": {
+        "name": "Rotterdam",
+        "lat": 51.92,
+        "lon": 4.48
+      },
+      "hamburg": "Rotterdam ist Europas wichtigster Hafen; Störungen dort können Lieferketten bis nach Deutschland treffen.",
+      "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
+      "source": "tagesschau"
+    },
+    {
+      "title": "Großbritannien liefert weitere Marschflugkörper an die Ukraine",
+      "summary": "Es geht um Flugkörper mit großer Reichweite.",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
@@ -83,188 +117,138 @@
         "lat": 50.45,
         "lon": 30.52
       },
-      "hamburg": "Deutschland sagt der Ukraine nach einem Drohneneinschlag nahe der deutschen Botschaft in Kiew weitere Munitionslieferungen zu.",
-      "stimmen": [
-        {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/video6b152545054a9871c77f3df7/militaerexperte-nico-lange-russland-kriegt-da-nichts-hin-an-der-front.html"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-armeechef-konnten-verluste-um-25-prozent-reduzieren-faz-110683325.html"
-        }
-      ]
-    }
-  ],
-  "entries": [
+      "url": "https://www.deutschlandfunk.de/grossbritannien-liefert-weitere-marschflugkoerper-mit-grosser-reichweite-an-die-ukraine-102.html",
+      "source": "Deutschlandfunk"
+    },
     {
-      "title": "Huthis greifen Wahrzeichen in Saudi-Arabien an",
-      "summary": "Eine Drohne traf den Al-Faisalijah-Turm in Riad, auch auf einer Ferieninsel gab es einen Einschlag.",
-      "url": "https://www.spiegel.de/ausland/huthis-attackieren-wolkenkratzer-in-riad-und-kraftwerk-auf-touristeninsel-a-677427f4-98a5-464d-bbbb-bcb06ab8290f#ref=rss",
-      "source": "Spiegel",
+      "title": "Rutte: Rund 700.000 tote russische Soldaten",
+      "summary": "Nach einem Datenleck zu russischen Verlusten nennt der Nato-Generalsekretär nun selbst diese Zahl.",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Riad",
-        "lat": 24.71,
-        "lon": 46.68
-      }
+        "name": "Ukraine",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "url": "https://www.spiegel.de/ausland/nato-mark-rutte-spricht-von-700-000-toten-russischen-soldaten-a-d15b3b81-a13a-4565-a1d6-1152c6d42893#ref=rss",
+      "source": "Spiegel"
     },
     {
-      "title": "Indischer Supertanker vor den Emiraten angegriffen",
-      "summary": "Reuters meldet Angriffe auf mehrere Schiffe vor den Vereinigten Arabischen Emiraten, darunter ein indischer Supertanker.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
-      "source": "Reuters",
-      "category": "Hafen & Schifffahrt",
+      "title": "Ukraine erzielt unbemerkt große Geländegewinne",
+      "summary": "Laut NZZ hat die ukrainische Armee zwischen Donbass und Südfront viele Orte eingenommen.",
+      "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Fudschaira",
-        "lat": 25.12,
-        "lon": 56.33
+        "name": "Ukraine",
+        "lat": 50.45,
+        "lon": 30.52
       },
-      "hamburg": "Angriffe auf Tanker treiben Frachtraten und Versicherungen; das spüren Reedereien und Häfen wie Hamburg mittelbar."
+      "url": "https://www.nzz.ch/international/gelaendegewinne-der-ukraine-operation-wal-rueckt-neuen-frontabschnitt-in-den-fokus-ld.10085288",
+      "source": "NZZ"
     },
     {
-      "title": "Libanon: Machtkampf mit der Hisbollah spitzt sich zu",
-      "summary": "Beirut verschärft den Kurs gegenüber der proiranischen Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen.",
-      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
-      "source": "tagesschau",
+      "title": "Iran-Krieg kostet US-Haushalte im Schnitt 2.340 Dollar",
+      "summary": "Ein Moody's-Ökonom hat die Rechnung aufgemacht, während Verteidigungsminister Hegseth den Kongress zu einem Militärhaushalt von 1,5 Billionen Dollar drängt.",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Iran",
+        "lat": 35.69,
+        "lon": 51.39
+      },
+      "url": "https://www.spiegel.de/ausland/iran-krieg-kostet-us-haushalte-im-schnitt-2340-dollar-a-f3db2aa3-6888-453b-889e-e1f551f7845e#ref=rss",
+      "source": "Spiegel"
+    },
+    {
+      "title": "Bangladesch: Kehrt Ex-Premierministerin Hasina zurück?",
+      "summary": "Sie floh 2024 nach Indien, wurde zum Tode verurteilt und will bis Jahresende zurückkehren. Das löst schon Proteste aus.",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
-        "name": "Beirut",
-        "lat": 33.89,
-        "lon": 35.5
-      }
+        "name": "Bangladesch",
+        "lat": 23.81,
+        "lon": 90.41
+      },
+      "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+      "source": "tagesschau"
     },
     {
-      "title": "Nigeria: Mindestens 80 Tote bei Angriffen",
-      "summary": "Bei Attacken im Norden des Landes starben vor allem Christen, rund 1000 Häuser wurden zerstört. Bisher bekennt sich niemand dazu.",
-      "url": "https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
+      "title": "Nordzypern: Europa-nahe Kandidatin gewinnt Wahl",
+      "summary": "Sila Usar Incirli von der Oppositionspartei CTP wird Ministerpräsidentin, was Präsident Erdogan laut taz ärgern dürfte.",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Jos, Nigeria",
-        "lat": 9.9,
-        "lon": 8.89
-      }
+        "name": "Nordzypern",
+        "lat": 35.19,
+        "lon": 33.38
+      },
+      "url": "https://taz.de/Parlamentswahl-in-Nordzypern/!6236706/",
+      "source": "taz"
     },
     {
-      "title": "Pakistan: Geiselnahme an Mine endet mit acht Toten",
-      "summary": "Bewaffnete überfielen ein Camp am Bergbauprojekt Reko Diq in Belutschistan. Unter den Toten sind drei Ausländer.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Belutschistan, Pakistan",
-        "lat": 30.18,
-        "lon": 67
-      }
-    },
-    {
-      "title": "Kongo: Gewalt behindert den Kampf gegen Ebola",
-      "summary": "Zwei Männer, die Hilfsgüter transportierten, wurden getötet. WHO-Chef Tedros nennt die schlechte Sicherheitslage das größte Hindernis.",
-      "url": "https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet-a-afad391f-e556-467c-b6d5-56ef3dbdb648#ref=rss",
-      "source": "Spiegel",
+      "title": "Ebola in der DR Kongo: WHO „sehr besorgt“",
+      "summary": "Der Ausbruch geht laut WHO-Experte ungebremst weiter, Unsicherheit erschwert die Bekämpfung; er sieht aber auch Hoffnungszeichen.",
       "category": "Katastrophen & Klima",
       "art": "katastrophe",
       "ort": {
         "name": "DR Kongo",
         "lat": -4.44,
         "lon": 15.27
-      }
+      },
+      "url": "https://taz.de/WHO-Experte-ueber-Ebola-in-der-DR-Kongo/!6236695/",
+      "source": "taz"
     },
     {
-      "title": "Südkalifornien: Zwei Tote nach Wintersturm",
-      "summary": "Die Behörden schätzen die Schäden auf mehrere Hundert Millionen Dollar.",
-      "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
-      "source": "tagesschau",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
+      "title": "Uno braucht 37 Milliarden Dollar für Nothilfe",
+      "summary": "Damit sollen 2027 rund 148 Millionen Menschen in 41 Ländern unterstützt werden. Der größte Bedarf besteht in den palästinensischen Gebieten.",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "url": "https://www.nzz.ch/international/uno-benoetigt-37-milliarden-dollar-fuer-humanitaere-hilfe-ld.10085169",
+      "source": "NZZ"
+    },
+    {
+      "title": "Wadephul reist von Pakistan weiter nach China",
+      "summary": "Der Außenminister wird laut FAZ in Peking freundlicher empfangen als vor einem Jahr.",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Los Angeles",
-        "lat": 34.05,
-        "lon": -118.24
-      }
+        "name": "China",
+        "lat": 39.9,
+        "lon": 116.4
+      },
+      "hamburg": "China ist für Hamburg als Handels- und Hafenpartner wichtig.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/china-und-pakistan-wadephuls-vorsichtiger-optimismus-201752240.html",
+      "source": "FAZ"
     },
     {
-      "title": "China: 26 Tote bei Lkw-Brand in Autobahntunnel",
-      "summary": "Ein Lastwagen geriet in einem Tunnel in der Provinz Fujian in Brand, meldet das Staatsfernsehen.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
+      "title": "Myanmar setzt laut Uno Angriffe auf Rohingya fort",
+      "summary": "Die Armee jagt die Minderheit weiter, obwohl erst vor Kurzem ein Völkermord-Urteil gefallen ist.",
+      "category": "Weltpolitik",
+      "art": "konflikt",
       "ort": {
-        "name": "Fujian, China",
-        "lat": 26.08,
-        "lon": 119.3
-      }
+        "name": "Myanmar",
+        "lat": 19.76,
+        "lon": 96.08
+      },
+      "url": "https://www.spiegel.de/ausland/voelkermord-urteil-myanmar-setzt-angriffe-auf-rohingya-laut-uno-fort-a-5a269bc9-f020-4bf3-a5f7-106a1781c780#ref=rss",
+      "source": "Spiegel"
     },
     {
-      "title": "Rüstungsindustrie meldet Umsatzrekord",
-      "summary": "Laut Friedensforschungsinstitut Sipri stiegen die Umsätze deutscher Rüstungskonzerne 2025 um 20 Prozent, mehr als im Schnitt.",
-      "url": "https://www.deutschlandfunk.de/sipri-friedensforschungsinstitut-umsaetze-deutscher-ruestungskonzerne-stiegen-2025-um-20-prozent-100.html",
-      "source": "Deutschlandfunk",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "hamburg": "Deutsche Hersteller profitieren besonders vom Aufrüstungs-Boom."
-    },
-    {
-      "title": "Nordzypern: Opposition gewinnt die Wahl",
-      "summary": "In der international nicht anerkannten Republik Nordzypern siegt die Opposition bei Parlaments- und Kommunalwahlen. Das könnte Bewegung in die Zypernfrage bringen.",
-      "url": "https://www.deutschlandfunk.de/opposition-gewinnt-parlamentswahl-in-nordzypern-100.html",
-      "source": "Deutschlandfunk",
+      "title": "EU steckt 5,2 Milliarden aus dem Emissionshandel in Klimaprojekte",
+      "summary": "Das Geld stammt aus dem CO2-Handel und soll neue Klimaprojekte fördern, nicht den EU-Haushalt.",
       "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Nikosia",
-        "lat": 35.19,
-        "lon": 33.38
-      }
-    },
-    {
-      "title": "Putin kommt nicht zum G20-Gipfel in Florida",
-      "summary": "Moskau schickt Außenminister Lawrow. Selenskyj sagt, er sei nicht eingeladen worden.",
-      "url": "https://www.welt.de/politik/ausland/article6b12c89166480c799eaa4df3/putin-nimmt-nicht-an-g-20-gipfel-teil-und-schickt-lawrow.html",
-      "source": "WELT",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Florida, USA",
-        "lat": 27.99,
-        "lon": -81.76
-      }
-    },
-    {
-      "title": "Gambia: Präsident Barrow gewinnt dritte Amtszeit knapp",
-      "summary": "Adama Barrow setzt sich gegen Herausforderer Ousainu Darboe durch.",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Banjul",
-        "lat": 13.45,
-        "lon": -16.58
-      }
-    },
-    {
-      "title": "Europas Häfen im Vergleich: Hamburg, Danzig, Rotterdam",
-      "summary": "Ein Branchenportal zieht Bilanz zum dritten Quartal 2026. Details stehen im Original.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFlFdWNwNlh5dXJzSUtNdUJjVU9NakFQMmlaUm1SUWRWQ1hCODF6bFI1Rkp5ZkhiajkyWlBEUTMtUFRVUGxfd1paM3dxekRQVXl1WU53eWh2M3BwWnBJcVR0UEw0ZWR5OG1PMjJrYTQzMHBreHp2NmhJNGlvZERPeW1tUQ?oc=5",
-      "source": "Trans.INFO",
-      "category": "Hafen & Schifffahrt",
       "art": "wirtschaft",
-      "hamburg": "Der Hamburger Hafen steht im Vergleich mit den großen Konkurrenten."
+      "url": "https://nius.de/wirtschaft/emissionshandel-milliarden-innovationsfonds",
+      "source": "NIUS"
+    },
+    {
+      "title": "Gekenterter Tanker erreicht Hafen in Südostspanien",
+      "summary": "Laut ZEIT lief das verunglückte Schiff einen spanischen Hafen an.",
+      "category": "Hafen & Schifffahrt",
+      "art": "katastrophe",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnFtQnJSNklUbFV4N1I4OEtlVWdLdkNtbWlEYzU4NjZ1R0FtTjV0ZE5JbUVjck5vSTBPYXVEcktTdUVEWFhQYWswMHI4My1HR2JUdkVuMUdzUzRyN1NYNjhhdHNCX3l1ODQ5bnBUdklmMGNoZHpMbGFKOHB4b011TkZ5dmliVUJ1cGdPQi1BMVVrTlZobFE?oc=5",
+      "source": "DIE ZEIT"
     }
-  ]
+  ],
+  "date": "2026-12-08"
 }
