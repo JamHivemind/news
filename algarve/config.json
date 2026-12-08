@@ -1,0 +1,110 @@
+{
+  "order": 10,
+  "icon": "🌅",
+  "title": "Lameiro",
+  "theme": "lameiro",
+  "description": "Die Algarve rund um Faro, jeden Morgen kurz auf Deutsch: Ferienvermietung und Wohnen, Ausflüge abseits der Klassiker, Feste, Motorsport, Wetter, Sturm und Feuer",
+  "leser": "Deutschsprachige Leute, die die Algarve seit vielen Jahren gut kennen und regelmäßig dort sind. Die bekannten Strände und Sehenswürdigkeiten kennen sie längst; sie wollen wissen, was sich vor Ort ändert und was es Neues zu entdecken gibt.",
+  "schwerpunkt": "Die Algarve zuerst, vor allem die Gegend um Faro, Loulé, Quarteira, Vilamoura, Olhão, Tavira, Albufeira, die Serra (Monchique, Caldeirão, São Brás) und das Westende bis Sagres. Der Rest Portugals nur, wenn es die Algarve oder Leute dort direkt betrifft (Gesetze, Steuern, Flughafen, Verkehr, Preise). Wichtige Themen: 1) Ferienvermietung (Alojamento Local, Lizenzen, Touristensteuer, Buchungszahlen) und normale Wohnungsvermietung (Mieten, Mietrecht, Kaufpreise, Wohnungsbau). 2) Ausflüge und Orte, die man nicht unbedingt kennt: Picknickplätze, Wanderwege, Dörfer in der Serra, kleine Strände, neue Lokale; dazu Feste, Märkte und Veranstaltungen mit Datum und Ort. Die bekannten Klassiker (Cabo de São Vicente, Benagil, Ponta da Piedade) nur, wenn es dort etwas Neues gibt, z. B. eine Veranstaltung, Sperrung oder Änderung. 3) Motorsport in Portugal: Formel 1 in Portimão nur, wenn es Neuigkeiten gibt (Termin, Tickets, Vertrag) oder das Rennen ansteht; sonst Rallye (Rally de Portugal, Rallyes an der Algarve), MotoGP, Superbike und andere Rennen am Autódromo do Algarve. 4) Sicherheit: Sturm- und Unwetterwarnungen, Waldbrände, Dürre und Wasser, Strandsperrungen. Bei Bränden Ort, Lage und Sperrungen nennen. Englische und portugiesische Meldungen ins Deutsche übertragen; portugiesische Begriffe beim ersten Mal kurz erklären (z. B. Alojamento Local = Ferienvermietung mit Lizenz). Keine Immobilienanzeigen, keine Hotelwerbung, keine Promi-Meldungen.",
+  "categories": [
+    "Algarve aktuell",
+    "Ferienvermietung & Wohnen",
+    "Ausflüge & Geheimtipps",
+    "Feste & Veranstaltungen",
+    "Motorsport",
+    "Wetter, Sturm & Feuer",
+    "Portugal"
+  ],
+  "sources": [
+    {
+      "name": "Entdecken Sie Algarve (ESA)",
+      "url": "https://entdecken-sie-algarve.com/feed/",
+      "type": "rss",
+      "focus": "Deutschsprachige Portugal-Zeitschrift. Algarve-Themen bevorzugen; Madeira und Azoren nur, wenn wichtig für ganz Portugal. Rubriken wie Rätsel, Rezepte und Wörterbuch überspringen."
+    },
+    {
+      "name": "Portugal Resident",
+      "url": "https://www.portugalresident.com/feed/",
+      "type": "rss",
+      "focus": "Englischsprachige Zeitung mit Algarve-Schwerpunkt."
+    },
+    {
+      "name": "Postal do Algarve",
+      "url": "https://postal.pt/feed/",
+      "type": "rss",
+      "focus": "Portugiesische Algarve-Zeitung. Nur Algarve, keine Sport-Ergebnisse aus dem Amateurfußball."
+    },
+    {
+      "name": "The Portugal News",
+      "url": "https://www.theportugalnews.com/rss",
+      "type": "rss",
+      "focus": "Englischsprachig, ganz Portugal. Nur Algarve, Wohnen und Vermietung, Motorsport, Unwetter und Brände."
+    },
+    {
+      "name": "Sul Informação (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asulinformacao.pt&hl=pt-PT&gl=PT&ceid=PT:pt-150",
+      "type": "rss",
+      "focus": "Portugiesische Algarve-Zeitung, gut für Feste, Natur und Serra."
+    },
+    {
+      "name": "Google News: Ferienvermietung und Mieten Algarve",
+      "url": "https://news.google.com/rss/search?q=Algarve%20(%22alojamento%20local%22%20OR%20arrendamento%20OR%20rendas%20OR%20habita%C3%A7%C3%A3o)&hl=pt-PT&gl=PT&ceid=PT:pt-150",
+      "type": "rss",
+      "hours": 96
+    },
+    {
+      "name": "Google News: Alojamento Local Portugal",
+      "url": "https://news.google.com/rss/search?q=%22alojamento%20local%22%20(lei%20OR%20licen%C3%A7as%20OR%20taxa%20OR%20governo)&hl=pt-PT&gl=PT&ceid=PT:pt-150",
+      "type": "rss",
+      "hours": 96,
+      "focus": "Nur Gesetze, Regeln, Steuern und Zahlen zur Ferienvermietung in Portugal."
+    },
+    {
+      "name": "Google News: Motorsport Portugal",
+      "url": "https://news.google.com/rss/search?q=(%22Aut%C3%B3dromo%20Internacional%20do%20Algarve%22%20OR%20Portim%C3%A3o%20F%C3%B3rmula%201%20OR%20%22Rally%20de%20Portugal%22%20OR%20%22Rali%20de%20Portugal%22%20OR%20%22Rali%20do%20Algarve%22)&hl=pt-PT&gl=PT&ceid=PT:pt-150",
+      "type": "rss",
+      "hours": 168,
+      "focus": "Formel 1 in Portugal, Rallye, MotoGP, Superbike und andere Rennen in Portimão. Reicht 7 Tage zurück."
+    },
+    {
+      "name": "Google News: Feste und Veranstaltungen Algarve",
+      "url": "https://news.google.com/rss/search?q=Algarve%20(festival%20OR%20feira%20OR%20festa%20OR%20mercado%20OR%20percurso%20OR%20piquenique%20OR%20serra)&hl=pt-PT&gl=PT&ceid=PT:pt-150",
+      "type": "rss",
+      "hours": 96,
+      "focus": "Nur Veranstaltungen mit Datum und Ort, Wanderwege, Ausflugsziele. Keine Werbung."
+    },
+    {
+      "name": "Google News: Unwetter und Brände Algarve",
+      "url": "https://news.google.com/rss/search?q=Algarve%20(inc%C3%AAndio%20OR%20aviso%20OR%20IPMA%20OR%20tempestade%20OR%20seca%20OR%20cheias)&hl=pt-PT&gl=PT&ceid=PT:pt-150",
+      "type": "rss"
+    }
+  ],
+  "entities": [
+    ["Faro", "\\bFaro\\b"],
+    ["Loulé", "\\bLoul(é|e)\\b"],
+    ["Quarteira / Vilamoura", "\\b(Quarteira|Vilamoura)\\b"],
+    ["Albufeira", "\\bAlbufeira\\b"],
+    ["Portimão", "\\bPortim(ã|a)o\\b"],
+    ["Lagos", "\\bLagos\\b", ""],
+    ["Tavira", "\\bTavira\\b"],
+    ["Olhão", "\\bOlh(ã|a)o\\b"],
+    ["Monchique", "\\bMonchique\\b"],
+    ["Sagres", "\\b(Sagres|S(ã|a)o Vicente|Vila do Bispo)\\b"],
+    ["Silves", "\\bSilves\\b"]
+  ],
+  "entitiesTitle": "Orte in den Schlagzeilen",
+  "lameiro": {
+    "orte": [
+      { "name": "Quarteira", "lat": 37.07, "lon": -8.10, "rolle": "die warme Ecke" },
+      { "name": "Ende der Welt", "lang": "Cabo de São Vicente", "lat": 37.02, "lon": -8.99, "rolle": "der windige Westen" }
+    ],
+    "warnArea": "FAR",
+    "feuer": true,
+    "termine": [
+      { "was": "Superbike-WM (WorldSBK)", "ort": "Autódromo Internacional do Algarve, Portimão", "von": "2027-03-19", "bis": "2027-03-21", "sicher": false },
+      { "was": "Formel 1: Großer Preis von Portugal", "ort": "Autódromo Internacional do Algarve, Portimão", "von": "2027-06-18", "bis": "2027-06-20", "sicher": true, "hinweis": "Rückkehr nach 2020 und 2021, Vertrag für 2027 und 2028" },
+      { "was": "MotoGP: Großer Preis von Portugal", "ort": "Autódromo Internacional do Algarve, Portimão", "von": "2027-10-01", "bis": "2027-10-03", "sicher": true }
+    ]
+  },
+  "kennzahlenQuellen": "eigene Zählung, Open-Meteo, IPMA (Wetterdienst Portugal), fogos.pt / ANEPC (Zivilschutz)"
+}

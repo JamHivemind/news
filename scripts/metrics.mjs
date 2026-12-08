@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchLameiro } from "./lameiro.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const UA = { "user-agent": "Mozilla/5.0 (News-Dashboards; +https://jamhivemind.github.io/news/)" };
@@ -148,6 +149,10 @@ for (const name of dashboards) {
   if (cfg.metrics?.gdacs) {
     const v = await attempt("GDACS", gdacs);
     if (v) m.gdacs = v;
+  }
+  if (cfg.lameiro) {
+    // Algarve: Wetter, Warnungen, Brandrisiko, aktive Brände (scripts/lameiro.mjs, jeder Teil einzeln abgesichert)
+    m.lameiro = await fetchLameiro(cfg.lameiro, m.lameiro);
   }
   if (cfg.football) {
     const v = await attempt("Fußball", () => football(cfg.football));

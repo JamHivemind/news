@@ -9,6 +9,19 @@ Seit 12.11.2026 gibt es außerdem **Autos & Klassiker** (Ordner `autos/`, mit de
 
 **Lesen:** https://jamhivemind.github.io/news/
 
+## Lameiro (Algarve)
+
+Seit 08.12.2026 gibt es **Lameiro** (Ordner `algarve/`, portugiesisch für Lehmboden): die Algarve rund um Faro mit
+Ferienvermietung und Wohnen, Ausflügen abseits der Klassiker, Festen, Motorsport, Wetter, Sturm und Feuer.
+Design `assets/theme-lameiro.*` (Azulejo-Banner), Daten und Darstellung aus `scripts/lameiro.mjs`, gesteuert über
+`config.json` → `lameiro`:
+
+- **Wetter-Duell:** `orte` (Quarteira gegen das Ende der Welt, Cabo de São Vicente), aktuell und 7 Tage, Open-Meteo.
+- **Unwetter:** IPMA-Warnungen für `warnArea` (`FAR` = Distrikt Faro), nur Gelb, Orange, Rot.
+- **Waldbrandrisiko:** IPMA, alle 16 Gemeinden, heute und morgen.
+- **Aktive Brände:** fogos.pt (`feuer: true`), eine Abfrage je Lauf, ohne Schlüssel; Daten älter als 12 Stunden werden ausgeblendet.
+- **Rennkalender:** `termine` von Hand gepflegt (`sicher: false` = noch nicht endgültig).
+
 ## Die Garage (Autos als Fanseite)
 
 Seit 12.11.2026 läuft `autos/` als Fanseite „Die Garage“ (wie die HSV-Zentrale): Design `assets/theme-garage.*`,

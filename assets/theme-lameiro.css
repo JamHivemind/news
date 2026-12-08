@@ -1,0 +1,80 @@
+/* Lameiro: Algarve-Dashboard. Lehm, Kalk, Atlantik und Azulejo-Blau */
+body.theme-lameiro{
+  --bg:#f7f1e8;--surface:#fffdf9;--surface2:#f1e8db;--border:#e6d9c6;
+  --text:#2b2119;--muted:#7a6a5a;--accent:#b5562b;--accent-soft:rgba(181,86,43,.1);
+  --tipp:#1d6f8c;--tipp-soft:rgba(29,111,140,.09);
+  --s1:#b5562b;--s2:#1d6f8c;--s3:#6f8f3a;--s4:#d79a1e;--s5:#7c5cd6;
+  --lm-warm:#d4622a;--lm-kalt:#2a7fa8;--lm-azul:#1f4e8c;--lm-kalk:#fbf8f2;
+}
+@media (prefers-color-scheme: dark){
+  body.theme-lameiro{
+    --bg:#17130f;--surface:#211b16;--surface2:#2a231c;--border:#3a3028;
+    --text:#f1e8dc;--muted:#a8998a;--accent:#e98a55;--accent-soft:rgba(233,138,85,.13);
+    --tipp:#5fb5d6;--tipp-soft:rgba(95,181,214,.1);
+    --s1:#e07b45;--s2:#4fa3cc;--s3:#93b55a;--s4:#e2ae3e;
+    --lm-warm:#f08a52;--lm-kalt:#5aaed6;--lm-azul:#6f9be0;--lm-kalk:#211b16;
+  }
+}
+
+/* Banner mit Azulejo-Muster */
+.lm-banner{position:relative;overflow:hidden;background:var(--lm-azul);color:#fff}
+.lm-kacheln{position:absolute;inset:0;opacity:.22;background-size:44px 44px;
+  background-image:
+    radial-gradient(circle at 50% 50%,transparent 9px,#fff 10px,#fff 12px,transparent 13px),
+    radial-gradient(circle at 0 0,#fff 6px,transparent 7px),radial-gradient(circle at 100% 0,#fff 6px,transparent 7px),
+    radial-gradient(circle at 0 100%,#fff 6px,transparent 7px),radial-gradient(circle at 100% 100%,#fff 6px,transparent 7px),
+    linear-gradient(45deg,transparent 47%,rgba(255,255,255,.7) 48%,rgba(255,255,255,.7) 52%,transparent 53%),
+    linear-gradient(-45deg,transparent 47%,rgba(255,255,255,.7) 48%,rgba(255,255,255,.7) 52%,transparent 53%)}
+.lm-banner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:linear-gradient(90deg,#d4622a,#e8b04a,#d4622a)}
+.lm-banner-in{position:relative;max-width:1100px;margin:0 auto;padding:22px 16px 26px}
+.lm-gruss{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.lm-logo{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,6vw,3rem);font-weight:700;line-height:1.1;letter-spacing:.01em}
+.lm-claim{font-size:.92rem;opacity:.92;margin-top:2px}
+body.theme-lameiro header .kicker{color:var(--accent)}
+
+/* Kopf: Wetter-Duell und Lage */
+.lm-kopf{margin:6px 0 18px}
+.lm-duell{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch}
+.lm-ort{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px;border-top:5px solid var(--lm-warm)}
+.lm-ort:last-child{border-top-color:var(--lm-kalt)}
+.lm-ort-n{font-weight:700}
+.lm-ort-n span{font-weight:400;font-size:.8rem;color:var(--muted)}
+.lm-temp{font-size:2.4rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.lm-temp small{font-size:1rem;font-weight:600;color:var(--muted);margin-left:2px}
+.lm-temp i{font-style:normal;font-size:1.7rem}
+.lm-det{font-size:.84rem;color:var(--muted)}
+.lm-rolle{font-size:.78rem;font-style:italic;color:var(--accent);margin-top:4px}
+.lm-vs{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 4px}
+.lm-vs b{font-size:1.25rem;background:var(--accent);color:#fff;border-radius:999px;padding:6px 12px;font-variant-numeric:tabular-nums}
+.lm-vs span{font-size:.7rem;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:.05em}
+.lm-satz{font-size:.9rem;margin:8px 2px 0}
+.lm-satz span{color:var(--muted);font-size:.78rem;margin-left:4px}
+.lm-leer{font-size:.9rem;color:var(--muted);padding:10px 0}
+@media (max-width:620px){
+  .lm-duell{grid-template-columns:1fr 1fr}
+  .lm-vs{grid-column:1/-1;grid-row:2;flex-direction:row;gap:8px}
+  .lm-vs span{margin-top:0}
+  .lm-temp{font-size:1.9rem}
+}
+
+.lm-lage{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:12px}
+.lm-box{background:var(--surface);border:1px solid var(--border);border-left:5px solid #8fae5b;border-radius:12px;padding:10px 14px}
+.lm-box-h{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.lm-box-v{font-size:1.1rem;font-weight:700;margin-top:2px}
+.lm-box-n{font-size:.8rem;color:var(--muted)}
+.lm-w1,.lm-f1{border-left-color:#e8b923}.lm-w2,.lm-f2{border-left-color:#ee7d1a}.lm-w3,.lm-f3{border-left-color:#d83a2e}
+.lm-rennen{border-left-color:var(--lm-azul)}
+
+/* Brandrisiko, Brände, Termine */
+.lm-risiko{list-style:none;font-size:.86rem}
+.lm-risiko li{display:grid;grid-template-columns:1fr 92px 92px;gap:6px;align-items:center;padding:3px 0;border-bottom:1px solid var(--border)}
+.lm-risiko li:last-child{border-bottom:0}
+.lm-risiko .kopf b{font-size:.72rem;color:var(--muted);text-transform:uppercase;text-align:center}
+.lm-r{display:block;text-align:center;font-size:.75rem;font-weight:600;border-radius:999px;padding:1px 6px;background:var(--surface2);color:var(--muted)}
+.lm-r1{background:#d9ecc4;color:#335a12}.lm-r2{background:#fbeea8;color:#6b5600}.lm-r3{background:#fcd19a;color:#7a3e00}
+.lm-r4{background:#f6a08f;color:#7c1d0f}.lm-r5{background:#8e1b1b;color:#fff}
+.lm-feuer,.lm-termine{list-style:none;font-size:.88rem}
+.lm-feuer li,.lm-termine li{padding:7px 0;border-bottom:1px solid var(--border)}
+.lm-feuer li:last-child,.lm-termine li:last-child{border-bottom:0}
+.lm-feuer span,.lm-termine span{display:block;font-size:.78rem;color:var(--muted)}
+.lm-termine time{display:block;font-size:.75rem;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}

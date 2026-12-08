@@ -15,6 +15,7 @@ import { renderWelt } from "./welt.mjs";
 import { renderModelle } from "./modelle.mjs";
 import { renderKaufen } from "./kaufen.mjs";
 import { renderGarage } from "./garage.mjs";
+import { renderLameiro } from "./lameiro.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const loadJson = (file, fallback) => { try { return JSON.parse(readFileSync(file, "utf8")); } catch { return fallback; } };
@@ -152,8 +153,11 @@ function renderDashboard(cfg, manifest, date, metrics, dir) {
   // Welt-Monitor: Brennpunkte, Globus, Regionen, Katastrophen, Quellen-Mix
   const wl = cfg.globus && dir ? renderWelt(cfg, loadJson(join(dir, "content.json"), {}), metrics, panel, tile) : { fan: "", panels: "" };
 
+  // Lameiro (Algarve): Wetter-Duell, Warnungen, Feuer, Rennkalender
+  const lm = cfg.lameiro ? renderLameiro(cfg, metrics.lameiro || {}, date, panel) : { fan: "", panels: "" };
+
   // Diagramme
-  let panels = wl.panels + fb.panels + zn.panels;
+  let panels = lm.panels + wl.panels + fb.panels + zn.panels;
   const catItems = order.map(c => ({ label: c, value: cats[c] || 0 })).filter(i => i.value);
   panels += panel("Worüber geredet wird", `Meldungen je Rubrik, ${span}`, hBars(catItems));
   if (cfg.entities?.length) {
@@ -192,7 +196,7 @@ function renderDashboard(cfg, manifest, date, metrics, dir) {
   // Auto-Fanseite: Traumwagen der Woche, nächster Termin, Hamburg-Radar (data/markt.json)
   const ga = cfg.garage && dir ? renderGarage(cfg, loadJson(join(dir, "data", "markt.json"), null), date) : "";
 
-  return { kpis: `<div class="tiles">${kpis}</div>`, dashboard: `<div class="dash">${panels}</div>`, fan: wl.fan + fb.fan + zn.fan + ga };
+  return { kpis: `<div class="tiles">${kpis}</div>`, dashboard: `<div class="dash">${panels}</div>`, fan: lm.fan + wl.fan + fb.fan + zn.fan + ga };
 }
 
 // ---------- Ein Dashboard bauen ----------
@@ -329,7 +333,7 @@ function buildHub(results, template) {
         : `<div class="hub-meta">${esc(c.meta || "Erste Ausgabe folgt")}</div>`) + `</div></a>`;
   }).join("");
   writeFileSync(join(ROOT, "index.html"), fill(template, {
-    LANG: "de", PAGE_TITLE: "News-Dashboards", DESCRIPTION: "Tägliche News-Dashboards: KI, Immobilien, Wirtschaft, Steuern, Hamburg, Startups, HSV, Welt, Autos, Recht",
+    LANG: "de", PAGE_TITLE: "News-Dashboards", DESCRIPTION: "Tägliche News-Dashboards: KI, Immobilien, Wirtschaft, Steuern, Hamburg, Startups, HSV, Welt, Autos, Recht, Algarve",
     SITE_TITLE: "News-Dashboards", DATE_LONG: esc(longDate(today())), ASSETS: "assets/",
     STATS: "Jeden Morgen neu, kurz auf Deutsch zusammengefasst", TOP_TITLE: "Alle Dashboards",
     NAV: feedbackNav(), FEEDBACK: feedbackHtml("Startseite"),
