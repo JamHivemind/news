@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-08T14:02:08.063Z",
+ "fetched": "2026-12-08T15:28:03.729Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
    "ok": true,
    "items": [
+    {
+     "title": "#Gastbeitrag - Micro-VCs: Kleiner, schneller, besser?",
+     "url": "https://www.deutsche-startups.de/2026/12/08/micro-vcs-kleiner-schneller-besser/",
+     "date": "2026-12-08T14:55:00.000Z",
+     "text": "Europäische VCs sammeln mehr Geld ein, doch kleine Finanzierungsrunden werden seltener. Micro-VCs könnten für junge Startups eine Alternative sein. Warum die kleinen Fonds gerade Aufmerksamkeit bekommen und wo ihre Grenzen liegen. Ein Gastbeitrag von Moritz Grumbach."
+    },
     {
      "title": "#Brandneu - 5 neue Startups: Kontier, ohoya, InstaDesk, simHEART, Polytender",
      "url": "https://www.deutsche-startups.de/2026/12/08/5-neue-startups-kontier-ohoya-instadesk-simheart-polytender/",
@@ -52,9 +58,24 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Startups und die Schufa – was Gründer wissen müssen - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkNUVjNpRV9PTU15UHp3b3dVVkNrd3Q2UnY1X0lmNFR1VWpEV3F6UjV5RmFYZ0hwMXBLN0tSLTB0SUxheWc5ZEVfWVdIVy10M3VyZV9oMVRtczRwS1VkUS0yNG5nVjRac2xqWmFQLTVyeXAtZjc2dk1NZ2RmUjFzcUdObHFEd3h5Nk9pTmpxdw?oc=5",
+     "date": "2026-12-07T21:43:31.000Z",
+     "text": "Startups und die Schufa – was Gründer wissen müssen deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    },
+    {
+     "title": "Ressort: Software & IT - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92cGFPYXdOUDJzV2FIcjNrR1BoNG5rdHRsTGZNaGJydnQ0QTY4VHJNbVNxUHZSMThMc1lKWlRMUlB5bDJLZWloZFZiZ09lV19XdzZ5QWtFdW9US05ybXFFcjNKVXpwclZveWhNZG1lbjI?oc=5",
+     "date": "2026-12-07T20:07:37.000Z",
+     "text": "Ressort: Software & IT deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    }
+   ]
   },
   {
    "name": "Gründerszene",
@@ -179,8 +200,8 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
    "items": []
   },
   {
