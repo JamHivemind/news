@@ -1,22 +1,34 @@
 {
- "fetched": "2026-12-07T22:52:51.266Z",
- "hours": 80,
+ "fetched": "2026-12-08T05:17:50.320Z",
+ "hours": 48,
  "sources": [
   {
    "name": "tagesschau Wirtschaft",
    "ok": true,
    "items": [
     {
-     "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
-     "date": "2026-12-07T18:09:17.000Z",
-     "text": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen."
+     "title": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+     "date": "2026-12-08T05:00:07.000Z",
+     "text": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel."
     },
     {
      "title": "Tanken war noch nie so teuer wie in diesem Jahr",
      "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html",
      "date": "2026-12-07T13:16:12.000Z",
      "text": "Schon jetzt steht fest: Dieses Jahr ist das teuerste Tankjahr seit Beginn der Aufzeichnungen. Auch der Tankrabatt, der zu Beginn des neuen Jahres endet, konnte daran nur wenig ändern."
+    },
+    {
+     "title": "Erneut Hackerangriffe auf große Unternehmen",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+     "date": "2026-12-08T00:48:33.000Z",
+     "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise."
+    },
+    {
+     "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+     "date": "2026-12-07T18:09:17.000Z",
+     "text": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen."
     },
     {
      "title": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist",
@@ -61,12 +73,6 @@
      "text": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher."
     },
     {
-     "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
-     "date": "2026-12-05T15:10:56.000Z",
-     "text": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee."
-    },
-    {
      "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
      "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
      "date": "2026-12-07T07:46:13.000Z",
@@ -95,18 +101,6 @@
      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
      "date": "2026-12-06T07:17:02.000Z",
      "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher."
-    },
-    {
-     "title": "Droht dem Bitcoin jetzt der Crash?",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-     "date": "2026-12-04T14:57:25.000Z",
-     "text": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten."
-    },
-    {
-     "title": "Wie China den Bau von Rechenzentren vorantreibt",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
-     "date": "2026-12-06T03:03:55.000Z",
-     "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt."
     }
    ]
   },
@@ -203,36 +197,6 @@
      "url": "https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss",
      "date": "2026-12-06T06:29:00.000Z",
      "text": "Mit dem Atomausstieg stand Deutschland europaweit relativ allein da. Der damalige Wirtschaftsminister Robert Habeck hat nun darüber gesprochen, welche Auswirkungen ein Weiterbetrieb auf den Strompreis gehabt hätte."
-    },
-    {
-     "title": "Mercedes schafft 35-Stunden-Woche befristet ab und schließt dafür keine deutschen Werke",
-     "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss",
-     "date": "2026-12-05T16:40:00.000Z",
-     "text": "Seit Monaten tobt bei Mercedes ein harter Konflikt. Nun haben sich Konzern, Betriebsrat und IG Metall geeinigt. Was jetzt gilt und warum die Gewerkschaft zumindest vorübergehend einen ihrer größten Erfolge opfert."
-    },
-    {
-     "title": "Bitcoin-Kurs rauscht noch weiter in die Tiefe",
-     "url": "https://www.spiegel.de/wirtschaft/bitcoin-kurs-rauscht-noch-weiter-in-die-tiefe-a-e17252b0-2979-4ea0-b979-ff6ef84b47f2#ref=rss",
-     "date": "2026-12-05T10:03:00.000Z",
-     "text": "Die einst gehypte Kryptowährung Bitcoin fällt im Wert immer tiefer. Nun rutschte sie zeitweise unter 42.000 Dollar, binnen einem Jahr hat sie rund zwei Drittel an Wert eingebüßt. Kryptobörse Binance will gegensteuern."
-    },
-    {
-     "title": "Nvidia verzögert Quartalsbericht nach Affären von Jensen Huang",
-     "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss",
-     "date": "2026-12-05T08:37:00.000Z",
-     "text": "Der Chipkonzern Nvidia legt den Bericht über das vergangene Quartal später vor als geplant. Zuvor solle die Wirksamkeit interner Kontrollen geprüft werden, genauso wie die Einhaltung von US-Regeln bei Lieferungen nach Taiwan."
-    },
-    {
-     "title": "Bayer erwartet Ausnahme bei US-Zöllen",
-     "url": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss",
-     "date": "2026-12-05T07:06:00.000Z",
-     "text": "Durch den Bau eines neuen Produktionsstandorts im US-Bundesstaat Ohio sieht sich der Pharmakonzern Bayer gewappnet gegen die Zollkeule von US-Präsident Donald Trump. Das Unternehmen werde wohl verschont."
-    },
-    {
-     "title": "Ben Buchanan: »Wenn ein Mensch befiehlt, eine Biowaffe zu bauen, wollen wir, dass die Maschine sich weigert«",
-     "url": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7#ref=rss",
-     "date": "2026-12-04T19:05:00.000Z",
-     "text": "Unter US-Präsident Joe Biden war Ben Buchanan Sonderberater für künstliche Intelligenz. Er sieht enorme Gefahren, aber auch einen Weg, um die Technologie zum Nutzen der Menschheit zu entwickeln."
     }
    ]
   },
@@ -241,10 +205,28 @@
    "ok": true,
    "items": [
     {
+     "title": "Welthandel: Chinas Handelsüberschuss steuert auf Rekord zu",
+     "url": "https://www.faz.net/aktuell/wirtschaft/chinas-handelsueberschuss-steuert-auf-rekord-zu-accg-201754219.html",
+     "date": "2026-12-08T04:38:30.000Z",
+     "text": "Chinas Exporte übertreffen die Importe bis November um 1,16 Billionen Dollar. Der Rekord aus dem Vorjahr ist fast erreicht. Den Boom treibt vor allem die Nachfrage nach KI-Hardware."
+    },
+    {
+     "title": "Legal Tech Monitor 2026: Wie der Rechtsmarkt wirklich mit KI arbeitet",
+     "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/kostendruck-und-ki-rechtsabteilungen-holen-viel-von-kanzleien-zurueck-201753153.html",
+     "date": "2026-12-07T23:01:00.000Z",
+     "text": "Die Honorare beginnen sich zu bewegen, die Arbeitsabläufe von Anwälten bislang aber kaum. Der zweite Legal Tech Monitor zeigt, wie Kanzleien und Rechtsabteilungen auf KI reagieren und wo sie noch zögern."
+    },
+    {
      "title": "Keine FUsion: Tesla-Aktie verliert zehn Prozent –auch SpaceX im Minus",
      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/fusion-vorerst-gescheitert-kurse-von-tesla-und-spacex-fallen-accg-201752389.html",
      "date": "2026-12-07T21:55:46.000Z",
      "text": "Tesla hat Gespräche über einen rekordträchtigen Zusammenschluss mit SpaceX vorerst beendet. Die Fusion hätte ein Unternehmen im Wert von rund 3,5 Billionen ⁠Dollar geschaffen. Die Aktie von Tesla gab deutlich nach."
+    },
+    {
+     "title": "Business-Ticker: Export von Maschinen aus China nach Deutschland 2026 erstmals höher als umgekehrt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-export-von-maschinen-aus-china-nach-deutschland-2026-erstmals-hoeher-als-umgekehrt-faz-200452404.html",
+     "date": "2026-12-07T17:26:09.000Z",
+     "text": "Audi-Aufsichtsrat stimmt für neues Werk in Amerika +++ Bitcoin erholt sich vom Preisrutsch: Kurs über 48.000 Dollar +++ alle Neuigkeiten im Unternehmen-Liveblog"
     },
     {
      "title": "Nachhaltigkeit: Die EU muss ihre Klimapolitik wetterfest machen",
@@ -259,28 +241,10 @@
      "text": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt."
     },
     {
-     "title": "Business-Ticker: Export von Maschinen aus China nach Deutschland 2026 erstmals höher als umgekehrt",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-export-von-maschinen-aus-china-nach-deutschland-2026-erstmals-hoeher-als-umgekehrt-faz-200452404.html",
-     "date": "2026-12-07T17:26:09.000Z",
-     "text": "Audi-Aufsichtsrat stimmt für neues Werk in Amerika +++ Bitcoin erholt sich vom Preisrutsch: Kurs über 48.000 Dollar +++ alle Neuigkeiten im Unternehmen-Liveblog"
-    },
-    {
      "title": "Produktivitätslücke: Europas Städte sind zu klein",
      "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/warum-europas-kleine-staedte-den-usa-beim-wohlstand-hinterherhinken-201721262.html",
      "date": "2026-12-07T17:55:42.000Z",
      "text": "Die Europäer schaffen weniger pro Stunde als die Amerikaner. Der verblüffende Befund: Das hat auch mit der Größe der Städte zu tun."
-    },
-    {
-     "title": "Immer mehr entstehen: Ein neuer Tunnel für Europa",
-     "url": "https://www.faz.net/aktuell/wirtschaft/brenner-basistunnel-europas-tunnelbau-boom-und-seine-megaprojekte-201647573.html",
-     "date": "2026-12-07T17:37:39.000Z",
-     "text": "Am Brenner ist der Durchbruch für den längsten Tunnel der Welt geschafft. Doch das ist bei Weitem nicht das einzige Megaprojekt."
-    },
-    {
-     "title": "Meta, Google & Co: Wenn KI-Agenten Persönlichkeitsprofile erstellen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/meta-google-co-kollidieren-ki-agenten-mit-dem-datenschutz-201728228.html",
-     "date": "2026-12-07T16:19:34.000Z",
-     "text": "Künstliche Intelligenz kann E-Mails auswerten und Formulare ausfüllen. Wo liegen die rechtlichen Grenzen?"
     },
     {
      "title": "Ökonomenkrach: Ohrfeige für Wirtschaftsweise",
@@ -319,28 +283,16 @@
      "text": "Der Spritpreisdeckel ist ein Verstoß gegen die Verfassung der Sozialen Marktwirtschaft. Doch wer die Preise regulieren will, bestraft den Boten, der das politische Versagen berichtet."
     },
     {
-     "title": "Bürokratie abgebaut: Amerikas geheimnisvolle Kraft zur Erneuerung",
-     "url": "https://www.faz.net/aktuell/wirtschaft/amerikas-dynamik-ist-staerker-als-trump-warum-man-die-usa-niemals-abschreiben-sollte-accg-201743100.html",
-     "date": "2026-12-05T15:28:19.000Z",
-     "text": "Die USA sollte man niemals abschreiben. Das zeigt nicht zuletzt ein Gesetz, das Genehmigungsverfahren entschlackt und Umweltverbände entmachtet."
+     "title": "Immer mehr entstehen: Ein neuer Tunnel für Europa",
+     "url": "https://www.faz.net/aktuell/wirtschaft/brenner-basistunnel-europas-tunnelbau-boom-und-seine-megaprojekte-201647573.html",
+     "date": "2026-12-07T17:37:39.000Z",
+     "text": "Am Brenner ist der Durchbruch für den längsten Tunnel der Welt geschafft. Doch das ist bei Weitem nicht das einzige Megaprojekt."
     },
     {
-     "title": "Steuerreform: Ohne E-Autos wird es nicht gehen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ohne-e-autos-wird-es-nicht-gehen-die-kfz-steuer-braucht-eine-echte-neujustierung-201745391.html",
-     "date": "2026-12-04T21:08:59.000Z",
-     "text": "Das Bundesfinanzministerium denkt über eine Neuordnung der Kfz-Steuer nach. Gut so. Dann aber bitte richtig."
-    },
-    {
-     "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
-     "date": "2026-12-07T16:00:00.000Z",
-     "text": "Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen. Für das gefährdete Werk in Neckarsulm gibt es aber eine Perspektive: ein Elektroauto."
-    },
-    {
-     "title": "Auszeichnung für die Wirtschaftsredaktion: Patrick Bernau Wirtschaftsjournalist des Jahres",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/patrick-bernau-ist-wirtschaftsjournalist-des-jahres-2026-201751885.html",
-     "date": "2026-12-07T15:41:57.000Z",
-     "text": "Patrick Bernau ist Wirtschaftsjournalist des Jahres. Die Jury lobt seine Themenvielfalt, seine Zurückhaltung im Urteil und die Breite seiner Quellen."
+     "title": "Meta, Google & Co: Wenn KI-Agenten Persönlichkeitsprofile erstellen",
+     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/meta-google-co-kollidieren-ki-agenten-mit-dem-datenschutz-201728228.html",
+     "date": "2026-12-07T16:19:34.000Z",
+     "text": "Künstliche Intelligenz kann E-Mails auswerten und Formulare ausfüllen. Wo liegen die rechtlichen Grenzen?"
     },
     {
      "title": "Wichtige Sozialreformen: Jetzt kommt die Rente mit 70",
@@ -355,28 +307,22 @@
      "text": "Der Streit über handelspolitische Alleingänge stellt den Mercosur vor eine Zerreißprobe. Das birgt auch Risiken für das Freihandelsabkommen mit der EU."
     },
     {
-     "title": "Philippe Aghion: „Das Problem sind Sozialdemokraten, die nicht liefern“",
-     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/philippe-aghion-das-problem-sind-sozialdemokraten-die-nicht-liefern-accg-201721544.html",
-     "date": "2026-12-05T13:35:33.000Z",
-     "text": "Der Wirtschaftsnobelpreisträger Philippe Aghion spricht über den Aufstieg der Populisten in Deutschland und Frankreich, höhere Steuern für Reiche und seine Kindheit mit Karl Lagerfeld."
+     "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
+     "date": "2026-12-07T16:00:00.000Z",
+     "text": "Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen. Für das gefährdete Werk in Neckarsulm gibt es aber eine Perspektive: ein Elektroauto."
+    },
+    {
+     "title": "Auszeichnung für die Wirtschaftsredaktion: Patrick Bernau Wirtschaftsjournalist des Jahres",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/patrick-bernau-ist-wirtschaftsjournalist-des-jahres-2026-201751885.html",
+     "date": "2026-12-07T15:41:57.000Z",
+     "text": "Patrick Bernau ist Wirtschaftsjournalist des Jahres. Die Jury lobt seine Themenvielfalt, seine Zurückhaltung im Urteil und die Breite seiner Quellen."
     },
     {
      "title": "Konzernumbau: Wie sich Thyssenkrupps Tochtergesellschaften schlagen",
      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/thyssenkrupp-wie-sich-tkms-und-tk-accelis-an-der-boerse-schlagen-201751877.html",
      "date": "2026-12-07T15:06:55.000Z",
      "text": "Thyssenkrupp will nicht länger ein Gemischtwarenladen sein, sondern alle seine Sparten ausgliedern. Marineschiffbauer TKMS und Materialhändler TK Accelis mussten nun mit eigenen Bilanzen die Bewährungsprobe bestehen."
-    },
-    {
-     "title": "Maschinen- und Anlagenbau: Deutsche Maschinenbauer investieren lieber außerhalb Europas",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/maschinenbau-vdma-erwartet-aufschwung-2027-warnt-aber-vor-standort-deutschland-201751237.html",
-     "date": "2026-12-07T14:21:29.000Z",
-     "text": "Die Auftragsbücher deutscher Maschinen- und Anlagenbauer sind wieder besser gefüllt. Warum der Optimismus verhalten bleibt und die Anzahl der Beschäftigten in der Branche zuletzt dennoch sank."
-    },
-    {
-     "title": "Neues Wettbewerbsrecht: Europäische Union erleichtert Unternehmensfusionen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/eu-erleichtert-unternehmensfusionen-airbus-profitiert-201752145.html",
-     "date": "2026-12-07T14:07:15.000Z",
-     "text": "Fusionen großer Unternehmen können den Wettbewerb behindern. Die Europäische Union schaut künftig aber nicht nur auf Marktanteile. Schon bald könnten davon die Satellitensparten von Airbus, Leonardo und Thales profitieren."
     },
     {
      "title": "Stuhl miT Rollen: Monobloc auf Reisen",
@@ -391,12 +337,6 @@
      "text": "Ein Bad aus 300.000 handgemachten Ziegeln, entworfen vom Stararchitekt: Das „KAI“ In Kopenhagen ist mehr als eine Schwimmhalle. Auch deutsche Städte wollen ihre öffentlichen Bäder wieder beleben – mit neuen Ideen und weniger Geld."
     },
     {
-     "title": "Umstrittene Gebühren: Die Maut ist wieder da",
-     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/scheuers-vermaechtnis-comeback-der-pkw-maut-accg-201740398.html",
-     "date": "2026-12-05T15:02:17.000Z",
-     "text": "Der ehemalige Verkehrsminister Andreas Scheuer steht wegen seiner gescheiterten Pkw-Maut vor Gericht. Ausgerechnet jetzt erlebt die Gebühren-Idee eine Renaissance."
-    },
-    {
      "title": "Wirtschaftsbücher: Was in Deutschland zur Nachhaltigkeit fehlt",
      "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wirtschaftsbuecher-yvonne-zwick-nachhaltigkeit-machen-17-radikale-thesen-fuer-echten-wandel-accg-201141307.html",
      "date": "2026-12-07T11:31:54.000Z",
@@ -407,12 +347,6 @@
      "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wofuer-ki-von-gruendern-am-haeufigsten-eingesetzt-wird-accg-201744442.html",
      "date": "2026-12-07T08:05:31.000Z",
      "text": "Klassische Recherche und Informationssuche dominieren gegenüber kreativem und automatisiertem Einsatz von KI-Werkzeugen."
-    },
-    {
-     "title": "Wirtschaftsbücher: Die Globalisierung ist auch nicht mehr, was sie mal war",
-     "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/globalisierung-im-wandel-was-ein-schiff-darueber-erzaehlt-accg-201298751.html",
-     "date": "2026-12-05T15:53:31.000Z",
-     "text": "Ein Buch erzählt die Geschichte der Globalisierung anhand eines Schiffes. Für die Zeit danach liefern zwei Autoren eine Anleitung zum Handelskrieg."
     },
     {
      "title": "Slow Food: Gutes Essen braucht Zeit",
@@ -427,184 +361,184 @@
    "ok": true,
    "items": [
     {
-     "title": "+++ USA unter Trump +++: Im US-Haushaltskrach droht Trump mit Truppenabzug aus Europa",
-     "url": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html",
-     "date": "2026-12-07T21:17:00.000Z",
-     "text": "FBI ermittelt gegen chinesische Geschäftsfrau Alice Huang +++ Mehrheitsführer Schumer will 2028 nicht mehr antreten +++ Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen +++ Der Newsblog."
+     "title": "Morning Briefing Podcast: Sachsen-Anhalt: Wenn Demokratie nicht mehr überzeugt",
+     "url": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-sachsen-anhalt-wenn-demokratie-nicht-mehr-ueberzeugt/100275877.html",
+     "date": "2026-12-08T05:07:48.000Z",
+     "text": "Auf den letzten Metern könnte die lange als sicher geglaubte Wahl des ersten AfD‑Ministerpräsidenten noch scheitern. Das wäre ein Segen fürs Land – aber leider nicht die Lösung des Problems."
     },
     {
-     "title": "Facebook-Konzern: Reisen buchen, Mails schreiben – Metas KI „Muse“ startet",
-     "url": "https://www.handelsblatt.com/technik/it-internet/facebook-konzern-reisen-buchen-mails-schreiben-metas-ki-muse-startet/100275808.html",
-     "date": "2026-12-07T20:57:52.000Z",
-     "text": "„Muse“ soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will Meta eine Freigabe einholen. Warum warnen Sicherheitsexperten trotzdem vor dem Assistenten?"
+     "title": "Autotest: Kombi statt SUV: Trifft Dacia mit dem Striker ins Schwarze?",
+     "url": "https://www.handelsblatt.com/mobilitaet/motor/autotest-kombi-statt-suv-trifft-dacia-mit-dem-striker-ins-schwarze/100275880.html",
+     "date": "2026-12-08T05:01:06.000Z",
+     "text": "Als Alternative zum Bigster bringt Dacia jetzt den Kombi Striker. Der kostet nicht nur 2.000 Euro weniger als das SUV, sondern bietet auch reichlich Lifestyle. Was ist sonst noch von ihm zu erwarten?"
     },
     {
-     "title": "Wall Street: Wall Street schließt im Minus – Nvidia-Aktie bricht erneut ein",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-nvidia-aktie-bricht-erneut-ein/100275666.html",
-     "date": "2026-12-07T20:44:29.000Z",
-     "text": "Die Aktien des Chipherstellers rutschen erneut ab und ziehen die US-Börsen zusammen mit Tesla ins Minus. Mit dem Fed-Zinsentscheid am Mittwoch steht der nächste Belastungstest an."
+     "title": "iPhone-Konzern: Apple eröffnet Zentrum für App-Entwickler in Berlin",
+     "url": "https://www.handelsblatt.com/technik/it-internet/iphone-konzern-apple-eroeffnet-zentrum-fuer-app-entwickler-in-berlin/100275879.html",
+     "date": "2026-12-08T05:00:04.000Z",
+     "text": "Apples Zentren für App-Entwickler gab es bisher in Asien und am kalifornischen Sitz des Konzerns. Beim ersten Standort in Europa entschied sich der iPhone-Riese für Deutschland."
     },
     {
-     "title": "+++ Iran-Krieg +++: Iran: Drei Öltanker nach Kollision mit Seeminen in Brand",
-     "url": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-drei-oeltanker-nach-kollision-mit-seeminen-in-brand/100136895.html",
-     "date": "2026-12-07T19:54:09.000Z",
-     "text": "Kein größerer Kampfeinsatz nach F-16-Vorfall am Golf +++ US-Kampfjet-Absturz durch eigene Streitkräfte verursacht +++ Katz wirft Eisenkot Verhinderung eines Iran-Angriffs vor +++ Der Newsblog."
+     "title": "Geld genug: Was bringt euch das neue Altersvorsorgedepot?",
+     "url": "https://www.handelsblatt.com/audio/geld-genug/geld-genug-was-bringt-euch-das-neue-altersvorsorgedepot/100275876.html",
+     "date": "2026-12-08T04:55:00.000Z",
+     "text": "Alle reden über das neue Altersvorsorgedepot. Hier verstehst du es endlich. Wir erklären, wie du 540 Euro im Jahr vom Staat bekommst. Und wo der Haken an der Sache ist."
     },
     {
-     "title": "Deep Read: „Gute Erfolgsaussichten“ – Investoren und Kanzleien prüfen Klagen gegen Unicredit",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-deal-hedgefonds-und-anwaelte-bereiten-klagen-gegen-unicredit-vor/100273266.html",
-     "date": "2026-12-07T18:58:28.000Z",
-     "text": "Mehrere Kanzleien erwägen, wegen der Übernahme der Commerzbank gegen Unicredit vorzugehen. Das Handelsblatt war bei einem Treffen mit Hedgefonds in einem Londoner Luxushotel dabei."
+     "title": "Iran-Krieg: Warum Tanker trotz Gefahren die Hormus-Meerenge durchfahren",
+     "url": "https://www.handelsblatt.com/politik/international/iran-krieg-warum-tanker-trotz-gefahren-die-hormus-meerenge-durchfahren/100275872.html",
+     "date": "2026-12-08T04:31:30.000Z",
+     "text": "Fast täglich kommt es zu Angriffen in der Straße von Hormus - Seeleute sterben, Schiffe explodieren. Warum entscheiden sich Reeder dennoch für die riskante Passage?"
     },
     {
-     "title": "Ministerpräsidenten-Wahl: Wahlgänge, Überläufer, Neuwahlen: Alle Szenarien zur Entscheidung in Sachsen-Anhalt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidenten-wahl-alle-szenarien-zur-entscheidung-in-sachsen-anhalt/100275721.html",
-     "date": "2026-12-07T18:31:06.000Z",
-     "text": "Wie stehen die Chancen, dass Ulrich Siegmund am Dienstag als erster AfD-Ministerpräsident verhindert wird? Wie läuft der Wahltag ab? Und welche Fragen sind noch offen? Eine aktuelle Übersicht."
+     "title": "Pflanzaktion vor 40 Jahren: Neuseelands Hihi: 280.000 Bäume ermöglichen Vogel-Comeback",
+     "url": "https://www.handelsblatt.com/technik/forschung-innovation/pflanzaktion-vor-40-jahren-neuseelands-hihi-280000-baeume-ermoeglichen-vogel-comeback/100275871.html",
+     "date": "2026-12-08T04:30:03.000Z",
+     "text": "Hunderttausende Bäume pflanzten Freiwillige auf einer neuseeländischen Insel. Jahrzehnte später hilft die Natur selbst mit – und ein seltener Vogel mit süßem Namen brütet wieder."
     },
     {
-     "title": "Geldpolitik: Designierter EZB-Chef will entschlossen gegen Inflation vorgehen",
-     "url": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-designierter-ezb-chef-will-entschlossen-gegen-inflation-vorgehen/100275799.html",
-     "date": "2026-12-07T18:19:10.000Z",
-     "text": "Im Februar soll Pablo Hernández de Cos auf Christine Lagarde an der EZB-Spitze folgen. Im EU-Parlament betont der Spanier, wie bedeutend ihm die Preisstabilität ist."
+     "title": "Nikkei, Topix, CSI 300: Asiens Börsen notieren uneinheitlich – KI-Sorgen bremsen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-notieren-uneinheitlich-ki-sorgen-bremsen/100275832.html",
+     "date": "2026-12-08T04:25:35.000Z",
+     "text": "In Japan drückt die Schwäche der US-Technologiewerte auf die Stimmung. In China sorgen dagegen robuste Handelsdaten für etwas Optimismus bei Anlegern."
     },
     {
-     "title": "Sachsen-Anhalt: AfD-Mann Siegmund oder eine andere? Rückhalt für Zieschang",
-     "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-mann-siegmund-oder-eine-andere-rueckhalt-fuer-zieschang/100275523.html",
-     "date": "2026-12-07T18:08:50.000Z",
-     "text": "Sachsen-Anhalts Landtag steht vor der Wahl eines Ministerpräsidenten. Ulrich Siegmund von der AfD braucht drei Stimmen mehr als seine Fraktion hat. Zwei Gegenkandidatinnen stehen bereit."
+     "title": "Kündungsschutzklage: Kündigung erhalten: Wie schnell muss ich klagen?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/kuendungsschutzklage-kuendigung-erhalten-wie-schnell-muss-ich-klagen/100275868.html",
+     "date": "2026-12-08T04:24:04.000Z",
+     "text": "Nach einer Kündigung bleibt Beschäftigten wenig Zeit, um sich zu wehren. Eine Kündigungsschutzklage ist an eine mehr oder weniger unverhandelbare Frist gebunden. Das gilt."
     },
     {
-     "title": "Sachsen-Anhalt: Fünf Sitze, „machtvolle Position“: Warum das BSW bei der Wahl eine entscheidende Rolle spielt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-warum-das-bsw-bei-der-wahl-eine-entscheidende-rolle-spielt/100273861.html",
-     "date": "2026-12-07T18:03:11.000Z",
-     "text": "Das BSW könnte dem AfD-Spitzenkandidaten Ulrich Siegmund ins Amt verhelfen und danach punktuell mit der AfD zusammenarbeiten. Doch die Strategie ist auch für die Partei selbst riskant."
+     "title": "Warmer Handschlag?: Kündigung durch den Arbeitgeber: Wann gibt's eine Abfindung?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/warmer-handschlag-kuendigung-durch-den-arbeitgeber-wann-gibts-eine-abfindung/100275867.html",
+     "date": "2026-12-08T04:23:04.000Z",
+     "text": "Ein Stellenabbau in einer Firma geht oft mit Kündigungen einher. Viele Beschäftigte glauben, dass sie dann Anspruch auf eine Abfindung haben. Stimmt das?"
     },
     {
-     "title": "Sachsen-Anhalt: CDU stellt Zieschang gegen Siegmund auf – Grüne und SPD kündigen Unterstützung an",
-     "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-zieschang/100275494.html",
-     "date": "2026-12-07T18:02:05.000Z",
-     "text": "Am Dienstag will der AfD-Kandidat in Magdeburg Ministerpräsident werden. Um ihn zu verhindern, stellen sich SPD und Grüne hinter die CDU-Kandidatin. Auch die Linke deutet Zustimmung an."
+     "title": "Web- und App-Tipp: Tolle Teile: Wo Sie Input für Ihren 3D-Drucker finden",
+     "url": "https://www.handelsblatt.com/technik/it-internet/web-und-app-tipp-tolle-teile-wo-sie-input-fuer-ihren-3d-drucker-finden/100275865.html",
+     "date": "2026-12-08T04:06:06.000Z",
+     "text": "Mit einem 3D-Drucker kann man Ersatzteile, Gehäuse, Figuren und vieles andere herstellen. Selbst fixe Geschenke von der Vase bis zum Schlüsselanhänger sind möglich - sogar ganz ohne Spezialsoftware."
     },
     {
-     "title": "Sachsen-Anhalt: Ministerpräsidentenwahl: SPD und Grüne stützen Zieschang",
-     "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-ministerpraesidentenwahl-spd-und-gruene-stuetzen-zieschang/100275794.html",
-     "date": "2026-12-07T17:56:09.000Z",
-     "text": "Sachsen-Anhalts Landtag steht vor der Wahl eines Regierungschefs. Ulrich Siegmund von der AfD braucht drei Stimmen mehr als seine Fraktion hat. Nun gibt es eine neue Lage bei den Gegenkandidatinnen."
+     "title": "Außenhandel: Chinas Handelsüberschuss steuert auf Rekord zu",
+     "url": "https://www.handelsblatt.com/politik/deutschland/aussenhandel-chinas-handelsueberschuss-steuert-auf-rekord-zu/100275858.html",
+     "date": "2026-12-08T04:05:50.000Z",
+     "text": "Die Exportbranche der zweitgrößten Volkswirtschaft boomt. Schon nach elf Monaten liegt der Handelsüberschuss nur noch knapp unter dem Rekordwert des gesamten Vorjahres."
     },
     {
-     "title": "+++ Ukraine-Krieg +++: Russland baut Militärstützpunkte an Nato-Nordostflanke aus",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
-     "date": "2026-12-07T17:21:33.000Z",
-     "text": "Großbritannien sagt der Ukraine weitreichende Marschflugkörper zu +++ Nato: Russland hat im Ukraine-Krieg rund 700.000 Soldaten verloren +++ Selenskyj kündigt weitere Angriffe auf russische Schiffe in neutralen Gewässern an +++ Der Newsblog."
+     "title": "Erster AfD-Regierungschef?: Was ein Siegmund-Sieg für die Bundespolitik bedeuten würde",
+     "url": "https://www.handelsblatt.com/politik/international/erster-afd-regierungschef-was-ein-siegmund-sieg-fuer-die-bundespolitik-bedeuten-wuerde/100275859.html",
+     "date": "2026-12-08T04:00:14.000Z",
+     "text": "Sollte heute erstmals ein AfD-Politiker zum Ministerpräsidenten gewählt werden, wären die Schockwellen bis nach Berlin zu spüren. Es könnte aber auch noch ganz anders kommen."
     },
     {
-     "title": "Musk-Unternehmen: Fusion von Tesla und SpaceX vorerst gescheitert – Tesla-Aktie verliert deutlich",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/tesla-und-spacex-fusion-von-elon-musks-unternehmen-vorerst-gescheitert/100275680.html",
-     "date": "2026-12-07T17:11:20.000Z",
-     "text": "Hauptstreitpunkt war offenbar die Unternehmensbewertung. Der zuständige Tesla-Ausschuss wurde mit sofortiger Wirkung aufgelöst. Die Aktien des Elektroautobauers trifft das schwer."
+     "title": "Stiftung Warentest: Hund schwer krank? Versicherung kann Reisekosten erstatten",
+     "url": "https://www.handelsblatt.com/unternehmen/dienstleister/stiftung-warentest-hund-schwer-krank-versicherung-kann-reisekosten-erstatten/100275855.html",
+     "date": "2026-12-08T04:00:13.000Z",
+     "text": "Reiserücktrittspolicen sichern viele Eventualitäten ab und zahlen, wenn der Urlaub platzt. Für Haustierbesitzer spannend: Viele Tarife schließen ihren Liebling ein - unter einer Voraussetzung."
     },
     {
-     "title": "Gastkommentar: Wer langfristig wirtschaftliche Verantwortung trägt, darf demokratische Werte nicht opfern",
-     "url": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-demokratische-werte-sind-nicht-verhandelbar/100275445.html",
-     "date": "2026-12-07T17:06:30.000Z",
-     "text": "Der Thyssenkrupp-Chef bezieht vor der Ministerpräsidentenwahl in Sachsen-Anhalt Stellung. In seinem Unternehmen sei kein Platz für Antisemitismus, Rassismus und Hass, schreibt Miguel López."
+     "title": "Bildung: Überhang von 77.000 Personalstellen bei Kitas bis 2035 möglich",
+     "url": "https://www.handelsblatt.com/politik/deutschland/kita-personal-sinkende-kinderzahlen-setzen-bis-zu-77.500-stellen-frei/100274865.html",
+     "date": "2026-12-08T04:00:09.000Z",
+     "text": "Die Bertelsmann-Stiftung analysiert die Folgen des demografischen Wandels bei Kitas und Ganztag. Mit frei werdenden Kapazitäten ließen sich Lücken schließen – wenn die Politik mitmacht."
     },
     {
-     "title": "Autoindustrie: Audi: US-Werk, Plan für Neckarsulm und 12.500 Jobs in Gefahr",
-     "url": "https://www.handelsblatt.com/politik/deutschland/autoindustrie-audi-us-werk-plan-fuer-neckarsulm-und-12500-jobs-in-gefahr/100275749.html",
-     "date": "2026-12-07T17:03:23.000Z",
-     "text": "Der Aufsichtsrat von Audi stellt wichtige Weichen – doch dafür muss massiv gespart werden. Laut Arbeitnehmerseite geht es um eine lange und harte Forderungsliste. Und auch im VW-Konzern droht Ärger."
+     "title": "Personal für Bildung: Studie: Kitas könnten von sinkenden Kinderzahlen profitieren",
+     "url": "https://www.handelsblatt.com/politik/deutschland/personal-fuer-bildung-studie-kitas-koennten-von-sinkenden-kinderzahlen-profitieren/100275856.html",
+     "date": "2026-12-08T04:00:07.000Z",
+     "text": "Prognosen gehen von Geburtenrückgängen aus. Eine Analyse sieht darin eine Chance für Kitas und den Ganztag und mahnt: Personal nicht abbauen, sondern möglichst in unterversorgte Bereiche lenken."
     },
     {
-     "title": "Märkte Insight: Diese Aktien könnten von der Krypto-Panik profitieren",
-     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/maerkte-insight-diese-aktien-koennten-von-der-krypto-panik-profitieren/100275467.html",
-     "date": "2026-12-07T16:54:30.000Z",
-     "text": "An den Märkten geht die Sorge um, die IT-Sicherheitsstandards könnten überholt sein. Bei einer Reihe von Nischenanbietern eröffnen sich nun Chancen, meint Jakob Blume."
+     "title": "Langer Weg zum Urteil: Vier Jahre bis zum Wirecard-Urteil - Justiz im Kriechtempo",
+     "url": "https://www.handelsblatt.com/politik/deutschland/langer-weg-zum-urteil-vier-jahre-bis-zum-wirecard-urteil-justiz-im-kriechtempo/100275857.html",
+     "date": "2026-12-08T04:00:06.000Z",
+     "text": "Justitia soll blind sein - vor allem aber ist sie langsam. Aktuelles Beispiel: der Wirecard-Prozess. Der Bund will kürzere Verfahren. Doch an den Grundsätzen der Strafprozessordnung rüttelt niemand."
     },
     {
-     "title": "PDF: Handelsblatt vom 08. Dezember 2026",
-     "url": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-08.-dezember-2026/100275636.html",
-     "date": "2026-12-07T16:51:15.000Z",
-     "text": ""
+     "title": "Kontroverse um Nvidia-Chef: Nvidia-Chefjurist widerspricht Huang in wichtigen Punkten",
+     "url": "https://www.handelsblatt.com/technik/it-internet/kontroverse-um-nvidia-chef-nvidia-chefjurist-widerspricht-huang-in-wichtigen-punkten/100275852.html",
+     "date": "2026-12-08T03:55:15.000Z",
+     "text": "Nvidia-Chef Jensen Huang machte bei seiner Anhörung im US-Senat keine gute Figur. Frisch veröffentlichte Aussagen des Nvidia-Chefjustiziars könnten ihn nun weiter in Misskredit bringen."
     },
     {
-     "title": "Bankeinbruch: Sparkassen-Einbrecher machten etwa 150 Millionen Euro Beute",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankeinbruch-sparkassen-einbrecher-machten-etwa-150-millionen-euro-beute/100275786.html",
-     "date": "2026-12-07T16:44:15.000Z",
-     "text": "Der Einbruch in die Sparkasse Gelsenkirchen hat Tausende Kunden um ihre Ersparnisse gebracht. 150 Millionen Euro könnten die Täter erbeutet haben."
+     "title": "Angespielt: Neue Grafik, neue Welt: „Rayman“ kehrt zurück",
+     "url": "https://www.handelsblatt.com/technik/it-internet/angespielt-neue-grafik-neue-welt-rayman-kehrt-zurueck/100275849.html",
+     "date": "2026-12-08T03:43:07.000Z",
+     "text": "Zu viert auf der Couch, im Takt durch Musiklevel oder auf Drachenflügen: „Rayman Legends Retold“ bietet viel Abwechslung. Was macht die Neuauflage besonders - und wo hakt es?"
     },
     {
-     "title": "Energie: Warum ein Wärmeversorger Millionen Kubikmeter Fels aushöhlt",
-     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-warum-ein-waermeversorger-millionen-kubikmeter-fels-aushoehlt/100273672.html",
-     "date": "2026-12-07T16:43:13.000Z",
-     "text": "In Finnland arbeitet ein Versorgungsunternehmen daran, günstige Energie aus dem Sommer für die kalten Monate zu speichern – in riesigen Hohlräumen in der Erde."
+     "title": "Tourismus: Leere Hotels und geparkte Oldtimer: Kuba leidet unter Trump",
+     "url": "https://www.handelsblatt.com/politik/deutschland/tourismus-leere-hotels-und-geparkte-oldtimer-kuba-leidet-unter-trump/100275847.html",
+     "date": "2026-12-08T03:35:05.000Z",
+     "text": "Die US-Sanktionen wirken sich aus: Die Zahl der Touristen auf Kuba ist um mehr als 65 Prozent eingebrochen. Kann man auf der sozialistischen Insel überhaupt noch Urlaub machen?"
     },
     {
-     "title": "Today: Fusion von Tesla und SpaceX gescheitert: Wie geht es jetzt weiter?",
-     "url": "https://www.handelsblatt.com/audio/today/today-fusion-von-tesla-und-spacex-gescheitert-wie-geht-es-jetzt-weiter/100275782.html",
-     "date": "2026-12-07T16:41:49.000Z",
-     "text": "Woran die größte Firmenfusion der Welt gescheitert ist – und wie es jetzt weitergeht für Tesla und SpaceX. Außerdem: Der 23-Stunden-Aktienhandel an der Wall Street startet."
+     "title": "Asien: Chinas Handelsüberschuss erreicht Rekordwert – Exportwachstum schwächelt",
+     "url": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-handelsueberschuss-erreicht-rekordwert-exportwachstum-schwaechelt/100273605.html",
+     "date": "2026-12-08T03:20:01.000Z",
+     "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit Partnern auslösen."
     },
     {
-     "title": "Krieg in der Ukraine: 700.000 Tote: Nato nennt neue Zahlen zu Russlands Verlusten",
-     "url": "https://www.handelsblatt.com/politik/international/krieg-in-der-ukraine-700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten/100275787.html",
-     "date": "2026-12-07T16:40:55.000Z",
-     "text": "Manche russischen Rekruten überlebten an der Front nur 20 bis 30 Minuten: Nato-Chef Mark Rutte sieht Russland im Angriffskrieg gegen die Ukraine erheblich unter Druck. Dies könnte Folgen haben."
+     "title": "Syrien im Umbruch: Syrien zwei Jahre nach Assad-Sturz: Wo steuert das Land hin?",
+     "url": "https://www.handelsblatt.com/politik/international/syrien-im-umbruch-syrien-zwei-jahre-nach-assad-sturz-wo-steuert-das-land-hin/100275845.html",
+     "date": "2026-12-08T03:08:04.000Z",
+     "text": "Aus Deutschland zurück nach Syrien: Zwei Jahre nach dem Ende der Herrschaft von Baschar al-Assad kehrt Nesar Dschuha in ein Land zurück, das einen Neuanfang wagt. Wie lange trägt seine Hoffnung?"
     },
     {
-     "title": "DDR-Unrecht: Mordurteil gegen früheren Stasi-Offizier rechtskräftig",
-     "url": "https://www.handelsblatt.com/politik/deutschland/ddr-unrecht-mordurteil-gegen-frueheren-stasi-offizier-rechtskraeftig/100275522.html",
-     "date": "2026-12-07T16:04:12.000Z",
-     "text": "Der Mordfall reicht zurück in den Kalten Krieg: Eine Bombendrohung, eine von der Stasi fingierte Ausreise und ein Schuss aus dem Hinterhalt an der Grenze. So lautet das rechtskräftige Urteil."
+     "title": "Russland: So finanzieren deutsche Firmen Putins Krieg",
+     "url": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
+     "date": "2026-12-08T03:03:35.000Z",
+     "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein."
     },
     {
-     "title": "Autobauer: Audi-Vorstand will bis zu 12.500 Stellen zusätzlich streichen – Betriebsrat spricht von „Operation Kahlschlag“",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/audi-operation-kahlschlag-vorstand-will-bis-zu-12.500-stellen-streichen/100275635.html",
-     "date": "2026-12-07T16:00:06.000Z",
-     "text": "Die kriselnde VW-Tochter legt einen Sparkatalog vor. Neben zusätzlichen Stellenstreichungen will der Vorstand die Grundgehälter um 20 Prozent senken. Arbeitnehmer kündigen Widerstand an."
+     "title": "Wahl des Ministerpräsidenten: Der Tag in Magdeburg: Wie läuft das ab?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-ministerpraesidenten-der-tag-in-magdeburg-wie-laeuft-das-ab/100275841.html",
+     "date": "2026-12-08T03:00:31.000Z",
+     "text": "AfD-Kandidat Ulrich Siegmund bewirbt sich um das Amt des Ministerpräsidenten - aber kommt eine Mehrheit zustande? Drei Wahlgänge und viele Unbekannte."
     },
     {
-     "title": "Autoindustrie: Laut IG Metall bis zu 12.500 Stellen bei Audi bedroht",
-     "url": "https://www.handelsblatt.com/politik/deutschland/autoindustrie-laut-ig-metall-bis-zu-12500-stellen-bei-audi-bedroht/100275778.html",
-     "date": "2026-12-07T16:00:04.000Z",
-     "text": "Auch die Einkommen könnten massiv sinken. Gewerkschaft und Betriebsrat sprechen von einer „Operation Kahlschlag“. Kurz davor gab es noch gute Nachrichten."
+     "title": "Raumfahrt: Erkundung des rätselhaften Planeten: „BepiColombo“ am Merkur",
+     "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-erkundung-des-raetselhaften-planeten-bepicolombo-am-merkur/100275840.html",
+     "date": "2026-12-08T03:00:29.000Z",
+     "text": "Über den kleinsten Planeten sind noch viele Fragen offen. Bald sollen einige beantwortet werden."
     },
     {
-     "title": "Kommentar: Was die Bundesregierung von Gadi Eisenkot erwarten kann – und was nicht",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-die-bundesregierung-von-eisenkot-erwarten-kann-und-was-nicht/100275584.html",
-     "date": "2026-12-07T15:58:50.000Z",
-     "text": "Dem neuen Premier Israels fehlt die Mehrheit, und bei einem Thema droht ihm Ärger, der schon Ariel Scharon in Bedrängnis brachte. Warum Deutschland genau hier gefragt ist."
+     "title": "Ministerpräsidentenwahl: Bekommt Sachsen-Anhalt den ersten AfD-Ministerpräsidenten?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidentenwahl-bekommt-sachsen-anhalt-den-ersten-afd-ministerpraesidenten/100275839.html",
+     "date": "2026-12-08T03:00:10.000Z",
+     "text": "Drei Monate nach der Wahl stellt sich Ulrich Siegmund als Regierungschef zur Wahl. Obwohl die AfD keine absolute Mehrheit hat. SPD und Grüne stützen die CDU-Kandidatin. Wird Siegmund dennoch gewählt?"
     },
     {
-     "title": "Elon Musks Unternehmen: Fusion von Tesla und SpaceX vorerst geplatzt",
-     "url": "https://www.handelsblatt.com/video/unternehmen/elon-musks-unternehmen-fusion-von-tesla-und-spacex-vorerst-geplatzt/100275771.html",
-     "date": "2026-12-07T15:58:27.000Z",
-     "text": "Schwerer Schlag für Elon Musks KI-Ambitionen: Die Unternehmen des US-Milliardärs haben die Gespräche über einen Zusammenschluss abgebrochen. Während die SpaceX-Aktie vorbörslich zwei Prozent zulegte, gaben die Papiere von Tesla neun Prozent nach."
+     "title": "Großreform: Zeitplan gekippt: Rentenpaket erst nächstes Jahr",
+     "url": "https://www.handelsblatt.com/politik/deutschland/grossreform-zeitplan-gekippt-rentenpaket-erst-naechstes-jahr/100275824.html",
+     "date": "2026-12-08T03:00:10.000Z",
+     "text": "Eigentlich schien die schwarz-rote Regierung bei ihrem vielleicht wichtigsten Reformprojekt schon auf der Zielgeraden. Doch jetzt wird der Zeitplan gekippt. Gegen den klaren Wunsch des Kanzlers."
     },
     {
-     "title": "Handelskonflikt: Wadephul sieht bei Peking „ernsthaften Verhandlungswillen“",
-     "url": "https://www.handelsblatt.com/politik/international/handelskonflikt-wadephul-sieht-bei-peking-ernsthaften-verhandlungswillen/100274197.html",
-     "date": "2026-12-07T15:55:29.000Z",
-     "text": "Der deutsche Außenminister fordert bei seinem zweiten China-Besuch von der Staatsführung faire Handelsregeln und mehr Druck auf Russland. Er reise „vorsichtig optimistisch“ ab."
+     "title": "Softwarehersteller: Nach IT-Sicherheitsvorfall häufen sich Probleme bei SAP-Produkten",
+     "url": "https://www.handelsblatt.com/technik/it-internet/software-nach-it-sicherheitsvorfall-haeufen-sich-probleme-bei-sap-produkten/100274362.html",
+     "date": "2026-12-08T02:59:36.000Z",
+     "text": "193 Meldungen an einem Tag – rund um einen IT-Sicherheitsvorfall gab es bei den Cloud-Diensten von SAP zahlreiche Störungen. Das zeigt eine exklusive Handelsblatt-Analyse."
     },
     {
-     "title": "Industrie: Audis Aufseher stimmen für US-Werk – Standort Neckarsulm soll bleiben",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/audi-aufseher-stimmen-fuer-us-werk-neckarsulm-soll-bleiben/100275746.html",
-     "date": "2026-12-07T15:54:48.000Z",
-     "text": "Der Audi-Aufsichtsrat gibt seine Zustimmung für den Bau einer Fabrik im US-Bundesstaat Georgia. Parallel soll das Werk in Neckarsulm auch nach 2031 bestehen bleiben."
+     "title": "Auto: Experten: Wettbewerb bei kleinen E-Autos nimmt deutlich zu",
+     "url": "https://www.handelsblatt.com/politik/deutschland/auto-experten-wettbewerb-bei-kleinen-e-autos-nimmt-deutlich-zu/100275836.html",
+     "date": "2026-12-08T02:45:04.000Z",
+     "text": "Ab Sommer 2027 will Suzuki ein Modell in Deutschland anbieten. Für wen das Segment interessant sein könnte - und ob es Ausdruck eines neuen Trends ist."
     },
     {
-     "title": "Börsengänge: Die Kurse schwanken, die Verunsicherung steigt: Droht dem IPO-Markt 2027 erneut die Flaute?",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/maerkte-droht-bei-boersengaengen-in-deutschland-2027-erneut-die-flaute/100272397.html",
-     "date": "2026-12-07T15:26:20.000Z",
-     "text": "Boom in den USA, wenig Bewegung in Deutschland: Bei IPOs hängt die Wall Street Frankfurt und Europa ab. Ob Kandidaten 2027 erfolgreich an die Börse gehen, hängt von mehreren Faktoren ab."
+     "title": "+++ Geschäftszahlen +++: Rüstungskonzern TKMS mit Zuwächsen – Mega-U-Boot-Auftrag im Visier",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-ruestungskonzern-tkms-mit-zuwaechsen/24098412.html",
+     "date": "2026-12-08T01:56:00.000Z",
+     "text": "Dürr senkt Prognosen für 2026 und kappt Mittelfristziele +++ Thyssenkrupp-Werkstofftochter accelis legt zu +++ Stabilus rechnet im neuen Geschäftsjahr mit verhaltenen Zahlen +++ Der Newsblog."
     },
     {
-     "title": "Bankenübernahme: Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankenuebernahme-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent/100275757.html",
-     "date": "2026-12-07T15:20:48.000Z",
-     "text": "Die Unicredit hatte im Mai ein Angebot für die Commerzbank vorlegt. Nun werden Aktien, die Commerzbank-Aktionäre den Italienern angedient hatten, umgewandelt. Der Anteil der Unicredit steigt kräftig."
+     "title": "KI: Nach Wiedereinstellung Huangs – Investor verklagt Nvidia-Verwaltungsrat",
+     "url": "https://www.handelsblatt.com/technik/ki/ki-nach-wiedereinstellung-huangs-investor-verklagt-nvidia-verwaltungsrat/100275819.html",
+     "date": "2026-12-08T00:41:55.000Z",
+     "text": "Ein Nvidia-Investor wirft dem Verwaltungsrat vor, seine Pflichten verletzt und sich bei der Wiedereinstellung von Jensen Huang dem Druck von Donald Trump gebeugt zu haben."
     }
    ]
   },
@@ -649,13 +583,6 @@
    "ok": true,
    "items": [
     {
-     "title": "Konjunktur: Wirtschaftswachstum verlangsamt sich 2027 laut Institut - WirtschaftsWoche",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDltMzBDU190czl6TWNFa00wSkFsOUNkdVF1LUJZZ1A5amtEQ1UxQ3ZtNzhhd0xDclI4akNkTTBYM3ppLVJuenVCZHFQU3h5X0NORWZsb1JYb2tFNjE4dVBwOUVhSExiaFpnVVpXVm1mRjhwTU5HZURTaUhrSGZ4cUdsUWRBMW5BSkIwRDhBVzZmbS1Pcl9yLXVqcVg4bjEtWGo0QkliakpRWFJYeGtYelZXQ1BIQUFhNVNGOA?oc=5",
-     "date": "2026-12-05T08:27:35.000Z",
-     "text": "Konjunktur: Wirtschaftswachstum verlangsamt sich 2027 laut Institut WirtschaftsWoche",
-     "via": "WirtschaftsWoche"
-    },
-    {
      "title": "Der Börsen-Tag: Sentix-Konjunkturindex Deutschland wieder schwächer - n-tv.de",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGt6WGtlZjNoWm9LZjVQVFpvLXEzOUlfMk5kenJscVFGSWJ2enpOdUx6RkF6ZGdfeUhJVnlIWjBFMGlkcVR4aEZ4cDYzaUpVVUxseWM3N3J2Zi1uY1NhSlFrS1gwelltX3Q2MkVnX3JpMHJrOV81YjdQcWxxemFsb04zSE1kSHZTa0hZUjhNNGVJMUc4X21aYmVoeUhvMkI2emJYdkNEeHM0QmN2OExlMnRIVkphZw?oc=5",
      "date": "2026-12-07T10:51:58.000Z",
@@ -677,20 +604,6 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Deutschlands Wirtschaft ist stärker, als viele glauben wollen - Augsburger Allgemeine",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY1ltVUdoVVMwN0tiaFQyallpbzV4VWJmdk5qdXI1Y1p4WVhfOGNyM2UySWJmWmlpVGpjRzdQVDJYckc2cDROeUJEZFlsRFZ3TGJmOFVFSkcyTEhJa1JKYUl2M2dXaHFvNjVldmF0VF9rQkQ5amcyZ2czZkxZMlFJcnVzSC1PVmp3Z2NHOEotV3RsM3NUZnJESE1DUkdWcXBmMXpjS3Ryb19DOUlIM3g0N3hDYzNGSV9zUnpxcU1MbVhWcmNULTAzdHMweUtPbXZiSHFLMko5THBQYnBWLUkyNDJPVDJuRFdmTkhrcHQ5NzNqa2gxVEpyOVBoeXdub2Yz?oc=5",
-     "date": "2026-12-07T06:34:40.000Z",
-     "text": "Deutschlands Wirtschaft ist stärker, als viele glauben wollen Augsburger Allgemeine",
-     "via": "Augsburger Allgemeine"
-    },
-    {
-     "title": "Japans Frühindikator für die Konjunktur steigt im Oktober leicht - MarketScreener Deutschland",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEo5dE1leWpBRnlNUnpINEppOUZMTjU4VEpMeGc1OWp5bFZlZU5TUF9jUTNpMktjdGVKVmx5bXJkaTVwODB2R3MwU0FCcGc5SVQwTy1kSk05ZlBOT1RuMjd3akIzNm9qWE9GaUg0TS1wcXdKaUhFcHlsYndJQkh4blF1a21MUFlHS1MzdzhFS043LWNYd0pPWHdrQXpTak5SMl9tOFhIRGZLRHluR3ZpTktEYjlvX0M0LUNmd2Z6QnYzSHpoS3RGM0lPcGQ?oc=5",
-     "date": "2026-12-07T05:18:12.000Z",
-     "text": "Japans Frühindikator für die Konjunktur steigt im Oktober leicht MarketScreener Deutschland",
-     "via": "MarketScreener Deutschland"
-    },
-    {
      "title": "Audi will in Deutschland bis zu 12 500 Jobs streichen - Wirtschaft - SZ.de - SZ.de",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWVkaVpJMzJCanlIZEQ0VHM2X2V4UmpnRlNYSWpCeGV6UlNEQVFzTzdOUExMSnRTUG5La2FENFNVUERrdFktTzhNWXpqTGd2eHhfLXc5eVI3R1VUaWtCNHhXSEtuYzJ5dzREc1Z6QkoxazQtMW9qOWNsWnVJTGROR09lOEw3M2FXXzA5a3lQdjBQXzY3?oc=5",
      "date": "2026-12-07T16:00:00.000Z",
@@ -705,11 +618,11 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Maschinenbauer investieren lieber im Ausland - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEtTakZPZW9EOWNtRGhEZzJPSnVTVjVXbGJYUm83dGd4ZDNENHZIMW9JclJIU3ZZbXlTUm1ST2xtaXZVTXN3RGRoQ3lqTjBuNnpZOWNMWHpQODBkNm1GNXZXZGUyNFRhSmE3TzlaWEhwTU9oMkZocjRpZFU2WS1jck1HRlVZazI4RDh5dDA4T2U1MzJYSFVad2ZJS3RneUx5YW94UFh1ODFCc2EyQjU4dzZFcDY1UDVieEx2Tw?oc=5",
-     "date": "2026-12-07T09:18:00.000Z",
-     "text": "Maschinenbauer investieren lieber im Ausland Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
+     "title": "Meta bringt KI-Assistenten „Muse“ nach Deutschland – doch Experten warnen - Wirtschaft - SZ.de - SZ.de",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRS1DRjBxV1FwcVdkeVhQTXVuSWk3eDkyT0RDV3pYWW01SHdWcGYyQ0Y0Njd0VUc5RkNDTHZ2MU9RSnR1aG9oZGJTLTRhbEd2OE5IVUQ5NHpJQlg2TDVhNVotX0hjNFpZdEpia1dsUlA3NkROOXBsWUg4WXJmZWZJVm5fOWcxZlFhMnJLYklEcjVmT183Wmg1dlJreFc?oc=5",
+     "date": "2026-12-07T14:17:23.000Z",
+     "text": "Meta bringt KI-Assistenten „Muse“ nach Deutschland – doch Experten warnen - Wirtschaft - SZ.de SZ.de",
+     "via": "SZ.de"
     },
     {
      "title": "Deutschland einzige Autohersteller-Nation mit Umsatzrückgang im dritten Quartal - Spiegel",
@@ -726,17 +639,10 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "China exportiert mehr Maschinen nach Deutschland als umgekehrt - Der Standard",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnN6YzhHZ1RVSlY4YzBZcWhlazc5QXdiU2x4X2dFaGFienJxRVdvZEotaTZielBCenZvYUh1QWpyRXU4TW9rMmpvYkg0X2JRODh0bVdES0hRSjlVbnNqaGd0RmRnMjRPM2tzczhjckxGZllXV0JmTDlKdF9GcDBHRWM1MjBMM3pwVG05UEFUWjlXRHR5c2dlbWp6V19VeldOTVFWcVBWZmJ1emNMSFE?oc=5",
-     "date": "2026-12-07T22:03:00.000Z",
-     "text": "China exportiert mehr Maschinen nach Deutschland als umgekehrt Der Standard",
-     "via": "Der Standard"
-    },
-    {
-     "title": "Der Spritpreisrekord für 2026 steht schon fest - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa25XZFhIeDNiVm54WFJTakEtYUFQZVR0OXEtNFkzNmNGcUVkUmdfbk5UUi10S01yNmZ3c3E0NnR0RmN5eWtwOVo5MFQ3SV9Mc21Wam1aRVZ4QmwxWGc2Rmg5Q0hkMEt2d183M0VLdjZydnhWVS1uQzBkSTZKVS1GN1RFV2JYQ3AwVW91TVc5ejI5cEhHclliVGZhQXdvdTltM3dQYTBnY1VGX2dNRVp6MW9kNkF5aS1wd0xIdU83RUo?oc=5",
-     "date": "2026-12-07T10:00:00.000Z",
-     "text": "Der Spritpreisrekord für 2026 steht schon fest Allgemeine Zeitung",
+     "title": "Maschinenbauer investieren lieber im Ausland - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEtTakZPZW9EOWNtRGhEZzJPSnVTVjVXbGJYUm83dGd4ZDNENHZIMW9JclJIU3ZZbXlTUm1ST2xtaXZVTXN3RGRoQ3lqTjBuNnpZOWNMWHpQODBkNm1GNXZXZGUyNFRhSmE3TzlaWEhwTU9oMkZocjRpZFU2WS1jck1HRlVZazI4RDh5dDA4T2U1MzJYSFVad2ZJS3RneUx5YW94UFh1ODFCc2EyQjU4dzZFcDY1UDVieEx2Tw?oc=5",
+     "date": "2026-12-07T09:18:00.000Z",
+     "text": "Maschinenbauer investieren lieber im Ausland Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
     },
     {
@@ -747,10 +653,31 @@
      "via": "Spiegel"
     },
     {
-     "title": "Deutsche Autobauer verlieren weiter den Anschluss - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmxjZDl2QXlQRjY5SWZybWwwY1ptNlpSZlJYd0FnX3lnejRQRHFWRTVmUHFoWkExaXlkZ1BldDdGSHJwVkg3ck5ra2VLZ1ZhSTlGdUV0NEw0RlB5UnZ3R29OckJvcUFmTzJCcTRIQ1JDdDhvaXRGelkzVW1jV24tVzJoNUdyNEdSbzYzOEhsNjFwUlFiOEszTjNoMTd3MGxXN1k4SmdtQXBzS1BJZ2pPOWhzRjdfQTA5azVkek1GLWVuTEE?oc=5",
-     "date": "2026-12-05T19:00:00.000Z",
-     "text": "Deutsche Autobauer verlieren weiter den Anschluss Allgemeine Zeitung",
+     "title": "Umfrage: Junge Generation verliert Glauben an Wohneigentum - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMG40Umxua01Lb01KOUZEaDRhSldQczZmUFhpTHNGeHZNVXRVOE05QW1mdU1ZOFhZVmhzVHhfb3BZWlZOX3U4cGxyRWhVN3JYMWkwRmh6UDNlSGlpQ3hzSFhmQTNHMEg4cmtmYXJVQy1DYlZ3Q0FHb3RDcTIzWEE1TUxqVnBnWXhBSXVycVZkMU5IMEpQVXl2T1VvMG5rZ3RrNDlWLVNHTGs1Q3FtYTRlVzBrdHppSjFZOG5EUFBINndFZ3ZZM1B6YlJnR2hudw?oc=5",
+     "date": "2026-12-07T10:49:00.000Z",
+     "text": "Umfrage: Junge Generation verliert Glauben an Wohneigentum Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "China exportiert mehr Maschinen nach Deutschland als umgekehrt - Der Standard",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnN6YzhHZ1RVSlY4YzBZcWhlazc5QXdiU2x4X2dFaGFienJxRVdvZEotaTZielBCenZvYUh1QWpyRXU4TW9rMmpvYkg0X2JRODh0bVdES0hRSjlVbnNqaGd0RmRnMjRPM2tzczhjckxGZllXV0JmTDlKdF9GcDBHRWM1MjBMM3pwVG05UEFUWjlXRHR5c2dlbWp6V19VeldOTVFWcVBWZmJ1emNMSFE?oc=5",
+     "date": "2026-12-07T22:03:00.000Z",
+     "text": "China exportiert mehr Maschinen nach Deutschland als umgekehrt Der Standard",
+     "via": "Der Standard"
+    },
+    {
+     "title": "Deutschlands Wirtschaft ist stärker, als viele glauben wollen - Augsburger Allgemeine",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY1ltVUdoVVMwN0tiaFQyallpbzV4VWJmdk5qdXI1Y1p4WVhfOGNyM2UySWJmWmlpVGpjRzdQVDJYckc2cDROeUJEZFlsRFZ3TGJmOFVFSkcyTEhJa1JKYUl2M2dXaHFvNjVldmF0VF9rQkQ5amcyZ2czZkxZMlFJcnVzSC1PVmp3Z2NHOEotV3RsM3NUZnJESE1DUkdWcXBmMXpjS3Ryb19DOUlIM3g0N3hDYzNGSV9zUnpxcU1MbVhWcmNULTAzdHMweUtPbXZiSHFLMko5THBQYnBWLUkyNDJPVDJuRFdmTkhrcHQ5NzNqa2gxVEpyOVBoeXdub2Yz?oc=5",
+     "date": "2026-12-07T06:34:40.000Z",
+     "text": "Deutschlands Wirtschaft ist stärker, als viele glauben wollen Augsburger Allgemeine",
+     "via": "Augsburger Allgemeine"
+    },
+    {
+     "title": "Der Spritpreisrekord für 2026 steht schon fest - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa25XZFhIeDNiVm54WFJTakEtYUFQZVR0OXEtNFkzNmNGcUVkUmdfbk5UUi10S01yNmZ3c3E0NnR0RmN5eWtwOVo5MFQ3SV9Mc21Wam1aRVZ4QmwxWGc2Rmg5Q0hkMEt2d183M0VLdjZydnhWVS1uQzBkSTZKVS1GN1RFV2JYQ3AwVW91TVc5ejI5cEhHclliVGZhQXdvdTltM3dQYTBnY1VGX2dNRVp6MW9kNkF5aS1wd0xIdU83RUo?oc=5",
+     "date": "2026-12-07T10:00:00.000Z",
+     "text": "Der Spritpreisrekord für 2026 steht schon fest Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
     },
     {
@@ -761,38 +688,10 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Einigung zu Arbeitskosten: Mercedes-Benz will Werke erhalten - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkNOY18tbzBCclNzMGdsMUc2emlVV1JWWEFaRy1OM3BfRHo1cGdfRTVBQ2hEN2N5WmttZDBBdkRlVnN6Q1gtZnZ4dnBjX0IzbVpDTFdCTG1uVFp4c2sya0Z4RHBwNVgwZlg5MS13US1SekNQa3lIX0lWQlJYWU9uY0JYcU1LRlJJS1RkREtwczNnZlB6aU54ejRIck9jaEtDQkJzY2tXQnhLb01LQ1ptUFpsX2tna28zLTcyeHBSNXd0cVZ1NVdrSG5PZTZjNExa?oc=5",
-     "date": "2026-12-05T16:51:00.000Z",
-     "text": "Einigung zu Arbeitskosten: Mercedes-Benz will Werke erhalten Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
-    },
-    {
      "title": "Mercedes-Werke gesichert - was das für Beschäftigte bedeutet - Allgemeine Zeitung",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2RTaW1aN3g5OHZrc2Y4Nno2N2d3dEZvNEVVZU9IdzR2YjZqMmdKSFB2SktQY1hneXp5UVpWUkljMDdsVzBfTUNqNldoZzF6QllvT3ZQLXZ5c2txZUYxRXNScmxzS1gtOUt6Y3FfZXhUWEU1OXNtSGtPQVNzc1BwNU1RV0k2cURlcE9uZ3owLWFaQm04Y3Yxa1U4amFIZGlHeEJfWEVRVmNYbGw4eVMxSXRnYUFXSG1QdGRaN2VyRFczVTQ0Zm11dmYydE5Ma2tuNnc?oc=5",
      "date": "2026-12-06T09:11:00.000Z",
      "text": "Mercedes-Werke gesichert - was das für Beschäftigte bedeutet Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
-    },
-    {
-     "title": "Säule Europa: Deutsche Exporte steuern 2026 auf Rekord zu - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMWIwc2sxV1Z3QnBydk54V3VNWXRETXFjejEtazduNW9DaXdhNS1xQUtLeVdkOTdIOW5GRjVOM1U3SWhja2xKajZVSlZTVDhTLWJjeXdyQjltREpDRmpDVXdyV3N0VThHZnVxOWFSSUloQ01DU29PbDB2dEpnNElOLUFEWlNiU1V1Y2tYeTlvXy05aWtqbGNZUEREWUYtZGlhQmM0dzY3bWhiZ29UbzhTS2REcnVkbUlUZnFleXBEZTNlR0tTbXljRm1fMEo1dw?oc=5",
-     "date": "2026-12-05T19:00:00.000Z",
-     "text": "Säule Europa: Deutsche Exporte steuern 2026 auf Rekord zu Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
-    },
-    {
-     "title": "Welche Signalwirkung das Urteil zur dm-Versandapotheke hat - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRDJVTDZCdnQ5V1BzY2Y4NnFwcy1KWFViOXc1bkdGMnktR0FNWW5YV2VwSy1aT3BGbW9sYzlHNEs2dEZoMDNpYmd2UEV3ZFh4MWp2UHF2YWVQLXZoLU9Db1dtRzlCTjFnbFpTVkNvdlVyeFotam5GbnhvMlVTb0ZkbVZOZ0o0a3VVQk9rMVU0WkYwaXhmejlVbkVsT3lRYTdHOThrY3BUWEMtZ0EzUndidENFSXVTb0xHS3BKZ2M0YkoxMEtqRWY1Z3FPZExJdmc?oc=5",
-     "date": "2026-12-05T18:00:00.000Z",
-     "text": "Welche Signalwirkung das Urteil zur dm-Versandapotheke hat Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
-    },
-    {
-     "title": "Verzögerung bei Energiereformen: SPD greift Reiche an - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVTNYWjhqNU8teE5CdHYyVTluWWZmTzlQQkNacDV5X1JxMVJ3SlAwaTdENi1teTJMQm9FNlQ0ekdSTlJaSE5yNi1aZWpVNDQ4SkpfZS1uTlFwQTB1VkFpMVk4ZndudjNWSUgwOG5DdXpCUHlRZ3dyc0dtTjJRUnU1WElKRS1jbEhwRzJwTWdfa3c5Ri1iLXFtYy1lYjVtOHJyMk83ZXVyMUtITldMdEFiZE1TZHF6SVByVkJGVGsxNnNvTTZoNHR0NQ?oc=5",
-     "date": "2026-12-04T18:30:00.000Z",
-     "text": "Verzögerung bei Energiereformen: SPD greift Reiche an Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
     }
    ]
@@ -802,6 +701,42 @@
    "focus": "Nur Wirtschaft, Arbeitsmarkt, Energie- und Strompreise, Haushalt. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Gemeinnützige Campact-Stiftung gibt 100.000 Euro für Bündnis gegen Ulrich Siegmund",
+     "url": "https://nius.de/politik/campact-stiftung-sachsen-anhalt-siegmund",
+     "date": "2026-12-08T04:13:10.000Z",
+     "text": "Mit 100.000 Euro förderte die Demokratie-Stiftung Campact ein Bündnis, das jetzt gegen Ulrich Siegmunds Wahl zum Ministerpräsidenten mobilisiert."
+    },
+    {
+     "title": "Mit erhobenem Zeigefinger verlässt Steinmeier die Weltbühne",
+     "url": "https://nius.de/guten-morgen-deutschland/steinmeier-weltbuehne-abgang-erhobener-zeigefinger",
+     "date": "2026-12-08T03:02:17.000Z",
+     "text": "Auf seiner letzten internationalen Reise mahnt der Bundespräsident die Regierung Israels, die Ratschläge aus Deutschland besser zu beherzigen als bisher."
+    },
+    {
+     "title": "Aus 1000 Euro wurden 61 Millionen: Investieren wie Warren Buffett",
+     "url": "https://nius.de/wirtschaft/millionen-investieren-wie-warren-buffett",
+     "date": "2026-12-08T02:21:30.000Z",
+     "text": "Warren Buffett ist gestorben. Aus 1000 Euro bei Berkshire wurden 61 Millionen. NIUS erklärt seine Investmentmethode und die neun goldenen Regeln, die jeder anwenden kann."
+    },
+    {
+     "title": "Für alle, die Nazi-Vergleiche lieben: Wenn Sie das lesen, wissen Sie, wie die echten Nazis waren",
+     "url": "https://nius.de/kommentar/so-waren-die-echten-nazis",
+     "date": "2026-12-08T01:28:19.000Z",
+     "text": "Am Dienstag, den 8. Dezember, schaut Deutschland nach Magdeburg. Mit Ulrich Siegmund könnte erstmals ein AfD-Politiker Ministerpräsident werden. Wird dann das Vierte Reich ausbrechen, wie viele Linke, Grüne und Sozialdemokraten behaupten?"
+    },
+    {
+     "title": "Siegmund vs Merz: Der Showdown",
+     "url": "https://nius.de/achtung-reichelt/siegmund-vs-merz-der-showdown",
+     "date": "2026-12-08T00:40:50.000Z",
+     "text": "Vom Wirtschaftswunder zum Wortbruch: Deutschlands Abstieg in 10 Minuten."
+    },
+    {
+     "title": "Ab 6 Uhr bei NIUS Live: Wird Siegmund erster AfD-Ministerpräsident?",
+     "url": "https://nius.de/nius-live/nius-live-wird-siegmund-erster-afd-ministerpraesident",
+     "date": "2026-12-07T23:41:53.000Z",
+     "text": "Wird Ulrich Siegmund Deutschlands erster AfD-Ministerpräsident? Am Dienstag blickt ganz Deutschland nach Sachsen-Anhalt. Und NIUS Live berichtet für Sie in Echtzeit."
+    },
     {
      "title": "Siegmund schon im ersten Wahlgang Ministerpräsident? Fast jeder Zweite rechnet damit!",
      "url": "https://nius.de/politik/siegmund-ministerpraesident-erster-wahlgang-umfrage",
@@ -945,42 +880,6 @@
      "url": "https://nius.de/guten-morgen-deutschland/brandmauer-groesster-feind-der-demokratie",
      "date": "2026-12-07T04:30:00.000Z",
      "text": "Kurz vor der historischen Wahl in Sachsen-Anhalt am Dienstag sei es noch einmal gesagt: Die Brandmauer zerstört die parlamentarische Demokratie. Sie verhindert, dass frei gewählte Parteien zusammenarbeiten, obwohl sie genau dafür ins Parlament gewählt wurden."
-    },
-    {
-     "title": "Gerichtsreporterin Gisela Friedrichsen: „Das ist für mich ein rein politischer Prozess“",
-     "url": "https://nius.de/interview/gerichtsreporterin-gisela-friedrichsen-das-ist-fuer-mich-ein-rein-politischer-prozess",
-     "date": "2026-12-07T04:00:02.000Z",
-     "text": "Gisela Friedrichsen gilt als die renommierteste Gerichtsreporterin Deutschlands. Sie verfolgt den Prozess um Prinz Reuß von Beginn an. Sie hält ihn für einen rein politischen Prozess, der dokumentieren soll, wie machtvoll der Staat „gegen Rechts“ durchgreift. NIUS hat ausführlich mit ihr darüber gesprochen."
-    },
-    {
-     "title": "NIUS Live Spezial zur Wahl: Noch 24 Stunden",
-     "url": "https://nius.de/nius-live/nius-live-spezial-zur-wahl-noch-24-stunden",
-     "date": "2026-12-07T01:00:05.000Z",
-     "text": "NIUS-Moderator Julian Reichelt begrüßt am 7. Dezember 2026 im NIUS Live-Studio seine Gäste: die stellvertretende NIUS-Chefredakteurin Pauline Voss, NIUS-Kolumnist Alexander Kissler, NIUS-Politikchef Ralf Schuler und Reporter-Legende Waldemar Hartmann."
-    },
-    {
-     "title": "Mélenchon macht Einschüchterung von Eltern und Großeltern zur Wahlkampfstrategie",
-     "url": "https://nius.de/analyse/melenchon-einschuechterung-eltern-grosseltern-wahlkampfstrategie",
-     "date": "2026-12-07T01:00:05.000Z",
-     "text": "Die linksextreme Bewegung des Präsidentschaftskandidaten Jean-Luc Mélenchon macht die Einschüchterung von Eltern und Großeltern zur Wahlkampfstrategie."
-    },
-    {
-     "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: CDU schickt Tamara Zieschang ins Rennen",
-     "url": "https://nius.de/politik/ministerpraesidentenwahl-in-sachsen-anhalt-cdu-schickt-tamara-zieschang-ins-rennen",
-     "date": "2026-12-06T20:21:23.000Z",
-     "text": "Zwei Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat der neue CDU-Landesvorstand die bisherige Beschlusslage geändert. Die Christdemokraten können nun einen eigenen Kandidaten für das Amt des Regierungschefs aufstellen. Das geht aus einem internen Mitgliederschreiben des neuen CDU-Landesvorsitzenden Sepp Müller vom Sonntag hervor."
-    },
-    {
-     "title": "Israels Ex-Armeechef Eisenkot meldet Regierungsbildung",
-     "url": "https://nius.de/ausland/israels-ex-armeechef-eisenkot-meldet-regierungsbildung",
-     "date": "2026-12-06T20:02:13.000Z",
-     "text": "Israels ehemaliger Generalstabschef Gadi Eisenkot hat sich nach eigenen Angaben auf die Bildung einer neuen Regierung verständigt. Kurz vor Ablauf der Frist informierte der Vorsitzende der Zentrumspartei Jaschar Staatspräsident Izchak Herzog über den erfolgreichen Abschluss der Koalitionsverhandlungen. Allerdings verfügt das Bündnis über keine eigene parlamentarische Mehrheit."
-    },
-    {
-     "title": "Die NIUS Live Weihnachtsshow am 21. und 22.12. in Stollberg: Seien Sie live dabei",
-     "url": "https://nius.de/nius-live/nius-live-weihnachtsshow-stollberg",
-     "date": "2026-12-06T19:24:32.000Z",
-     "text": "Am 21. und 22. Dezember sendet NIUS Live vor Publikum aus dem Bürgergarten Stollberg."
     }
    ]
   }
