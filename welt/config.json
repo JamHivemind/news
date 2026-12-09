@@ -86,8 +86,8 @@
       "focus": "Nur Ausland, Weltpolitik, Migration mit internationalem Bezug. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht."
     },
     {
-      "name": "Bild",
-      "url": "https://www.bild.de/rss-feeds/rss-16725492,feed=politik.bild.html",
+      "name": "Bild (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abild.de%20Politik%20OR%20Ausland&hl=de&gl=DE&ceid=DE:de",
       "type": "rss",
       "richtung": "rechts",
       "focus": "Nur Ausland und Weltpolitik, keine Boulevard- und Promi-Meldungen"
@@ -101,9 +101,10 @@
     },
     {
       "name": "Welt (Startseite)",
-      "url": "https://www.welt.de/feeds/section/politik.rss",
+      "url": "https://www.welt.de/feeds/latest.rss",
       "type": "rss",
-      "richtung": "rechts"
+      "richtung": "rechts",
+      "focus": "Nur Ausland, Weltpolitik und Wirtschaft"
     },
     {
       "name": "Apollo News",
@@ -148,7 +149,7 @@
     },
     {
       "name": "The Telegraph",
-      "url": "https://www.telegraph.co.uk/news/rss.xml",
+      "url": "https://news.google.com/rss/search?q=site%3Atelegraph.co.uk%20world&hl=en-GB&gl=GB&ceid=GB:en",
       "type": "rss",
       "richtung": "rechts",
       "focus": "Nur Weltpolitik und Ausland"
