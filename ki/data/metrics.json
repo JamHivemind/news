@@ -378,6 +378,10 @@
    [
     "2026-12-08",
     129.86
+   ],
+   [
+    "2026-12-09",
+    133.47
    ]
   ],
   "MSFT": [
@@ -636,6 +640,10 @@
    [
     "2026-12-08",
     476.88
+   ],
+   [
+    "2026-12-09",
+    460.98
    ]
   ],
   "GOOGL": [
@@ -894,6 +902,10 @@
    [
     "2026-12-08",
     284.55
+   ],
+   [
+    "2026-12-09",
+    283.49
    ]
   ],
   "META": [
@@ -1152,6 +1164,10 @@
    [
     "2026-12-08",
     660.62
+   ],
+   [
+    "2026-12-09",
+    652.43
    ]
   ]
  },
@@ -1164,41 +1180,41 @@
  "hf": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 7281,
+   "likes": 7336,
    "downloads": 185717,
    "task": "image-text-to-text"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 2846,
+   "likes": 2879,
    "downloads": 19657794,
    "task": "image-text-to-text"
   },
   {
    "id": "Amazon-FMR/Ergo",
-   "likes": 2809,
+   "likes": 2822,
    "downloads": 35188,
    "task": "text-generation"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 1909,
+   "likes": 1947,
    "downloads": 5282855,
    "task": "image-text-to-text"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 1163,
+   "likes": 1189,
    "downloads": 1597387,
    "task": "image-text-to-text"
   },
   {
    "id": "baidu/Unlimited-SVG",
-   "likes": 2899,
+   "likes": 2917,
    "downloads": 33180,
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-09T13:28:44.108Z",
+ "updated": "2026-12-09T16:07:51.098Z",
  "updatedDay": "2026-11-06"
 }
