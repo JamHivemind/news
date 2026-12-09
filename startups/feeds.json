@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T05:16:54.034Z",
+ "fetched": "2026-12-09T05:19:24.324Z",
  "hours": 48,
  "sources": [
   {
@@ -193,9 +193,17 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Axel Springers PREMIUM-GRUPPE beteiligt sich an KI-Startup scaile - Startbase",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnRmeHZFUTZmZUxNMFRtRVFrc0YtOXcwMVlfMEVhWldIT2NKWDhhME5icGZwZnViWmY1blBqMkN6a0dlcEhvaVczS0xaR3ZLLVJodVFxVnNIZ3dpWWlUQnNMXy00MGNuclYwaUVPT3JLVFVqeG5NS0NONVFzS0xZZGx3bktlTUxfd1dwZTFBQXowYWZ0bHAyYmdSV2c?oc=5",
+     "date": "2026-12-07T13:00:00.000Z",
+     "text": "Axel Springers PREMIUM-GRUPPE beteiligt sich an KI-Startup scaile Startbase",
+     "via": "Startbase"
+    }
+   ]
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
