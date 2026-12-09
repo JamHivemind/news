@@ -1,114 +1,25 @@
 {
-  "intro": "Heute stehen Sicherheit und Tempo im Mittelpunkt: OpenAI und Anthropic melden Schwachstellen in Verschlüsselung, und Anthropic-Chef Dario Amodei äußert sich zu einer möglichen KI-Pause.",
-  "top": [
-    {
-      "title": "OpenAI und Anthropic finden Schwachstellen in Internet-Verschlüsselung",
-      "text": "Forscher beider Firmen haben beim Testen noch unveröffentlichter Modelle unabhängig voneinander Schwächen in Kryptografie entdeckt, die für die Sicherheit im Internet wichtig ist. Beide veröffentlichten dazu eine gemeinsame Erklärung. Für Nutzer heißt das: KI hilft inzwischen auch beim Aufspüren von Sicherheitslücken, die dann gestopft werden müssen.",
-      "category": "Forschung & Deep Tech",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Metas KI-Agent Muse startet in Deutschland",
-      "text": "Muse ist ein persönlicher KI-Agent (ein Assistent, der Aufgaben selbstständig abarbeitet). Er ist ab sofort auch in Deutschland verfügbar. Wer Meta-Dienste nutzt, kann ihn ausprobieren und Alltagsaufgaben abgeben.",
-      "category": "KI im Alltag & Beruf",
-      "tipp": "Muse mit einer kleinen, unkritischen Aufgabe testen und prüfen, welche Daten er dafür braucht.",
-      "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html",
-      "source": "heise online"
-    },
-    {
-      "title": "Anthropic verschiebt nächstes Claude-Modell aus Sicherheitsgründen",
-      "text": "Laut Mashable hält Anthropic sein nächstes Claude-Modell zurück und nennt Sicherheitsbedenken. Zudem sagte Firmenchef Dario Amodei laut Reuters, die USA sollten KI-Entwicklung nur dann pausieren, wenn China das ebenfalls tut. Details zu den Bedenken liefern die Überschriften nicht.",
-      "category": "Claude & Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
-      "source": "Mashable"
-    }
-  ],
-  "entries": [
-    {
-      "title": "Mehr US-Firmen nennen KI als Grund für Entlassungen",
-      "summary": "Rund 21.000 gestrichene Stellen im November wurden laut Challenger-Bericht mit KI begründet, im Oktober waren es nur gut 1.200. Ob KI wirklich die Ursache ist, bleibt fraglich.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://the-decoder.de/immer-mehr-us-firmen-begruenden-entlassungen-mit-ki-doch-die-zahlen-koennten-truegen/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Cohere bringt neue Spracherkennungs-Modelle",
-      "summary": "Transcribe 2 und eine kleinere Nano-Version wandeln Sprache in Text um und sind offen verfügbar. Sie führen laut Bericht eine Bestenliste für offene Modelle an.",
-      "category": "Modelle & Releases",
-      "url": "https://the-decoder.de/cohere-transcribe-2-fuehrt-das-open-asr-leaderboard-bei-offenen-modellen-an/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Schriftart soll Texte für KI-Bots unlesbar machen",
-      "summary": "Die RMIT University in Australien hat „Sans AI“ entwickelt. Menschen lesen den Text normal, KI-Scraper (Programme, die Webseiten massenhaft auslesen) scheitern daran.",
-      "category": "Tools & Agenten",
-      "url": "https://the-decoder.de/sans-ai-gegen-scraping-neue-schriftart-macht-online-texte-fuer-ki-unlesbar/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Amodei: Investor drohte wegen KI-Gesetz",
-      "summary": "Anthropic-Chef Dario Amodei schildert „mafia-ähnliche“ Drohungen eines Investors im Jahr 2024. Es ging um die Haltung der Firma zu einem kalifornischen KI-Gesetz.",
-      "category": "Regulierung & Politik",
-      "url": "https://the-decoder.de/anthropic-ceo-amodei-berichtet-von-mafia-aehnlicher-drohung-eines-investors-wegen-moeglicher-anti-ki-regulierungen/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Nvidias geheimer Deal mit Peking half chinesischen KI-Labors",
-      "summary": "DeepSeek gibt an, 2024 für ein Spitzenmodell Technik genutzt zu haben, die unter einer geheimen Abmachung zwischen Nvidia und Chinas Regierung lief.",
-      "category": "Regulierung & Politik",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "KI-App-Baukasten Anything stellt den Betrieb ein",
-      "summary": "Das Start-up war ein Jahr nach einer 100-Millionen-Dollar-Bewertung am Ende. Kunden sollen zum Konkurrenten Replit wechseln.",
-      "category": "Business & Funding",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "OpenAI will Klagen nach Schulangriff abweisen lassen",
-      "summary": "Das Unternehmen bestreitet eine Verantwortung. Ein Richter lehnte kurz zuvor ab, ChatGPT-Gespräche unter Verschluss zu halten.",
-      "category": "Regulierung & Politik",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Nvidia, Microsoft und OpenAI wollen KI-Agenten vernetzen",
-      "summary": "Eine neue Initiative, auch von Notion unterstützt, soll KI-Agenten über Plattformgrenzen hinweg zusammenarbeiten lassen.",
-      "category": "Tools & Agenten",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "Apple könnte einen App Store für KI-Agenten bauen",
-      "summary": "Apple arbeitet daran, Siri zum Agenten zu machen, der Drittanbieter-Dienste nutzt. Ein eigener Store dafür wird laut Bericht erwogen.",
-      "category": "Tools & Agenten",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI"
-    },
-    {
-      "title": "OpenAIs Chefforscher: „Wir brauchen einen Haltepunkt“",
-      "summary": "Jakub Pachocki klingt im Gespräch mit MIT Technology Review besorgter als zuvor und fordert Grenzen für die weitere Entwicklung.",
-      "category": "Forschung & Deep Tech",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "Test: Putzroboter braucht noch viel Anleitung",
-      "summary": "Ein Reporter ließ Roboter von Tau Robotics seine Wohnung reinigen. Sie überhitzten und kippten Flaschen um; ohne menschliche Hilfe geht es noch nicht.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://t3n.de/news/roboter-wohnung-reinigte-schief-1772384",
-      "source": "t3n"
-    },
-    {
-      "title": "Suno führt neues Label für KI-Musik ein",
-      "summary": "Das Label soll neu definieren, was als KI-generiert gilt. Es sagt nicht aus, dass KI kaum oder gar nicht beteiligt war.",
-      "category": "Tools & Agenten",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch AI"
-    }
-  ],
-  "date": "2026-12-08"
+"date":"2026-12-09",
+"intro":"Der Tag steht im Zeichen von Sicherheit und Bildern: Anthropic sperrt Claude für das Knacken von Verschlüsselung, Google bringt mit Nano Banana 3 ein neues Bildmodell.",
+"top":[
+{"title":"Anthropic verbietet Claude das Knacken von Verschlüsselung","text":"Anthropic hat seine Nutzungsregeln verschärft. Claude darf nicht mehr dafür genutzt werden, neue Methoden zum Brechen weit verbreiteter Verschlüsselung zu entwickeln. Hintergrund sind Berichte über eine per KI entdeckte Schwachstelle. Für normale Nutzer ändert sich nichts, für Sicherheitsforscher gelten engere Grenzen.","url":"https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/","source":"The Decoder","category":"Claude & Anthropic"},
+{"title":"Google zeigt Nano Banana 3: Bilder in Ebenen bearbeiten","text":"Googles neues Bildmodell zerlegt fertige Motive in bearbeitbare Ebenen, ähnlich wie bei Photoshop. Es kommt in die Gemini-App und in die Google-Suche. Nutzer können Bilder in mehreren Schritten verfeinern und eigenen Stil übernehmen lassen.","url":"https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/","source":"The Decoder","category":"Modelle & Releases","tipp":"In der Gemini-App lässt sich Nano Banana 3 ausprobieren, etwa um ein eigenes Foto in Ebenen zu zerlegen und den Hintergrund auszutauschen."},
+{"title":"Microsoft-Präsident: Menschheit hat Kontrolle über KI verloren","text":"Microsoft-Präsident Brad Smith warnte in Washington, die Menschheit habe die Kontrolle über KI kollektiv verloren. Er forderte, jetzt gegenzusteuern. Die Aussage zeigt, wie stark die Debatte um KI-Sicherheit auch Konzerne erreicht, die selbst KI verkaufen.","url":"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety","source":"The Verge AI","category":"Regulierung & Politik"}
+],
+"entries":[
+{"title":"Canva startet KI-Assistent Cora","summary":"Canva bringt den Assistenten Cora, der über die ganze Plattform hinweg Designs erstellen kann. Das Unternehmen reagiert damit auf Entlassungen und langsameres Wachstum.","url":"https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch","source":"The Verge AI","category":"Tools & Agenten"},
+{"title":"OpenAI koordiniert Reaktion auf Sicherheitslücken mit Codex","summary":"OpenAI beschreibt, wie der Coding-Agent Codex hilft, Schwachstellen in Software einzuschätzen und Abwehr zu testen, bevor Updates da sind.","url":"https://openai.com/index/vulnerability-response-with-ai","source":"OpenAI News","category":"Tools & Agenten"},
+{"title":"OpenAI, Microsoft und Nvidia wollen Standards für KI-Agenten","summary":"Mehrere Firmen wollen erreichen, dass KI-Agenten gelernten Kontext untereinander austauschen können. Das soll den Wechsel zwischen Anbietern erleichtern.","url":"https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html","source":"heise online","category":"Tools & Agenten"},
+{"title":"Anthropic: Erst prüfen, ob einfacher Code reicht","summary":"Anthropic rät Firmen in einem Leitfaden, vor einem KI-Agenten zu prüfen, ob normaler Programmcode die Aufgabe löst. Ein Prototyp sei schnell gebaut, der Betrieb aber aufwendig.","url":"https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/","source":"The Decoder","category":"KI im Alltag & Beruf"},
+{"title":"WhatsApp soll Betrugsversuche per KI erkennen","summary":"WhatsApp will Betrugsnachrichten mit einem KI-Modell direkt auf dem Smartphone erkennen. Die Analyse läuft laut Unternehmen nur auf dem Gerät.","url":"https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html","source":"heise online","category":"KI im Alltag & Beruf"},
+{"title":"Nothing Ear Note: Kopfhörer als Meeting-Rekorder","summary":"Nothing bringt Kopfhörer, die Gespräche aufnehmen und per KI zusammenfassen. Solche Geräte gelten als einer der wenigen KI-Gadget-Hits.","url":"https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones","source":"The Verge AI","category":"KI im Alltag & Beruf"},
+{"title":"Neue KI-Karte: Pokémon-Go-Macher zeigt Vega","summary":"Niantic Spatial hat Vega vorgestellt. Das Modell baut aus Fotos und Sensordaten schneller als bisher eine genaue 3D-Karte der Umgebung.","url":"https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/","source":"MIT Technology Review","category":"Forschung & Deep Tech"},
+{"title":"New York Times verklagt SpaceX wegen Grok","summary":"Die Zeitung wirft SpaceX vor, Artikel ohne Erlaubnis zum Training und Betrieb des Chatbots Grok genutzt zu haben.","url":"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright","source":"The Verge AI","category":"Regulierung & Politik"},
+{"title":"USA klagen wegen Schmuggels von Nvidia-Chips nach China an","summary":"Drei Männer sollen KI-Chips von Nvidia an der Exportkontrolle vorbei verkauft haben. Die Ermittler nennen die Firma Megaspeed.","url":"https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj","source":"The Verge AI","category":"Regulierung & Politik"},
+{"title":"Bafin: Banken sollen sich auf Quantencomputer vorbereiten","summary":"Die Finanzaufsicht fordert Banken auf, ihre IT rechtzeitig auf quantensichere Verschlüsselung umzustellen. Künftige Quantencomputer könnten heutige Verfahren knacken.","url":"https://t3n.de/news/quantencomputer-bedrohen-banken-bafin-fordert-schnelles-handeln-1777448","source":"t3n","category":"Regulierung & Politik"},
+{"title":"Black Forest Labs bringt erstes Sprachmodell","summary":"Das deutsche KI-Unternehmen, bekannt für Bildmodelle, hat mit Flung ein Sprachmodell vorgestellt, das technisch einen anderen Weg geht.","url":"https://t3n.de/news/black-forest-labs-flung-1777441","source":"t3n","category":"Modelle & Releases"},
+{"title":"Concept sammelt 18 Millionen Dollar für KI-Kollegen","summary":"Das Start-up will KI-Agenten beibringen, Ziele und Rolle in einem Unternehmen zu verstehen, wie ein neuer Mitarbeiter.","url":"https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/","source":"TechCrunch AI","category":"Business & Funding"},
+{"title":"Tencent: Offenes KI-Modell löst 52 Mathe-Probleme","summary":"Tencent will zeigen, dass mathematische Entdeckungen auch mit frei verfügbaren Modellen und kleinem Budget möglich sind.","url":"https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html","source":"heise online","category":"Forschung & Deep Tech"},
+{"title":"KI überzeugt besser als Profis beim Spendensammeln","summary":"Das britische AI Security Institute zieht Bilanz: Sprachmodelle waren in Studien mit über 80.000 Teilnehmenden überzeugender als erfahrene Menschen.","url":"https://the-decoder.de/ki-systeme-sammeln-mehr-spenden-und-unterschriften-als-erfahrene-profis/","source":"The Decoder","category":"Forschung & Deep Tech"}
+]
 }
