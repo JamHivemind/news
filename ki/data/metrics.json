@@ -124,10 +124,6 @@
  "stocks": {
   "NVDA": [
    [
-    "2026-09-09",
-    223.67
-   ],
-   [
     "2026-09-10",
     218.36
    ],
@@ -381,14 +377,10 @@
    ],
    [
     "2026-12-09",
-    133.47
+    132.82
    ]
   ],
   "MSFT": [
-   [
-    "2026-09-09",
-    491.65
-   ],
    [
     "2026-09-10",
     492.44
@@ -643,14 +635,10 @@
    ],
    [
     "2026-12-09",
-    460.98
+    457.89
    ]
   ],
   "GOOGL": [
-   [
-    "2026-09-09",
-    330.65
-   ],
    [
     "2026-09-10",
     332.6
@@ -905,14 +893,10 @@
    ],
    [
     "2026-12-09",
-    283.49
+    282.54
    ]
   ],
   "META": [
-   [
-    "2026-09-09",
-    653.69
-   ],
    [
     "2026-09-10",
     644.38
@@ -1167,7 +1151,7 @@
    ],
    [
     "2026-12-09",
-    652.43
+    651.17
    ]
   ]
  },
@@ -1180,41 +1164,41 @@
  "hf": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 7336,
+   "likes": 7485,
    "downloads": 185717,
    "task": "image-text-to-text"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 2879,
+   "likes": 2999,
    "downloads": 19657794,
    "task": "image-text-to-text"
   },
   {
-   "id": "Amazon-FMR/Ergo",
-   "likes": 2822,
-   "downloads": 35188,
-   "task": "text-generation"
-  },
-  {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 1947,
+   "likes": 2052,
    "downloads": 5282855,
    "task": "image-text-to-text"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 1189,
+   "likes": 1280,
    "downloads": 1597387,
    "task": "image-text-to-text"
   },
   {
    "id": "baidu/Unlimited-SVG",
-   "likes": 2917,
+   "likes": 2977,
    "downloads": 33180,
    "task": "image-text-to-text"
+  },
+  {
+   "id": "Amazon-FMR/Ergo",
+   "likes": 2872,
+   "downloads": 35188,
+   "task": "text-generation"
   }
  ],
- "updated": "2026-12-09T16:07:51.098Z",
+ "updated": "2026-12-09T22:42:34.670Z",
  "updatedDay": "2026-11-06"
 }
