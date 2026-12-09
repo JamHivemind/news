@@ -114,6 +114,11 @@
    "cs.AI": 224,
    "cs.LG": 304,
    "cs.CL": 133
+  },
+  "2026-12-09": {
+   "cs.AI": 126,
+   "cs.LG": 146,
+   "cs.CL": 80
   }
  },
  "stocks": {
@@ -1159,7 +1164,7 @@
  "hf": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 7098,
+   "likes": 7100,
    "downloads": 155467,
    "task": "image-text-to-text"
   },
@@ -1183,7 +1188,7 @@
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 1106,
+   "likes": 1107,
    "downloads": 951905,
    "task": "image-text-to-text"
   },
@@ -1194,6 +1199,6 @@
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-09T05:20:04.289Z",
+ "updated": "2026-12-09T05:22:27.655Z",
  "updatedDay": "2026-11-06"
 }
