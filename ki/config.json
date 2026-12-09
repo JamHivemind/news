@@ -5,7 +5,7 @@
   "description": "Die wichtigsten Neuigkeiten aus der KI-Welt, jeden Morgen kurz auf Deutsch",
   "leser": "Berufstätige, die KI nutzen oder verstehen wollen, aber keine Entwickler oder Forscher sind",
   "ton": "Fachbegriffe wie Modellnamen, \"Agent\" oder \"Open Source\" bleiben englisch, werden beim ersten Auftreten aber in wenigen Wörtern erklärt (z. B. \"Benchmark (ein Leistungstest)\"). Keine Zahlenkolonnen: Benchmark-Werte, Parameterzahlen und Preise nur mit Einordnung.",
-  "schwerpunkt": "Nur echte Neuigkeiten: neue Modelle, Funktionen, Tools, große Deals, Gesetze, wichtige Studien, spürbare Folgen für Arbeit und Alltag. Keine reinen Entwickler-Details. Meldungen aus mindestens 6 verschiedenen Quellen. Bei Doppelten den Hersteller-Blog vor der Nachrichtenseite vor dem Digest verlinken, deutsche Quelle bevorzugen, wenn gleichwertig. Bei Google-News-Einträgen von anthropic.com als Quelle \"Anthropic News\" angeben. KI-Sicherheit und KI-Regulierung (Aufrufe großer Konzerne, Gesetzentwürfe, Prüfpflichten, Vorfälle) immer aufnehmen, bevorzugt mit Primärquelle (z. B. Microsoft On the Issues, Anthropic, OpenAI). Praxis-Tipps hier bis zu 3 am Tag, nur wenn es wirklich etwas zum Ausprobieren gibt.",
+  "schwerpunkt": "Nur echte Neuigkeiten: neue Modelle, Funktionen, Tools, große Deals, Gesetze, wichtige Studien, spürbare Folgen für Arbeit und Alltag. Keine reinen Entwickler-Details. Meldungen aus mindestens 10 verschiedenen Quellen. Bei Doppelten den Hersteller-Blog vor der Nachrichtenseite vor dem Digest verlinken, deutsche Quelle bevorzugen, wenn gleichwertig. Bei Google-News-Einträgen von anthropic.com als Quelle \"Anthropic News\" angeben. KI-Sicherheit und KI-Regulierung (Aufrufe großer Konzerne, Gesetzentwürfe, Prüfpflichten, Vorfälle) immer aufnehmen, bevorzugt mit Primärquelle (z. B. Microsoft On the Issues, Anthropic, OpenAI). Praxis-Tipps hier bis zu 3 am Tag, nur wenn es wirklich etwas zum Ausprobieren gibt.",
   "categories": [
     "Modelle & Releases",
     "Claude & Anthropic",
@@ -101,6 +101,78 @@
       "type": "gmail",
       "query": "from:impossible-founders.com newer_than:3d",
       "focus": "Deep-Tech-Briefing aus Hamburg (alle zwei Wochen). Nur Inhalte mit KI- oder Deep-Tech-Bezug, Rubrik Forschung & Deep Tech. Link nur auf öffentliche Seiten, nie auf Links aus der Mail."
+    },
+    {
+      "name": "Microsoft On the Issues",
+      "url": "https://blogs.microsoft.com/on-the-issues/feed/",
+      "type": "rss",
+      "focus": "Nur KI-Themen: Sicherheit, Regulierung, Gesellschaft"
+    },
+    {
+      "name": "Wired AI",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "type": "rss",
+      "focus": "KI in Gesellschaft, Kultur, Politik"
+    },
+    {
+      "name": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/feed/",
+      "type": "rss",
+      "focus": "Einordnung, Technik verständlich erklärt"
+    },
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "type": "rss",
+      "focus": "Nur wichtige KI-Hardware- und Partnerschaftsmeldungen"
+    },
+    {
+      "name": "Spiegel Netzwelt",
+      "url": "https://www.spiegel.de/netzwelt/index.rss",
+      "type": "rss",
+      "focus": "Nur Meldungen mit KI-Bezug"
+    },
+    {
+      "name": "netzpolitik.org",
+      "url": "https://netzpolitik.org/feed/",
+      "type": "rss",
+      "focus": "Nur KI, Überwachung, EU-Regulierung"
+    },
+    {
+      "name": "Golem",
+      "url": "https://rss.golem.de/rss.php?feed=RSS2.0",
+      "type": "rss",
+      "focus": "Nur Meldungen mit KI-Bezug"
+    },
+    {
+      "name": "Handelsblatt Tech",
+      "url": "https://www.handelsblatt.com/contentexport/feed/technologie",
+      "type": "rss",
+      "focus": "Nur KI mit Wirtschaftsbezug"
+    },
+    {
+      "name": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "type": "rss",
+      "focus": "Wöchentliche Einordnung von Forschung, nur wenn verständlich"
+    },
+    {
+      "name": "Reuters KI (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22artificial+intelligence%22+site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "rss",
+      "focus": "Deals, Regulierung, Unternehmen. Als Quelle Reuters angeben"
+    },
+    {
+      "name": "KI-Sicherheit & Regulierung (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22AI+safety%22+OR+%22AI+regulation%22+OR+%22KI-Regulierung%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "rss",
+      "focus": "Aufrufe, Gesetzentwürfe, Prüfpflichten, Vorfälle; Primärquelle bevorzugen"
+    },
+    {
+      "name": "Mistral & europäische KI (Google News)",
+      "url": "https://news.google.com/rss/search?q=Mistral+AI+OR+%22Aleph+Alpha%22+OR+%22Black+Forest+Labs%22+when:3d&hl=en-US&gl=US&ceid=US:en",
+      "type": "rss",
+      "focus": "Europäische KI-Anbieter"
     }
   ],
   "entities": [
