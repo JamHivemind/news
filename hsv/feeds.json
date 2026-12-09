@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T05:21:12.253Z",
+ "fetched": "2026-12-09T05:23:31.118Z",
  "hours": 48,
  "sources": [
   {
@@ -16,9 +16,59 @@
   },
   {
    "name": "kicker (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur HSV-Meldungen. Doppelte mit dem direkten kicker-Feed nur einmal.",
+   "ok": true,
+   "items": [
+    {
+     "title": "\"Diese Phase macht total Spaß\": Polzin punktet mit Pragmatismus - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLW14aUVlWjlEdFpIWjA3Y2UxNVl6emEwamRuRTg0WkViTnRmalZ0d0poc0NyVkg2MW5nNDg0WEF3cXhLRDlqNDgwNDd6MEVOb2VHRG5OVkhOV20yamhKWFo0UFhuN3Z6MW9uX3NDR294cXBJZml0Ni1SN1BFd1lpV0c2YlVZd0QyeHNoTlBNbEtPRURmdWhsTUdGOF9td3F3?oc=5",
+     "date": "2026-12-07T19:30:00.000Z",
+     "text": "\"Diese Phase macht total Spaß\": Polzin punktet mit Pragmatismus Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "(k+) Kimmich und Medina: Die Strafen sind angemessen - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX1RGbFlkeXo1X09BZ3BtWHVMcUNSVEdzWURCNFVhdUNublUtX3dBd0UyNXk1RU0zUHExUlMzRVUwU3ZuRDc0ZlJrcE9xaEVHZzNGTjZ4V21CMVNKbWRneG91WjJXa29fT2ZsMFU4bGpUUHdKLUpvUDg2THh3YUlCOGJiTnY1QW1mVDVDYw?oc=5",
+     "date": "2026-12-07T07:34:12.000Z",
+     "text": "(k+) Kimmich und Medina: Die Strafen sind angemessen Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "(k+) Die Chance ihres Lebens: Welche Perspektiven haben die Bayern-Talente wirklich? - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXkzZm53azhxblM4aUdJZHkxQl9DNndKdHBCRGhiOUJWMGh2Rl9OY1BpM1Y1NWFySXdRTnZZV2dqaGlwNHJtczl5dVdBWWNUYUowRGV6NFdpN2JQdjdFQmpfUXhIT0t2ODRSZmt1Nk9wSkd0a2xsVzBDVnlYVVVWVTVER09DdTNDTVZhdHpoWm5MbmRXVnRnWnMwcTIwS2h6ejE5aFNGODZCQWQxSmlydC1EaG5yUQ?oc=5",
+     "date": "2026-12-07T13:28:15.000Z",
+     "text": "(k+) Die Chance ihres Lebens: Welche Perspektiven haben die Bayern-Talente wirklich? Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "FC Bayern: Bei Sacha Boey bleiben große Zweifel - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JU1lpMF9IM2xrVlF3d09sNWtxT3JlQlZhR2lMa3dLMVZvRnZyNlBmNjRZMHlHYWVDbEhUa1FOMm42TmRNQWx4MGdBQ1QtbWt1VS15VHlhQzhMRG9SbkR0MGVuZnlHT3Fvcjh6ZmdkVHcyblN4dEdCdQ?oc=5",
+     "date": "2026-12-08T08:12:26.000Z",
+     "text": "FC Bayern: Bei Sacha Boey bleiben große Zweifel Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Stuttgarter Kickers holen auf: Warum zu viele Gedanken nicht hilfreich sind - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblh5U29TZjhDWWM0WjRSMjlhNEhSNmpEQnJVM21GVE1qNnBPSURaTjNWNTZESVJvbmI0X2Z4R2xWb2JCVFZHZVpIT3Z5WXJaT3V5Z3JJbnhQa1hWaEJtc2NsLWVWYVJnUFZsVnFvNms4S0x0eWlUQkNfdmdENzRTcGhxT0Ewb21sYmlWRTctemw0cjkyMEhpSnVtM3ZTQ0xjdmhGcEgzWTZSSjczdlpwcHpn?oc=5",
+     "date": "2026-12-08T08:39:42.000Z",
+     "text": "Stuttgarter Kickers holen auf: Warum zu viele Gedanken nicht hilfreich sind Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Bregerie lobt die Stimmung beim Lübecker Stadtderby: \"Wir haben das erhofft\" - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPakMyZnM1amhrMDRja3E2REhnM0QyUjUxeDc0dk9mUHQyM3c5MVhmMEgzS0Z5cHE0c2JGaklja1FLdDRPendGcFRDU1RnSGFiM0NxMWM4aFZxQjBXLVVaSlVqWVRWRnpSUm5VU2NrSnlMQWJIcEd0WThGY0J6TzcwSW1GOE1kSW8tRkZMZ2htMzFMRVJRYnkyRFN6X2lpbFdJUk4yay16WDkzY2k4TjNRWUlB?oc=5",
+     "date": "2026-12-07T12:49:48.000Z",
+     "text": "Bregerie lobt die Stimmung beim Lübecker Stadtderby: \"Wir haben das erhofft\" Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Sportnachrichten | Alle Fußball & Sport News | Live-Ticker & Ergebnisse - kicker - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBpclltRllsUllJdDhUQlcwcFJrWlozYUhINnlnUFlYN0Q2Ym03NGZVcFpqQzBoVEhrRnc?oc=5",
+     "date": "2026-12-08T23:16:17.000Z",
+     "text": "Sportnachrichten | Alle Fußball & Sport News | Live-Ticker & Ergebnisse - kicker Kicker",
+     "via": "Kicker"
+    }
+   ]
   },
   {
    "name": "Hamburger Abendblatt (Google News)",
@@ -278,6 +328,13 @@
      "via": "MOPO"
     },
     {
+     "title": "„Hau ab, verschwinde!“ Kabinen-Zoff nach HSV-Sieg in Berlin – Polzin muss schlichten - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1FVQTNOWXpIUFFURHV3Q1JGbm11bm0zbFBldmt3M0pMMVZsYzJJbENwRmRvN1pKdl90d0tOYUdwcnpLbDBWcUtkZVpaaHlyS0dEMmVhZlhLMmFXRHVBbTcyX1B2VEpMbEJjYXJ2dEpUczdOYl9PMzdMcms0MlJWdEwzTEIwRlFNWWstMmFneElRY1ozcUplQWY1cndmeTdsR3Q2MU9GdmFzNlNHZmRLVDdhUzNXaWs?oc=5",
+     "date": "2026-12-07T09:03:00.000Z",
+     "text": "„Hau ab, verschwinde!“ Kabinen-Zoff nach HSV-Sieg in Berlin – Polzin muss schlichten MOPO",
+     "via": "MOPO"
+    },
+    {
      "title": "Chance für alle Fans! HSV startet freien Ticket-Verkauf - MOPO",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQUpTNTZRQ3pKbmJNYVRvc3M4SHBxZktlT0p6RWhTX0lBNHVjNmtvVnpCM2QwekdzV2N3VXMxOHpoWVZ2RUJmeTJPVDJOdF9IX3daekc3MDl6UGlYU21iME5hTXRHZzdtME5hemxPWGhlR1k5VUtTSk5HR0R3N3ZkUl9WM3l5cnFhc3BoT1dNcWliRmNzN244RTdNWTdacTFYZkV6aktyWFpGUEVsa0JOMjVYVzBQQ282?oc=5",
      "date": "2026-12-08T05:51:00.000Z",
@@ -285,11 +342,11 @@
      "via": "MOPO"
     },
     {
-     "title": "„Hau ab, verschwinde!“ Kabinen-Zoff nach HSV-Sieg in Berlin – Polzin muss schlichten - MOPO",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1FVQTNOWXpIUFFURHV3Q1JGbm11bm0zbFBldmt3M0pMMVZsYzJJbENwRmRvN1pKdl90d0tOYUdwcnpLbDBWcUtkZVpaaHlyS0dEMmVhZlhLMmFXRHVBbTcyX1B2VEpMbEJjYXJ2dEpUczdOYl9PMzdMcms0MlJWdEwzTEIwRlFNWWstMmFneElRY1ozcUplQWY1cndmeTdsR3Q2MU9GdmFzNlNHZmRLVDdhUzNXaWs?oc=5",
-     "date": "2026-12-07T09:03:00.000Z",
-     "text": "„Hau ab, verschwinde!“ Kabinen-Zoff nach HSV-Sieg in Berlin – Polzin muss schlichten MOPO",
-     "via": "MOPO"
+     "title": "Am Fernseher: Ein HSV-Star schaute sich Schalke ganz genau an - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnFUMVcxUzZBX285VWlVTzYxVnlkWU1IRmQyZXdiOTNjVjVYcjlUV095WjVNVWFiRWtQc2JGY3BxWWk1bkZiZ0JGTlhxWWFZeV9fQ25OX0tyeVB0LUh6andtOENMV0dLaU5WSmFQbVlpU3czOFFnTXpkMXh2WXNDc1I0X2YxQUtYRDNPZ3o5aWhHNF9pbWZqaEEtWWtYdEE?oc=5",
+     "date": "2026-12-08T19:41:01.000Z",
+     "text": "Am Fernseher: Ein HSV-Star schaute sich Schalke ganz genau an HSV24",
+     "via": "HSV24"
     },
     {
      "title": "Zwei heiße HSV-Personalien: Einer soll gehen – beim anderen ist alles offen - MOPO",
@@ -306,10 +363,17 @@
      "via": "MOPO"
     },
     {
-     "title": "Am Fernseher: Ein HSV-Star schaute sich Schalke ganz genau an - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnFUMVcxUzZBX285VWlVTzYxVnlkWU1IRmQyZXdiOTNjVjVYcjlUV095WjVNVWFiRWtQc2JGY3BxWWk1bkZiZ0JGTlhxWWFZeV9fQ25OX0tyeVB0LUh6andtOENMV0dLaU5WSmFQbVlpU3czOFFnTXpkMXh2WXNDc1I0X2YxQUtYRDNPZ3o5aWhHNF9pbWZqaEEtWWtYdEE?oc=5",
-     "date": "2026-12-08T19:41:01.000Z",
-     "text": "Am Fernseher: Ein HSV-Star schaute sich Schalke ganz genau an HSV24",
+     "title": "Vor Schalke-Spiel: Neue HSV-Sorgen nach dem Training - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQajU0aW13dm1mMFByMklXQ0MxYUJfenJjdjN0WlFQNFdHWk5sci0xSV9IMXF3aTVBQlc5OWV1VWt1blhTVE4ya1BUc0l3U1JUT2NRMHlqMlJVVU5ENFNOaHFITkhybGlKOFRjdjBxcXNRbjRwNHU3TTFoNnoteUpuQ3N2X2dUVURIeEswOWotSGNfRzQ?oc=5",
+     "date": "2026-12-08T15:59:00.000Z",
+     "text": "Vor Schalke-Spiel: Neue HSV-Sorgen nach dem Training HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Transfers im Winter? So bereitet sich der HSV vor - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXhJRDhsTm5vcnBhVVVpWWcwNmpnb1JuTS1RNm12aU96UVMtMEpzcVpPS2JtdDZwb2ZlQ0xYYVNGU2VHZHFIWWRMQm5SbnBZTW84cVhoOHNxXzhNT01jZlNBR2wxNUFuWUxreklhZGl5UG9pTjFjZVBHWXY3Z0NYVjdZaFVieEt5enBIZ3Iwbw?oc=5",
+     "date": "2026-12-08T12:31:00.000Z",
+     "text": "Transfers im Winter? So bereitet sich der HSV vor HSV24",
      "via": "HSV24"
     },
     {
@@ -320,18 +384,53 @@
      "via": "MOPO"
     },
     {
+     "title": "Nach Vorlagen: HSV-Profi zählt zu den Top 5 der Bundesliga - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUlNsblNlRkl4UnlYcmRTSjhSZ3RvQkZ6bUc4dzFwMDRLanFVSV9ud09HTDZIUnRRSkg2S3JBRlQ3elhTQUlZb3lzazZuOXAzZF8yTno5cE1tc0ZPYUpiRVBHYTRVVllPdXhRN29lTXlYd2tmSG96Wm9UYWNldXcyek9aZzBYUHFxTWRaQzdCcTBTMVVheVNmSzA1aHI?oc=5",
+     "date": "2026-12-08T18:33:00.000Z",
+     "text": "Nach Vorlagen: HSV-Profi zählt zu den Top 5 der Bundesliga HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Schon 13 Tore! HSV-Toptalent (16) ist nicht zu stoppen - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVVxRlZXVVQzVDZsYjQ1QzZkYXdCNm5obG02Z0tIczNiN3JEbjF5eDVkdVhqU3k5ZDR2OVdMREFXV3ZRYnA0bFVuVHRjSzJtWUJ2NDZZNHE1MTlVVk15VzdFZ0t4cnlMVnYwQk16cFA5eE5hbEQ0WmVod1oydEtuM29ZbHp5MHU2djkydVNtbU5YZ2M?oc=5",
+     "date": "2026-12-08T13:38:00.000Z",
+     "text": "Schon 13 Tore! HSV-Toptalent (16) ist nicht zu stoppen HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "„Das reicht nicht“: Klare Ansage vor HSV-Spiel gegen Schalke - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkdQd1FFX2dOS3FWZGpEODNLNkdKQTI5OXpCVXlleEpFcmtwYlQ4blRpd0ZqVk1rdVhWeDFpWXVtSU9CNXJoekZxWHN2N0llYVUxSHRwWXdaSU01cXZxOTFZVVB5NmRLYmxlTnJaV1IwbkRIRV9tTXg2QjJEX0I1U2xJcVIwMmpYdGlKUVdBVW4td3l0LVhETWRiTQ?oc=5",
+     "date": "2026-12-08T20:48:00.000Z",
+     "text": "„Das reicht nicht“: Klare Ansage vor HSV-Spiel gegen Schalke HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Hoffenheim-Profi wird vom HSV gewürdigt – das steckt dahinter - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVndZVFNKQTR2QkFsNlk3MHY4MG94SHRfMXA1czhoZ3poTDYxNUdEaWVHUU4wWndKanNoeHBteG9uMUI4WldSeTFpcGVJWjRJRWttMEgxcWZuN19QMF9FM2ZXRGFDU0ZYQXNlYUVpSlUzRWFwWVEtNG41dEFJVlBfcmdjUHZQVTgzWFZqRXRfQjVyTlNJZXh4aU1kOUsyYzA?oc=5",
+     "date": "2026-12-08T10:21:00.000Z",
+     "text": "Hoffenheim-Profi wird vom HSV gewürdigt – das steckt dahinter HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Wird dieser HSV-Profi im Winter verliehen? Vier Klubs sollen Interesse haben - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNam4wN0M4OEU0QWMyRnV6RWlVQUVTeVZ1dmh4aW9MdkpfcW92elVPUi1NSGxvM3lqRGlDMDBpU01MMVNpd3diTHpJbTM0RjlsamxtV19zS3RrMXU2bktaalMzVFNKUVRrM1dGR29sN1RHQU93aVdVNWVMMldvZ2d5X2liNWItdEpYbjJOTVZjSDNDS3Fod0hXaFBBdjN0dGplY2VF?oc=5",
+     "date": "2026-12-08T14:45:00.000Z",
+     "text": "Wird dieser HSV-Profi im Winter verliehen? Vier Klubs sollen Interesse haben HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Als besonderes Highlight: HSV gegen Schalke läuft im Free-TV! - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5UklGRkNxTU43Sm91SS1DUXVobHE1Ui0wTmdDY2ZKVDM3dEZZbWhLMl9hQjRZVzhUa3ZKQ3BRYWtsWnVqdDM4T3ZOajdSdWlrT3NqemhCZk9QcnJzb3NmRWtiZTUtS1M2TlhSa3ByQmtsYW5IdDB6N2pKQVBCZw?oc=5",
+     "date": "2026-12-08T07:04:00.000Z",
+     "text": "Als besonderes Highlight: HSV gegen Schalke läuft im Free-TV! HSV24",
+     "via": "HSV24"
+    },
+    {
      "title": "Vor HSV-Spiel: Krisensitzung auf Schalke! Muslic in Gefahr? - MOPO",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaWJON3FQZUNvaXJ3aHJBbVMwUnZTblpDVy1zWVpKSW5jYVZPWEo0T3hjQWVnbzE1QUVzOGdlY0JzcnYtZUhSV2JsUFlXRWtYSVFwZ1c1bFlydGNqTlV2Ym83VlBKbmNZdDRBNElNMHpWa1lRdG5hMkhJTU55UlpUQ3ZtU214MGpWMG9vNzZxd1NmUVRHS0hCampXeEJYLTdHLVptc2djc2xfVG9rZUNmdzYwQjY5emUw?oc=5",
      "date": "2026-12-07T11:54:00.000Z",
      "text": "Vor HSV-Spiel: Krisensitzung auf Schalke! Muslic in Gefahr? MOPO",
      "via": "MOPO"
-    },
-    {
-     "title": "Vor Schalke-Spiel: Neue HSV-Sorgen nach dem Training - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQajU0aW13dm1mMFByMklXQ0MxYUJfenJjdjN0WlFQNFdHWk5sci0xSV9IMXF3aTVBQlc5OWV1VWt1blhTVE4ya1BUc0l3U1JUT2NRMHlqMlJVVU5ENFNOaHFITkhybGlKOFRjdjBxcXNRbjRwNHU3TTFoNnoteUpuQ3N2X2dUVURIeEswOWotSGNfRzQ?oc=5",
-     "date": "2026-12-08T15:59:00.000Z",
-     "text": "Vor Schalke-Spiel: Neue HSV-Sorgen nach dem Training HSV24",
-     "via": "HSV24"
     },
     {
      "title": "Transfer-Frage: Reagiert der HSV auf das Sturm-Problem? - MOPO",
@@ -355,52 +454,10 @@
      "via": "MOPO"
     },
     {
-     "title": "Transfers im Winter? So bereitet sich der HSV vor - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXhJRDhsTm5vcnBhVVVpWWcwNmpnb1JuTS1RNm12aU96UVMtMEpzcVpPS2JtdDZwb2ZlQ0xYYVNGU2VHZHFIWWRMQm5SbnBZTW84cVhoOHNxXzhNT01jZlNBR2wxNUFuWUxreklhZGl5UG9pTjFjZVBHWXY3Z0NYVjdZaFVieEt5enBIZ3Iwbw?oc=5",
-     "date": "2026-12-08T12:31:00.000Z",
-     "text": "Transfers im Winter? So bereitet sich der HSV vor HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Schon 13 Tore! HSV-Toptalent (16) ist nicht zu stoppen - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVVxRlZXVVQzVDZsYjQ1QzZkYXdCNm5obG02Z0tIczNiN3JEbjF5eDVkdVhqU3k5ZDR2OVdMREFXV3ZRYnA0bFVuVHRjSzJtWUJ2NDZZNHE1MTlVVk15VzdFZ0t4cnlMVnYwQk16cFA5eE5hbEQ0WmVod1oydEtuM29ZbHp5MHU2djkydVNtbU5YZ2M?oc=5",
-     "date": "2026-12-08T13:38:00.000Z",
-     "text": "Schon 13 Tore! HSV-Toptalent (16) ist nicht zu stoppen HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Nach Vorlagen: HSV-Profi zählt zu den Top 5 der Bundesliga - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUlNsblNlRkl4UnlYcmRTSjhSZ3RvQkZ6bUc4dzFwMDRLanFVSV9ud09HTDZIUnRRSkg2S3JBRlQ3elhTQUlZb3lzazZuOXAzZF8yTno5cE1tc0ZPYUpiRVBHYTRVVllPdXhRN29lTXlYd2tmSG96Wm9UYWNldXcyek9aZzBYUHFxTWRaQzdCcTBTMVVheVNmSzA1aHI?oc=5",
-     "date": "2026-12-08T18:33:00.000Z",
-     "text": "Nach Vorlagen: HSV-Profi zählt zu den Top 5 der Bundesliga HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "„Das reicht nicht“: Klare Ansage vor HSV-Spiel gegen Schalke - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkdQd1FFX2dOS3FWZGpEODNLNkdKQTI5OXpCVXlleEpFcmtwYlQ4blRpd0ZqVk1rdVhWeDFpWXVtSU9CNXJoekZxWHN2N0llYVUxSHRwWXdaSU01cXZxOTFZVVB5NmRLYmxlTnJaV1IwbkRIRV9tTXg2QjJEX0I1U2xJcVIwMmpYdGlKUVdBVW4td3l0LVhETWRiTQ?oc=5",
-     "date": "2026-12-08T20:48:00.000Z",
-     "text": "„Das reicht nicht“: Klare Ansage vor HSV-Spiel gegen Schalke HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Hoffenheim-Profi wird vom HSV gewürdigt – das steckt dahinter - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVndZVFNKQTR2QkFsNlk3MHY4MG94SHRfMXA1czhoZ3poTDYxNUdEaWVHUU4wWndKanNoeHBteG9uMUI4WldSeTFpcGVJWjRJRWttMEgxcWZuN19QMF9FM2ZXRGFDU0ZYQXNlYUVpSlUzRWFwWVEtNG41dEFJVlBfcmdjUHZQVTgzWFZqRXRfQjVyTlNJZXh4aU1kOUsyYzA?oc=5",
-     "date": "2026-12-08T10:21:00.000Z",
-     "text": "Hoffenheim-Profi wird vom HSV gewürdigt – das steckt dahinter HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Als besonderes Highlight: HSV gegen Schalke läuft im Free-TV! - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5UklGRkNxTU43Sm91SS1DUXVobHE1Ui0wTmdDY2ZKVDM3dEZZbWhLMl9hQjRZVzhUa3ZKQ3BRYWtsWnVqdDM4T3ZOajdSdWlrT3NqemhCZk9QcnJzb3NmRWtiZTUtS1M2TlhSa3ByQmtsYW5IdDB6N2pKQVBCZw?oc=5",
-     "date": "2026-12-08T07:04:00.000Z",
-     "text": "Als besonderes Highlight: HSV gegen Schalke läuft im Free-TV! HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Wird dieser HSV-Profi im Winter verliehen? Vier Klubs sollen Interesse haben - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNam4wN0M4OEU0QWMyRnV6RWlVQUVTeVZ1dmh4aW9MdkpfcW92elVPUi1NSGxvM3lqRGlDMDBpU01MMVNpd3diTHpJbTM0RjlsamxtV19zS3RrMXU2bktaalMzVFNKUVRrM1dGR29sN1RHQU93aVdVNWVMMldvZ2d5X2liNWItdEpYbjJOTVZjSDNDS3Fod0hXaFBBdjN0dGplY2VF?oc=5",
-     "date": "2026-12-08T14:45:00.000Z",
-     "text": "Wird dieser HSV-Profi im Winter verliehen? Vier Klubs sollen Interesse haben HSV24",
+     "title": "HSV-Angreifer Stange: „Am Samstag war ich schon enttäuscht“ - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWFsUUlIUlpHY1dwRHY1VFpQVHNudmVCa1BsZXQ5OHJMNE5vRXZSYWhrMFVMRFc3ZF9nX0gzb2ZqWFE1bGR1OF9ZN0dQSUVaNVI1X25CM3JqZzdyYnFwZ3NZMnhob3BHTjh2MGtxNWJFa005QUpObV9oSWtEaG52VVRLMDhKMmlUY000ZUw0djRQS3A5RFFMQzdwWQ?oc=5",
+     "date": "2026-12-08T05:29:00.000Z",
+     "text": "HSV-Angreifer Stange: „Am Samstag war ich schon enttäuscht“ HSV24",
      "via": "HSV24"
     },
     {
@@ -411,17 +468,10 @@
      "via": "HSV24"
     },
     {
-     "title": "HSV-Angreifer Stange: „Am Samstag war ich schon enttäuscht“ - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWFsUUlIUlpHY1dwRHY1VFpQVHNudmVCa1BsZXQ5OHJMNE5vRXZSYWhrMFVMRFc3ZF9nX0gzb2ZqWFE1bGR1OF9ZN0dQSUVaNVI1X25CM3JqZzdyYnFwZ3NZMnhob3BHTjh2MGtxNWJFa005QUpObV9oSWtEaG52VVRLMDhKMmlUY000ZUw0djRQS3A5RFFMQzdwWQ?oc=5",
-     "date": "2026-12-08T05:29:00.000Z",
-     "text": "HSV-Angreifer Stange: „Am Samstag war ich schon enttäuscht“ HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "So ist es als St. Pauli-Fan beim Weihnachtssingen im HSV-Stadion - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFFUVFkcTdTQTFTQ2tBMml2cXNIaGttZ2Zqa1ZvUU1BajFDcXVWQVJjc3A1cElMUzVNUXNuY1VncERzdUFJazlQVVpwWmRQNXZSUXZrUlVscjVOQ0VncnNGSUNEVk9wd2dvY3pPLVl6b3V2bzNMWkxxbElKeGVQNXNwel95ODlrdVhxdFluU3B0ekJkSkxqaVJ0WXZpb1l6aXBj?oc=5",
-     "date": "2026-12-07T20:43:27.000Z",
-     "text": "So ist es als St. Pauli-Fan beim Weihnachtssingen im HSV-Stadion HSV24",
+     "title": "Rafael van der Vaart: „Diesen HSV-Moment werde ich nie vergessen!“ - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUNubWFwWk92b3ozX1ZxVHhWcFkwaXRyQ0pVdlFQSVhUX2lhLVNZWGVZOVEtUGZ4R2xGajZTVjZsRERidlFkV0p4MnhUNTFYZWx3UTVsNWZUNnppbnVDUXRheU95QnQ5bmk0SlpteTBLcGtPM2FocHB0OXkxRXBKSHRGaDdkRkpDX3B3QjNiMW5KdlcwbFhKakFuRDZqeGl4WkE?oc=5",
+     "date": "2026-12-08T17:12:00.000Z",
+     "text": "Rafael van der Vaart: „Diesen HSV-Moment werde ich nie vergessen!“ HSV24",
      "via": "HSV24"
     },
     {
@@ -432,10 +482,10 @@
      "via": "HSV24"
     },
     {
-     "title": "Rafael van der Vaart: „Diesen HSV-Moment werde ich nie vergessen!“ - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUNubWFwWk92b3ozX1ZxVHhWcFkwaXRyQ0pVdlFQSVhUX2lhLVNZWGVZOVEtUGZ4R2xGajZTVjZsRERidlFkV0p4MnhUNTFYZWx3UTVsNWZUNnppbnVDUXRheU95QnQ5bmk0SlpteTBLcGtPM2FocHB0OXkxRXBKSHRGaDdkRkpDX3B3QjNiMW5KdlcwbFhKakFuRDZqeGl4WkE?oc=5",
-     "date": "2026-12-08T17:12:00.000Z",
-     "text": "Rafael van der Vaart: „Diesen HSV-Moment werde ich nie vergessen!“ HSV24",
+     "title": "So ist es als St. Pauli-Fan beim Weihnachtssingen im HSV-Stadion - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFFUVFkcTdTQTFTQ2tBMml2cXNIaGttZ2Zqa1ZvUU1BajFDcXVWQVJjc3A1cElMUzVNUXNuY1VncERzdUFJazlQVVpwWmRQNXZSUXZrUlVscjVOQ0VncnNGSUNEVk9wd2dvY3pPLVl6b3V2bzNMWkxxbElKeGVQNXNwel95ODlrdVhxdFluU3B0ekJkSkxqaVJ0WXZpb1l6aXBj?oc=5",
+     "date": "2026-12-07T20:43:27.000Z",
+     "text": "So ist es als St. Pauli-Fan beim Weihnachtssingen im HSV-Stadion HSV24",
      "via": "HSV24"
     },
     {
@@ -446,10 +496,10 @@
      "via": "HSV24"
     },
     {
-     "title": "Hat der HSV mehr Punkte als verdient? Warum Polzin schwärmt - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlZVVXBJZGdRYkJ1UXlVVF9DS3hJZVE0dEJUOEpsSW1VZnFYbkRrQU5zWXlZel9JQllzZU5Zb1l4U3NkdFU5LUZQbWNRRDNLcXhHTWo1VjlLZFFyQS1ZdGp6dzhnT1FoUUtUeExpNE1Bc290RXFIbUlCbjlHUzNfbHJ2WTF2OXpxZmU2QWlfMVd4aEhjSU9FbWthR2dfUQ?oc=5",
-     "date": "2026-12-07T10:48:00.000Z",
-     "text": "Hat der HSV mehr Punkte als verdient? Warum Polzin schwärmt HSV24",
+     "title": "„Bittere“ Nachricht für HSV-Rivalen Werder Bremen - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXRvMGd3V21mWC12dkdZM0djWkdMcFNFN2FkYnkzNXZoQUdPSXhlT3RnNGFQY3BKWWdrNHp2am5ybzZQM3lneWprTlAzLUJKNUFneXJjN2swUERiaE1TRmdBc2NWWGtMbGxkdlhVVkJhN3ZMTzBaOWotWXV6WVFXXzQ3ajkySzQ0VkVCV21YYw?oc=5",
+     "date": "2026-12-08T09:01:00.000Z",
+     "text": "„Bittere“ Nachricht für HSV-Rivalen Werder Bremen HSV24",
      "via": "HSV24"
     }
    ]
@@ -537,9 +587,220 @@
   },
   {
    "name": "Google News: HSV",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur Meldungen über den Hamburger SV (nicht andere Vereine mit HSV im Namen).",
+   "ok": true,
+   "items": [
+    {
+     "title": "HSV punktet besser, als die Zahlen vermuten lassen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3JPQnpEUlQ2M19JNFE4WWxfZm55Ym45dHdrWW9mMEZiRWRZeU1sbHY1YXhrQ2dBS2FyX0ZWVHhUb1V2SnZ3S0tKQzdIaXJVcUdueUZOQmk1dnltWlJYR0JPZ3NhbzFQZGVBTlRSY2pheEg5Y21MRGQ2MVZLX1FIN2hwREVFaVpHdU1PQnhfNTkzaWRRYW1rLUJ0SlpQWFY3aHc?oc=5",
+     "date": "2026-12-07T09:06:00.000Z",
+     "text": "HSV punktet besser, als die Zahlen vermuten lassen MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Hier läuft HSV vs. FC Schalke 04 im Free-TV - sport.de",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlFoendzTHk0WDhjVzZzZ250Q1VCU3U5c2VOb2p4NjBrR3gtcDVmdnVzSGl5TmtSenZVYmNoQl9qQnZGRGVJeHRtODRPRU8yM2ZRTlNLYy1GNW43Sk8xZnYydFh3SDRuZU1yX1UwNFIzUnYwbTBfbXdLdEtXV2JFN1RWZ3YtemVSR2sydDJ6cUdvcnhvc1EwbnVGNzNCeXFSODlPVTVDOEhKYmJUeDU5cFl4RGNnME0?oc=5",
+     "date": "2026-12-07T13:23:00.000Z",
+     "text": "Hier läuft HSV vs. FC Schalke 04 im Free-TV sport.de",
+     "via": "sport.de"
+    },
+    {
+     "title": "HSV: Wichtige Vuskovic-Klausel enthüllt - Fussball Transfers",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1VuWV82UUktYVBhOXplNHJMaWNUUXFIWlJjZHZZWWZNWDQ4Y0Y1Y0ctSndYSWExYUlta3NRTUNpam1EUjlMZW95TF9ieHlqWUJRTlBJWTFiM056ZjBEV0RZakhiYVctWEEwYUljZkJnb2lhZUl5WXY4S0QzTUJ3MFZwcTAydE9BZXZacGZ5LWplUVgweVROTHlR?oc=5",
+     "date": "2026-12-08T08:31:11.000Z",
+     "text": "HSV: Wichtige Vuskovic-Klausel enthüllt Fussball Transfers",
+     "via": "Fussball Transfers"
+    },
+    {
+     "title": "Hamburger SV crasht Thorups Debüt bei Union Berlin - sportschau.de",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmo3NzVueUR4aFVWRkNhMEhjVDRJR296UlhKMWZvVFRhbjk2N2VkY1JLei1zem5qSTJYWElqTlRyTkUyczdHanFWTXprWXdhVUVJdnNpMDZIT1N2S0RsTy1ZaHkwLVNRcENBQlM5NjFuVzRBeDh4ajV5TzFtcjIxOTR6blhhQ1ZORGFXTkhUZHY4X2lyRC1TSDhsTGhVS1RvQkNxQXZDeG9aQUFWQUFkekpNYXZPOHdoR0phMjBMY2RueDhlb0lKQjc4aTVvTkxaVGF0NHln?oc=5",
+     "date": "2026-12-07T08:00:00.000Z",
+     "text": "Hamburger SV crasht Thorups Debüt bei Union Berlin sportschau.de",
+     "via": "sportschau.de"
+    },
+    {
+     "title": "HSV-Splitter – der Liveticker rund um die Rothosen - HSV",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UYnZmS3AxQi1oUzNxMDdZdDdDVFItNUJiVjdHSURDbWxQbVVfVUowYm84S2l1eGNDLUctOEhWME5lS0dYbFhpTWJ4eU4?oc=5",
+     "date": "2026-12-09T02:51:19.000Z",
+     "text": "HSV-Splitter – der Liveticker rund um die Rothosen HSV",
+     "via": "HSV"
+    },
+    {
+     "title": "HSV: Nicht nur Lokonga! Diese Profis stehen vorm Endspurt-Comeback - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMEs5NERKcmNBYTE4YWVGSG1TbVR4YU5PUl9YbG4yWlMzTDB1QWQ1dks1YXdSUENOOXVVSW50UTE2R1htY2tKM0tqYUVHb0lrRVJOVmcwU3JvMldrMWV5dFZoT3ZkTTVzX2o5NHNjZVExSHBnNHRtMEVBTi1SYVNDaUwxQkVQUlI1NjJIcV9BM05xSnlFc1l4Z3VzT1NWZ1pVYnVqUHc5QkNyUF9JLV9MQkN1XzBBOG9pc2J1akY1Sk5nZw?oc=5",
+     "date": "2026-12-08T14:04:10.000Z",
+     "text": "HSV: Nicht nur Lokonga! Diese Profis stehen vorm Endspurt-Comeback BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Schreck im HSV-Training: Es hat einen Stammspieler erwischt - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVlyZmw0Qjg2VGF1Y005M3lha3NPZjE3cVdSWUVReVl4LWdQV3dQZmlYdXNFdlFEZ0hXUUNnR0VJcllaRDQ3c1RNNEpyS25fcDlfQWczb1pVOVdwMmswUTcxdV9ZQzAyNEVEcG91ckFmRkprSkxmSjNMemlKdjNuQzlfN0loZVVDNzRTU0tJTmNvWnI0MmFCdllDano?oc=5",
+     "date": "2026-12-08T15:13:29.000Z",
+     "text": "Schreck im HSV-Training: Es hat einen Stammspieler erwischt MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV-Abschied im Winter? Mehrere Klubs buhlen um Reservisten - 90min.de",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjBfbmxjMjJFblFMbFg5ZS1TeXdoY0VhQ1pacHlqTzZLclRQd3drS0RoR0RMM2RFai1iaWhwaFRLcC1CTTdkWTJZSVZFencyRjVrY1cwaXZSZ3A2eFNtXzNzUzZydy1GRWZadGJWdzZpM216OEs3aWloVHJucGpiSHRWVjhvQQ?oc=5",
+     "date": "2026-12-08T12:54:57.000Z",
+     "text": "HSV-Abschied im Winter? Mehrere Klubs buhlen um Reservisten 90min.de",
+     "via": "90min.de"
+    },
+    {
+     "title": "HSV plant Bier-Hammer im Volkspark: Diese Idee würde für Fans alles verändern - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmk1NmRGV0xaLVFnYnpEYzZVaVdZZWNPMDNMQko3cTNGTWNndWhFcU9KOW5VMlpPUmJJWXRGWEtCUk9nai1oSHFyd3BobXVWRDVocFFTelROMDI3UWlvSWZ6RE9FX01EdXVsYkdFbkJCaDdSMDVRbVhLM2VGRjFMa2FGSE13UF9EblJ3RndmaU53SHFudENMNlJhaERJc0VkSkVSZUdZbmZqanBBMWtDekpVSUpwNk1YOU9BMHlaMEc5QQ?oc=5",
+     "date": "2026-12-09T04:05:00.000Z",
+     "text": "HSV plant Bier-Hammer im Volkspark: Diese Idee würde für Fans alles verändern Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Pleite gegen den HSV: Kein Elfmeter für Union Berlin – Schiedsrichter räumt Fehler ein - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTGVxVUpUd2RLMGRiY24tMmlaSWVmNnR2NXV0T2RZN2hmbENtS0tTb1lZSHVPOUtIVHZSbWgyV1pITVA4RmpJYmQ5ckQ4UHZ3NDVFZkV5MVR3VUE5bVllTmhnS0hETnVVbnE2SkJZSEphMEtLQkU2Wm9kclhObDlweHNSNV9kNDBxRFl2dU1YSnJvcUdLdkpaWXFLV1dHcWZwcC1iM3RiUDF0Sm9GWG1NbGdGZHJId291d3FvX1hpUTFmS0FjY3dLMWtJTFdEVFIyTTk3YnUtS0NpN2cyWWdoRFd1cGtWOURaUXY2aTRR?oc=5",
+     "date": "2026-12-07T08:00:00.000Z",
+     "text": "Pleite gegen den HSV: Kein Elfmeter für Union Berlin – Schiedsrichter räumt Fehler ein WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Transfer-Pläne des HSV: Darum kann sich im Januar alles ändern - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEFRR3RGUTdSWEJqLXJ5ODlBTjFjU01penRNajFxNV9wYzVfSGR4MjB0VjIwS2hTZ1ZGUU1wc2lXTlp3R1JHVXZIc1F6U0p2TGtjanAxdkw2azZubE1rbF9jaF8tMjBPRWRERS16REZramdtUGtDVElWQjc2UEtvUmxUUWFHX0hqRUtzVUZEcS1zeF9JUFdEWHVSWWlIQkNfWlQ0?oc=5",
+     "date": "2026-12-08T07:29:00.000Z",
+     "text": "Transfer-Pläne des HSV: Darum kann sich im Januar alles ändern MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Hamburger SV - FC Schalke 04: Schalke 04 hat Punkte dringend nötig - Bundesliga - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXpSQ2FQaTUwd2RmU2FHUThQbEdoWUMtdmE4cDNuc3prR3lKOGNXQUVpNUxsaEJvMGVfcVgzc0I1Umw0QnZDUmNOSXE0RUcyY1Jvc2lPRU5nRVpvbDlCWERUSjkya1pIQUgyZzAtSzJjb3hFeVpMS3AtcFNvRHVDdGJvUm56WWY4aEVJdUFZdmY1MTZ5ZlFvYk5tZGJGSHZDSkx4U1JXV1JyX2FvOW1oQXZtLVd6bmtLdTF3bEdUT2UwSUdhN3dpN3NRNFY2OGNPQ2lWN3FITnNhQlhRd1dNSnRMQnV6NW9ScTFpTG56cw?oc=5",
+     "date": "2026-12-08T20:45:18.000Z",
+     "text": "Hamburger SV - FC Schalke 04: Schalke 04 hat Punkte dringend nötig - Bundesliga WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Zwei heiße HSV-Personalien: Einer soll gehen – beim anderen ist alles offen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcUJ0OFZtbkgybHdtTTRDVjlTVVJWbFVSY1dNM0E0cVh3aW13UU5Ud0ZoU2xZRmhMaExIUzUwTGVqVTJycm9SMWF1d1VlNlYxLUhweWFzY1ZVbnJUc2JiQUhfSkI4MVVhNUpfeXhhajA1cXNsN2c3WjBXbkNnOHdnMnI1NHJJUW41SDhnRlhUZm1CYWtNTDl3Ykx0REFWc2g3Y0drUzQ0TTk1WjJJNEt6aQ?oc=5",
+     "date": "2026-12-08T07:02:00.000Z",
+     "text": "Zwei heiße HSV-Personalien: Einer soll gehen – beim anderen ist alles offen MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "\"Hand in Hand\": Großes Weihnachtssingen beim HSV - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHdBWGY3T1RUZmtjUnJGcFl2Z1g1T2hhbWZkUkpraWFaVUNRSm9tdTZ0Nko4dE9DdGFGS0dTT09tR1JRdC1mcEdUdWJNR285QWVjSEk0XzNNdnJwLXpBR3oyQzlSUm5pNGdEUGZqSnZjbk5ERk1Eb2NLVmkydll4dk9qN0FQdXA1THlmTWp0ZC1pRkR1YkIwdnZ5WWlWdXVIcFFPOXFEZEZCWlNxMGkxelVYUFAwaXo5?oc=5",
+     "date": "2026-12-07T09:37:36.000Z",
+     "text": "\"Hand in Hand\": Großes Weihnachtssingen beim HSV NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Transfer-Frage: Reagiert der HSV auf das Sturm-Problem? - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0NKZExMczNuYmJFbG5WSGNUTW1SR1JLWE1LQVFLMmpfaFp6UXFFem44WnpVb0NNZzg1ZHE1c3VaVEpsTlNydTVVTXpuM05HdHFnTnhVY19DV1libEhhVVVBYmdPRlJHZ2l0cXBBWnJoRk9sN0k5RjBOaVUyTV9PdWRKTTByNGE2Z2dKS3NZSXpOSUZzdHhjemVKaU9hTkFLN1VzdTY4dFJ5UGJWQllQQURMMA?oc=5",
+     "date": "2026-12-07T06:46:00.000Z",
+     "text": "Transfer-Frage: Reagiert der HSV auf das Sturm-Problem? MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Vor Schalke-Spiel: Neue HSV-Sorgen nach dem Training - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQajU0aW13dm1mMFByMklXQ0MxYUJfenJjdjN0WlFQNFdHWk5sci0xSV9IMXF3aTVBQlc5OWV1VWt1blhTVE4ya1BUc0l3U1JUT2NRMHlqMlJVVU5ENFNOaHFITkhybGlKOFRjdjBxcXNRbjRwNHU3TTFoNnoteUpuQ3N2X2dUVURIeEswOWotSGNfRzQ?oc=5",
+     "date": "2026-12-08T15:59:00.000Z",
+     "text": "Vor Schalke-Spiel: Neue HSV-Sorgen nach dem Training HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "HSV-Star Fabio Vieira im falschen Verein? Portugal-Legende mit eindeutiger Meinung - 90min.de",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbTZzcUpfY3dod25OdGxSQllycWpJelhQdW9kLWN2S3Q2ZEtxVkdkdkgwajljVWtRc1JwRUFTSno2OFJqVENsVThzN3UxQ1lkZnpHOElRT1gxR1JjUEVDYUVDcVJBWGh5RVBNQVpKOEdfZGt3aEJpVlBjSFNLODBPSXJ6TEs4bERpWmZPOHh6dDdEbC1QNndmbks3WW5TdS1ZRXYxSg?oc=5",
+     "date": "2026-12-08T07:21:18.000Z",
+     "text": "HSV-Star Fabio Vieira im falschen Verein? Portugal-Legende mit eindeutiger Meinung 90min.de",
+     "via": "90min.de"
+    },
+    {
+     "title": "HSV warnt vor Schalke: „Sie sind schwer zu knacken“ - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzQxZExGeVJmS202UjlQV0VkS3BIaE9oWHJheC1qaUhBTFBhckpPZ05ldmhyLWVDLXVwc1ptcTFfZHl5QUdQV00xWGFZS3NhWGZEYUxYYWFrTjR3SkV4eUE5OVUxS3F1MlVBV1VBMi04UzJSaVR1MzJ5VEJiUzdMZHBmbWI0NHAzQk9nellIbWxfaFdCYkhSOElMdEVTdDZFdnRmV1hGUXdwWlE?oc=5",
+     "date": "2026-12-08T17:49:15.000Z",
+     "text": "HSV warnt vor Schalke: „Sie sind schwer zu knacken“ MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV: Verletzungsschock! Schreie im HSV-Training - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazVPWUpneGJmZldvQjd2TzZhaWRtWUk3SW5nV1VrYjlneVczVnk5dUNuaXdVWjlPNDZaREk3NTNfenRvLWtGUGJBclh3MHdWS1REWi1rT1JCQXhQaF8xZ2laRTZmSk5zNkVBZ2p2N1RPUUF6ZlplSVhkOFFVM0QyX0Jhc05zQ0twNGdsX0ktdlp0cnNpZFBwRnp6dzZKRGFWdGR6S0xqeGM?oc=5",
+     "date": "2026-12-08T15:45:52.000Z",
+     "text": "HSV: Verletzungsschock! Schreie im HSV-Training BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert - fussballdaten.de",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5",
+     "date": "2026-12-08T17:05:00.000Z",
+     "text": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert fussballdaten.de",
+     "via": "fussballdaten.de"
+    },
+    {
+     "title": "„Immer ein Scheißspiel“: Warum Bornauw die HSV-Leistung gegen Union nicht störte - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY2FTMWhMUkhsT3Zreml6U1ZjZHhpMm5Ra1gzdXZNSWhYMWxOZEYtTlNteUN3eTdINko5amNNMXlrR0pWWF8yaDVDb2ZOOGlEcTBZdUxUNUVpWmE1bDRCQUktOGk4bW9yQ0xfelNhUXphdTNsZGpuRmlLUUhRUkU1S1FTZ25jQUppTWc1T0lkYVAwZGp2cUtyaHFVRlZPNmF4RlpZYUcwdDkyNkFwcDRTbkJ2SXdpd0tVRUNxQ25rN0piX2NVQ2NzMGU3X0dUY25ycmI0?oc=5",
+     "date": "2026-12-08T18:13:52.000Z",
+     "text": "„Immer ein Scheißspiel“: Warum Bornauw die HSV-Leistung gegen Union nicht störte Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Trainingsschock beim HSV: Hat sich der nächste Stammspieler verletzt? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcEMwZWs5cTNGUE9xdTFyV2FSV2xPeXladzE0MHZjZnhkMlA4aDFRcVN5VVJTclcySTJ4RGZQaHR2cTdLejZGblRDQkxXd2VCajJaQjJwZldzNjhiRGtlMHc5LVE5ZlhLR1RSYkF3dE1qMWFkYWdILWhYNmM2VXZBUHUyTFh4R0NsZTQxYmJ1c2FaLTZuemFLNDFKdjFfUDJNSjhnUXd1d0NNZ2NlOXA1LXVzazBDUVBiRmZ3ZVVJR1p4LVh0?oc=5",
+     "date": "2026-12-08T15:12:00.000Z",
+     "text": "Trainingsschock beim HSV: Hat sich der nächste Stammspieler verletzt? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Besondere Klausel: HSV-Star winkt langfristiger Vertrag - 90min.de",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd0VWSGhETWMtZERTMDlpRm1kM3kyX25OcUIzeV9ueENUR3BIUGpqVHN2WEFPT2paS0ZNRDhkTUV2dHBIRndMYU5zTm5COGQ1a1FvczV6ZVAzYnlFNkFqUUotZ1E1VUt4Zm9rQ24zWnQ4aXdCeWYzeFVLalNlVnp0Yw?oc=5",
+     "date": "2026-12-08T18:42:00.000Z",
+     "text": "Besondere Klausel: HSV-Star winkt langfristiger Vertrag 90min.de",
+     "via": "90min.de"
+    },
+    {
+     "title": "Vor HSV-Spiel: Krisensitzung auf Schalke! Muslic in Gefahr? - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaWJON3FQZUNvaXJ3aHJBbVMwUnZTblpDVy1zWVpKSW5jYVZPWEo0T3hjQWVnbzE1QUVzOGdlY0JzcnYtZUhSV2JsUFlXRWtYSVFwZ1c1bFlydGNqTlV2Ym83VlBKbmNZdDRBNElNMHpWa1lRdG5hMkhJTU55UlpUQ3ZtU214MGpWMG9vNzZxd1NmUVRHS0hCampXeEJYLTdHLVptc2djc2xfVG9rZUNmdzYwQjY5emUw?oc=5",
+     "date": "2026-12-07T11:54:00.000Z",
+     "text": "Vor HSV-Spiel: Krisensitzung auf Schalke! Muslic in Gefahr? MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV-Fans fahren gern Taxi – und was Uber sonst noch über Hamburg weiß - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaTZUOEhLUlpfcDRjZmVsN3hmNnMxa3ZTWEM2ZDFkU1pmSGpWdFM2aXVFYlhhR2NiZXMtODhGcUxRV3pSRi0ycmxPRDFqUWl6Nk94VkxJMUZLZ2wzY2x4QmRrRE53eGx3SkpjRHNmZ1ItcnhnUkFRRGs4blZudWk1ZzQ4cWJ4UkxzVkdPWHZydEtmdXlDaTM3N19STl9nTUtuT29nU1pyQnRicDRjQ1ZSS3d1WjFLcldqOTZOdlNTQjh4UEh3T1NNNm51dkdkWm8yOHc?oc=5",
+     "date": "2026-12-09T05:00:00.000Z",
+     "text": "HSV-Fans fahren gern Taxi – und was Uber sonst noch über Hamburg weiß Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "HSV und Union Berlin: Polzin beendet heftigen Kabinen-Zoff - BZ Berlin",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaDdUT3JSSFBrS3JrR2pEMmE4N2xwVFIyNlUxQXRuc08tTFFUYVQtb3JyX3ZrU3hqODg3MEFqUU00dm5PTHpoRW5PMVdCeVpZR2pMUENPT2c1NDl4VVJQckFOcjlNaVpCeEdYNlZwUzh1aThvLV9XYXFRWGV2REcyei03UVBwbzhMWEFHR1VHOC1VM2JxOUJEUDRGck1yQmlwRjU5bGt5bjdISllTR1J1QTJVdDYtZXFiLVRqYjlaeG9tbmt0cjVoUnRKUnBUOVFUOFNxUmdmSkRPbXJSWUItRXBVWjBPWjVzNUN2eW9nd0o?oc=5",
+     "date": "2026-12-07T14:37:47.000Z",
+     "text": "HSV und Union Berlin: Polzin beendet heftigen Kabinen-Zoff BZ Berlin",
+     "via": "BZ Berlin"
+    },
+    {
+     "title": "Sambi Lokonga vor Rückkehr in den HSV-Kader - LigaInsider",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUNEaFZPRUlvTHloNWF1YWNTTGR0WUlZUzc2N1RfdXdUX1Axc2FMdXd6YkFDZWVXWVFIQmdwd0FrV0tEbnlpT2FqOE52aFotXzNoRklaM0k0UVFYWDhLVWMyTVFtclJxa1dQRzRWQXU1NW9CaWRPM3pGcTI3ajJ2WVp0MFNvY2F1dDkwempnbjZrTkt6X3Ywd3RIdFh5WVAtc25pMmRLS19oUQ?oc=5",
+     "date": "2026-12-08T16:45:55.000Z",
+     "text": "Sambi Lokonga vor Rückkehr in den HSV-Kader LigaInsider",
+     "via": "LigaInsider"
+    },
+    {
+     "title": "Vor Weinkauf: Diese Torwart-Tore ließen HSV und St. Pauli beben - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1YyU1U1ajE4dndfbG93c2p1WXNCZWI3YzJlT2VWWTdqSUJXNld6ako1eDZGN2ZXS1kwMy1OSFlZc3JjbHhLT0RBVnVNRVk1ZlZlSXU4ZlhxN0toYWRlTmI3QWdwUXVnODdIT0JLT09kc3dPbTdzaVkyQ1Bwa0xJX2k3VWhCa1Roc1Y0NUJfcE1ibzlIV3haYmJYTW1xcG5vSnpZd2NKNngyejV4bFNkSFVVMzF3Tm9xTXVYcTBqWFE4NTNUUnNR?oc=5",
+     "date": "2026-12-08T12:02:22.000Z",
+     "text": "Vor Weinkauf: Diese Torwart-Tore ließen HSV und St. Pauli beben MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "HSV startet mit Vieira in Trainingswoche - LigaInsider",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNGYjlLUnpsRTlQd1VzNi02aW5IQVVRV1JoQjduVlhxUGl5b1p2NmVYWFZjbi1fS3QzRGRaYU1tdl85eE1yZTNWRS10R1A2OHQ3V0NXVVBxcU5tN0tkb3J5dFBFUnNBa1cyTzRlano1enNWLVYwanJIaHZTU0M0VnZvQjNzZFdZWGlJX1pIRDN1cl9Dakt1Nmhn?oc=5",
+     "date": "2026-12-08T17:19:46.000Z",
+     "text": "HSV startet mit Vieira in Trainingswoche LigaInsider",
+     "via": "LigaInsider"
+    },
+    {
+     "title": "Trainingsschock: HSV bangt um nächsten Stammspieler - 90min.de",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUo3RTFSdE53VWwybjVkajlWclUzV2N5MmdtY3dxcnJOYXZ6Y3dCenNZWGNBM1lwZGtINEZlRS1EX2MyRWEwRUxVTVZlMXE2aDRyRjY3d05hNG1yX21wWVFNRVByd1lBNlcwc1VPbVN1Umlla0h4WEVKRGEzUE04My1DaG1pM1g4WFljYw?oc=5",
+     "date": "2026-12-08T15:34:53.000Z",
+     "text": "Trainingsschock: HSV bangt um nächsten Stammspieler 90min.de",
+     "via": "90min.de"
+    }
+   ]
   },
   {
    "name": "NDR (Google News)",
@@ -635,13 +896,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmo3NzVueUR4aFVWRkNhMEhjVDRJR296UlhKMWZvVFRhbjk2N2VkY1JLei1zem5qSTJYWElqTlRyTkUyczdHanFWTXprWXdhVUVJdnNpMDZIT1N2S0RsTy1ZaHkwLVNRcENBQlM5NjFuVzRBeDh4ajV5TzFtcjIxOTR6blhhQ1ZORGFXTkhUZHY4X2lyRC1TSDhsTGhVS1RvQkNxQXZDeG9aQUFWQUFkekpNYXZPOHdoR0phMjBMY2RueDhlb0lKQjc4aTVvTkxaVGF0NHln?oc=5",
      "date": "2026-12-07T08:00:00.000Z",
      "text": "Hamburger SV crasht Thorups Debüt bei Union Berlin sportschau.de",
-     "via": "sportschau.de"
-    },
-    {
-     "title": "Die nächsten Sportschau-Livestreams - sportschau.de",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUaG5pZU5SazB0cE9Lb1YzcTZzNGF6SkVBNVZsd0hScW9Ub0RuZFFRcGVwaDZycjNEcWFQcXRvZUJzajUyVGxLSA?oc=5",
-     "date": "2026-12-09T04:56:22.000Z",
-     "text": "Die nächsten Sportschau-Livestreams sportschau.de",
      "via": "sportschau.de"
     },
     {
@@ -843,10 +1097,10 @@
      "via": "HSV"
     },
     {
-     "title": "Weiche Flensburg beim HSV II mit bittererem 1:5-Jahresabschluss - FuPa ⚽️",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEVQWUNGa3J6aWhnRzhHdHU2VGxsOGw2WnBsZFZlaGdKT3VFbWVXWlRwbUZzMm0wS2pjbkIwUVdTZkc5ZXl1MHFzREpsZ1hjTUlSNEZwSUtad1FMaUFJbDlBOGVSYWh6YjlnQnFuZVpuRi1RNXF0RmxSTDJaSnd5TUVQaHVFQVNURUNjRWRielVJLTh0NGpyQU0wQy0?oc=5",
+     "title": "Weiche Flensburg beim HSV II mit 1:5 einen bitteren Jahresabschluss - FuPa ⚽️",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUNOTW1aN2RDWE1ZMTJJUU4xbG4wbGpLVk5QRkY3NDNmQ3FYU040b2JwVmJqQ1FwRjJEeDBGdFhKcmJrQ2ZmZVhMVEFkRHUyV1ZDQkhzM2ZuVVhPd29vbjJiTmo5TEV4alpJcXBJZGpjaV9CdklyYkFZSjRIelhvYzI3T0tqTndRQWxIZmNvNTVrbDROWHNjZkFtNHNmWkItSHc?oc=5",
      "date": "2026-12-07T18:11:00.000Z",
-     "text": "Weiche Flensburg beim HSV II mit bittererem 1:5-Jahresabschluss FuPa ⚽️",
+     "text": "Weiche Flensburg beim HSV II mit 1:5 einen bitteren Jahresabschluss FuPa ⚽️",
      "via": "FuPa ⚽️"
     },
     {
