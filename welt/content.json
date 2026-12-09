@@ -1,254 +1,253 @@
 {
-  "intro": "Israel steht vor einem möglichen Regierungswechsel, und in den USA droht Trump im Haushaltsstreit mit einem Truppenabzug aus Europa. Im Hafen Rotterdam legte ein Pipeline-Brand den Landverkehr lahm.",
-  "regionen": {
-    "Europa": "Trump droht mit Truppenabzug, Meloni und Le Pen suchen in Rom Nähe, Großbritannien liefert weitere Marschflugkörper an die Ukraine; in Rotterdam stoppte ein Pipeline-Brand den Warenabtransport.",
-    "Nahost": "In Israel will Ex-General Gadi Eisenkot Netanjahu mit einer Minderheitsregierung ablösen, hat aber noch keine Mehrheit im Parlament.",
-    "Asien": "In Bangladesch sorgt die mögliche Rückkehr der zum Tode verurteilten Ex-Premierministerin Hasina für Proteste; Außenminister Wadephul reist von Pakistan weiter nach China.",
-    "Amerika": "Im US-Haushaltsstreit läuft die Finanzierung am Wochenende aus; zugleich wird eine Rechnung zu den Kosten des Iran-Kriegs für US-Haushalte diskutiert.",
-    "Afrika": "In der DR Kongo breitet sich Ebola laut WHO-Experte weiter aus, er sieht aber auch Hoffnungszeichen."
+ "date": "2026-12-09",
+ "intro": "Zwei Machtfragen bestimmen den Tag: In Deutschland regiert erstmals die AfD ein Bundesland, in Israel steht ein Regierungswechsel bevor. Im Hintergrund drohen ein US-Shutdown und der Iran-Krieg.",
+ "regionen": {
+  "Europa": "In Sachsen-Anhalt ist die erste AfD-geführte Landesregierung vereidigt, Europa reagiert alarmiert. In Kiew bereitet man sich auf einen harten fünften Kriegswinter vor.",
+  "Nahost": "Die Huthi greifen erneut die saudische Hauptstadt an, in Israel kämpft Gadi Eisenkot um eine Minderheitsregierung. In der Straße von Hormus gibt es weiter Zwischenfälle.",
+  "Asien": "China zeigt auf einer Luftfahrtschau militärische Fähigkeiten, Syrien ringt zwei Jahre nach dem Sturz von Assad mit dem Wiederaufbau.",
+  "Amerika": "Im US-Haushaltsstreit läuft die Frist am 11. Dezember ab, das Pentagon bereitet Folgen für Europa vor. Alexandria Ocasio-Cortez will 2028 für den Senat kandidieren."
+ },
+ "top": [
+  {
+   "title": "Erste AfD-Landesregierung in Sachsen-Anhalt vereidigt",
+   "text": "Ulrich Siegmund (AfD) ist Ministerpräsident von Sachsen-Anhalt, es ist die erste AfD-geführte Landesregierung. Kanzler Merz spricht von einem tiefen Einschnitt, im EU-Parlament ist von der letzten Warnstufe die Rede. Hamburg und neun weitere Länder wollen im Bundesrat prüfen lassen, ob ein Verbot Chancen hätte.",
+   "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
+   "source": "tagesschau",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Magdeburg",
+    "lat": 52.12,
+    "lon": 11.63
+   },
+   "hamburg": "Hamburg hat die Bundesrats-Initiative zur Prüfung der AfD mit angestoßen, und in der Stadt gab es Demonstrationen.",
+   "stimmen": [
+    {
+     "source": "taz",
+     "richtung": "links",
+     "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6237158/"
+    },
+    {
+     "source": "BBC",
+     "richtung": "mitte",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NIUS",
+     "richtung": "rechts",
+     "url": "https://nius.de/guten-morgen-deutschland/kanzler-merz-hat-recht-demokratie"
+    }
+   ]
   },
-  "top": [
+  {
+   "title": "Israel: Netanjahu droht Machtverlust",
+   "text": "Ex-Militärchef Gadi Eisenkot versucht, eine Minderheitsregierung zu bilden und Benjamin Netanjahu abzulösen. Doch noch vor der Abstimmung im Parlament ist unklar, ob die Stimmen reichen. Netanjahu ruft zu Protesten auf. Eine neue Regierung könnte außenpolitisch auf mehr Diplomatie setzen.",
+   "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+   "source": "tagesschau",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Jerusalem",
+    "lat": 31.77,
+    "lon": 35.22
+   },
+   "hamburg": "Ein Regierungswechsel in Israel könnte die Lage im Nahen Osten und damit Energiepreise und Sicherheitslage in Europa beeinflussen.",
+   "stimmen": [
     {
-      "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-      "text": "Der frühere Armeechef Gadi Eisenkot will Regierungschef Netanjahu ersetzen, hat im Parlament aber keine eigene Mehrheit. Er hofft, eine Vertrauensabstimmung (Abstimmung, ob das Parlament die Regierung akzeptiert) trotzdem zu überstehen. Er verhandelt mit früheren Koalitionspartnern Netanjahus. Der Ausgang ist offen.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Israel",
-        "lat": 31.77,
-        "lon": 35.22
-      },
-      "hamburg": "Eine neue Regierung in Israel könnte auch Deutschlands Nahost-Politik und die Sicherheitslage jüdischer Einrichtungen in Deutschland berühren.",
-      "stimmen": [
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "taz",
-          "richtung": "links",
-          "url": "https://taz.de/Regierungsbildung-in-Israel/!6236650/"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/video6b16ae6db7d040826c923236/gadi-eisenkot-kurz-vor-der-machtuebernahme-in-israel-hier-kann-immer-noch-alles-passieren.html"
-        }
-      ],
-      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
-      "source": "tagesschau"
+     "source": "Spiegel",
+     "richtung": "links",
+     "url": "https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss"
     },
     {
-      "title": "Trump droht im Haushaltsstreit mit Truppenabzug aus Europa",
-      "text": "Die Finanzierung der US-Regierung läuft am Wochenende aus. Trump kündigt außenpolitische Folgen an, falls die Demokraten der Anschlussfinanzierung nicht zustimmen. Nach WELT-Bericht spricht er sogar von einem weltweiten Abzug.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "USA",
-        "lat": 38.9,
-        "lon": -77.04
-      },
-      "hamburg": "Ein Abzug von US-Truppen aus Europa würde auch Deutschland als Nato-Partner betreffen.",
-      "stimmen": [
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b171dce5f60270cb382223b/donald-trump-wenn-demokraten-shutdown-erzwingen-us-praesident-droht-mit-weltweitem-truppenabzug.html"
-        }
-      ],
-      "url": "https://www.spiegel.de/ausland/donald-trump-droht-demokraten-im-haushaltsstreit-mit-truppenabzug-aus-europa-a-9fcce520-1220-4b6c-b74b-c2b87bb7ec0e#ref=rss",
-      "source": "Spiegel"
+     "source": "WELT",
+     "richtung": "rechts",
+     "url": "https://www.welt.de/politik/ausland/plus6b167ba033e2a8e9010e08e4/regierungswechsel-in-israel-radikale-kursaenderung-was-gadi-eisenkot-anders-machen-will-als-benjamin-netanjahu.html"
     },
     {
-      "title": "Meloni und Le Pen suchen in Rom den Schulterschluss",
-      "text": "Die französische Rechtspopulistin Marine Le Pen und Italiens Regierungschefin Giorgia Meloni wollen enger zusammenarbeiten. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis. Beobachter sehen darin eine mögliche Verschiebung der Machtverhältnisse in Europa.",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Rom",
-        "lat": 41.9,
-        "lon": 12.5
-      },
-      "hamburg": "Eine engere Allianz rechter Parteien in Frankreich und Italien könnte die Verhandlungen in der EU, etwa zu Migration und Haushalt, verändern.",
-      "stimmen": [
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/plus6b168ea904572873b6dd58d8/meloni-trifft-le-pen-neue-rechte-achse-in-suedeuropa-so-tragfaehig-waere-die-allianz-wirklich.html"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/treffen-in-rom-warum-meloni-und-le-pen-jetzt-enger-zusammenruecken-201752195.html"
-        },
-        {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/marine-le-pen-und-giorgia-meloni-europas-selbst-ernannte-lichttraegerinnen-ld.10085218"
-        }
-      ],
-      "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-      "source": "tagesschau"
+     "source": "NZZ",
+     "richtung": "rechts",
+     "url": "https://www.nzz.ch/meinung/israels-prekaere-regierungsbildung-eisenkot-spielt-vabanque-gegen-netanyahu-ld.10085272"
     }
-  ],
-  "entries": [
+   ]
+  },
+  {
+   "title": "Pentagon plant Stopp der Ukraine-Hilfe bei US-Shutdown",
+   "text": "Das US-Verteidigungsministerium bereitet laut einem Memo vor, bei einem Shutdown die Ukraine-Hilfe zu stoppen und Truppen aus Europa abzuziehen. Die Frist im Haushaltsstreit endet am 11. Dezember. Die Drohung soll Demokraten und Republikaner zur Einigung drängen.",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Washington",
+    "lat": 38.91,
+    "lon": -77.04
+   },
+   "hamburg": "Weniger US-Truppen und weniger Hilfe für die Ukraine würden den Druck auf Deutschland erhöhen, mehr für Sicherheit zu zahlen.",
+   "stimmen": [
     {
-      "title": "Pipeline-Brand legt Rotterdamer Hafen teilweise lahm",
-      "summary": "Große Teile des wichtigsten Hafens Europas wurden abgesperrt. Schiffe waren kaum betroffen, aber Lkw und Züge konnten keine Waren abtransportieren.",
-      "category": "Hafen & Schifffahrt",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Rotterdam",
-        "lat": 51.92,
-        "lon": 4.48
-      },
-      "hamburg": "Rotterdam ist Europas wichtigster Hafen; Störungen dort können Lieferketten bis nach Deutschland treffen.",
-      "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
-      "source": "tagesschau"
+     "source": "taz",
+     "richtung": "links",
+     "url": "https://taz.de/Haushaltstreit-in-den-USA/!6237099/"
     },
     {
-      "title": "Großbritannien liefert weitere Marschflugkörper an die Ukraine",
-      "summary": "Es geht um Flugkörper mit großer Reichweite.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "url": "https://www.deutschlandfunk.de/grossbritannien-liefert-weitere-marschflugkoerper-mit-grosser-reichweite-an-die-ukraine-102.html",
-      "source": "Deutschlandfunk"
-    },
-    {
-      "title": "Rutte: Rund 700.000 tote russische Soldaten",
-      "summary": "Nach einem Datenleck zu russischen Verlusten nennt der Nato-Generalsekretär nun selbst diese Zahl.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "url": "https://www.spiegel.de/ausland/nato-mark-rutte-spricht-von-700-000-toten-russischen-soldaten-a-d15b3b81-a13a-4565-a1d6-1152c6d42893#ref=rss",
-      "source": "Spiegel"
-    },
-    {
-      "title": "Ukraine erzielt unbemerkt große Geländegewinne",
-      "summary": "Laut NZZ hat die ukrainische Armee zwischen Donbass und Südfront viele Orte eingenommen.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "url": "https://www.nzz.ch/international/gelaendegewinne-der-ukraine-operation-wal-rueckt-neuen-frontabschnitt-in-den-fokus-ld.10085288",
-      "source": "NZZ"
-    },
-    {
-      "title": "Iran-Krieg kostet US-Haushalte im Schnitt 2.340 Dollar",
-      "summary": "Ein Moody's-Ökonom hat die Rechnung aufgemacht, während Verteidigungsminister Hegseth den Kongress zu einem Militärhaushalt von 1,5 Billionen Dollar drängt.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      },
-      "url": "https://www.spiegel.de/ausland/iran-krieg-kostet-us-haushalte-im-schnitt-2340-dollar-a-f3db2aa3-6888-453b-889e-e1f551f7845e#ref=rss",
-      "source": "Spiegel"
-    },
-    {
-      "title": "Bangladesch: Kehrt Ex-Premierministerin Hasina zurück?",
-      "summary": "Sie floh 2024 nach Indien, wurde zum Tode verurteilt und will bis Jahresende zurückkehren. Das löst schon Proteste aus.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Bangladesch",
-        "lat": 23.81,
-        "lon": 90.41
-      },
-      "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
-      "source": "tagesschau"
-    },
-    {
-      "title": "Nordzypern: Europa-nahe Kandidatin gewinnt Wahl",
-      "summary": "Sila Usar Incirli von der Oppositionspartei CTP wird Ministerpräsidentin, was Präsident Erdogan laut taz ärgern dürfte.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Nordzypern",
-        "lat": 35.19,
-        "lon": 33.38
-      },
-      "url": "https://taz.de/Parlamentswahl-in-Nordzypern/!6236706/",
-      "source": "taz"
-    },
-    {
-      "title": "Ebola in der DR Kongo: WHO „sehr besorgt“",
-      "summary": "Der Ausbruch geht laut WHO-Experte ungebremst weiter, Unsicherheit erschwert die Bekämpfung; er sieht aber auch Hoffnungszeichen.",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "DR Kongo",
-        "lat": -4.44,
-        "lon": 15.27
-      },
-      "url": "https://taz.de/WHO-Experte-ueber-Ebola-in-der-DR-Kongo/!6236695/",
-      "source": "taz"
-    },
-    {
-      "title": "Uno braucht 37 Milliarden Dollar für Nothilfe",
-      "summary": "Damit sollen 2027 rund 148 Millionen Menschen in 41 Ländern unterstützt werden. Der größte Bedarf besteht in den palästinensischen Gebieten.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "url": "https://www.nzz.ch/international/uno-benoetigt-37-milliarden-dollar-fuer-humanitaere-hilfe-ld.10085169",
-      "source": "NZZ"
-    },
-    {
-      "title": "Wadephul reist von Pakistan weiter nach China",
-      "summary": "Der Außenminister wird laut FAZ in Peking freundlicher empfangen als vor einem Jahr.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "China",
-        "lat": 39.9,
-        "lon": 116.4
-      },
-      "hamburg": "China ist für Hamburg als Handels- und Hafenpartner wichtig.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/china-und-pakistan-wadephuls-vorsichtiger-optimismus-201752240.html",
-      "source": "FAZ"
-    },
-    {
-      "title": "Myanmar setzt laut Uno Angriffe auf Rohingya fort",
-      "summary": "Die Armee jagt die Minderheit weiter, obwohl erst vor Kurzem ein Völkermord-Urteil gefallen ist.",
-      "category": "Weltpolitik",
-      "art": "konflikt",
-      "ort": {
-        "name": "Myanmar",
-        "lat": 19.76,
-        "lon": 96.08
-      },
-      "url": "https://www.spiegel.de/ausland/voelkermord-urteil-myanmar-setzt-angriffe-auf-rohingya-laut-uno-fort-a-5a269bc9-f020-4bf3-a5f7-106a1781c780#ref=rss",
-      "source": "Spiegel"
-    },
-    {
-      "title": "EU steckt 5,2 Milliarden aus dem Emissionshandel in Klimaprojekte",
-      "summary": "Das Geld stammt aus dem CO2-Handel und soll neue Klimaprojekte fördern, nicht den EU-Haushalt.",
-      "category": "Europa",
-      "art": "wirtschaft",
-      "url": "https://nius.de/wirtschaft/emissionshandel-milliarden-innovationsfonds",
-      "source": "NIUS"
-    },
-    {
-      "title": "Gekenterter Tanker erreicht Hafen in Südostspanien",
-      "summary": "Laut ZEIT lief das verunglückte Schiff einen spanischen Hafen an.",
-      "category": "Hafen & Schifffahrt",
-      "art": "katastrophe",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnFtQnJSNklUbFV4N1I4OEtlVWdLdkNtbWlEYzU4NjZ1R0FtTjV0ZE5JbUVjck5vSTBPYXVEcktTdUVEWFhQYWswMHI4My1HR2JUdkVuMUdzUzRyN1NYNjhhdHNCX3l1ODQ5bnBUdklmMGNoZHpMbGFKOHB4b011TkZ5dmliVUJ1cGdPQi1BMVVrTlZobFE?oc=5",
-      "source": "DIE ZEIT"
+     "source": "NZZ",
+     "richtung": "rechts",
+     "url": "https://www.nzz.ch/international/trump-droht-mit-truppenrueckzug-aus-europa-bei-us-shutdown-ld.10086461"
     }
-  ],
-  "date": "2026-12-08"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "title": "Huthi treffen Kingdom Tower in Riad",
+   "summary": "Die Miliz aus Jemen greift erneut die saudische Hauptstadt an. Der 99 Stockwerke hohe Wolkenkratzer wurde beschädigt, 13 Menschen wurden verletzt.",
+   "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+   "source": "tagesschau",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Riad",
+    "lat": 24.71,
+    "lon": 46.68
+   },
+   "hamburg": "Angriffe am Golf treiben Öl- und Spritpreise und stören Schiffsrouten, was auch den Hamburger Hafen trifft."
+  },
+  {
+   "title": "Iran: Vier Öltanker laufen in der Straße von Hormus auf Minen",
+   "summary": "Laut iranischen Angaben gerieten vier Tanker in Brand. Die Meldung stammt von iranischer Seite und ist nicht unabhängig bestätigt.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+   "source": "Reuters",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Straße von Hormus",
+    "lat": 26.57,
+    "lon": 56.25
+   },
+   "hamburg": "Die Straße von Hormus ist ein Nadelöhr für den Ölhandel, Störungen wirken auf Spritpreise in Deutschland."
+  },
+  {
+   "title": "US-Kampfjet über Hormus wohl von eigenen Truppen abgeschossen",
+   "summary": "Ein F-16 stürzte ab, vermutlich nach Beschuss durch eigene Kräfte. Die US-Regierung spielt den Vorfall herunter.",
+   "url": "https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel-a-df939481-0c20-4a1b-9280-611783fca4aa#ref=rss",
+   "source": "Spiegel",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Straße von Hormus",
+    "lat": 26.57,
+    "lon": 56.25
+   }
+  },
+  {
+   "title": "Iran-Krieg kostet US-Haushalte im Schnitt 2.340 Dollar",
+   "summary": "Der Chefvolkswirt von Moody's legt eine Rechnung vor, während Verteidigungsminister Hegseth einen Militärhaushalt von 1,5 Billionen Dollar durchsetzen will.",
+   "url": "https://www.spiegel.de/ausland/iran-krieg-kostet-us-haushalte-im-schnitt-2340-dollar-a-f3db2aa3-6888-453b-889e-e1f551f7845e#ref=rss",
+   "source": "Spiegel",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Washington",
+    "lat": 38.91,
+    "lon": -77.04
+   }
+  },
+  {
+   "title": "Kiew vor dem härtesten Kriegswinter",
+   "summary": "Raketen am Himmel, am Boden stottern die Generatoren: Russland will die Moral der Stadt brechen. Die EU stellt 37 Millionen Euro Winterhilfe bereit.",
+   "url": "https://www.nzz.ch/international/am-himmel-fliegen-die-raketen-am-boden-stottern-die-generatoren-das-leben-in-kiew-haengt-an-einem-seidenen-faden-ld.10082459",
+   "source": "NZZ",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Kiew",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "hamburg": "Auch Deutschland nimmt Geflüchtete aus der Ukraine auf, ein harter Winter kann neue Fluchtbewegungen auslösen."
+  },
+  {
+   "title": "Mehr als 100 Staaten unterzeichnen Erklärung zum Kriegsrecht",
+   "summary": "Die Staaten wollen die Regeln des Krieges wahren, angesichts zunehmender Verstöße weltweit.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGRCZ0Njc3JnUWEtZWpocng0SllVSG1CaVdoS2NnUXpUSlJReUtkVUl1NEYwTjFZajMxYW01U0h3RVktajQxUEpkSnJkQ1RZMklZRmZ5UlFlUEg3dmp4YUFGWFNTQi1iS3JjSlFkNHl2Z0NTbFpCZEpQSUFOSUdfdE04THBtRENiQ0kyS3ZlLUl2MFdIcDRuQjNQZUg2U0xqMVR1cUl0bWRtRk5qczdUbzN0bEQyZ2FaRUpWVUJPNHVuUQ?oc=5",
+   "source": "Reuters",
+   "category": "Weltpolitik",
+   "art": "politik"
+  },
+  {
+   "title": "Großbritannien plant Social-Media-Verbot für unter 16-Jährige",
+   "summary": "Die Regierung will per Gesetz ein Verbot ab Mai einführen, so tagesschau.",
+   "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+   "source": "tagesschau",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "London",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
+   "title": "Estland zweifelt, ob die Nato 2030 bereit ist",
+   "summary": "Der estnische Verteidigungsminister fragt, ob das Bündnis einen russischen Angriff bis 2030 abwehren könnte.",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Europa",
+   "art": "konflikt",
+   "ort": {
+    "name": "Tallinn",
+    "lat": 59.44,
+    "lon": 24.75
+   },
+   "hamburg": "Hamburg ist ein wichtiger Nato-Logistikstandort, Debatten über Bereitschaft betreffen auch Hafen und Bundeswehr vor Ort."
+  },
+  {
+   "title": "Tschechien: Ein Jahr Regierung Babiš",
+   "summary": "Ukraine-Hilfen wurden gestrichen, Medien und Kulturschaffende stehen unter Druck, so die Bilanz nach einem Jahr.",
+   "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+   "source": "tagesschau",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Prag",
+    "lat": 50.08,
+    "lon": 14.44
+   }
+  },
+  {
+   "title": "Syrien zwei Jahre nach Assad: Euphorie ist Realität gewichen",
+   "summary": "Das Land ist weitgehend zerstört, die Regierung hat kein Geld. Vor Ort bauen die Menschen selbst wieder auf.",
+   "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+   "source": "tagesschau",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Damaskus",
+    "lat": 33.51,
+    "lon": 36.29
+   },
+   "hamburg": "Viele Syrer leben in Hamburg, die Lage im Herkunftsland spielt für Rückkehr-Debatten eine Rolle."
+  },
+  {
+   "title": "Megaspeed: Chips im Wert von Milliarden nach China geschleust?",
+   "summary": "Ein mit Megaspeed verbundener Manager wurde in den USA angeklagt. Es geht um Nvidia-Chips.",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft"
+  },
+  {
+   "title": "Hamburg: Surfwelle im Hafen genehmigt",
+   "summary": "Die schwimmende Welle an der Elbmeile ist genehmigt, laut SAT.1 ab 2028 geplant.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUM0aVo0enNhMk1pUHNtazFZbkdqMFBtMFRqR3ZEeHZaVksxdEdvbEVrMzUwTVdDeGJMVlVoVHd3dlR2eWJnQ2tlVWs3bzJIZkR4eDN5SUhmOXc4QU5MRHcyaXpCLWNfODNFSW1YeFE1ZFZXck83d2ZSYkRBaGVlXzhiVjV6QVk1VHlsaFhvWXNhRUF1X2NxemkxeVk1NGJE?oc=5",
+   "source": "SAT.1 Regional",
+   "category": "Hafen & Schifffahrt",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Hamburg",
+    "lat": 53.55,
+    "lon": 9.99
+   }
+  }
+ ]
 }
