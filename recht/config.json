@@ -81,6 +81,11 @@
       "url": "https://nius.de/rss",
       "type": "rss",
       "focus": "Nur neue Gesetze, Gebühren, Verbote und Urteile mit Wirkung für Bürger. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen."
+    },
+    {
+      "name": "WELT Inland (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Awelt.de%20Gesetz%20OR%20Urteil%20OR%20Verbraucher&hl=de&gl=DE&ceid=DE:de",
+      "type": "rss"
     }
   ],
   "entities": [
