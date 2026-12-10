@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T00:06:05.242Z",
+ "fetched": "2026-12-10T05:17:37.554Z",
  "hours": 48,
  "sources": [
   {
@@ -58,17 +58,9 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "+++ Marc Ebinger +++ DeepTech +++ Jochen Schweizer +++ Signature Unlimited +++ STARK +++ KI +++ - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGYzZy01RGtzNHk5R2x3dVdUb3RScUpaMTR2Rk9oV2x2blJ3Z1BVX2k0cG95cjFWTkVqaXoyMmdQeXNrQThkcEk4b3lPZU4tbWEzRS14aDVETXE0MDB4bTh3eFdOUUFmY1lHdE04bWxUbzQ5UXA4Y1ZJdDFHVDJSTVNSUFljVl9nbU1WVkljUnNPSS04SGgyZ0RsQW1pTU9BQzNuUkctSkNpLVNwMGN3dml3?oc=5",
-     "date": "2026-12-09T07:13:28.000Z",
-     "text": "+++ Marc Ebinger +++ DeepTech +++ Jochen Schweizer +++ Signature Unlimited +++ STARK +++ KI +++ deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Gründerszene",
@@ -98,6 +90,24 @@
    "name": "Sifted",
    "ok": true,
    "items": [
+    {
+     "title": "State of US investing in Europe 2026",
+     "url": "https://sifted.eu/articles/state-of-us-investing-in-europe-2026/",
+     "date": "2026-12-10T05:00:24.000Z",
+     "text": ""
+    },
+    {
+     "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
+     "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+     "date": "2026-12-10T05:00:11.000Z",
+     "text": ""
+    },
+    {
+     "title": "Forget the US. European founders should scale in Brazil",
+     "url": "https://sifted.eu/articles/forget-the-us-scale-in-brazil/",
+     "date": "2026-12-10T05:00:02.000Z",
+     "text": ""
+    },
     {
      "title": "Conception X founder Riam Kanso on how VCs can win spinout deals",
      "url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/",
@@ -156,12 +166,6 @@
      "title": "The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls",
      "url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/",
      "date": "2026-12-08T09:43:45.000Z",
-     "text": ""
-    },
-    {
-     "title": "The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups",
-     "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
-     "date": "2026-12-08T05:00:34.000Z",
      "text": ""
     }
    ]
@@ -232,13 +236,6 @@
      "date": "2026-12-07T13:00:00.000Z",
      "text": "Axel Springers PREMIUM-GRUPPE beteiligt sich an KI-Startup scaile Startbase",
      "via": "Startbase"
-    },
-    {
-     "title": "Mallorca: Engel & Völkers-Gründer eröffnet Hotel mit Pferden, Suiten und Wellness - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjJ0WGQ2M08yMHZ4NWdaV2hOU1J0VUJyZWxQZmNaYXFiWGF0ajJaV3F1amhpT21IYmlMMU8xSFMwbkEybThxQ1QxeUFwSnFOdUpxSEhIUDZVS2hLZUNrVENxTldFOUxPQVlLVWU1cW9tR0paZE5wWHNhQ3hxUFFKeHNoTTlyRjUyUG1LSU9hWndQYkpNbl8ybnR3U0RDU0xHYVhfcGI5dnJWaEVuTDZQTlpaTE1tcm5nb24zOEtHczVxT0VQcHc?oc=5",
-     "date": "2026-12-07T17:15:00.000Z",
-     "text": "Mallorca: Engel & Völkers-Gründer eröffnet Hotel mit Pferden, Suiten und Wellness Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
     }
    ]
   },
