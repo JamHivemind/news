@@ -1,34 +1,26 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-09T22:42:27.004Z",
+   "stand": "2026-12-10T00:06:38.915Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-09T22:30",
-     "temp": 10.6,
-     "gefuehlt": 8.8,
+     "zeit": "2026-12-10T00:00",
+     "temp": 10.1,
+     "gefuehlt": 8.2,
      "wind": 6.8,
      "boeen": 12.6,
      "code": 0,
      "meer": 17.3,
-     "wellen": 0.44,
+     "wellen": 0.42,
      "tage": [
-      {
-       "d": "2026-12-09",
-       "code": 1,
-       "max": 19.7,
-       "min": 9.3,
-       "regen": 0,
-       "boeen": 18.4
-      },
       {
        "d": "2026-12-10",
        "code": 0,
        "max": 17.1,
        "min": 8.6,
        "regen": 0,
-       "boeen": 13
+       "boeen": 14
       },
       {
        "d": "2026-12-11",
@@ -58,46 +50,46 @@
        "d": "2026-12-14",
        "code": 0,
        "max": 19.1,
-       "min": 7.4,
+       "min": 8.8,
        "regen": 0,
-       "boeen": 15.8
+       "boeen": 15.1
       },
       {
        "d": "2026-12-15",
        "code": 3,
-       "max": 17,
-       "min": 7.2,
+       "max": 17.4,
+       "min": 8.6,
        "regen": 0,
-       "boeen": 30.2
+       "boeen": 28.1
+      },
+      {
+       "d": "2026-12-16",
+       "code": 51,
+       "max": 16.3,
+       "min": 11.8,
+       "regen": 0.5,
+       "boeen": 18.7
       }
      ]
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-09T22:30",
-     "temp": 14.6,
-     "gefuehlt": 12.9,
-     "wind": 14.8,
-     "boeen": 23,
+     "zeit": "2026-12-10T00:00",
+     "temp": 14.5,
+     "gefuehlt": 12.7,
+     "wind": 14.1,
+     "boeen": 22,
      "code": 0,
      "meer": 17.5,
      "wellen": 1.14,
      "tage": [
       {
-       "d": "2026-12-09",
-       "code": 0,
-       "max": 17.5,
-       "min": 13,
-       "regen": 0,
-       "boeen": 29.5
-      },
-      {
        "d": "2026-12-10",
        "code": 0,
-       "max": 16.3,
-       "min": 13.4,
+       "max": 16.1,
+       "min": 13.6,
        "regen": 0,
-       "boeen": 22
+       "boeen": 22.7
       },
       {
        "d": "2026-12-11",
@@ -125,30 +117,38 @@
       },
       {
        "d": "2026-12-14",
-       "code": 1,
-       "max": 18.1,
-       "min": 7.4,
+       "code": 0,
+       "max": 18.2,
+       "min": 8,
        "regen": 0,
-       "boeen": 11.5
+       "boeen": 10.4
       },
       {
        "d": "2026-12-15",
        "code": 3,
-       "max": 16.8,
-       "min": 6.5,
+       "max": 18.1,
+       "min": 7,
        "regen": 0,
-       "boeen": 27
+       "boeen": 26.6
+      },
+      {
+       "d": "2026-12-16",
+       "code": 51,
+       "max": 17.5,
+       "min": 11.2,
+       "regen": 1,
+       "boeen": 23.8
       }
      ]
     }
    ]
   },
   "warnungen": {
-   "stand": "2026-12-09T22:42:27.797Z",
+   "stand": "2026-12-10T00:06:39.788Z",
    "liste": []
   },
   "risiko": {
-   "stand": "2026-12-09T22:42:27.980Z",
+   "stand": "2026-12-10T00:06:40.063Z",
    "d0": {
     "datum": "2026-12-09",
     "kreise": {
@@ -193,20 +193,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-09T16:07:46.642Z",
-   "liste": [
-    {
-     "ort": "Faro, Portimão, Mexilhoeira Grande",
-     "kreis": "Portimão",
-     "status": "Em Curso",
-     "natur": "Prevenção a Queimadas",
-     "seit": "09-12-2026 08:30",
-     "leute": 2,
-     "fahrzeuge": 1,
-     "luft": 0
-    }
-   ]
+   "stand": "2026-12-10T00:06:40.636Z",
+   "liste": []
   }
  },
- "updated": "2026-12-09T22:42:28.222Z"
+ "updated": "2026-12-10T00:06:40.636Z"
 }
