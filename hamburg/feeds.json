@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-10T15:53:49.250Z",
+ "fetched": "2026-12-10T17:51:47.573Z",
  "hours": 48,
  "sources": [
   {
    "name": "NDR Hamburg",
    "ok": true,
    "items": [
+    {
+     "title": "Kreuzfahrten: 2026 neues Rekordjahr in Hamburg",
+     "url": "https://www.ndr.de/nachrichten/hamburg/kreuzfahrten-2026-neues-rekordjahr-in-hamburg,kreuzfahrt-174.html",
+     "date": "2026-12-10T17:25:56.000Z",
+     "text": "Mehr als 1,5 Millionen Kreuzfahrtpassagiere werden bis Jahresende in Hamburg erwartet, mehr als je zuvor. Im Jahr 2027 dürfte der Rekord noch übertroffen werden."
+    },
     {
      "title": "Wilhelmsburg: Wie sicher ist das geplante Ammoniak-Lager?",
      "url": "https://www.ndr.de/nachrichten/hamburg/wilhelmsburg-wie-sicher-ist-geplante-ammoniaklager,ammoniak-118.html",
@@ -15,26 +21,20 @@
     {
      "title": "Mädchen nach OP gestorben: Sachverständiger sagt vor Gericht aus",
      "url": "https://www.ndr.de/nachrichten/hamburg/maedchen-nach-op-gestorben-sachverstaendiger-sagt-vor-gericht-aus,prozess-1178.html",
-     "date": "2026-12-10T15:47:25.000Z",
+     "date": "2026-12-10T16:00:00.000Z",
      "text": "Nach dem Tod einer Elfjährigen in Hamburg-Altona stehen zwei Ärzte vor Gericht. Ein Mediziner sagte aus, das Kind gerettet werden können."
     },
     {
-     "title": "Teleskop-Reise nach Chile: DESY-Projekt startet im Hamburger Hafen",
-     "url": "https://www.ndr.de/nachrichten/hamburg/teleskop-reise-nach-chile-desy-projekt-startet-im-hamburger-hafen,desy-106.html",
-     "date": "2026-12-10T10:10:48.000Z",
-     "text": "Zwei riesige Teleskope werden im Hamburger Hafen nach Chile verschifft. Sie sollen Rätseln wie Schwarzen Löchern und Dunkler Materie nachspüren."
+     "title": "Schulbegleitung in Hamburg: Wütende Eltern machen Nöte deutlich",
+     "url": "https://www.ndr.de/nachrichten/hamburg/schulbegleitung-in-hamburg-wuetende-eltern-machen-noete-deutlich,schulausschuss-104.html",
+     "date": "2026-12-10T16:32:20.000Z",
+     "text": "In einer öffentlichen Anhörung in der Bürgerschaft schildern zur Stunde Eltern und Lehrkräfte eindringlich ihre Erfahrungen nach der Kürzung der Schulbegleitung."
     },
     {
      "title": "Bahnhof Schnelsen Süd eröffnet",
      "url": "https://www.ndr.de/nachrichten/hamburg/bahnhof-schnelsen-sued-eroeffnet,schnelsen-sued-108.html",
-     "date": "2026-12-10T15:27:40.000Z",
+     "date": "2026-12-10T17:38:05.000Z",
      "text": "Hamburg bekommt einen neuen Bahnhof. Ab Sonntag hält die AKN an der Station Schnelsen Süd."
-    },
-    {
-     "title": "Bildungsausgaben: Hamburg lag 2025 bundesweit vorn",
-     "url": "https://www.ndr.de/nachrichten/hamburg/bildungsausgaben-hamburg-lag-2025-bundesweit-vorn,schule-662.html",
-     "date": "2026-12-10T15:05:20.000Z",
-     "text": "Im Ländervergleich belegte Hamburg bei den Bildungsausgaben je Einwohner den ersten Platz."
     },
     {
      "title": "A7 in Hamburg Richtung Norden: Spuren gesperrt",
@@ -45,7 +45,7 @@
     {
      "title": "Zwei Leibniz-Preise für Hamburger Forscher",
      "url": "https://www.ndr.de/nachrichten/hamburg/zwei-leibniz-preise-fuer-hamburger-forscher,kurzehh-5142.html",
-     "date": "2026-12-10T13:51:40.000Z",
+     "date": "2026-12-10T17:32:57.000Z",
      "text": "Eine Physikerin und ein Islamwissenschaftler aus der Hansestadt werden mit dem Forschungsförderpreis ausgezeichnet."
     },
     {
@@ -115,6 +115,24 @@
      "text": "True Crime Hamburg: Hamburgs Polizeipräsident a.D. Ralf Martin Meyer und Schauspieler und Ehrenkommissar Marek Erhardt erklären die Arbeit der Polizei."
     },
     {
+     "title": "Hamburgs CDU-Chef: Siegmund wohl mit Stimmen aus der CDU gewählt",
+     "url": "https://www.ndr.de/nachrichten/hamburg/hamburgs-cdu-chef-siegmund-wohl-mit-stimmen-aus-der-cdu-gewaehlt,dennis-thering-interview-100.html",
+     "date": "2026-12-10T16:15:00.000Z",
+     "text": "Der CDU-Landesvorsitzende Dennis Thering hat auf NDR Info die Abweichler in Sachsen-Anhalt aufgefordert, sich zu outen. Für sie sei kein Platz in der CDU."
+    },
+    {
+     "title": "Teleskop-Reise nach Chile: DESY-Projekt startet im Hamburger Hafen",
+     "url": "https://www.ndr.de/nachrichten/hamburg/teleskop-reise-nach-chile-desy-projekt-startet-im-hamburger-hafen,desy-106.html",
+     "date": "2026-12-10T10:10:48.000Z",
+     "text": "Zwei riesige Teleskope werden im Hamburger Hafen nach Chile verschifft. Sie sollen Rätseln wie Schwarzen Löchern und Dunkler Materie nachspüren."
+    },
+    {
+     "title": "Bildungsausgaben: Hamburg lag 2025 bundesweit vorn",
+     "url": "https://www.ndr.de/nachrichten/hamburg/bildungsausgaben-hamburg-lag-2025-bundesweit-vorn,schule-662.html",
+     "date": "2026-12-10T15:05:20.000Z",
+     "text": "Im Ländervergleich belegte Hamburg bei den Bildungsausgaben je Einwohner den ersten Platz."
+    },
+    {
      "title": "Hafencity-Forum will Landstrom-Pflicht für Kreuzfahrtschiffe",
      "url": "https://www.ndr.de/nachrichten/hamburg/hafencity-forum-will-landstrom-pflicht-fuer-kreuzfahrtschiffe,landstrom-108.html",
      "date": "2026-12-10T08:26:13.000Z",
@@ -133,28 +151,10 @@
      "text": "An einem Ausgang wird nun die Verkleidung erneuert. Die Bahn will den Dreck beseitigen und die Tauben künftig vergrämen."
     },
     {
-     "title": "Gescheiterte City-Toilette: Kosten steigen auf 2,6 Millionen Euro",
-     "url": "https://www.ndr.de/nachrichten/hamburg/gescheiterte-city-toilette-kosten-steigen-auf-26-mio-euro,city-toilette-100.html",
-     "date": "2026-12-09T16:05:30.000Z",
-     "text": "Die zugeschüttete Toilette am Gerhart-Hauptmann-Platz in der Hamburger Innenstadt wird noch teurer. Ein öffentliches WC gibt es dort weiterhin nicht."
-    },
-    {
      "title": "Osnabrück-Coach Schultz: Das erste Mal gegen die alte Liebe St. Pauli",
      "url": "https://www.ndr.de/sport/fussball/Zweite-Liga-VfL-Osnabrueck-FC-St-Pauli-Schultz,schultz-162.html",
      "date": "2026-12-10T13:11:05.000Z",
      "text": "Rund 17 Jahre lang war Timo Schultz ein St. Paulianer durch und durch. Jetzt ist er in Osnabrück glücklich, braucht mit dem VfL aber dringend Punkte im Abstiegskampf."
-    },
-    {
-     "title": "Freihafenelbbrücke: So lief der Abbau des Mittelteils",
-     "url": "https://www.ndr.de/nachrichten/hamburg/freihafenelbbruecke-so-lief-der-abbau-des-mittelteils,freihafenelbbruecke-120.html",
-     "date": "2026-12-09T16:09:29.000Z",
-     "text": "Spektakel im Hafen: Ein großes Teil der ramponierten 100 Jahre alten Brücke wurde demontiert und ausgeschwommen."
-    },
-    {
-     "title": "Altona: Mädchen auf Schulweg festgehalten - was die Polizei Eltern rät",
-     "url": "https://www.ndr.de/nachrichten/hamburg/altona-maedchen-auf-schulweg-festgehalten-was-die-polizei-eltern-raet,mitschnacker-102.html",
-     "date": "2026-12-09T16:00:00.000Z",
-     "text": "Das Kind befand sich auf dem Weg zur Max-Brauer-Schule. Dabei sprach ein Mann das Kind an und gab sich als ein Freund ihrer Mutter aus."
     },
     {
      "title": "Meistgeklickt: Beliebte Artikel und Videos in Hamburg",
@@ -179,6 +179,72 @@
      "url": "https://www.abendblatt.de/hamburg/altona/article413884423/ladeninhaberin-aus-schanzenviertel-bangt-ums-geschaeft-so-mies-war-die-lage-noch-nie.html",
      "date": "2026-12-10T04:55:00.000Z",
      "text": "Barack Obama wirbt für kleine Läden. Das wünscht sich Caroline de Jonquières auch von Hamburgs Politikern – damit Geschäfte überleben."
+    },
+    {
+     "title": "„Ein Armutszeugnis für Hamburg“ – Mutter wartet schon vier Monate auf Elterngeld",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413895148/ein-armutszeugnis-fuer-hamburg-mutter-wartet-schon-vier-monate-auf-elterngeld.html",
+     "date": "2026-12-10T17:43:00.000Z",
+     "text": "In Altona warten Familien besonders lang auf Elterngeld. Bei einer Mutter wird das Geld für Weihnachtsgeschenke knapp. Was die Behörde dazu sagt."
+    },
+    {
+     "title": "Genossenschaft plant neuen Handwerkerhof in Hamburg – zu bezahlbaren Mieten",
+     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413797607/am-flughafen-hamburg-planen-handwerker-eine-innovation-der-plan.html",
+     "date": "2026-12-10T17:15:00.000Z",
+     "text": "Innovative Unternehmer wollen am Flughafen ein ungewöhnliches Projekt realisieren. Die Zustimmung ist groß. Doch es gibt einen Haken."
+    },
+    {
+     "title": "97 antisemitische Straftaten, 411 Vorfälle: Schleswig-Holstein ändert Verfassung",
+     "url": "https://www.abendblatt.de/schleswig-holstein/article413900474/schleswig-holstein-verankert-kampf-gegen-antisemitismus-in-der-verfassung.html",
+     "date": "2026-12-10T17:05:00.000Z",
+     "text": "Alle im Landtag vertretenen Parteien einig: Schutz jüdischen Lebens ist jetzt verbindliches Staatsziel. 411 Vorfälle in einem Jahr."
+    },
+    {
+     "title": "Lange Haft für Ismails Kokain-Kuriere – Richterin: „Macht uns auch keinen Spaß“",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413908870/prozess-hamburg-lange-haft-fuer-kokain-kuriere-von-mansour-ismail-macht-uns-keinen-spass.html",
+     "date": "2026-12-10T17:00:00.000Z",
+     "text": "Zwei Männer kutschieren für ein Syndikat große Mengen Drogen durch Europa. Während sie hinter Gitter müssen, lebt der mutmaßliche Boss im Exil."
+    },
+    {
+     "title": "Hamburg baut Azubi-Wohnheim für 300 Lehrlinge – aber nur für die eigenen",
+     "url": "https://www.abendblatt.de/hamburg/bergedorf/article413852669/hamburg-baut-azubi-wohnheim-fuer-300-lehrlinge-aber-nur-fuer-die-eigenen.html",
+     "date": "2026-12-10T17:00:00.000Z",
+     "text": "Geplant ist ein Neubau in Neuallermöhe. Politiker und Bund der Steuerzahler kritisieren, dass nur Azubis der Stadt dort einziehen dürfen."
+    },
+    {
+     "title": "Lost Place oder Loft: Was wird aus dieser Fachwerkvilla und der alten Fabrik?",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article413783888/lost-place-oder-loft-was-wird-aus-fachwerkvilla-und-alter-fabrik-winsen.html",
+     "date": "2026-12-10T17:00:00.000Z",
+     "text": "Denkmalgeschütztes Gebäude-Ensemble steht seit Jahren leer. Frische Konzepte könnten für neues Leben sorgen. Sind Ferienwohnungen die Rettung?"
+    },
+    {
+     "title": "Passanten finden pflegebedürftigen Senior: 69-Jähriger kommt ins Krankenhaus",
+     "url": "https://www.abendblatt.de/hamburg/wandsbek/article413913520/samt-rollator-verschwunden-69-jaehriger-aus-jenfeld-vermisst-lebensgefahr-1.html",
+     "date": "2026-12-10T16:02:00.000Z",
+     "text": "Der Senior verließ am Dienstag eine Arztpraxis und kehrte nicht mehr in seine Pflegeeinrichtung zurück. Jetzt wurde er aufgefunden."
+    },
+    {
+     "title": "Kreuzfahrt in Hamburg vor neuem Rekord – Terminal HafenCity immer begehrter",
+     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413885903/kreuzfahrt-hamburg-rekord-hafencity-aida-tui-cruises-mein-schiff-msc.html",
+     "date": "2026-12-10T16:00:25.000Z",
+     "text": "Hansestadt erwartet mehr als 1,5 Millionen Passagiere. Besonders im Winter legen Reedereien zu. Was AIDA anders macht als TUI Cruises."
+    },
+    {
+     "title": "Streit um Überwachung von Fans: Gewalt nur „Remmidemmi“? Andy Grote widerspricht",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413837132/hsv-randale-in-bremen-gewalt-nur-remmidemmi-andy-grote-widerspricht-2.html",
+     "date": "2026-12-10T15:56:32.000Z",
+     "text": "Linken-Politiker Martin Wolter behauptet, Fußball sei sicher. Hamburgs Innensenator von der SPD hält das für Verharmlosung."
+    },
+    {
+     "title": "Schmidts Tivoli: Was Michy Reincke und Heinz Strunk verbindet",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413898113/schmidts-tivoli-was-michy-reincke-und-heinz-strunk-verbindet.html",
+     "date": "2026-12-10T15:49:00.000Z",
+     "text": "Taufrisch wie vor 30 Jahren: Der Sänger unterhielt sein Publikum, erzählte von alten Zeiten und holte einen prominenten Kollegen auf die Bühne."
+    },
+    {
+     "title": "Jetzt doch: Bezirk Altona will das Fischi-Haus in Ottensen komplett abreißen",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413914210/fischi-haus-jetzt-doch-bezirk-altona-will-gebaeude-in-ottensen-komplett-abreissen.html",
+     "date": "2026-12-10T15:48:13.000Z",
+     "text": "Rockbüro kämpfte lange um Proberaum im Gebäude, doch die Sanierung war zu kompliziert. Behörde hat überraschenden Alternativvorschlag."
     },
     {
      "title": "Hamburgerin soll Haus in Kleingartenkolonie verlassen – Entscheidung gefallen",
@@ -223,12 +289,6 @@
      "text": "Prozess in Hamburg: 156 Fälle sexuellen Missbrauchs werden 47-Jährigem vorgeworfen. „Deiner Mutter gefällt es doch auch“, sagte er laut Anklage."
     },
     {
-     "title": "Samt Rollator verschwunden: 69-Jähriger aus Jenfeld vermisst – Lebensgefahr",
-     "url": "https://www.abendblatt.de/hamburg/wandsbek/article413913520/samt-rollator-verschwunden-69-jaehriger-aus-jenfeld-vermisst-lebensgefahr.html",
-     "date": "2026-12-10T14:21:00.000Z",
-     "text": "Der Senior verließ eine Arztpraxis und kehrte nicht mehr in seine Pflegeeinrichtung zurück. Er ist auf tägliche medizinische Behandlung angewiesen."
-    },
-    {
      "title": "Klage abgewiesen: Oberstes Gericht segnet neue Grundsteuer in Hamburg ab",
      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413912086/klage-abgewiesen-oberstes-gericht-segnet-neue-grundsteuer-in-hamburg-ab.html",
      "date": "2026-12-10T14:21:00.000Z",
@@ -239,6 +299,12 @@
      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413912570/hamburg-messe-findet-neuen-co-chef-in-den-messehallen-kennt-er-sich-schon-aus.html",
      "date": "2026-12-10T14:19:30.000Z",
      "text": "Veranstaltungsmanager Michael Köhler wird Nachfolger von Heiko Stutzinger. Der Neue bringt reichlich Branchenerfahrung mit."
+    },
+    {
+     "title": "Hamburger Blindenverein warnt vor unseriösen Spendenaufrufen im Advent",
+     "url": "https://www.abendblatt.de/hamburg/article413913199/hamburger-blindenverein-warnt-vor-unserioesen-spendenaufrufen-im-advent.html",
+     "date": "2026-12-10T14:04:37.000Z",
+     "text": "Viele Menschen möchten in der Zeit vor Weihnachten Geld spenden. Kriminelle wollen sich Hilfsbereitschaft zunutze machen – oft durch Anrufe."
     },
     {
      "title": "Maskierte Männer überfallen zwei Kioske in Hamburg – besteht ein Zusammenhang?",
@@ -287,72 +353,6 @@
      "url": "https://www.abendblatt.de/hamburg/altona/article413817979/wohnen-hamburg-saga-baut-in-altona-wohnungen-mit-hoher-architektonischer-qualitaet-1.html",
      "date": "2026-12-10T12:11:45.000Z",
      "text": "Saga baut an der Holstenstraße in Altona-Altstadt 25 Mietwohnungen. Sie sollen 2028 bezugsfertig sein. Wer sich darauf bewerben kann."
-    },
-    {
-     "title": "Mit 76 noch im Job: Heidi Friederich ist Hamburgs einzige Geldlehrerin",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413904687/mit-76-noch-im-job-heidi-friederich-ist-hamburgs-einzige-geldlehrerin.html",
-     "date": "2026-12-10T12:00:00.000Z",
-     "text": "Zwölf Jahre lebte sie in Jakarta und war dort „Heidi“. Heute ist sie Hamburgs einzige Geldlehrerin und unterrichtet an einem Gymnasium."
-    },
-    {
-     "title": "Little India von Hamburg: Weiteres indisches Lokal an der Langen Reihe eröffnet",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413857058/lange-reihe-wird-zum-little-india-von-hamburg-noch-ein-indisches-lokal-eroeffnet-1.html",
-     "date": "2026-12-10T11:32:00.000Z",
-     "text": "Nach Aus des Gaia hat nun ein Inder mit „authentischer vegetarischer Küche“ eröffnet. Die Kette hat bereits einen Standort in Berlin."
-    },
-    {
-     "title": "Hamburger Blindenverein warnt vor unseriösen Spendenaufrufen im Advent",
-     "url": "https://www.abendblatt.de/hamburg/article413913199/hamburger-blindenverein-warnt-vor-unserioesen-spendenaufrufen-im-advent.html",
-     "date": "2026-12-10T14:04:37.000Z",
-     "text": "Viele Menschen möchten in der Zeit vor Weihnachten Geld spenden. Kriminelle wollen sich Hilfsbereitschaft zunutze machen – oft durch Anrufe."
-    },
-    {
-     "title": "Messer, Schusswaffe, Hammer: 25-Jähriger nach Kontrolle am Bahnhof festgenommen",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article413909452/messer-schusswaffe-hammer-25-jaehriger-nach-kontrolle-am-bahnhof-festgenommen.html",
-     "date": "2026-12-10T11:18:00.000Z",
-     "text": "739 Personen kontrolliert – und 18 Waffen sichergestellt. Bundes- und Landespolizei werden bei Großkontrolle am Bahnhof Harburg fündig."
-    },
-    {
-     "title": "Große Pläne an Heinrich-Heine-Gymnasium, Grund- und Stadtteilschule Poppenbüttel",
-     "url": "https://www.abendblatt.de/hamburg/wandsbek/article413838378/heinrich-heine-gymnasium-grundschule-und-stadtteilschule-poppenbuettel-grosse-veraenderungen-geplant-1.html",
-     "date": "2026-12-10T10:34:13.000Z",
-     "text": "Mehrere Neubauten, Standortveränderungen und neue Züge in den Jahrgangsstufen: Was Hamburgs Schulbehörde genau plant."
-    },
-    {
-     "title": "Zentimeterarbeit im Video: Deutsche Bahn demontiert letzte alte Eisenbahnbrücke",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article413897349/zentimeterarbeit-in-der-nacht-letzte-alte-eisenbahnbruecke-ausgeschwommen-1.html",
-     "date": "2026-12-10T10:27:00.000Z",
-     "text": "Während oben Züge rollen, verschwindet darunter ein Stück Hamburger Eisenbahngeschichte. Für die Demontage bleiben den Spezialisten nur 90 Minuten."
-    },
-    {
-     "title": "Geminiden über Hamburg: Wann sich der Sternschnuppen-Regen beobachten lässt",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413776619/sternschnuppen-spektakel-ueber-hamburg-diese-nacht-ist-fuer-weihnachtswuensche-3.html",
-     "date": "2026-12-10T10:09:00.000Z",
-     "text": "Der Dezember ist mit dem August der sternschnuppenreichste Monat des Jahres. Was die winterlichen Geminiden mit den Perseiden gemeinsam haben."
-    },
-    {
-     "title": "Glühwein im Preis-Check: Wo Weihnachtsmarktbesucher in der City sparen können",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413835895/das-kostet-gluehwein-auf-hamburgs-weihnachtsmaerkten-der-grosse-preischeck-in-der-city2.html",
-     "date": "2026-12-10T10:03:00.000Z",
-     "text": "Die Hamburger Weihnachtsmärkte sind beliebt, doch das beliebte Heißgetränk ist oft teuer. Das Abendblatt hat nach Schnäppchen gesucht."
-    },
-    {
-     "title": "Person verhält sich „ungebührlich“ in S-Bahn – Zugverkehr auf Linie S1 lahmgelegt",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413908379/person-verhaelt-sich-ungebuehrlich-in-s-bahn-zugverkehr-auf-linie-s1-lahmgelegt.html",
-     "date": "2026-12-10T09:41:00.000Z",
-     "text": "Züge müssen über eine Stunde vor der Haltestelle Ohlsdorf warten. Was die Bundespolizei zu dem Vorfall sagt, der Pendler viel Zeit am Morgen kostete."
-    },
-    {
-     "title": "Hamburger Autohaus Leseberg verkauft – neuer Eigentümer hat große Pläne",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413895181/mercedes-leseberg-sternpartner-kauf-niederlassung-xpeng-autohaus-van-mossel.html",
-     "date": "2026-12-10T09:24:00.000Z",
-     "text": "Osdorfer Familie übergibt ihren Traditionsbetrieb an Sternpartner. Der Käufer will auch für die Hamburger Mercedes-Niederlassung bieten."
-    },
-    {
-     "title": "Last-Minute-Geschenke? Hier sind persönliche Ideen der Abendblatt-Redakteure",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413839810/last-minute-geschenke-hier-sind-persoenliche-ideen-der-abendblatt-redakteure.html",
-     "date": "2026-12-10T08:36:00.000Z",
-     "text": "Ein Zelt im Villenviertel? Aber gern. Ein Pulli für Proletarier? Haben wir. Bücher und Tickets? Sowieso. 60 Tipps für ganz besondere Geschenke."
     }
    ]
   },
@@ -362,10 +362,16 @@
    "ok": true,
    "items": [
     {
-     "title": "Erstmals in Hamburg: Hier werden Müllferkel jetzt mit Kameras bekämpft",
-     "url": "https://www.mopo.de/hamburg/erstmals-in-hamburg-hier-werden-muellferkel-jetzt-mit-kameras-bekaempft/5127986",
-     "date": "2026-12-10T15:27:59.000Z",
-     "text": "Wilde Müllkippen sind in vielen Hamburger Stadtteilen ein Problem. Die SAGA geht dagegen jetzt auch mit Kameras vor."
+     "title": "„Flickschusterei würde nicht funktionieren“: A7 gesperrt – Wetter spielt nicht mit",
+     "url": "https://www.mopo.de/hamburg/flickschusterei-wuerde-nicht-funktionieren-a7-gesperrt-wetter-spielt-nicht-mit/5130892",
+     "date": "2026-12-10T16:54:51.000Z",
+     "text": "Fahrbahnschäden sorgen auf der A7 in Höhe Volkspark für Einschränkungen. Nur noch zwei Spuren sind frei. Warum die Reparatur schwierig wird."
+    },
+    {
+     "title": "Was war da los? Ungewöhnlicher Einsatz in der HafenCity",
+     "url": "https://www.mopo.de/hamburg/polizei/was-war-da-los-ungewoehnlicher-einsatz-in-der-hafencity/5129553",
+     "date": "2026-12-10T16:45:06.000Z",
+     "text": "Ein qualmender Mülltransporter, ein abgeladener Abfallberg und ein Feuerwehreinsatz am Baakenhafen: Was zunächst nach illegaler Entsorgung aussah, hatte einen anderen Grund."
     },
     {
      "title": "Unfall am Dammtor-Bahnhof: 17-Jähriger stirbt – Polizei nennt Details",
@@ -374,58 +380,52 @@
      "text": "Auf einer vielbefahrenen Bahnstrecke in der Hamburger Innenstadt halten sich bei Dunkelheit zwei Jugendliche auf. Es kommt zu einem tragischen Unglück."
     },
     {
+     "title": "Üble Beschimpfungen in Podcast: Heino erstattet Strafanzeige",
+     "url": "https://www.mopo.de/news/promi-show/ueble-beschimpfungen-in-podcast-heino-erstattet-strafanzeige/5130614",
+     "date": "2026-12-10T16:00:00.000Z",
+     "text": "Wegen seiner Version des Marschliedes „Erika“ wurde Heino in einem Podcast übel beschimpft. Nun geht der Schlagersänger juristisch gegen die Moderatoren vor."
+    },
+    {
+     "title": "Nach Siegmund-Wahl: Bis zu 20.000 Menschen bei Demos in Hamburg erwartet",
+     "url": "https://www.mopo.de/hamburg/polizei/nach-siegmund-wahl-bis-zu-20000-menschen-bei-demos-in-hamburg-erwartet/5130558",
+     "date": "2026-12-10T16:29:32.000Z",
+     "text": "Am Samstag sollen Tausende Menschen durch die Hamburger Innenstadt ziehen. Die Veranstalter fordern unter anderem die Vorbereitung eines AfD-Verbots."
+    },
+    {
+     "title": "Sachsen-Anhalt grenzt sich bei MPK ab – und fordert „energiepolitische Kehrtwende“",
+     "url": "https://www.mopo.de/news/politik-wirtschaft/sachsen-anhalt-grenzt-sich-bei-mpk-ab-und-fordert-energiepolitische-kehrtwende/5123287",
+     "date": "2026-12-10T17:24:00.000Z",
+     "text": "Ulrich Siegmund ist zum neuen Ministerpräsidenten Sachsen-Anhalts gewählt worden. Der AfD-Politiker setzte sich im zweiten Wahlgang durch. Alle Entwicklungen im Liveticker."
+    },
+    {
+     "title": "Verrückt: Hitze aus Hamburger Musik-Club heizt künftig dieses Hamburger Areal",
+     "url": "https://www.mopo.de/hamburg/verrueckt-hitze-aus-hamburger-musik-club-heizt-kuenftig-dieses-hamburger-areal/5130258",
+     "date": "2026-12-10T16:29:48.000Z",
+     "text": "Die Abwärme aus dem Hamburger „Knust“ soll künftig zum Heizen genutzt werden. Im Karoviertel starten jetzt die Bauarbeiten."
+    },
+    {
      "title": "Putin nennt Hauptkriegsziel – und kündigt weitere Aufrüstung an",
      "url": "https://www.mopo.de/news/politik-wirtschaft/putin-nennt-hauptkriegsziel-und-kuendigt-weitere-aufruestung-an/102860",
      "date": "2026-12-10T14:11:00.000Z",
      "text": ""
     },
     {
-     "title": "Harry Potter kehrt zurück: Was Fans an Weihnachten erwartet",
-     "url": "https://www.mopo.de/news/promi-show/harry-potter-kehrt-zurueck-was-fans-an-weihnachten-erwartet/5130075",
-     "date": "2026-12-10T15:00:00.000Z",
-     "text": "Neue Gesichter in Hogwarts, sieben geplante Staffeln und eine Rollenbesetzung, die für heftigen Zoff sorgte. Das ist über die neue Serie bekannt."
+     "title": "Erstmals in Hamburg: Hier werden Müllferkel jetzt mit Kameras bekämpft",
+     "url": "https://www.mopo.de/hamburg/erstmals-in-hamburg-hier-werden-muellferkel-jetzt-mit-kameras-bekaempft/5127986",
+     "date": "2026-12-10T15:27:59.000Z",
+     "text": "Wilde Müllkippen sind in vielen Hamburger Stadtteilen ein Problem. Die SAGA geht dagegen jetzt auch mit Kameras vor."
     },
     {
-     "title": "Von Deichkind bis Kampnagel: Prominenter Protest gegen Kultur-Aus in Altona",
-     "url": "https://www.mopo.de/hamburg/von-deichkind-bis-kampnagel-prominenter-protest-gegen-kultur-aus-in-altona/5119283",
-     "date": "2026-12-10T15:30:00.000Z",
-     "text": "Mehrere Kulturschaffende haben seit 2018 auf einem alten Postgelände in Altona ein Zuhause gefunden. Jetzt ist es bedroht – Hamburgs Kulturszene schlägt Alarm."
-    },
-    {
-     "title": "Messerüberfall auf Kioske in unmittelbarer Nähe – Polizei prüft eine Sache genau",
-     "url": "https://www.mopo.de/hamburg/polizei/messerueberfall-auf-kioske-in-unmittelbarer-naehe-polizei-prueft-eine-sache-genau/5130022",
-     "date": "2026-12-10T14:01:26.000Z",
-     "text": "Zwei maskierte Männer haben am Mittwoch Mitarbeiter in Kiosken mit Messern bedroht. Die Polizei prüft einen möglichen Zusammenhang."
+     "title": "„Irgendwann muss der Ball rein“: HSV-Profi will bei seinem Jubiläum liefern",
+     "url": "https://www.mopo.de/sport/hsv/irgendwann-muss-der-ball-rein-hsv-profi-will-bei-seinem-jubilaeum-liefern/5130186",
+     "date": "2026-12-10T17:34:02.000Z",
+     "text": "Abwehrmann Sebastiaan Bornauw steht gegen Schalke vor seinem 150. Bundesligaspiel. Seine besondere Bilanz gegen Königsblau macht dem HSV-Profi Hoffnung."
     },
     {
      "title": "Diebstahlserie in Supermärkten im Hamburger Umland – Polizei warnt Kunden",
      "url": "https://www.mopo.de/im-norden/niedersachsen/diebstahlserie-in-supermaerkten-im-hamburger-umland-polizei-warnt-kunden/5129646",
      "date": "2026-12-10T15:10:09.000Z",
      "text": "Im Landkreis Harburg haben Taschendiebe mehrere Frauen bestohlen. Die Polizei rät beim Einkaufen zu besonderer Vorsicht."
-    },
-    {
-     "title": "Oberster Strafverfolger der Stadt: Das ist Hamburgs neuer „General“",
-     "url": "https://www.mopo.de/hamburg/gericht/oberster-strafverfolger-der-stadt-das-ist-hamburgs-neuer-general/5130203",
-     "date": "2026-12-10T15:39:26.000Z",
-     "text": "Arnold Keller rückt im Februar 2027 an die Spitze von Hamburgs Generalstaatsanwaltschaft."
-    },
-    {
-     "title": "Sachsen-Anhalt: AfD reicht Antrag zur Abschaffung der Rundfunkbeiträge ein",
-     "url": "https://www.mopo.de/news/politik-wirtschaft/sachsen-anhalt-afd-reicht-antrag-zur-abschaffung-der-rundfunkbeitraege-ein/5123287",
-     "date": "2026-12-10T14:35:00.000Z",
-     "text": "Ulrich Siegmund ist zum neuen Ministerpräsidenten Sachsen-Anhalts gewählt worden. Der AfD-Politiker setzte sich im zweiten Wahlgang durch. Alle Entwicklungen im Liveticker."
-    },
-    {
-     "title": "Frischer Wind in der Politik: In diesem Bezirk bestimmen jetzt Jugendliche mit",
-     "url": "https://www.mopo.de/hamburg/frischer-wind-in-der-politik-in-diesem-bezirk-bestimmen-jetzt-jugendliche-mit/5129934",
-     "date": "2026-12-10T15:50:29.000Z",
-     "text": "Mitreden und mitgestalten: Hamburg erprobt eine neue Form der politischen Beteiligung für junge Menschen."
-    },
-    {
-     "title": "Neue Marktwerte! HSV-Juwel springt auf zehn Millionen – doch es gibt einige Verlierer",
-     "url": "https://www.mopo.de/sport/hsv/neue-marktwerte-hsv-juwel-springt-auf-zehn-millionen-doch-es-gibt-einige-verlierer/5129905",
-     "date": "2026-12-10T12:17:31.000Z",
-     "text": "Die HSV-Talente sorgen in dieser Saison ordentlich für Furore – das schlägt sich nun auch in den neuen Marktwerten von transfermarkt.de nieder."
     },
     {
      "title": "Kreuzworträtsel",
@@ -452,34 +452,34 @@
      "text": ""
     },
     {
-     "title": "Manfred (69) aus Jenfeld wird vermisst – Polizei befürchtet Lebensgefahr",
-     "url": "https://www.mopo.de/hamburg/polizei/manfred-69-aus-jenfeld-wird-vermisst-polizei-befuerchtet-lebensgefahr/5130107",
+     "title": "Frischer Wind in der Politik: In diesem Bezirk bestimmen jetzt Jugendliche mit",
+     "url": "https://www.mopo.de/hamburg/frischer-wind-in-der-politik-in-diesem-bezirk-bestimmen-jetzt-jugendliche-mit/5129934",
+     "date": "2026-12-10T15:50:29.000Z",
+     "text": "Mitreden und mitgestalten: Hamburg erprobt eine neue Form der politischen Beteiligung für junge Menschen."
+    },
+    {
+     "title": "Oberster Strafverfolger der Stadt: Das ist Hamburgs neuer „General“",
+     "url": "https://www.mopo.de/hamburg/gericht/oberster-strafverfolger-der-stadt-das-ist-hamburgs-neuer-general/5130203",
+     "date": "2026-12-10T15:39:26.000Z",
+     "text": "Arnold Keller rückt im Februar 2027 an die Spitze von Hamburgs Generalstaatsanwaltschaft."
+    },
+    {
+     "title": "Von Deichkind bis Kampnagel: Prominenter Protest gegen Kultur-Aus in Altona",
+     "url": "https://www.mopo.de/hamburg/von-deichkind-bis-kampnagel-prominenter-protest-gegen-kultur-aus-in-altona/5119283",
+     "date": "2026-12-10T15:30:00.000Z",
+     "text": "Mehrere Kulturschaffende haben seit 2018 auf einem alten Postgelände in Altona ein Zuhause gefunden. Jetzt ist es bedroht – Hamburgs Kulturszene schlägt Alarm."
+    },
+    {
+     "title": "Messerüberfall auf Kioske in unmittelbarer Nähe – Polizei prüft eine Sache genau",
+     "url": "https://www.mopo.de/hamburg/polizei/messerueberfall-auf-kioske-in-unmittelbarer-naehe-polizei-prueft-eine-sache-genau/5130022",
+     "date": "2026-12-10T14:01:26.000Z",
+     "text": "Zwei maskierte Männer haben am Mittwoch Mitarbeiter in Kiosken mit Messern bedroht. Die Polizei prüft einen möglichen Zusammenhang."
+    },
+    {
+     "title": "Polizei befürchtete Lebensgefahr: Passanten finden Vermissten",
+     "url": "https://www.mopo.de/hamburg/polizei/polizei-befuerchtete-lebensgefahr-passanten-finden-vermissten/5130107",
      "date": "2026-12-10T14:01:15.000Z",
-     "text": "Seit Dienstag fehlt von Manfred Helmut B. aus Jenfeld jede Spur. Der 69-Jährige ist auf medizinische Behandlungen angewiesen."
-    },
-    {
-     "title": "Gastro-Experte: Der Glühwein bekommt Konkurrenz",
-     "url": "https://www.mopo.de/hamburg/gastro-experte-der-gluehwein-bekommt-konkurrenz/5129901",
-     "date": "2026-12-10T13:20:15.000Z",
-     "text": "Es muss nicht immer Glühwein sein: Die alkoholfreie Variante wird immer beliebter. Was die Gründe sind – und was Hamburgs Gastronomen beachten sollten:"
-    },
-    {
-     "title": "Überraschende Wendung: Ankermieter für das Karstadt-Sporthaus gefunden",
-     "url": "https://www.mopo.de/hamburg/ueberraschende-wendung-ankermieter-fuer-das-karstadt-sporthaus-gefunden/5128953",
-     "date": "2026-12-10T11:31:38.000Z",
-     "text": "Das ehemalige Karstadt-Sporthaus am Hauptbahnhof soll umgebaut werden. Vier Etagen sind bereits vermietet. Wer zieht ein?"
-    },
-    {
-     "title": "Kein Bundesland investiert so viel Geld in Bildung wie Hamburg",
-     "url": "https://www.mopo.de/hamburg/politik/kein-bundesland-investiert-so-viel-geld-in-bildung-wie-hamburg/5129445",
-     "date": "2026-12-10T10:38:10.000Z",
-     "text": "Hamburg gibt pro Kopf mehr Geld für Bildung aus als andere Bundesländer. Trotzdem protestieren Tausende gegen den Sparkurs des Senats."
-    },
-    {
-     "title": "„TK-Abzocke!“ YouTuber wettert gegen Burger-Kette – die wehrt sich jetzt",
-     "url": "https://www.mopo.de/hamburg/tk-abzocke-youtuber-wettert-gegen-burger-kette-die-wehrt-sich-jetzt/5129191",
-     "date": "2026-12-10T10:31:14.000Z",
-     "text": "In einem Video rechnet der Foodblogger „Boris De“ mit dem Lokal „Peter Pane“ ab. Nun meldet sich die Burger-Kette zu Wort."
+     "text": "Seit Dienstag fehlte von Manfred B. aus Jenfeld jede Spur. Der 69-Jährige ist auf medizinische Behandlungen angewiesen. Jetzt ist er wieder aufgetaucht."
     },
     {
      "title": "Schock am Bahnhof: 91-Jähriger fährt mit Auto auf Gleise",
@@ -512,6 +512,24 @@
      "text": "Der Norden erzeugt deutlich mehr Ökostrom, als er selbst verbraucht. Und das trotz eines eher schwachen Windjahres."
     },
     {
+     "title": "Netanjahu greift Eisenkots Regierung scharf an",
+     "url": "https://www.mopo.de/news/politik-wirtschaft/netanjahu-greift-eisenkots-regierung-scharf-an/972893",
+     "date": "2026-12-10T17:30:00.000Z",
+     "text": ""
+    },
+    {
+     "title": "Nach Ehe-Aus mit Ben Affleck: Jennifer Lopez spricht über Trauer ihrer Kinder",
+     "url": "https://www.mopo.de/news/promi-show/nach-ehe-aus-mit-ben-affleck-jennifer-lopez-spricht-ueber-trauer-ihrer-kinder/5130496",
+     "date": "2026-12-10T17:00:00.000Z",
+     "text": "Sie wollte für ihre Zwillinge stark bleiben. Doch irgendwann konnte auch der Hollywood-Star seine Gefühle nicht mehr zurückhalten."
+    },
+    {
+     "title": "Kaum Schauspielerfahrung – diese drei Kinder sollen die neue „Harry Potter“-Serie tragen",
+     "url": "https://www.mopo.de/news/promi-show/kaum-schauspielerfahrung-diese-drei-kinder-sollen-die-neue-harry-potter-serie-tragen/5130075",
+     "date": "2026-12-10T15:56:00.000Z",
+     "text": "Neue Gesichter in Hogwarts, sieben geplante Staffeln und eine Rollenbesetzung, die für heftigen Zoff sorgte. Das ist über die neue Serie bekannt."
+    },
+    {
      "title": "SPD-Chefin: Warum Schwesigs Kandidatur für Merz ein Riesenproblem ist",
      "url": "https://www.mopo.de/news/politik-wirtschaft/spd-chefin-warum-schwesigs-kandidatur-fuer-merz-ein-riesenproblem-ist/5130047",
      "date": "2026-12-10T14:54:24.000Z",
@@ -522,24 +540,6 @@
      "url": "https://www.mopo.de/news/panorama/erfolgsserie-maxton-hall-schloss-wird-zum-echten-klassenzimmer/5129527",
      "date": "2026-12-10T13:00:43.000Z",
      "text": "Uniform an, Lacrosse und Unterricht im Rittersaal. Auf Schloss Marienburg dürfen ausgewählte Fans bald Fans einen Tag lang „Maxton Hall“-Schüler sein."
-    },
-    {
-     "title": "Netflix bringt beliebte Castingshow zurück – wer sich jetzt bewerben kann",
-     "url": "https://www.mopo.de/news/promi-show/netflix-bringt-beliebte-castingshow-zurueck-wer-sich-jetzt-bewerben-kann/5129480",
-     "date": "2026-12-10T13:00:00.000Z",
-     "text": "Was bei RTL jahrelang als „Das Supertalent“ lief, bekommt nun bei Netflix eine Neuauflage."
-    },
-    {
-     "title": "Vertrauensabstimmung in Israel könnte sich bis in die Nacht verzögern",
-     "url": "https://www.mopo.de/news/politik-wirtschaft/vertrauensabstimmung-in-israel-koennte-sich-bis-in-die-nacht-verzoegern/972893",
-     "date": "2026-12-10T13:00:00.000Z",
-     "text": ""
-    },
-    {
-     "title": "AfD zieht in Ministerpräsidentenkonferenz ein",
-     "url": "https://www.mopo.de/news/politik-wirtschaft/afd-zieht-in-ministerpraesidentenkonferenz-ein/5129679",
-     "date": "2026-12-10T12:04:48.000Z",
-     "text": "Der frisch gewählte AfD-Ministerpräsident Sachsen-Anhalts kommt zur Ministerpräsidentenkonferenz nach Berlin. Was kann er dort anrichten? Und wie werden die anderen Landeschefs auf ihn reagieren?"
     }
    ]
   },
@@ -548,10 +548,10 @@
    "ok": true,
    "items": [
     {
-     "title": "Zwei Hamburger Teleskope auf riskanter Seereise: Mit Blitzkameras zur Gammastrahlenjagd nach Chile - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXFqSGpxVGF0UkxoTXdaWlNSajIxWkc5YjN4UTVSUVdoR2p6a3lrV2pTRlE4YmFJQ1VPb2RvR1VreUx6cXlmbUZzLVNQeFF5RkotdjRBOHZ1NmJZWWFDdUpGbDRIck9CWS1xWUdOOXZ6U0wwcmphdjVkdy1VLWdHRHpxcnhZaEVrQ2dzOEExTGxXQTMzdzg5ZFhjTk5qRWR0aDRZNWNzVm5Wc2NTNEd0MDVFVHdrSV9XQXc?oc=5",
-     "date": "2026-12-10T10:10:00.000Z",
-     "text": "Zwei Hamburger Teleskope auf riskanter Seereise: Mit Blitzkameras zur Gammastrahlenjagd nach Chile NDR.de",
+     "title": "Gekürzte Schulbegleitung in Hamburg: Wütende Eltern schildern ihre Nöte in der Bürgerschaft - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNVk1TzUtT2xmYVFvTjZ2NDhIWG5uaDNEelN2MXY4V1FBUFQyd2ZDRnRWaWtUWUZrRGp3eWd5TUJ2Sk9kdEx2eXNRa3E5YUhyNnlHQjl0YmVhel9tNWRZY2hGTzZTRGtVQXZPOXVSVkpMLUpGcDVWV0ZsUWVhcV82NWNJUEpVN0psSmE0RGVxSTIxY2diZ2RBOWhuMEVTeDRoSk1EN2FodktsdXpodHJ1bG5nMnlOTjBBV1FWajFmXzM2YlpNVFE?oc=5",
+     "date": "2026-12-10T16:19:06.000Z",
+     "text": "Gekürzte Schulbegleitung in Hamburg: Wütende Eltern schildern ihre Nöte in der Bürgerschaft NDR.de",
      "via": "NDR.de"
     },
     {
@@ -569,18 +569,18 @@
      "via": "Radio Hamburg"
     },
     {
+     "title": "Hamburg bleibt auf Wachstumskurs: Über 1,5 Millionen Kreuzfahrtgäste in 2026 - Schiffe und Kreuzfahrten",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTcycTlySkxhd3hwcnJQMmVIOUdyQjI5NDhLY2M1M3VlM3EzQTA3UUp0UVd4a2R5LXMteXY3SUZkV18xOHotZzJVd3A5dWwxY0tsdkVubWJMNU95OTNwM01HSlNlZXFfemZpdGo5RVZibGt5NzZfRVMzVnRBWjRwVzRBbHRkWEkyUlFUVTFYdnVaZHJOYVJHRU03eVVwNkRuSS03R244ZUgta18xNVhhd2JnN1hwSHpu?oc=5",
+     "date": "2026-12-10T16:24:06.000Z",
+     "text": "Hamburg bleibt auf Wachstumskurs: Über 1,5 Millionen Kreuzfahrtgäste in 2026 Schiffe und Kreuzfahrten",
+     "via": "Schiffe und Kreuzfahrten"
+    },
+    {
      "title": "Hamburg: Eines der größten Ammoniak-Lager der Welt in Wilhelmsburg - wie sicher ist es? - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUJlMmp6WW1VUDBhZmZQYlZvOThxY3Z0Q1NTejZxdWFZd0RtQTZTb2I1UEROaXpoXzNfelEzeUlfdEpXc3ZBV05ScVo4N3A1Z0RfeFRuYklXLXRNZy1Bc2g5NDlrbDRYLXhTTWtwenhETWhSaVY3Q0gtdXc5VnNkUWprQTFFR050SUlGOEtmZEJoQUEyTklvemZGdzVGWDdxV3N2RjRXVHB0MEE?oc=5",
      "date": "2026-12-10T11:57:42.000Z",
      "text": "Hamburg: Eines der größten Ammoniak-Lager der Welt in Wilhelmsburg - wie sicher ist es? NDR.de",
      "via": "NDR.de"
-    },
-    {
-     "title": "Schiffsreisen boomen: So viele zusätzliche Kreuzfahrt-Anläufe erwartet Hamburg 2027 - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT185aHJUUDJYN1pubnU0cG1yeDFPeTUwMTJQTFZIbEM4VzR1QzRTMllEak05eVI1UjFHQ0ktc25COVRGMy0zcDRpckZPQVBoS2s0cHBpOE5aamdkanJONGp5ZGVYdEFOclM1NnlCUkZCTzhxbndwaGRlME1tSjRVZW9WQUxiQkFUZXlMVGRsNDM1cGhNdUVDbEVfdC1uQXFlN3BLTlpEcUhKM1JJMTVSZDBDYUU?oc=5",
-     "date": "2026-12-10T15:43:00.000Z",
-     "text": "Schiffsreisen boomen: So viele zusätzliche Kreuzfahrt-Anläufe erwartet Hamburg 2027 t-online – Hamburg",
-     "via": "t-online – Hamburg"
     },
     {
      "title": "Tourismus: Kreuzfahrt-Boom verstärkt sich in Hamburg erneut - WELT",
@@ -590,11 +590,32 @@
      "via": "WELT"
     },
     {
+     "title": "Schiffsreisen boomen: So viele zusätzliche Kreuzfahrt-Anläufe erwartet Hamburg 2027 - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT185aHJUUDJYN1pubnU0cG1yeDFPeTUwMTJQTFZIbEM4VzR1QzRTMllEak05eVI1UjFHQ0ktc25COVRGMy0zcDRpckZPQVBoS2s0cHBpOE5aamdkanJONGp5ZGVYdEFOclM1NnlCUkZCTzhxbndwaGRlME1tSjRVZW9WQUxiQkFUZXlMVGRsNDM1cGhNdUVDbEVfdC1uQXFlN3BLTlpEcUhKM1JJMTVSZDBDYUU?oc=5",
+     "date": "2026-12-10T15:43:00.000Z",
+     "text": "Schiffsreisen boomen: So viele zusätzliche Kreuzfahrt-Anläufe erwartet Hamburg 2027 t-online – Hamburg",
+     "via": "t-online – Hamburg"
+    },
+    {
+     "title": "Kreuzfahrt in Hamburg vor neuem Rekord – Terminal HafenCity immer begehrter - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTExIc0w3Q01nVkFKZlFBeFV4bERPbklBSnJESGtRZGIwb00xMGIxNC00UTZKRmJGcExISmp5aUduYXkxY19GdjU0YndIcF9nX0I4RlpSd1hXRkxwejZlQ01CNVI3V2NzcTFLdmFxU1NGeHpnQkk0V3BWa2g4MHFrTEI3STNJVXZBcElVUDBvcUQ5V0FFa0hRZi1mZ1ZPM21EZk5XU0NGUzVWMzI2RUFnaHRWbDlkYUNDRkE5YU1qQ1MzQjNLRnVUQ1FXVi1TQkxF?oc=5",
+     "date": "2026-12-10T16:00:25.000Z",
+     "text": "Kreuzfahrt in Hamburg vor neuem Rekord – Terminal HafenCity immer begehrter Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
      "title": "Haushaltsberatungen in Hamburg: Hansestadt kann nicht mehr aus dem Vollen schöpfen - taz.de",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jVWhqcXJTblVtNVJ5YkdWSGNuR3p0bXFWaENzNDRTNWc5Q0s5R3dEb0RucWF5ZjdGZngyS3RjTU8xcXBnTVcwVElnVlRVMnpLYUt4elNiTFRQQnRfVmZoc1h6c1lmdw?oc=5",
      "date": "2026-12-09T14:09:04.000Z",
      "text": "Haushaltsberatungen in Hamburg: Hansestadt kann nicht mehr aus dem Vollen schöpfen taz.de",
      "via": "taz.de"
+    },
+    {
+     "title": "Kreuzfahrthafen Hamburg: Passagierrekord 2026 und weiteres Wachstum 2027 - Kreuzfahrt Praxis",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdTg0Qk1oZ1dFbGNNZ3plTEFwNmUzSkhGMEtFQ1N2cHEwSFg4X3VEb1FDX2djajFUeDNYT2JLbmxiVEViRVB6YlZTVVRXbk9zYzNZRy1yTDRwTGt2NkhUVWlwSGJQcWtmNzVGOVlqeWlZVUNWcEZtTE5MNV93aWYwZXVBamN1U081UVJ5Ukp6LTI0M21OMkI0by1nQ3NwdmlXY0IzbTk0TG42ajZxVGFKR216R3d5TndNWXpTZw?oc=5",
+     "date": "2026-12-10T17:05:37.000Z",
+     "text": "Kreuzfahrthafen Hamburg: Passagierrekord 2026 und weiteres Wachstum 2027 Kreuzfahrt Praxis",
+     "via": "Kreuzfahrt Praxis"
     },
     {
      "title": "Hamburg zieht Cruise-Bilanz - THB - Täglicher Hafenbericht",
@@ -604,24 +625,24 @@
      "via": "THB - Täglicher Hafenbericht"
     },
     {
-     "title": "Faszination Hafen. Auf dem Weg zum Deutschen Hafenmuseum, Stiftung Historische Museen Hamburg, Story - lifePR",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcEJoNm5TZVlrQWN6SVFRMmJJTGw1blBrdlZEbm5OM0dVU2JVQzBTLWRUYXRnYndHc2ZnRUt5dUpRVDQ2R29qNTdNd28yWVQ4dzkzclVfV1d1anltX2x6TFNqRlJQWGlrOXBUV3JkamlpTkh4MlAyZVNZSC1JcnZOOXVuZ0dkb2hKN212U25YOFpIdVc1RmNQZG40YUpJcGlmMUFmbm9XekMtZDBqbm5TOXQydjJRREgxcnpxNWtkdEIzT1BocHZNWTNadnRoci0z?oc=5",
-     "date": "2026-12-10T10:07:00.000Z",
-     "text": "Faszination Hafen. Auf dem Weg zum Deutschen Hafenmuseum, Stiftung Historische Museen Hamburg, Story lifePR",
-     "via": "lifePR"
-    },
-    {
-     "title": "Geheime Wahl: Woher kommen die Extra-Stimmen für die AfD? - MOPO",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWVSZ3dHb2kybnBjS25YWXZlc1lRbmpUQkpaQmFadmk5LTFya3dwRF8wSFYwVFR3LXVuRzljWXN2M01obERUZ1dkemJmVlNadmJveDctVFpOQU41UmEwZEYyOEZTUlpvR3h4UmZpZVB2OXdzblkxVmFvQUN3bllRd3k1M1p2V1RTMm1PMlJfVElCY3dZRmxSYjR2Qmh4UXoyOXVXcEpKeTVKTGJMa3EwNg?oc=5",
-     "date": "2026-12-09T20:53:55.000Z",
-     "text": "Geheime Wahl: Woher kommen die Extra-Stimmen für die AfD? MOPO",
-     "via": "MOPO"
+     "title": "Zwei Hamburger Teleskope auf riskanter Seereise: Mit Blitzkameras zur Gammastrahlenjagd nach Chile - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXFqSGpxVGF0UkxoTXdaWlNSajIxWkc5YjN4UTVSUVdoR2p6a3lrV2pTRlE4YmFJQ1VPb2RvR1VreUx6cXlmbUZzLVNQeFF5RkotdjRBOHZ1NmJZWWFDdUpGbDRIck9CWS1xWUdOOXZ6U0wwcmphdjVkdy1VLWdHRHpxcnhZaEVrQ2dzOEExTGxXQTMzdzg5ZFhjTk5qRWR0aDRZNWNzVm5Wc2NTNEd0MDVFVHdrSV9XQXc?oc=5",
+     "date": "2026-12-10T10:10:00.000Z",
+     "text": "Zwei Hamburger Teleskope auf riskanter Seereise: Mit Blitzkameras zur Gammastrahlenjagd nach Chile NDR.de",
+     "via": "NDR.de"
     },
     {
      "title": "Wie sicher ist das Ammoniak-Lager im Hamburger Hafen? - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXFNS01DNU12c1cyc0NGWkpTNklSZ1V6R0RpamZ3aUFyNktFNmJyUXNLZi1vZUxOemVjSWE2aUswei1iNW9VZlJwSkVIVDdjQmNzVzVXbHNDRmFLamRyNnAzTkdWSWxzTTNuYkJ4VDJLM052SjFkNXMxZTRsZnJETExJUVNIOHY5VGNjbUVkclByMEp2?oc=5",
      "date": "2026-12-10T11:49:45.000Z",
      "text": "Wie sicher ist das Ammoniak-Lager im Hamburger Hafen? NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Abbau der Freihafenelbbrücke: Aushebung heute im Livestream - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjhYTGVIc05DM3dBanRHSmNBM2pPTV9zbVlxVnpzT2dYR0dYTXRKVDFqVlZ1U2hqQ0tkUTMwVVVPQmRsTHR6YlowS1ZPRGswcVpxYjFqc1VhUXRCcE81OHR2MVpCOW5jZDUxOFRvWUEyQnM4YjRHTWxyNll2Z0RSM2Vfbk45ZEdxeEFkTmNRaUo1RUx4RlBiMzJEbHBYVVp5Y3dYRXN4bXkyRkNaR3dYWGp1clVtdHcxUkRjQUh3?oc=5",
+     "date": "2026-12-09T08:00:00.000Z",
+     "text": "Abbau der Freihafenelbbrücke: Aushebung heute im Livestream NDR.de",
      "via": "NDR.de"
     },
     {
@@ -632,11 +653,11 @@
      "via": "NDR.de"
     },
     {
-     "title": "Abbau der Freihafenelbbrücke: Aushebung heute im Livestream - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjhYTGVIc05DM3dBanRHSmNBM2pPTV9zbVlxVnpzT2dYR0dYTXRKVDFqVlZ1U2hqQ0tkUTMwVVVPQmRsTHR6YlowS1ZPRGswcVpxYjFqc1VhUXRCcE81OHR2MVpCOW5jZDUxOFRvWUEyQnM4YjRHTWxyNll2Z0RSM2Vfbk45ZEdxeEFkTmNRaUo1RUx4RlBiMzJEbHBYVVp5Y3dYRXN4bXkyRkNaR3dYWGp1clVtdHcxUkRjQUh3?oc=5",
-     "date": "2026-12-09T08:00:00.000Z",
-     "text": "Abbau der Freihafenelbbrücke: Aushebung heute im Livestream NDR.de",
-     "via": "NDR.de"
+     "title": "Geheime Wahl: Woher kommen die Extra-Stimmen für die AfD? - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWVSZ3dHb2kybnBjS25YWXZlc1lRbmpUQkpaQmFadmk5LTFya3dwRF8wSFYwVFR3LXVuRzljWXN2M01obERUZ1dkemJmVlNadmJveDctVFpOQU41UmEwZEYyOEZTUlpvR3h4UmZpZVB2OXdzblkxVmFvQUN3bllRd3k1M1p2V1RTMm1PMlJfVElCY3dZRmxSYjR2Qmh4UXoyOXVXcEpKeTVKTGJMa3EwNg?oc=5",
+     "date": "2026-12-09T20:53:55.000Z",
+     "text": "Geheime Wahl: Woher kommen die Extra-Stimmen für die AfD? MOPO",
+     "via": "MOPO"
     },
     {
      "title": "\"Spät ist besser als nie\": Kommentar zur Hamburger Initiative für ein AfD-Verbotsverfahren - NDR.de",
@@ -660,6 +681,13 @@
      "via": "NDR.de"
     },
     {
+     "title": "Endlich grünes Licht: Hamburg bekommt eine Surfwelle im Hafen - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHg0RHktc09DeXBZYVV1NmhWN0NzQ0dBcFIxZ2NGZmJSSVQtV3MxYlJxT2o0T2ZtcU9Vb29KTnJoNDlRVERQZDFQZ1Bac3B6VkJqZTh5QlVyMWgxYzlIbjB2aTZRT2VMcENEaHR1akVtUk9mX3FrN01RZUpqbUY4QnY0bkl1QmdSckpyeGNDN1pJN1hGbEtvVXpmTHFYUURzX0ZhVmxmYnFQcTFrZ3JBQlZ3?oc=5",
+     "date": "2026-12-08T20:48:14.000Z",
+     "text": "Endlich grünes Licht: Hamburg bekommt eine Surfwelle im Hafen MOPO",
+     "via": "MOPO"
+    },
+    {
      "title": "Hamburg bekommt schwimmende Surfwelle mit ganzjähriger Gastronomie - TAGESKARTE",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOUhSV0l0QkJrVmp1UXBwQlhOMWx3VmtTa3NPLWV3ejFaeWxaMnZhUmtFUnhYaGd2Nmd4WVVhSjduc3c1Q2hvQTBoamlpd2NncmtxamRMS25PMWFiQ0Rjc1lKcnpiVlJGNVlMRzdLUE1UM0xXTTllRTh5S0ZpYllyRlZMUHN3cnAwQUpqdmoyOF9kRlQzRnB3cEhsdGZXaEp0WXVfSUhGbDlUWXJET1djWlhIZi1kZw?oc=5",
      "date": "2026-12-09T18:10:40.000Z",
@@ -672,13 +700,6 @@
      "date": "2026-12-09T18:12:00.000Z",
      "text": "CDU fordert Frühwarnsystem bei Mietrückständen – als Schutz vor Obdachlosigkeit Hamburger Abendblatt",
      "via": "Hamburger Abendblatt"
-    },
-    {
-     "title": "Endlich grünes Licht: Hamburg bekommt eine Surfwelle im Hafen - MOPO",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHg0RHktc09DeXBZYVV1NmhWN0NzQ0dBcFIxZ2NGZmJSSVQtV3MxYlJxT2o0T2ZtcU9Vb29KTnJoNDlRVERQZDFQZ1Bac3B6VkJqZTh5QlVyMWgxYzlIbjB2aTZRT2VMcENEaHR1akVtUk9mX3FrN01RZUpqbUY4QnY0bkl1QmdSckpyeGNDN1pJN1hGbEtvVXpmTHFYUURzX0ZhVmxmYnFQcTFrZ3JBQlZ3?oc=5",
-     "date": "2026-12-08T20:48:14.000Z",
-     "text": "Endlich grünes Licht: Hamburg bekommt eine Surfwelle im Hafen MOPO",
-     "via": "MOPO"
     },
     {
      "title": "„Driving Home“ – Fregatte „Hamburg“ mit Kurs auf Weihnachten - noz.de",
@@ -737,10 +758,10 @@
      "via": "Hamburg.de"
     },
     {
-     "title": "Hamburg zeichnet vorbildliche Inklusion in Wirtschaft und erstmals auch in Kultur aus - Hamburg.de",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSGpwRGRVMGhIRTN2bTJIY2NEUXVXSFZSX2VKc1BOZTZrR0ZhYm9VOVgwcFFfajNpVjBDTDk5QV8yekRMOEpPdlNYc2F0ZzRjMEdXbkpvM01FTG9vbnRjWVBTaHQ4WGNxMm5tQjd2VklrT1Q0LUJuTTI3QTQ2TXFORlNpZkhtQ01yVWdzRktBVXFZZG9tbE4zYkRLRTIwMjNfalFZTnhidXVRSWRTazRVYWFiaEw1TF8wbUEzQUZxRHpXNDNlUWphUlpkNlVlZmdPVTZqZFY2SUo0YUZkOERUZHJ2Wi1TT2puNllhTUJidV9RZWItbGdlS0ZINk1yWS0tTkw4?oc=5",
-     "date": "2026-12-10T12:33:28.000Z",
-     "text": "Hamburg zeichnet vorbildliche Inklusion in Wirtschaft und erstmals auch in Kultur aus Hamburg.de",
+     "title": "Zwei Hamburger Forschende erhalten den bedeutendsten Forschungsförderpreis Deutschlands - Hamburg.de",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWhoSF85bVR6UzJNcEYxYkdZTjZmTVE3bnYxZ1NQOGFvVERQTll5clduTWk3d1RVMkJOTy0yV0xGRWZLOVhaSXhVRkZCY2I0TWtPQmJ0NzJtMkNTNE9fbHJIOTVWb2NhM1ZwWFllbFBQcUx4dlhVNnVYSTZUU3FHS1lzQnNaRXN0V2ZMMEpYeGRkbV9obzM5WGlkOFhyajFWZnV2SURTd25rc0tDUVJCS2ZHMmlCZ1NsYVUyV3BBYVdHbGpXQ3JJNQ?oc=5",
+     "date": "2026-12-10T11:00:00.000Z",
+     "text": "Zwei Hamburger Forschende erhalten den bedeutendsten Forschungsförderpreis Deutschlands Hamburg.de",
      "via": "Hamburg.de"
     },
     {
@@ -751,17 +772,17 @@
      "via": "Hamburg.de"
     },
     {
+     "title": "Hamburg zeichnet vorbildliche Inklusion in Wirtschaft und erstmals auch in Kultur aus - Hamburg.de",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSGpwRGRVMGhIRTN2bTJIY2NEUXVXSFZSX2VKc1BOZTZrR0ZhYm9VOVgwcFFfajNpVjBDTDk5QV8yekRMOEpPdlNYc2F0ZzRjMEdXbkpvM01FTG9vbnRjWVBTaHQ4WGNxMm5tQjd2VklrT1Q0LUJuTTI3QTQ2TXFORlNpZkhtQ01yVWdzRktBVXFZZG9tbE4zYkRLRTIwMjNfalFZTnhidXVRSWRTazRVYWFiaEw1TF8wbUEzQUZxRHpXNDNlUWphUlpkNlVlZmdPVTZqZFY2SUo0YUZkOERUZHJ2Wi1TT2puNllhTUJidV9RZWItbGdlS0ZINk1yWS0tTkw4?oc=5",
+     "date": "2026-12-10T12:33:28.000Z",
+     "text": "Hamburg zeichnet vorbildliche Inklusion in Wirtschaft und erstmals auch in Kultur aus Hamburg.de",
+     "via": "Hamburg.de"
+    },
+    {
      "title": "Simone Bock mit Bundesverdienstorden ausgezeichnet - Hamburg.de",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeXJDYVVwakpGb0NkRVFQQndZSGk4bEhuMElVTmstMzVrMTFwWXRScnU3aWF5SmxRbXVPMnNzNGVhREh5VXpRNmJfakI2eUc0UVkwd2VrSFI2cjU4bGVOV1dJSi1HdmpMcUZIak5pZGRGNzJheDA5S2RXYkFyMWE5X244UWltQ3pwcXJ6cDV3ejg0Mm14eFo3eXUxWFZMWmFfOXZGQ1BDTGhEdUxqUjFYeFFIdHFJSU5xanFYalQ2c25raUFqblhJZUVUSGZCT09pNjlPMXZhMUhLcWtBOHU0OGxTRENFcmoxVm9Z?oc=5",
      "date": "2026-12-10T11:30:00.000Z",
      "text": "Simone Bock mit Bundesverdienstorden ausgezeichnet Hamburg.de",
-     "via": "Hamburg.de"
-    },
-    {
-     "title": "Zwei Hamburger Forschende erhalten den bedeutendsten Forschungsförderpreis Deutschlands - Hamburg.de",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWhoSF85bVR6UzJNcEYxYkdZTjZmTVE3bnYxZ1NQOGFvVERQTll5clduTWk3d1RVMkJOTy0yV0xGRWZLOVhaSXhVRkZCY2I0TWtPQmJ0NzJtMkNTNE9fbHJIOTVWb2NhM1ZwWFllbFBQcUx4dlhVNnVYSTZUU3FHS1lzQnNaRXN0V2ZMMEpYeGRkbV9obzM5WGlkOFhyajFWZnV2SURTd25rc0tDUVJCS2ZHMmlCZ1NsYVUyV3BBYVdHbGpXQ3JJNQ?oc=5",
-     "date": "2026-12-10T11:00:00.000Z",
-     "text": "Zwei Hamburger Forschende erhalten den bedeutendsten Forschungsförderpreis Deutschlands Hamburg.de",
      "via": "Hamburg.de"
     },
     {
@@ -772,17 +793,17 @@
      "via": "Hamburg.de"
     },
     {
-     "title": "873 Wohnungen 2025 gesichert oder zurückgewonnen - Hamburg.de",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTkF4NjBjTENVUUJKQ09yaVhaRjVXelcydDB3VmJvX1R2NWRueEtWek5ZeXQzYW84Q0FjT1l2QU5zUHJiLWpCRjhkamdlZFJweDZEX21UU2lydzYzMjNFNjI2MnF6WVE3MEhNdXp5ai15cEVkbjRrU29yWkhST0VleTJCdzV6elhaeEt1aUtjOWtRSjVCQTE4TlZtVFo4T2lZV0pPRkZ3d2ZLb3NCNW1hcDB2ZWZyMlB4YUtrQVdRZV9zT0dNdFBCU0lWa2FyeVFKZlB6NmxNcjhQV0M5Y0RsSVB6SExvbGM?oc=5",
-     "date": "2026-12-10T10:45:00.000Z",
-     "text": "873 Wohnungen 2025 gesichert oder zurückgewonnen Hamburg.de",
-     "via": "Hamburg.de"
-    },
-    {
      "title": "forensisch-psychiatrischen Visiten für die in Amtshilfe in der Untersuchungshaftanstalt Hamburg einstweilig untergebrachten Personen nach Bedarfslage - hamburg.de - Hamburg.de",
      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPMnZ4MUVUN0dKUC1raGo5QVJXTTlibVROQjJuMHRCZXZwcWh3aFZnUHNVQUFzSnlQMXB6T0QwTlR2TkF6MW9OR2ItbHNMWGM1V3RaeVpyYUtXY1dncnhVeDU4T0xiTmxDVGNLLXI1aFhzYzlOWXN1Xy11VmVtTmFLRElOQXhWamdVdFZEYUJWTm1HdU9uaUl0RXQxMk9OU2lPaXJrMU1NMUgxakR0R2JBU2FDQWhIeVFsY1M1N2hKdEo0MHk4QWVNLXBNTVU0YTNnMXlYZjV0Q0p5cW5ZRDF4c3NPWDBETENWTjhfUjhBeFZZQk95bUZPbmltb2kwYkhsQ0F6UkNqQ1JPcWF0NjlETXJjcHViVzEwVE8zdHFKRzZPenFyZEpRWGpvUU52T05scHY5X3ZzNmZJd3FLOXQ3NzJUdFRVOUx5cUF5X3hndUtQN0FWSTlJOUNmMncxX0w4OHVLZkowY2NrbUFsWWpZQXhENA?oc=5",
      "date": "2026-12-10T10:43:30.000Z",
      "text": "forensisch-psychiatrischen Visiten für die in Amtshilfe in der Untersuchungshaftanstalt Hamburg einstweilig untergebrachten Personen nach Bedarfslage - hamburg.de Hamburg.de",
+     "via": "Hamburg.de"
+    },
+    {
+     "title": "873 Wohnungen 2025 gesichert oder zurückgewonnen - Hamburg.de",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTkF4NjBjTENVUUJKQ09yaVhaRjVXelcydDB3VmJvX1R2NWRueEtWek5ZeXQzYW84Q0FjT1l2QU5zUHJiLWpCRjhkamdlZFJweDZEX21UU2lydzYzMjNFNjI2MnF6WVE3MEhNdXp5ai15cEVkbjRrU29yWkhST0VleTJCdzV6elhaeEt1aUtjOWtRSjVCQTE4TlZtVFo4T2lZV0pPRkZ3d2ZLb3NCNW1hcDB2ZWZyMlB4YUtrQVdRZV9zT0dNdFBCU0lWa2FyeVFKZlB6NmxNcjhQV0M5Y0RsSVB6SExvbGM?oc=5",
+     "date": "2026-12-10T10:45:00.000Z",
+     "text": "873 Wohnungen 2025 gesichert oder zurückgewonnen Hamburg.de",
      "via": "Hamburg.de"
     },
     {
@@ -807,17 +828,17 @@
      "via": "Hamburg.de"
     },
     {
-     "title": "Hamburg startet neuen Dialog für maritime Sicherheit, Industrie und Technologien - Hamburg.de",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDBUaFBGQ21nRXpJRnIxMTV1RGxEU1RFWVdDUDlQUzBPeThEbVloaExiRGhfRXdQdHNNVTBucXdRVmpkRDNYb1NFdmpBWHRjaDJSTENDUTdBa3JEcWk3Q3hwZmVVVkdYUkxYUXJXaWNMS0M5dFdxQW93Xy0xdGZ3ZVNRSmlhM0tfODlvbUhYbVFtaW1ORWlvdmxmb2F0alNYUWxGWDJsV1UweGZtYms3NXFYTnJoMlBPY0owQkh0aURDRDd2WldIYkRybExuX2piUE4yd2lCalFrN1M0UXdqTVlMeXcyNGp0aVJEeGNidkJZZjBhMDRMU3Z2NXctWFc2Y1FxOWNR?oc=5",
-     "date": "2026-12-09T12:20:00.000Z",
-     "text": "Hamburg startet neuen Dialog für maritime Sicherheit, Industrie und Technologien Hamburg.de",
-     "via": "Hamburg.de"
-    },
-    {
      "title": "Erdwärme und Abwärme aus dem Knust versorgen künftig das gesamte Areal - Hamburg.de",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVFpuUVRjd3d6b2ROWXFQLXBtYWpRVUtlT2FCUkJVSnVkOVh3V2dVWUlpOWEtbHl6LUcycGhpakN1R29rWXo0SUJpLTI5RkJsQ1pOUm9YVGRkSkYyd2ROcERuaEFwWHI3TzBxQnJ0dnVwWHk0dGpSRzI1RGZPVDFMZnBldVQ5UDJTSkw1a1BNaUx3UUVUbC1lbDVROXozQVV6NFdHZGhhTk9BMGhvZmRUYk9jWGZvVV9NV1czVlByUGpKTk9IWFBGblctZG5qd2NYQ0pPZ2pJdjVET3Z0WjBxemRuV1Q1bnN0QTFnYTd1aDRyNG40?oc=5",
      "date": "2026-12-10T10:45:00.000Z",
      "text": "Erdwärme und Abwärme aus dem Knust versorgen künftig das gesamte Areal Hamburg.de",
+     "via": "Hamburg.de"
+    },
+    {
+     "title": "Hamburg startet neuen Dialog für maritime Sicherheit, Industrie und Technologien - Hamburg.de",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDBUaFBGQ21nRXpJRnIxMTV1RGxEU1RFWVdDUDlQUzBPeThEbVloaExiRGhfRXdQdHNNVTBucXdRVmpkRDNYb1NFdmpBWHRjaDJSTENDUTdBa3JEcWk3Q3hwZmVVVkdYUkxYUXJXaWNMS0M5dFdxQW93Xy0xdGZ3ZVNRSmlhM0tfODlvbUhYbVFtaW1ORWlvdmxmb2F0alNYUWxGWDJsV1UweGZtYms3NXFYTnJoMlBPY0owQkh0aURDRDd2WldIYkRybExuX2piUE4yd2lCalFrN1M0UXdqTVlMeXcyNGp0aVJEeGNidkJZZjBhMDRMU3Z2NXctWFc2Y1FxOWNR?oc=5",
+     "date": "2026-12-09T12:20:00.000Z",
+     "text": "Hamburg startet neuen Dialog für maritime Sicherheit, Industrie und Technologien Hamburg.de",
      "via": "Hamburg.de"
     },
     {
@@ -858,7 +879,7 @@
     {
      "title": "Online-Voting für drei neue Haltestellennamen gestartet - Hamburg.de",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGl5LTBkTUFEeVVnT3U2emhCQWVmVFR2M3ZCN3hCM1haWGhGWFNEOVc0SmFJQkhkNERwa3d5YXNLWDBKZ3d0MUk3WUR0OFRGam5DMDFkdC1aU1Fld0htTmlMSWQ5Y1JBWTdkcWo2Q1h2OHBNN1A5RS10cVB2NmRRck80SWVuWDBGRkZYVmk2V29GUzZwRk1kTnBKT3ZvZVEx?oc=5",
-     "date": "2026-12-09T13:15:45.000Z",
+     "date": "2026-12-10T16:38:47.000Z",
      "text": "Online-Voting für drei neue Haltestellennamen gestartet Hamburg.de",
      "via": "Hamburg.de"
     },
@@ -875,13 +896,6 @@
      "date": "2026-12-10T08:57:22.000Z",
      "text": "VORSORGLICHE VERKEHRSMELDUNG Hamburg.de",
      "via": "Hamburg.de"
-    },
-    {
-     "title": "8. Türchen | Adventskalender - hamburg.de - Hamburg.de",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd1pNMEFRNXRfalhpaHBUUnZkUVJDZ19JYUI1Z0JWYWdGN0Z5dEhCRU05T2ZGNVBvYUVZaFdZQUVXRGtXb2drVHA1UENNa21xZ3JoRlVMaDdLRUdwWVN0bC16UWswdkxFb3dRSHJkWEZxbF8zVkZVV214T1lSd2RWNHp5Q3V0S3JrQmwxMnNUTHVOTXdibEpjZ0I1bk9jbHMwdW5zSXZDT0t2R3hOQnZwSkFxM29rck1aMEs4YlMxVXhVNHhKLU93bFQtbjFTNV9PRm11TkZkNks?oc=5",
-     "date": "2026-12-09T00:14:47.000Z",
-     "text": "8. Türchen | Adventskalender - hamburg.de Hamburg.de",
-     "via": "Hamburg.de"
     }
    ]
   },
@@ -889,15 +903,7 @@
    "name": "NIUS (Google News)",
    "focus": "Nur Meldungen mit Hamburg-Bezug. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
-   "items": [
-    {
-     "title": "„Wer bei VW fünf Prozent mehr Lohn fordert, hat den Schuss nicht gehört!“ - NIUS",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDhuNnJ2azZGekNYMzMtdktYbkJvYTVGcHVEM29YV0p5SDYxTGVkeEJmMjhTcExQbFhVVEFKWEQ1bk42eXFLcUFwUFN1R3pFNldsYmRzS1dJYzlyN1oweGloek1iNG9KYkNoSUJpTnZpdGhJVVNKcmROTHZJZmJSdW5sSFNyUUQ0X3p6VVBydkdIdEVxZnFJYU5WSlJYQQ?oc=5",
-     "date": "2026-12-08T16:02:00.000Z",
-     "text": "„Wer bei VW fünf Prozent mehr Lohn fordert, hat den Schuss nicht gehört!“ NIUS",
-     "via": "NIUS"
-    }
-   ]
+   "items": []
   },
   {
    "name": "Bild Hamburg (Google News)",
@@ -953,18 +959,11 @@
      "via": "BILD"
     },
     {
-     "title": "Edda Darboven ist tot: Hamburgs Kaffeekönigin starb mit 86 - BILD",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbnZRMjB4c255Y0F1ODlwU2RBQzBjWWJ4YXBOR21ST0REZDlPTU9KeEhnUFBuQUIzTFc0VFIwWUI1dndkenZCU2RFZzF2S2otZHNLbUxSS3ptbzdEOVNEajFHXzFEaGlTWW9iQmhhYnhIdlJQMFlWaXhaSnN4LUZMdU5udVRVMkxUMUpqRk1MRXNTdFEycXE1WGI4STR3bjdsRm9PYzBldkVmQ2JvTmltaGE0aWsyTFdzZU8tTGNMMEJVbmJxc3o4R1dScUw?oc=5",
-     "date": "2026-12-08T16:56:57.000Z",
-     "text": "Edda Darboven ist tot: Hamburgs Kaffeekönigin starb mit 86 BILD",
-     "via": "BILD"
-    },
-    {
-     "title": "Unfall in Hamburg: Auto wird in die Luft katapultiert und kracht gegen Hausfassade - BILD",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMDNqaXBYWjc1VFV0VF9TT2l5SWxxTld1OFk1OW0wczJiSUxvLUtuYy1PU01mNUlETWh3UXM4UEQ3SEFmRmQtYlRlYTlYTGlMLXZfeTJFSDJDOTFfYWR3RVRTSG1RSDB3aXFyXzM4Ym5pOUlEZURWNEE1VFpweENXWTkwOHp4bUtuajhEWmMtQk45eHI2eEE2aW0yam5kVy1xNnctWHZJcW4?oc=5",
-     "date": "2026-12-08T16:34:41.000Z",
-     "text": "Unfall in Hamburg: Auto wird in die Luft katapultiert und kracht gegen Hausfassade BILD",
-     "via": "BILD"
+     "title": "HSV gegen Schalke – Tipp, Prognose & Quoten am 11.12.2026 | KI-Analyse - Bild Sportwetten",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVXpuc1JkNlBlbUtuNlRmVUdBa183Z0JRbTdJZXU1ZVN4NFd2dTU5d3FoUDU0NV9EUmFXank3eGFSTXVjWjBzd3NxMVpfcUw0MXRLY3FpbnJ5RFRVY3d1Zk1WdHFDR3FkNk9EekJYbWwxajlYcG0yTlhzc3B5YnZIeE84eEZKcnFn?oc=5",
+     "date": "2026-12-10T17:18:57.000Z",
+     "text": "HSV gegen Schalke – Tipp, Prognose & Quoten am 11.12.2026 | KI-Analyse Bild Sportwetten",
+     "via": "Bild Sportwetten"
     },
     {
      "title": "Portugal-Legende über HSV-Star Viera: „Ich liebe es, ihm zuzuschauen“ - Sport Bild",
@@ -981,17 +980,17 @@
      "via": "BILD"
     },
     {
+     "title": "Claudia Obert wechselt zur FDP: „Ich bin jetzt eine freie Liberale“ - BILD",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVWtHS3lyb2VJNlE0Q3pXWEpnOElEdkZCWjZEVlNHajc1bm9Gb0ZzUnRWMWtVMmdYUU5zRl9ER1V5SkVQM19ETkNtYnNTeC14bGgxc2s5MFNWZXcyWjF0TDhVRDNRWTRXQmlQSDktMWZtaFZQdnlNSHc0eVV6TjRhZlhUdkwzbmppWDJsOTU3anJnN2ljSHBaR3lyWFM4d0tzb24wazg1Ml9HNERMbnJaZk90bDNkRTdOLUhIcDJ3bWd1ekFldGp4WnUzeWdEZU4xalViVg?oc=5",
+     "date": "2026-12-10T16:00:33.000Z",
+     "text": "Claudia Obert wechselt zur FDP: „Ich bin jetzt eine freie Liberale“ BILD",
+     "via": "BILD"
+    },
+    {
      "title": "Einer der Besten im Formtief: Er ist Muslics nächster Sorgen-Schalker - BILD",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUG5qZ2tWNktjZHpIQTZMdWZNWWFjVklrdFk4czhqWUpKTXpyendTUFNZdmdXY1JNXzh2ejhJVnNjLVBsVzM3YVNpRlZNSVYzLW01cEZfTG1lcG1HbEpwMC1Yak02VTZ3S084eVdVRjNiTEJPS3BtZ2NTeU1xSlVlcTV5T1ZMLU04cTc3UDF5MjU4aTJVd1JqREVFcklRMWZfSHEybXBWdFI0VDdxejR0d0liUTY1VW9scDlKa3lQTWtoN251RzNLZg?oc=5",
      "date": "2026-12-09T13:55:19.000Z",
      "text": "Einer der Besten im Formtief: Er ist Muslics nächster Sorgen-Schalker BILD",
-     "via": "BILD"
-    },
-    {
-     "title": "„Bärige“ BBL-Pleite: Towers-Serie reißt bei Rasta Vechta - BILD",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWZSUTIyTnh1RENHOHJTV3BNT1JDaXVvUXEwQm1TaVNHbzhQbVBxd3pPSHB4Sl9ILXNyblpPS2pDVjB2WWpVd2stTm1iNGRNcEdWM0kyOElXUXZ6bDluQVQwdHVTYXlhTlhRT20ySnRxbWVjZHVOYnQteldsT3dKRUREMkhuOVNrS1lBRFBlOHVaZHRGY09UQVN2QUpZM3BuQl9jYzZJUGFBVHNmcGloRGhRMktCSnF2?oc=5",
-     "date": "2026-12-08T16:27:16.000Z",
-     "text": "„Bärige“ BBL-Pleite: Towers-Serie reißt bei Rasta Vechta BILD",
      "via": "BILD"
     },
     {
@@ -1072,13 +1071,6 @@
      "via": "BILD"
     },
     {
-     "title": "Howard und Wayne Carpendale singen zusammen im TV bei „Ein Herz für Kinder“ - BILD",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLWJjTFU4Qm8yRC1ORWhueGI0WE0zUDR4Tjl3N2xWRXNXeXl4YmlwOHBZel8zWnA1MnRwVEU5YXc3RGtwRExYVnp0MlJmSjVTMFFrNmpkeFhsSF84U3RVWnItbi04QlE5emJfb0VvMWN0U090cEhyZ0xaeGlySWRCYlBVUlVRWUpvejMzWDczZDdva0Q5RFFnbXlTa25CN09jY3BGcG8xVGJTY0RSNmwxV2F2ZGJvMnp6ZmNVVjliSDRBa0xEckxCdmNOZnZiRnIxMnZBUTVlTFk0Z1dZYmg4TUZiYjFvZw?oc=5",
-     "date": "2026-12-10T13:14:41.000Z",
-     "text": "Howard und Wayne Carpendale singen zusammen im TV bei „Ein Herz für Kinder“ BILD",
-     "via": "BILD"
-    },
-    {
      "title": "Galeria vor dem Kahlschlag: Diese 37 Kaufhäuser sollen schließen - BILD",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcjR1cWdGMHlZY1lZVGRKaDVxbk54VkRqTnl1aHhIZXNpdERYcURCS0Z3VzNtMjd6YXNuODV0SVRPaU5ad0VMZzFFNFFlbVlLVDJlNWo4LUU0dlZSWVBtVEVET1RWbmtpcTJMVm5NOUtfWmtNUlRweW5nam5FMXNIdUtlSVZyWkFrZjNlTS03YTdSNnN1Y0kzdkxVVmR4Y1N0dXZUSnRLbC1NcnExZkppSkpPQk8xaDY3dFFWaTF6ckp6OW8?oc=5",
      "date": "2026-12-09T09:10:37.000Z",
@@ -1086,31 +1078,45 @@
      "via": "BILD"
     },
     {
-     "title": "Montenegro gegen Norwegen Spiel-Infos - Handball EM Hauptrunde Gruppe I 2026 in CZE/POL/ROU/SVK/TUR - BILD",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeWNKT21GdDBHb2JEa25rcUJnZGE4U0s3eEN5VENOajZ1NjJTaEE1dm03YXJfWWE3RnFQTnlBalFiSWhoVHVjbFJtXzd0VDJiZUZETy12bllyUEg4S1g2bUo1MWNLUEo4TFpiczNZT1M3bjJFV1d1ak5OLURYTWJhT3JpUkJNN3N0MjJtVFNldGp4UQ?oc=5",
-     "date": "2026-12-10T00:23:06.000Z",
-     "text": "Montenegro gegen Norwegen Spiel-Infos - Handball EM Hauptrunde Gruppe I 2026 in CZE/POL/ROU/SVK/TUR BILD",
+     "title": "HSV: Das passiert am Spieltag im Volksparkstadion - BILD",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaEJZWklzeEUyNUhqSnU3TzFYdGJ2Q1hLYkxNMjh6WWlPS0JoYXV3MTl1eUlDamJyM0w3LWZFZU9LZnFNNlI3RXRaZ1BOWWdmcGJxTWpIU0pEUkdJTTZua1VNM2RuQlh4SkpVUmh4NXpFUUJ6Vk16ajA3ckkwZlVZNnl0Y2V4Mm5YMEM3c08tUWJEWGNQdEJBZ1ZJV29xQ0l6cFY1VnVFT0NVcnZk?oc=5",
+     "date": "2026-12-10T15:57:57.000Z",
+     "text": "HSV: Das passiert am Spieltag im Volksparkstadion BILD",
      "via": "BILD"
     },
     {
-     "title": "FC Barcelona gegen SC Magdeburg Tabelle - Handball Champions League Hauptrunde Gruppe II 2026/2027 - BILD",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWZCTTVvM0RGdUVWa0ltcXhla0JTZWY3MVkyczY3d0xGRUtBVmNRdFdTemdPdGsyTWRfWkRHRFhscGxIdWhiQ3ZCOGVHOHc3R2JiVjN2cDdIOGxYNzI5c25hZWdIMVVZcEh5QjBzWTlRWDdLc1J6QzJaV3U1MmJFTmgtM3VhNmtQcE9TeWU1dzhGM0hUalIyVjFNeWpoRWpRc1Ffc3F3?oc=5",
-     "date": "2026-12-09T21:10:33.000Z",
-     "text": "FC Barcelona gegen SC Magdeburg Tabelle - Handball Champions League Hauptrunde Gruppe II 2026/2027 BILD",
+     "title": "Hannover 96: „Es macht keinen Sinn!“ Torwart vor dem Abschied im Winter - BILD",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMzNSRW5WdTJwN3JoNkh1QXBELVBnV3J6Z3o3cDF2N1J6ckctdjFPS2kzVzhEWmJGX3lhVXV1dFh2YVNpRWVMektLVmZlVnI3VUdHbjhQZm1HSFQ1RFp3NThkNkJNYnBrdXBnLWF5NW5KMFA2NlVtcnV6eWpCMVNmVld1elIxRG5kZHE2dGZ2ZjZaSGhLYVljR0tkQ1FqZVl5aHFZa3pPenNwelRXOEpTaC0tN0k0RFZNZ3pfVUZZTW1TRWdvWEE?oc=5",
+     "date": "2026-12-10T06:37:03.000Z",
+     "text": "Hannover 96: „Es macht keinen Sinn!“ Torwart vor dem Abschied im Winter BILD",
      "via": "BILD"
     },
     {
-     "title": "Ungarn gegen Spanien Spiel-Infos - Handball EM Hauptrunde Gruppe I 2026 in CZE/POL/ROU/SVK/TUR - BILD",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOGNjekcxZ2JyUTIzZUdJOVhUYVgwaUtOci01RktVVktfRlRkaWpqTVZMWGNGLWI3d0VrTkdPZWc5ZTBjT1doaFRXb1RvYXJVeUlpaDk5MUZMT0hOVi1WSWV3VHhHTTBtR3VQQ0ZramxVLXdLYmV3UmNock42T2lrbUR0bnotam55aDdJ?oc=5",
-     "date": "2026-12-10T00:23:08.000Z",
-     "text": "Ungarn gegen Spanien Spiel-Infos - Handball EM Hauptrunde Gruppe I 2026 in CZE/POL/ROU/SVK/TUR BILD",
+     "title": "HSV: Was von ihm jetzt erwartet wird! Boss-Befehl für Mario Vuskovic - BILD",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFVfekw0clIyWFhUdGlEZFNDMkwzSVVCQTdoSF90aUtLTk1tRHhqYlZYNjhCS19Zcnp5eGFMb0JoRWxWME1tdzV6WE9lenQ1ajFMeFV0TU9lcEdtd3k0QUhqUEVnc3RCZFJUVndWYndwRWl6Nzh2b2NvOXEzLWd1RzRZanVzSE9fNEFxWkphQmlkUl9TTkZFaWFET2RldmZmMnlrSlNUMmpNSDNPVHEydmpvcWpVR3hnZS1hb2RHVFVOZURXU0E?oc=5",
+     "date": "2026-12-10T05:30:16.000Z",
+     "text": "HSV: Was von ihm jetzt erwartet wird! Boss-Befehl für Mario Vuskovic BILD",
      "via": "BILD"
     },
     {
-     "title": "Dänemark gegen Rumänien Spiel-Infos - Handball EM Hauptrunde Gruppe I 2026 in CZE/POL/ROU/SVK/TUR - BILD",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNksycUxjLWlyaTRjSm1IUmJKQ0tjM1hFUlJsUm81ZEt6MHY1MDl1dHZGZGM5MVpCMnNfTXd2aEsyRUxiVDhMN2R0ZmNLUWdyMXhuTDZQRDRXb2NqbGVxbHI4SjFPNzlHZmtfQUF3V1ZnLU1iOFVvVW8weGVqb2xzU0E5a01Obzdwc0FXWlFCcVJMdw?oc=5",
-     "date": "2026-12-10T00:23:06.000Z",
-     "text": "Dänemark gegen Rumänien Spiel-Infos - Handball EM Hauptrunde Gruppe I 2026 in CZE/POL/ROU/SVK/TUR BILD",
+     "title": "Dank Gladbach und Union! Werder Bremen winken Millionen für Füllkrug-Poker - BILD",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcW91Y3VNRENqbE1vbUI5WkJILXNHVXVWUnZNUFlqYkpKeDA4eDRtcFlCWGd1dEFPbDdPZHRReWN0dnlMODFHa3NoU2d2T0t3cUZkU05qeGJLQUgxRnczVndfVUlRTHBnSmVFdW5ZaGNwLWdEUGFWU0Q3bG5seENycXB4V00tNFBtNFFzcURRY181dG9tUU42WDRiR0ExbE4tVzlhNUtZZ2lsTVgyeEVKdm5yUDJ5WWRCazRVSUFTd2dZNkQwWUdBZV9tZTc2cmFE?oc=5",
+     "date": "2026-12-09T13:56:25.000Z",
+     "text": "Dank Gladbach und Union! Werder Bremen winken Millionen für Füllkrug-Poker BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "HSV: Vier Stürmer, vier Probleme! Mit Stange gegen Schalke? - BILD",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekNIUzNGa0hEVjZ5NGVjYTY1U2ZVZDVmci1wRVQ4TTYySXRma0tjd09TVUg3TnllV2NZQ0RqMWZvYWFoVmVudl9ZazA2Q2VQSDI2YVdWeUlSVERaZ0cyMTRHSElYLW9nd09ONzI3NEQ2YWM4a2xpMWx3RDBnNlUzd1pYMGJjeDNaelY2RGhTTnZhUGxHM2dUWTlVSjR3aGE4MU1jSFE2YjBsSDVoT0Y3cElkNURNeGM?oc=5",
+     "date": "2026-12-09T16:38:48.000Z",
+     "text": "HSV: Vier Stürmer, vier Probleme! Mit Stange gegen Schalke? BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Champions League: Stuttgart patzt sich gegen Lille tiefer in die Krise - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFF3bTd3RUFuZkFpTnVQamRjeWZHYWdSWVRnYnNSbFZBcnYteHBjVEVmY1h0T2YtMFYxY3o5VUtzYW1Mang5ZmpYemlCRjQzMlRyVDB5SWpSb0pINGVUc1BPRzBnQkZianF3YlVPc1BGWFB1SWNPazQzU2dMZEVKcDVnSkQzRXY5YVNJajJEcjBBREFLdXpaVkxwTjR4N2tNVzd6ZDNabkxNYkw5U2k5a1dXUkoyOE1mMnZpbEd2Q2NBWE5aVS04Vg?oc=5",
+     "date": "2026-12-09T22:26:29.000Z",
+     "text": "Champions League: Stuttgart patzt sich gegen Lille tiefer in die Krise BILD",
      "via": "BILD"
     }
    ]
@@ -1124,6 +1130,13 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaXRHM09UTHd1RmcxRUs5akFlbWRuSlFPY1pVZnFRUERsajc5cS00V2tpNWY4WjJYYmxUWUxZMXFGcnM2UDQ0VkROVXREZzNmY0RQdlBEOEhBdWZ4U19CWEJKTUYwUF9hZDJXVVhVc0tiRDF4Ty14aWp4MzlIN0ItT0ktSTd3TFpFU3dsNFFmblB4QnJ0eEtRUjI1UTl5ZlJEM2I3cURuSTgxSDlLbmtuMFhZRlBwVS1OVnJ6QjJuNVQ?oc=5",
      "date": "2026-12-10T06:05:31.000Z",
      "text": "Taubenkot beschädigt Decke im Hamburger Hauptbahnhof WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Ferienwohnungen: 3000 zweckentfremdete Wohnungen sollen „gesichert“ worden sein - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUk5BOUJ6WEVjV1pIeG9JemNINS1wNG02NWNLOWRpV0hXQXduRmpsNGZZZkROLXlFWkFVVm1VNXZiVGQ0dTFTNlNJN1phamxfbDlOdW9ONlFyZDVjWGhNd2xpdmpTWlJuUnZFSFJEc2lTbFFseHdVQTJZTXJxX3IxWHZ2N2dVTDFYQjZ0dlVfWVp5Ukh0a01UblI5bnJiRjVVZ3Mxa0NSanZjQzdJMlh6V19PWW9uUGRldDQxakJpSGh5R2l2S0NWXzFrcXdIVmlwazg4NlJwdkwyNm1aZy1UalBMYkR1ZEE?oc=5",
+     "date": "2026-12-10T15:03:34.000Z",
+     "text": "Ferienwohnungen: 3000 zweckentfremdete Wohnungen sollen „gesichert“ worden sein WELT",
      "via": "WELT"
     },
     {
@@ -1150,7 +1163,7 @@
     {
      "title": "Arnold Keller wird neuer Generalstaatsanwalt in Hamburg - WELT",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUlZHdHo4RFY0V2Y0TnA1Q0d5ZVQ3Wk05ZEFWWGJHbEhiQ0dkaGZUc28zSVdVOEpqNi0yUGgzX3Ffek5JZXRweFFpNVhmNHhwbEN0X1o3b1ZKTklqMlBkWE9aUWt5S29rYVpmQjY1MzVON1BVelFyZHBsUU1PMEJBS3EySEJzZTZOU0lMSVBpNlEtdXFzVy1tcnNaVWlRQ05ueEROaEhacm5xbTlDa0JwNW1lVTE3M3JtdWlwOXZ5VmNhbGdEVVVILTZXR3c5aFJfdmREWTZBQUxoY29jZmIw?oc=5",
-     "date": "2026-12-10T14:54:09.000Z",
+     "date": "2026-12-10T14:55:06.000Z",
      "text": "Arnold Keller wird neuer Generalstaatsanwalt in Hamburg WELT",
      "via": "WELT"
     },
@@ -1162,10 +1175,17 @@
      "via": "WELT"
     },
     {
-     "title": "Ferienwohnungen: 3000 zweckentfremdete Wohnungen sollen „gesichert“ worden sein - WELT",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUk5BOUJ6WEVjV1pIeG9JemNINS1wNG02NWNLOWRpV0hXQXduRmpsNGZZZkROLXlFWkFVVm1VNXZiVGQ0dTFTNlNJN1phamxfbDlOdW9ONlFyZDVjWGhNd2xpdmpTWlJuUnZFSFJEc2lTbFFseHdVQTJZTXJxX3IxWHZ2N2dVTDFYQjZ0dlVfWVp5Ukh0a01UblI5bnJiRjVVZ3Mxa0NSanZjQzdJMlh6V19PWW9uUGRldDQxakJpSGh5R2l2S0NWXzFrcXdIVmlwazg4NlJwdkwyNm1aZy1UalBMYkR1ZEE?oc=5",
-     "date": "2026-12-10T15:03:34.000Z",
-     "text": "Ferienwohnungen: 3000 zweckentfremdete Wohnungen sollen „gesichert“ worden sein WELT",
+     "title": "A7 Richtung Norden wegen Fahrbahnschäden teilweise gesperrt - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRE9FeDVXZW1nY2ZJb0xKUGVzd0psV181SVBWSGwxbThFLVlxRE1TQnNNV3pSVHo1bmM2a2M5NEZKdVZPZk1fenVZdkx4NzdqVTZKNVJiS0NYT3J0NTVsRmk0X2ZUeTRlOVM3UGZqREkySWRpXy16bmlSZEluc1V6eF9XWFU5eHJNb1dpa3gzVHlFQTJYTmF3MnhoQ2hhRzV6OVBSY21SVDlhazIwaXdpMWtXRnVzcXAyN1NKMlBvV1E2cmt2ZEh3dHJ1NWpmNV9neHc?oc=5",
+     "date": "2026-12-10T15:58:16.000Z",
+     "text": "A7 Richtung Norden wegen Fahrbahnschäden teilweise gesperrt WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "17-Jähriger von S-Bahn erfasst - tödlich verletzt - WELT",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGw3bEp3ZDhIZ0t5S0lvRDNhdWRpa0tXYng3c3RWV3U2OV96VGt3RVhCVTlja0ZDRkd2cGtSQzlvaWVFZjdfWFRweDM3OV9NcUZJX29GSjFVRkJXRFBoX3J4ODNIT25BY2Y4UzI4MGNUTG9TNUk5TUNodWRwQ01tMEo3RXU4eFliM3pyemoteko3MWo1UzdZX2xBdFQ0NE1lUkRHR25VZ3NtLUtVNkJ3by1OVDB1ckZ4XzhqY2hEX0hwWkU?oc=5",
+     "date": "2026-12-10T14:33:13.000Z",
+     "text": "17-Jähriger von S-Bahn erfasst - tödlich verletzt WELT",
      "via": "WELT"
     },
     {
@@ -1180,13 +1200,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV3Z4bHFIbnl2Z2xiZmNTLTl2YjY5cXA5c3liTnoxZ1hqZTd5MVRud1FvbVVoMGhma1dDNFhRc0Z1OXJJMmlDOHBvdEJsUEZVbzNpMEM3OFZMeE9KMHpjRXRCZm1mSEh1RTFOUGU0SnFPT09xRjFqSU13eVFqVTVBMDRZSkVnNk9pU2hubTRoaDlKZTJFakc3TjNTcG0zVllaTVRva2FlS0RHUHM3ZkkzTm1pY01nTDJ3cjFQTkFnVjZlSWhpbWdUR21XOUZEamoxdjFF?oc=5",
      "date": "2026-12-10T13:34:11.000Z",
      "text": "Hamburger Blindenverein warnt vor unseriösen Spendenaufrufen WELT",
-     "via": "WELT"
-    },
-    {
-     "title": "17-Jähriger von S-Bahn erfasst - tödlich verletzt - WELT",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGw3bEp3ZDhIZ0t5S0lvRDNhdWRpa0tXYng3c3RWV3U2OV96VGt3RVhCVTlja0ZDRkd2cGtSQzlvaWVFZjdfWFRweDM3OV9NcUZJX29GSjFVRkJXRFBoX3J4ODNIT25BY2Y4UzI4MGNUTG9TNUk5TUNodWRwQ01tMEo3RXU4eFliM3pyemoteko3MWo1UzdZX2xBdFQ0NE1lUkRHR25VZ3NtLUtVNkJ3by1OVDB1ckZ4XzhqY2hEX0hwWkU?oc=5",
-     "date": "2026-12-10T14:33:13.000Z",
-     "text": "17-Jähriger von S-Bahn erfasst - tödlich verletzt WELT",
      "via": "WELT"
     },
     {
@@ -1253,13 +1266,6 @@
      "via": "WELT"
     },
     {
-     "title": "Block-Prozess: Gericht lässt einen Vorwurf gegen Christina Block fallen - WELT",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdmx4OVludm9kaWt6Z0FIcjJibHVxZGNpUFNUdUE1bnNkM2dHU20wQWl3aUE2N3RXNm10X1FvQ0lYODZ0WUJncGdlT0JEU0JzUjdaMjhVSXF1NmwxRWNKVWoxREgwY1h5Tl96RTFmam9XWmMwWHJJTEdYUm1XcW9RN2Uzd2hkVkwzUC1IRVB1VGxKX3B3d2NoaHBSLXpodlptSjFqc0g3RER2ZVdkTnNCQ2VVdzlIUm95VUlVd1ZoN1IyajBjOFVnODY4NXRMSlBpdTFxcWJjUzF2Vk1VNTBjNQ?oc=5",
-     "date": "2026-12-09T12:05:56.000Z",
-     "text": "Block-Prozess: Gericht lässt einen Vorwurf gegen Christina Block fallen WELT",
-     "via": "WELT"
-    },
-    {
      "title": "145 Millionen Euro für Grundlagenforschung am European XFEL - WELT",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUHVVeGJfVDU1R3dpUS1SS19iNFpCcnZXMFBQYTZ4Sm1yRzJoVGJrdDRmM2Z3WFRRd19FRExlTERZeHVxU0cyUlhtQ2lBalNKUmVaT2Y2S2tIbWdkeWY1LWdSZHJuS0dNa3FQb05mVF9Pc2FydGRrNGFJT3EtU0g4SWdkTVBKZ0lxOHhzWGJpSEZfM2I3U1c0enNkOFo2RUV4T0JKZ0c5TVFDdS14QjZxREU0SmdnTnB0OHZmU3JwdlVqS21GODNsTjB5T1k3TmNXd2c?oc=5",
      "date": "2026-12-09T10:57:56.000Z",
@@ -1274,13 +1280,6 @@
      "via": "WELT"
     },
     {
-     "title": "Nach der Holstenstraße: Jetzt ist auch Hamburgs berühmtes Katzenhaus in Gefahr - WELT",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR0xqdTRWSEdQMmhCSUFyV19QTi0wZUg2LWVyYUUyU3pycWVxb0NpamdqblYteXo4M3V2M3MybU9ObGJGcUxvcmp4bEE5bW9HSllYM0FtMWRhZWZVYUt5RFY4VTN4U1J2eXc3b3FjNjJqOVZNWnRtOWZKbFI3SFo3cTJSZnBTNkRPRGczNEhfeFlvbFRTYkliSnFuQU1yajctZWhUUmFiWEdhc0xIeW9RaVRHODdSWjV5QlFwSWJRYlIzTFRCRUJtRnFkVUJuWEdIcGlzZWJuX3U2NjNzYm15VHlfbGJsdVVnWVZN?oc=5",
-     "date": "2026-12-09T07:47:09.000Z",
-     "text": "Nach der Holstenstraße: Jetzt ist auch Hamburgs berühmtes Katzenhaus in Gefahr WELT",
-     "via": "WELT"
-    },
-    {
      "title": "Hamburger CDU-Chef: Abweichler sollen die Partei verlassen - WELT",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlRaXzJHdzFxQThxQm5RdmhhWml1VUhlc2cxUElISjloRE5HTGVLY05DNzZKcXRwSHBibHFENmlsV3lYQlpSVTY4cEFrSGxaVklTSUZRNmVXRnY5R3hLYWJ0b1RoQjJlSk15R19qRzFfWWpEMnVEM0JOcy1IVlB5YS0ycUlFQU42eUlQb2w1eWlMcnJNNFp1WTk5aG1UOHFkSDEzMEE3S1pITDZYbGR0WlZpc1N6bE1SOGJBeFNmVTJOYVhGOGRSVjZsbG55Zw?oc=5",
      "date": "2026-12-09T12:14:56.000Z",
@@ -1288,10 +1287,24 @@
      "via": "WELT"
     },
     {
+     "title": "Nach der Holstenstraße: Jetzt ist auch Hamburgs berühmtes Katzenhaus in Gefahr - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR0xqdTRWSEdQMmhCSUFyV19QTi0wZUg2LWVyYUUyU3pycWVxb0NpamdqblYteXo4M3V2M3MybU9ObGJGcUxvcmp4bEE5bW9HSllYM0FtMWRhZWZVYUt5RFY4VTN4U1J2eXc3b3FjNjJqOVZNWnRtOWZKbFI3SFo3cTJSZnBTNkRPRGczNEhfeFlvbFRTYkliSnFuQU1yajctZWhUUmFiWEdhc0xIeW9RaVRHODdSWjV5QlFwSWJRYlIzTFRCRUJtRnFkVUJuWEdIcGlzZWJuX3U2NjNzYm15VHlfbGJsdVVnWVZN?oc=5",
+     "date": "2026-12-09T07:47:09.000Z",
+     "text": "Nach der Holstenstraße: Jetzt ist auch Hamburgs berühmtes Katzenhaus in Gefahr WELT",
+     "via": "WELT"
+    },
+    {
      "title": "15-Jährige aus Neumünster wieder da - WELT",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbzdwa0tOZnFRRDQ0dGYtYnBiSWFVRE9iMDNYRE9fblExZHJqNHd1Rk01eWdHQ2E1cTZLQVNBWDUyTVdQcVVpYWc1cFJjRHo1Njd0WUMzWWo4cjFhVHhOdnRvZEhIV1N2cDdla2M1N0VmMEFLSjdmWWhpYjY2X3hrWS1icENjU1BnSDNHQzV0d0kwNE1ISWYxVGZMV0dSaXdSODZibjdSX3k4UFNqcFlBSVpuQQ?oc=5",
      "date": "2026-12-09T08:40:24.000Z",
      "text": "15-Jährige aus Neumünster wieder da WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Block-Prozess: Gericht lässt einen Vorwurf gegen Christina Block fallen - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdmx4OVludm9kaWt6Z0FIcjJibHVxZGNpUFNUdUE1bnNkM2dHU20wQWl3aUE2N3RXNm10X1FvQ0lYODZ0WUJncGdlT0JEU0JzUjdaMjhVSXF1NmwxRWNKVWoxREgwY1h5Tl96RTFmam9XWmMwWHJJTEdYUm1XcW9RN2Uzd2hkVkwzUC1IRVB1VGxKX3B3d2NoaHBSLXpodlptSjFqc0g3RER2ZVdkTnNCQ2VVdzlIUm95VUlVd1ZoN1IyajBjOFVnODY4NXRMSlBpdTFxcWJjUzF2Vk1VNTBjNQ?oc=5",
+     "date": "2026-12-09T12:05:56.000Z",
+     "text": "Block-Prozess: Gericht lässt einen Vorwurf gegen Christina Block fallen WELT",
      "via": "WELT"
     },
     {
@@ -1309,24 +1322,17 @@
      "via": "WELT"
     },
     {
-     "title": "Jahreswechsel in Hamburg: Rund um die Alster bleiben nur Knallerbsen und Wunderkerzen erlaubt - WELT",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcVdIc2VJNW53RUZPOHN3QnREZTdwM0k1am15Umwtdi14NXlodzhzYVdWb0JkSVB6SXBuUlBUc2pTWDUwQXNfUUpmMTNTUkNaR1JNSjlXbWZnNllldGZoUlRzZ2tFcHZOSk1CbmJGR05wMmRPSUZIdW52MTkzMHpKdWh6OTI5dFFOOFJNamtySktXUG53VDR3T2NUb0VoSXl1S0JqejJIVVIzaThvTHVUTU5RZFJxcGF4RUZSMk5ZN291ZVZ1ZGJvSHk2WHFrRjh3Wm5wV1U5eUxrek5OcTRad3dabGVRNm9vbk1YaE4wdXBadUd5ZHd1V1A5b0U?oc=5",
-     "date": "2026-12-08T16:34:20.000Z",
-     "text": "Jahreswechsel in Hamburg: Rund um die Alster bleiben nur Knallerbsen und Wunderkerzen erlaubt WELT",
-     "via": "WELT"
-    },
-    {
-     "title": "Feuerwerksverbot um Binnenalster und Rathaus zu Silvester - WELT",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDBzVWtOZElaSThLZlZ4WWxyZnBBdkU1V0FhZ3VZUzNyejNzVlFsdlpLdDA3eVh4RVhCQ2FFaUk4RXU2NVdhVGhWTDMxYlRMNzFNVDNXZHZmMW9nTEc5aUtxbE5iSG9MQ1pramxkVGtTeGVRUTl4Vm5TRGdWTEZnc3dIV2t5MDFuSEJ1WHBpT2pUVUZac09UWjFKN0xicjFkOTh6VS01dlpiSHRpU210dDlHVWRTSGM3Snk2ZDI5eDVFUG1JMXIwWV9XVGxhZw?oc=5",
-     "date": "2026-12-08T15:54:29.000Z",
-     "text": "Feuerwerksverbot um Binnenalster und Rathaus zu Silvester WELT",
-     "via": "WELT"
-    },
-    {
      "title": "Marinerüstung: TKMS wird ein Hamburger Unternehmen - WELT",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0pLZ3BlZlR4Y3dKR0dUc0NLcExhd0RWOWNTZjl6eTZwRWxXTS1tWklfUEtBSDhZSHZOY1NDX3pZeVJZOHZPbjZrOTJIbzQyT0V2X1JlY0lhVU54ODJzVXp4OFJsNm81S1BLVEZPM1dzRHFvYUllNXV0dk1ad1pZWFZfQ2R4RGdvcHBRN183RTZWdkVTQWhpNjM3bXJySXFrbGpSdTluSEZIakJSakJnR0VVTENOY01KLTNhRER0YzBHV29D?oc=5",
      "date": "2026-12-09T08:00:00.000Z",
      "text": "Marinerüstung: TKMS wird ein Hamburger Unternehmen WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Mord-Prozess: Gericht schreibt Rechtsgeschichte – lange Haft für Internet-Sadisten „White Tiger“ - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNDFsY3l1aHF3cl9ud3hYWTJiUzZBTTdTTFk4UktHOElFY1hTT2VpVkdPNWtiOElrMU1rZE1fR3g3dHp3emt5bm5ya3Yza1BTa251U21ma0c4VkV1YWV1RWtDMzk5ajdKc1JTSkVKOFJ1Ym9wSzBHQ29nRDhUV1FEQ0NjYVhNU2pkcHh0RFlrdnpaa1k0VUNKVjJkYVZVWHVRcXNoWjZXOXFGemcyUXNSZjZtdXg0V05iSkNpRnNfVjVHMFBDSDdSMTRkTHFiUDBtNzA5YUFjN25WOGVXQzVuaXA2T3lWckFvSGtPV0c0U3BTaTlTbktYU2FmQ2k?oc=5",
+     "date": "2026-12-09T10:53:33.000Z",
+     "text": "Mord-Prozess: Gericht schreibt Rechtsgeschichte – lange Haft für Internet-Sadisten „White Tiger“ WELT",
      "via": "WELT"
     }
    ]
@@ -1394,7 +1400,7 @@
     {
      "title": "\"Der spannendste Monat dieses Winters\": Hamburg drohen heftige Kälteeinbrüche - t-online – Hamburg",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVVpQi1ZdDBSd2NZejVaWEtZQ0o5NkZIR3RzazNpMFZMNFpmR1RUTElzdmFVS0ZCT2M1VlBzazVMY0lwZE56ek92OTNDSHpVTVF5WjNfOEh5WFFwNENOa0NKdjFzUjhYR1lMZGZjRG9aT2tVaUhBSEpOek1wdHN4Uk1BdE9kS2dVcnJPMnBHS0h0STNNUXNnZHJHSU84U3hrQUNuTnNXbjdoVEw5b0ZRRmF3d2NtbG05UUZOYkItVlo0dVI4eE56MWZNMkc?oc=5",
-     "date": "2026-12-10T15:28:32.000Z",
+     "date": "2026-12-10T17:41:24.000Z",
      "text": "\"Der spannendste Monat dieses Winters\": Hamburg drohen heftige Kälteeinbrüche t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
@@ -1413,17 +1419,17 @@
      "via": "t-online – Hamburg"
     },
     {
-     "title": "\"Großstadtrevier\" feiert Jubiläum mit besonderer Folge - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeko2ajg2WHRaQkhJblBDTU8wX0tFWllhNjBOd25oeHlzUG5QbFZNblUzZXlmc2RydzdMc0tKeVd1NXVmYy0xX3J0cEFtYTFNZ0FvZExJa096UFZQeC1kcWh6MEJBZ2FxcmZMcjd3T3Mwby1oUjJhVDhZLXlRT0xMOVNoV09PRlpFR1hiMWNKd3c1R2VSSWE2b083YmY1anpxZkZ5dXVSeUxGdmoyYjdGV3c3N2JKekF3S0dwVHFLQUxUdw?oc=5",
-     "date": "2026-12-09T15:29:00.000Z",
-     "text": "\"Großstadtrevier\" feiert Jubiläum mit besonderer Folge t-online – Hamburg",
-     "via": "t-online – Hamburg"
-    },
-    {
      "title": "ARD stellt Hamburger TV-Sender ein – Tagesschau-Moderator nennt den Grund - t-online – Hamburg",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTc4cEZnS1Y5MmpxcTlfRmFYbC1vQzBmMTZ1NjE2ZkJRLXBXd1Bsems4ME43TlBPNnlhaVdqaWFqVDdJeWlHODFfQkl3NTIxT3pxZ1ZfQmM4Sm0zMlhSTUpHSVo4WC1IekJRVlR1aDFQRjRPSmhJLXBiT3ZlOU4zSUhPOC10MWVYZ1NJYV9weW1IaHhjRF9fc01lZnRRZjBvWUN6VEZWcDlrbFVZc05IeDlweG01TEsyQUotZ1NfOA?oc=5",
      "date": "2026-12-10T01:28:31.000Z",
      "text": "ARD stellt Hamburger TV-Sender ein – Tagesschau-Moderator nennt den Grund t-online – Hamburg",
+     "via": "t-online – Hamburg"
+    },
+    {
+     "title": "\"Großstadtrevier\" feiert Jubiläum mit besonderer Folge - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeko2ajg2WHRaQkhJblBDTU8wX0tFWllhNjBOd25oeHlzUG5QbFZNblUzZXlmc2RydzdMc0tKeVd1NXVmYy0xX3J0cEFtYTFNZ0FvZExJa096UFZQeC1kcWh6MEJBZ2FxcmZMcjd3T3Mwby1oUjJhVDhZLXlRT0xMOVNoV09PRlpFR1hiMWNKd3c1R2VSSWE2b083YmY1anpxZkZ5dXVSeUxGdmoyYjdGV3c3N2JKekF3S0dwVHFLQUxUdw?oc=5",
+     "date": "2026-12-09T15:29:00.000Z",
+     "text": "\"Großstadtrevier\" feiert Jubiläum mit besonderer Folge t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
     {
@@ -1448,17 +1454,17 @@
      "via": "t-online – Hannover"
     },
     {
-     "title": "Hamburger Traditionskaufhaus droht das Aus - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjZJWjB6VURIMldrY2JFdlV6WE9UU0t5LUw5c0RPQ21VSWpFRGVyOE5uZmpjU0lHcUhEWnZDWWpoTWpZel9pSEVveGNzcjNwaWM1dU1mMlRBR3Y5RDV4S0pabEJRd2JLanBCaXVndE9GdnVILXZtQm9XZzRhc0NCMWIwLXFLajN0VnNSUHAzckxzX0F1b1JaLUwwaUlWdDRSdm9kV1VsSFZDemFwUlFzTjJNSVpLWWhyNnF2d293?oc=5",
-     "date": "2026-12-09T10:29:44.000Z",
-     "text": "Hamburger Traditionskaufhaus droht das Aus t-online – Hamburg",
-     "via": "t-online – Hamburg"
-    },
-    {
      "title": "\"Plötzlich und völlig unerwartet\": Trauer um Hamburger ZDF-Schauspielerin - t-online – Hamburg",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUJYYnF2dzE5NG9SRFFPWm9BcUV6Z1duN191djVvaDcySGVOUEh6UlkyQWc3YlVrY2VNWE54ZVZfbElIMjUtQlc1azkybXpwczh4c2JzTWdRRkJDQWh3cFE0anZ2SGp5N2RnU0dENml6RTNteHJ6NjVlN0w2Y3lPQTdmLWY0Q0ZuRFN0OE05VWNmZ1NjbE92ZEVaRlY5bDdmamE2dS0yM0JLWHBZaGNWRk82em9MdVlSZEZsY3p2WQ?oc=5",
      "date": "2026-12-10T03:41:55.000Z",
      "text": "\"Plötzlich und völlig unerwartet\": Trauer um Hamburger ZDF-Schauspielerin t-online – Hamburg",
+     "via": "t-online – Hamburg"
+    },
+    {
+     "title": "Hamburger Traditionskaufhaus droht das Aus - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjZJWjB6VURIMldrY2JFdlV6WE9UU0t5LUw5c0RPQ21VSWpFRGVyOE5uZmpjU0lHcUhEWnZDWWpoTWpZel9pSEVveGNzcjNwaWM1dU1mMlRBR3Y5RDV4S0pabEJRd2JLanBCaXVndE9GdnVILXZtQm9XZzRhc0NCMWIwLXFLajN0VnNSUHAzckxzX0F1b1JaLUwwaUlWdDRSdm9kV1VsSFZDemFwUlFzTjJNSVpLWWhyNnF2d293?oc=5",
+     "date": "2026-12-09T10:29:44.000Z",
+     "text": "Hamburger Traditionskaufhaus droht das Aus t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
     {
@@ -1497,17 +1503,17 @@
      "via": "t-online – Hamburg"
     },
     {
-     "title": "Haftbefehl gegen \"Milliarden Mike\" erlassen – ist er in Bangkok? - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUl9EWUxmRGlUWU5BOFVaSXltekRiTXNlRlZ3UmdoclY0UmdTeWNLTmFsU1BLZGJVaHNmSEJ6U292cmpBQzZ4LXVTbThTWTJlUEQ3Z3RLRGp2dXN1azZLS2dhNDlKSWhMOHlsRUxJRTFWZWdqZUdDUkZKY3g2N3hZZlJoRjllWFZTQ0t6UGwyb1M4cW15S2wtNTFKMkpmMlFVc291cEtvcWVMQTA2Wkp0QVl2RVlSNGVzUVpjcjcwcWpXa0cxTFJnU2dFNWJLQQ?oc=5",
-     "date": "2026-12-09T04:35:50.000Z",
-     "text": "Haftbefehl gegen \"Milliarden Mike\" erlassen – ist er in Bangkok? t-online – Hamburg",
-     "via": "t-online – Hamburg"
-    },
-    {
      "title": "\"Maxton Hall\" trifft auf \"Supernasen\": Diese Stars kommen zur NDR Talk Show in Hamburg - t-online – Hamburg",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1VfS2M4OFNaYm9xQXQySmRxd1U5MVF5MWljbWIycjdLTG9kSnF0aUFRc3hGMkZOcGdCeU95ZzQ4aW01V2JiangyeWwxT04wREE0a205VGMtc09aWk1qOE53MW5vM19LTDJNVVBGMkJHbWFMN25UMEk5anlFLWcxWnU0TGNxLTNOMmhNVzBBWWpYRElaOGZkY3Nyc3VuV2pVNG1Ib0RLVVFQSEc0T1VGLWJ2NkpiYVQ5Z2UxZ0xIanhsVnd1dkxCaTlSb3E4QjQ?oc=5",
      "date": "2026-12-09T05:23:00.000Z",
      "text": "\"Maxton Hall\" trifft auf \"Supernasen\": Diese Stars kommen zur NDR Talk Show in Hamburg t-online – Hamburg",
+     "via": "t-online – Hamburg"
+    },
+    {
+     "title": "Haftbefehl gegen \"Milliarden Mike\" erlassen – ist er in Bangkok? - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUl9EWUxmRGlUWU5BOFVaSXltekRiTXNlRlZ3UmdoclY0UmdTeWNLTmFsU1BLZGJVaHNmSEJ6U292cmpBQzZ4LXVTbThTWTJlUEQ3Z3RLRGp2dXN1azZLS2dhNDlKSWhMOHlsRUxJRTFWZWdqZUdDUkZKY3g2N3hZZlJoRjllWFZTQ0t6UGwyb1M4cW15S2wtNTFKMkpmMlFVc291cEtvcWVMQTA2Wkp0QVl2RVlSNGVzUVpjcjcwcWpXa0cxTFJnU2dFNWJLQQ?oc=5",
+     "date": "2026-12-09T04:35:50.000Z",
+     "text": "Haftbefehl gegen \"Milliarden Mike\" erlassen – ist er in Bangkok? t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
     {
@@ -1532,17 +1538,17 @@
      "via": "t-online – Hamburg"
     },
     {
-     "title": "Mit gerade mal neun Jahren: Als Conny Froboess in einem Hamburger Bunker sang - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcnlreW93MlpJQUU4eVhBTkFQQzN5cWtyLW8tM2FTVVNZYTZuT2J1bkRUN01nVUliZzJ3b3o1cWdIQmgzbVp0bUI4OUZuay1Ia2pIeTFtZjh5M2NzLTdBek1Ccl9IYzNBc2NoemxZODR0U2J1RWxPU19kV3EyRlZua2NsaTFyYktlTVFZa2FOTzd6WkFNTERHNHRWaUpURnFSZlFjaWdfbm85TzRYNVdaa0U0YUhveGp5VHVsSjY1TTc0RUxoLWw2dlBn?oc=5",
-     "date": "2026-12-08T16:47:13.000Z",
-     "text": "Mit gerade mal neun Jahren: Als Conny Froboess in einem Hamburger Bunker sang t-online – Hamburg",
+     "title": "Olivia Jones stiehlt bei Verleihung des Bundesverdienstkreuzes allen die Schau - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdDliLVJJaG9najlVQ05TcE1pSy1GczNFSmM1SmJ5ZHZBUlY5ZlNzUWpmSjY4NFktOW9JblJiVTNYa3hDV0lJdEVYcUVhZnVmVW50UEtpYUdOeTdldkFwdk1ueXFCRVNRUk5wdzJsX1ptTl80YXBmSGxhbndGRU1QOFJ1QzRjeWtKUmZaTVp5Yks5al95TF93VkctcTJtSjliRFhkZFJzdE9Fc1BUYUNyeHNueXp2WkZaMFE2N1hVNlhnejZMUk44cklZMFB6bHNUekFV?oc=5",
+     "date": "2026-12-09T19:18:00.000Z",
+     "text": "Olivia Jones stiehlt bei Verleihung des Bundesverdienstkreuzes allen die Schau t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
     {
-     "title": "\"Hat mich gerettet\": Hamburger Komiker verhalf Schlagerikone zum Comeback - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZl9nU2pjZzBVaHpxRWJBN0s3dzVSLWQtQ1BGTDJBVXRvQWdwUE1JRGJqZzNfSFNSV2lYUkdyNzBMOW13cWxxNm9sY3pVU00tOGVCdkhSRFNYSjAxeWQtNDlBMG91bHFtMVJZY2dNOTVDa3FZOF8zNWdzZ1h2R0hGM3N3MWVUMURjYm9xaHVNbl9Eclo1ODllZTNFY25PUm52V2NoQXhaU2JNdDNXV1BiNWIzQUdBeDZfZ1VjZUNnQmtXWWhOUGRGZkowOHd4dw?oc=5",
-     "date": "2026-12-08T16:09:00.000Z",
-     "text": "\"Hat mich gerettet\": Hamburger Komiker verhalf Schlagerikone zum Comeback t-online – Hamburg",
+     "title": "Babyboom auf Helgoland: NDR überträgt Naturschauspiel im Livestream - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEV2MnFJTGVfY3V3cC0tdjR3RUNGZFRwWkRoUWRDRGRVNzJvaW5wa0hYLUhqTUdoczBldjN4dG9HdHR5Q1BaXzQzbFQ2SmxEM2dNNWFVZHRtMjQtNVE0cU5JQ1JCeXJBVjB3cWJ3OXA1ekVPSjN3dlRqYXpXZnNranRuSEdXdTNCTEYybHFNdjVRV0tGbXFLcWJUdGZZaThXRldJaW5GbFpGdVhqY0hMbHpUeVd1bVhGdk12cHdFZGNJc19sajBn?oc=5",
+     "date": "2026-12-09T03:54:47.000Z",
+     "text": "Babyboom auf Helgoland: NDR überträgt Naturschauspiel im Livestream t-online – Hamburg",
      "via": "t-online – Hamburg"
     }
    ]
