@@ -1,108 +1,79 @@
 {
- "date": "2026-12-09",
- "intro": "Zwei Machtfragen bestimmen den Tag: In Deutschland regiert erstmals die AfD ein Bundesland, in Israel steht ein Regierungswechsel bevor. Im Hintergrund drohen ein US-Shutdown und der Iran-Krieg.",
+ "date": "2026-12-10",
+ "intro": "In Israel könnte heute die Ära Netanjahu enden, aus Moskau und Washington kommen überraschende Signale, und am Golf trifft der Krieg inzwischen Hochhäuser in Riad.",
  "regionen": {
-  "Europa": "In Sachsen-Anhalt ist die erste AfD-geführte Landesregierung vereidigt, Europa reagiert alarmiert. In Kiew bereitet man sich auf einen harten fünften Kriegswinter vor.",
-  "Nahost": "Die Huthi greifen erneut die saudische Hauptstadt an, in Israel kämpft Gadi Eisenkot um eine Minderheitsregierung. In der Straße von Hormus gibt es weiter Zwischenfälle.",
-  "Asien": "China zeigt auf einer Luftfahrtschau militärische Fähigkeiten, Syrien ringt zwei Jahre nach dem Sturz von Assad mit dem Wiederaufbau.",
-  "Amerika": "Im US-Haushaltsstreit läuft die Frist am 11. Dezember ab, das Pentagon bereitet Folgen für Europa vor. Alexandria Ocasio-Cortez will 2028 für den Senat kandidieren."
+  "Europa": "Russland will laut WELT die Großstadt Saporischschja einnehmen, in Brüssel entstehen Pläne gegen einen Handelskrieg, und die EU einigt sich auf den Rechtsrahmen für einen digitalen Euro.",
+  "Nahost": "Die Huthi treffen den Kingdom Tower in Riad, im Iran steht das öffentliche Leben wegen Grippe und Gasmangel still, und in Israel steht das Vertrauensvotum für Eisenkot an.",
+  "Asien": "Afghanistan meldet Angriffe auf eine Einrichtung in Pakistan, in China wird ein hoher Beamter wegen Korruption hingerichtet, und in Myanmar geht die Gewalt gegen die Rohingya weiter.",
+  "Amerika": "Den USA droht ein Haushaltsstillstand, was Folgen für die Ukraine-Hilfe und US-Truppen in Europa haben könnte. In Kolumbien spricht der Präsident von einem Anschlag auf ihn."
  },
  "top": [
   {
-   "title": "Erste AfD-Landesregierung in Sachsen-Anhalt vereidigt",
-   "text": "Ulrich Siegmund (AfD) ist Ministerpräsident von Sachsen-Anhalt, es ist die erste AfD-geführte Landesregierung. Kanzler Merz spricht von einem tiefen Einschnitt, im EU-Parlament ist von der letzten Warnstufe die Rede. Hamburg und neun weitere Länder wollen im Bundesrat prüfen lassen, ob ein Verbot Chancen hätte.",
-   "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-   "source": "tagesschau",
-   "category": "Europa",
-   "art": "politik",
-   "ort": {
-    "name": "Magdeburg",
-    "lat": 52.12,
-    "lon": 11.63
-   },
-   "hamburg": "Hamburg hat die Bundesrats-Initiative zur Prüfung der AfD mit angestoßen, und in der Stadt gab es Demonstrationen.",
-   "stimmen": [
-    {
-     "source": "taz",
-     "richtung": "links",
-     "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6237158/"
-    },
-    {
-     "source": "BBC",
-     "richtung": "mitte",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NIUS",
-     "richtung": "rechts",
-     "url": "https://nius.de/guten-morgen-deutschland/kanzler-merz-hat-recht-demokratie"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Netanjahu droht Machtverlust",
-   "text": "Ex-Militärchef Gadi Eisenkot versucht, eine Minderheitsregierung zu bilden und Benjamin Netanjahu abzulösen. Doch noch vor der Abstimmung im Parlament ist unklar, ob die Stimmen reichen. Netanjahu ruft zu Protesten auf. Eine neue Regierung könnte außenpolitisch auf mehr Diplomatie setzen.",
-   "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
-   "source": "tagesschau",
+   "title": "Israel: Netanjahu droht der Machtverlust",
+   "text": "Oppositionschef Gadi Eisenkot hat seine Koalition vor dem Vertrauensvotum am Donnerstag erweitert und sich mit einer ultraorthodoxen Partei geeinigt. Er braucht eine einfache Mehrheit, um Premier Netanjahu abzulösen. Die Mehrheit ist knapp, eine Minderheitsregierung müsste schwierige Kompromisse eingehen. Das neue Parlament hat bereits Teile von Netanjahus umstrittener Justizreform zurückgenommen.",
+   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "category": "Weltpolitik",
    "art": "politik",
    "ort": {
     "name": "Jerusalem",
     "lat": 31.77,
-    "lon": 35.22
+    "lon": 35.21
    },
-   "hamburg": "Ein Regierungswechsel in Israel könnte die Lage im Nahen Osten und damit Energiepreise und Sicherheitslage in Europa beeinflussen.",
+   "hamburg": "Ein Regierungswechsel würde die Lage im Nahen Osten verändern, wo auch Deutschland und Europa auf Stabilität in der Region hoffen.",
    "stimmen": [
     {
-     "source": "Spiegel",
-     "richtung": "links",
-     "url": "https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss"
+     "source": "tagesschau",
+     "richtung": "mitte",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
     },
     {
-     "source": "WELT",
-     "richtung": "rechts",
-     "url": "https://www.welt.de/politik/ausland/plus6b167ba033e2a8e9010e08e4/regierungswechsel-in-israel-radikale-kursaenderung-was-gadi-eisenkot-anders-machen-will-als-benjamin-netanjahu.html"
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/regierungsbildung-in-israel-eisenkot-einigung-mit-ultraorthodoxen-steht-li.3593635"
     },
     {
      "source": "NZZ",
      "richtung": "rechts",
-     "url": "https://www.nzz.ch/meinung/israels-prekaere-regierungsbildung-eisenkot-spielt-vabanque-gegen-netanyahu-ld.10085272"
+     "url": "https://www.nzz.ch/international/pakt-mit-den-ultraorthodoxen-eisenkot-kann-netanyahu-wohl-stuerzen-ld.10087451"
     }
    ]
   },
   {
-   "title": "Pentagon plant Stopp der Ukraine-Hilfe bei US-Shutdown",
-   "text": "Das US-Verteidigungsministerium bereitet laut einem Memo vor, bei einem Shutdown die Ukraine-Hilfe zu stoppen und Truppen aus Europa abzuziehen. Die Frist im Haushaltsstreit endet am 11. Dezember. Die Drohung soll Demokraten und Republikaner zur Einigung drängen.",
-   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "category": "Krieg & Konflikte",
-   "art": "konflikt",
+   "title": "FBI-Chef reist überraschend nach Moskau",
+   "text": "Kash Patel, Chef der US-Bundespolizei FBI, ist laut US-Medien am Sonntag nach Russland geflogen. Es wäre der erste Besuch dieser Art seit 13 Jahren. Welche Mission er hat, bleibt vage: Das FBI spricht nur von Treffen mit Amtskollegen, auch der Kreml gibt sich zugeknöpft. Im Sommer war schon der CIA-Chef in Moskau.",
+   "url": "https://www.spiegel.de/ausland/russland-fbi-chef-kash-patel-reist-unangekuendigt-nach-moskau-a-0cb58c79-a5c0-4165-a9ac-4598998b7cf2#ref=rss",
+   "source": "Spiegel",
+   "category": "Weltpolitik",
+   "art": "politik",
    "ort": {
-    "name": "Washington",
-    "lat": 38.91,
-    "lon": -77.04
+    "name": "Moskau",
+    "lat": 55.76,
+    "lon": 37.62
    },
-   "hamburg": "Weniger US-Truppen und weniger Hilfe für die Ukraine würden den Druck auf Deutschland erhöhen, mehr für Sicherheit zu zahlen.",
    "stimmen": [
     {
-     "source": "taz",
-     "richtung": "links",
-     "url": "https://taz.de/Haushaltstreit-in-den-USA/!6237099/"
+     "source": "WELT",
+     "richtung": "rechts",
+     "url": "https://www.welt.de/politik/ausland/article6b19db641a299695ab2403ce/usa-und-russland-erstmals-seit-13-jahren-fbi-direktor-offenbar-nach-moskau-gereist.html"
     },
     {
-     "source": "NZZ",
-     "richtung": "rechts",
-     "url": "https://www.nzz.ch/international/trump-droht-mit-truppenrueckzug-aus-europa-bei-us-shutdown-ld.10086461"
+     "source": "Focus",
+     "richtung": "mitte",
+     "url": "https://www.focus.de/politik/medien-fbi-chef-ist-nach-moskau-gereist_668aa84e-7bd4-4c8f-8b95-64df906b2670.html"
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-ocasio-cortez-patel-li.3593852"
     }
    ]
-  }
- ],
- "entries": [
+  },
   {
-   "title": "Huthi treffen Kingdom Tower in Riad",
-   "summary": "Die Miliz aus Jemen greift erneut die saudische Hauptstadt an. Der 99 Stockwerke hohe Wolkenkratzer wurde beschädigt, 13 Menschen wurden verletzt.",
-   "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
-   "source": "tagesschau",
+   "title": "Huthi-Angriff trifft Hochhaus in Riad",
+   "text": "Eine Rakete der jemenitischen Huthi-Rebellen hat den Kingdom Tower in der saudischen Hauptstadt Riad beschädigt, mindestens 13 Menschen wurden verletzt. Die vom Iran unterstützten Huthi hatten den Angriff vorher angekündigt. Laut Fox News war das Gebäude zuvor evakuiert worden. Es ist laut Reuters der jüngste Angriff auf ein Wahrzeichen der Stadt im Zuge des Iran-Kriegs.",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+   "source": "Reuters",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
@@ -110,75 +81,179 @@
     "lat": 24.71,
     "lon": 46.68
    },
-   "hamburg": "Angriffe am Golf treiben Öl- und Spritpreise und stören Schiffsrouten, was auch den Hamburger Hafen trifft."
-  },
+   "hamburg": "Der Iran-Krieg wirkt bis nach Deutschland: Fluggesellschaften fliegen laut einer Studie wegen des Krieges 73 Millionen Kilometer Umwege.",
+   "stimmen": [
+    {
+     "source": "Fox News",
+     "richtung": "rechts",
+     "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/saudi-arabien-verletzte-bei-huthi-angriff-auf-hochhaus-in-riad-li.3593647"
+    },
+    {
+     "source": "The Telegraph",
+     "richtung": "rechts",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTkk0RVVGWVNhNFBwLWktT3pmRnZYZHl3SUJ4SGFFaGsxQ2M2Wlo0ei02TkpVbkwyN3FEWkRjYU5QR2RQbzBXLVcxRkQ4aUNJdUF3c21SN3NKRGhGR1ZoVENmQjJnRUNWWDBRaEhqQVBpckJWLWJxd3J0V0NrMW82aUZ1eWFGbXRUV2lvUGxWRi1uaW1lenJxX2NJOA?oc=5"
+    }
+   ]
+  }
+ ],
+ "entries": [
   {
-   "title": "Iran: Vier Öltanker laufen in der Straße von Hormus auf Minen",
-   "summary": "Laut iranischen Angaben gerieten vier Tanker in Brand. Die Meldung stammt von iranischer Seite und ist nicht unabhängig bestätigt.",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+   "title": "Pentagon bereitet Ende der Ukraine-Hilfe und Truppenabzug vor",
+   "summary": "Falls der US-Kongress keinen Haushalt beschließt, will das Pentagon laut einem Memo die Ukraine-Hilfe stoppen und Truppen aus Europa abziehen. Präsident Trump droht ebenfalls mit einem Abzug, wenn bis Freitag keine Einigung steht.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
    "source": "Reuters",
-   "category": "Krieg & Konflikte",
-   "art": "konflikt",
-   "ort": {
-    "name": "Straße von Hormus",
-    "lat": 26.57,
-    "lon": 56.25
-   },
-   "hamburg": "Die Straße von Hormus ist ein Nadelöhr für den Ölhandel, Störungen wirken auf Spritpreise in Deutschland."
-  },
-  {
-   "title": "US-Kampfjet über Hormus wohl von eigenen Truppen abgeschossen",
-   "summary": "Ein F-16 stürzte ab, vermutlich nach Beschuss durch eigene Kräfte. Die US-Regierung spielt den Vorfall herunter.",
-   "url": "https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel-a-df939481-0c20-4a1b-9280-611783fca4aa#ref=rss",
-   "source": "Spiegel",
-   "category": "Krieg & Konflikte",
-   "art": "konflikt",
-   "ort": {
-    "name": "Straße von Hormus",
-    "lat": 26.57,
-    "lon": 56.25
-   }
-  },
-  {
-   "title": "Iran-Krieg kostet US-Haushalte im Schnitt 2.340 Dollar",
-   "summary": "Der Chefvolkswirt von Moody's legt eine Rechnung vor, während Verteidigungsminister Hegseth einen Militärhaushalt von 1,5 Billionen Dollar durchsetzen will.",
-   "url": "https://www.spiegel.de/ausland/iran-krieg-kostet-us-haushalte-im-schnitt-2340-dollar-a-f3db2aa3-6888-453b-889e-e1f551f7845e#ref=rss",
-   "source": "Spiegel",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
+   "category": "Weltpolitik",
+   "art": "politik",
    "ort": {
     "name": "Washington",
-    "lat": 38.91,
+    "lat": 38.9,
     "lon": -77.04
+   },
+   "hamburg": "Ein Abzug von US-Truppen aus Europa würde auch die Sicherheitslage in Deutschland betreffen."
+  },
+  {
+   "title": "Putin will ganz Saporischschja",
+   "summary": "Russland will laut WELT die ukrainische Großstadt Saporischschja mit einem Großangriff einnehmen. In der Nacht gab es bereits Raketenangriffe.",
+   "url": "https://www.welt.de/politik/ausland/article6b195b07e8c087e9c41e11ce/ukraine-krieg-putin-verlangt-vollstaendige-einnahme-von-saporischschja.html",
+   "source": "WELT",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Saporischschja",
+    "lat": 47.84,
+    "lon": 35.14
    }
   },
   {
-   "title": "Kiew vor dem härtesten Kriegswinter",
-   "summary": "Raketen am Himmel, am Boden stottern die Generatoren: Russland will die Moral der Stadt brechen. Die EU stellt 37 Millionen Euro Winterhilfe bereit.",
-   "url": "https://www.nzz.ch/international/am-himmel-fliegen-die-raketen-am-boden-stottern-die-generatoren-das-leben-in-kiew-haengt-an-einem-seidenen-faden-ld.10082459",
-   "source": "NZZ",
+   "title": "NATO-Chef: 700.000 russische Soldaten gefallen",
+   "summary": "Weder Russland noch die Ukraine nennen Zahlen. NATO-Generalsekretär Rutte geht von 700.000 toten russischen Soldaten aus. Chancen auf baldige Friedensverhandlungen sieht er nicht.",
+   "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+   "source": "tagesschau",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
     "name": "Kiew",
     "lat": 50.45,
     "lon": 30.52
-   },
-   "hamburg": "Auch Deutschland nimmt Geflüchtete aus der Ukraine auf, ein harter Winter kann neue Fluchtbewegungen auslösen."
+   }
   },
   {
-   "title": "Mehr als 100 Staaten unterzeichnen Erklärung zum Kriegsrecht",
-   "summary": "Die Staaten wollen die Regeln des Krieges wahren, angesichts zunehmender Verstöße weltweit.",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGRCZ0Njc3JnUWEtZWpocng0SllVSG1CaVdoS2NnUXpUSlJReUtkVUl1NEYwTjFZajMxYW01U0h3RVktajQxUEpkSnJkQ1RZMklZRmZ5UlFlUEg3dmp4YUFGWFNTQi1iS3JjSlFkNHl2Z0NTbFpCZEpQSUFOSUdfdE04THBtRENiQ0kyS3ZlLUl2MFdIcDRuQjNQZUg2U0xqMVR1cUl0bWRtRk5qczdUbzN0bEQyZ2FaRUpWVUJPNHVuUQ?oc=5",
+   "title": "Iran steht still wegen Grippewelle und Gasmangel",
+   "summary": "Das öffentliche Leben im Iran ruht, um Grippe und Energiekrise einzudämmen. Die Führung warnt, dass der Winter wegen US-Angriffen auf die Gasanlagen schlimmer wird.",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Teheran",
+    "lat": 35.69,
+    "lon": 51.39
+   }
+  },
+  {
+   "title": "Irak: Regierungschef lässt Iran-nahe Miliz vorerst gewähren",
+   "summary": "Laut einer Reuters-Exklusivmeldung hat Regierungschef Zaidi zugestimmt, dass die vom Iran unterstützte Miliz vorerst bleibt, wie sie ist. Der Machtkampf in Bagdad spitzt sich zu.",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
    "source": "Reuters",
    "category": "Weltpolitik",
-   "art": "politik"
+   "art": "politik",
+   "ort": {
+    "name": "Bagdad",
+    "lat": 33.31,
+    "lon": 44.37
+   }
   },
   {
-   "title": "Großbritannien plant Social-Media-Verbot für unter 16-Jährige",
-   "summary": "Die Regierung will per Gesetz ein Verbot ab Mai einführen, so tagesschau.",
-   "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+   "title": "Hisbollah-Anhänger legen Beirut lahm",
+   "summary": "Im Streit um beschlagnahmten Sprengstoff blockierten Anhänger der Hisbollah mit brennenden Barrikaden weite Teile der Stadt. Soldaten räumten die Straßen nach etwa vier Stunden.",
+   "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
    "source": "tagesschau",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Beirut",
+    "lat": 33.89,
+    "lon": 35.5
+   }
+  },
+  {
+   "title": "Anschlag auf Kolumbiens Präsidenten?",
+   "summary": "Bei einer Drohnenexplosion in Pasto starb eine Frau. Präsident De la Espriella spricht von einem gescheiterten Attentat auf ihn. Verantwortlich sei eine Splittergruppe der Farc-Guerilla.",
+   "url": "https://www.spiegel.de/ausland/kolumbien-praesident-berichtet-von-versuchtem-anschlag-auf-seinen-helikopter-a-703d83b1-eb40-4e13-89d8-85ba77732db1#ref=rss",
+   "source": "Spiegel",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Pasto",
+    "lat": 1.21,
+    "lon": -77.28
+   }
+  },
+  {
+   "title": "Brüssel bereitet sich auf Handelskrieg vor",
+   "summary": "Die EU-Kommission legt Pläne vor, wie Europa weniger abhängig von chinesischen Rohstoffen und Lieferketten wird. China reagierte umgehend.",
+   "url": "https://taz.de/Bruessel-legt-Plaene-vor/!6237256/",
+   "source": "taz",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "hamburg": "Der Hamburger Hafen lebt vom Außenhandel, auch mit China. Handelskonflikte treffen ihn deshalb besonders."
+  },
+  {
+   "title": "Digitaler Euro soll 2029 kommen",
+   "summary": "EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen geeinigt. Der digitale Euro soll Bargeld ergänzen und Europa unabhängiger von US-Anbietern wie Visa oder PayPal machen.",
+   "url": "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+   "source": "tagesschau",
+   "category": "Europa",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Frankfurt",
+    "lat": 50.11,
+    "lon": 8.68
+   },
+   "hamburg": "Das neue Zahlungsmittel soll 2029 auch für Hamburger kommen, als Ergänzung zum Bargeld."
+  },
+  {
+   "title": "Fed erhöht den Leitzins und stellt weitere Schritte in Aussicht",
+   "summary": "Die US-Notenbank hebt die Zinsen an und signalisiert weitere Erhöhungen 2027. Präsident Trump hatte höhere Zinsen als „sehr unfair“ bezeichnet.",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Washington",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "hamburg": "US-Zinsen beeinflussen die Zinserwartungen auch in Europa und damit die Kosten für Kredite, etwa beim Hausbau."
+  },
+  {
+   "title": "AfD führt erstmals eine Landesregierung",
+   "summary": "In Sachsen-Anhalt führt die AfD erstmals seit 1945 eine rechtsextreme Landesregierung, berichtet Reuters. Auch ausländische Medien beobachten die Entwicklung genau.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+   "source": "Reuters",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Magdeburg",
+    "lat": 52.13,
+    "lon": 11.63
+   }
+  },
+  {
+   "title": "Großbritannien führt Altersgrenze für soziale Medien ein",
+   "summary": "Ab 16 Jahren soll der Zugang erlaubt sein. Anbieter müssen ihre Seiten kindgerecht verändern oder den Zugang beschränken, die Kontrollen sollen härter sein als in Australien.",
+   "url": "https://www.faz.net/aktuell/politik/ausland/strenger-als-australien-auch-london-fuehrt-altersgrenze-fuer-social-media-ein-201755376.html",
+   "source": "FAZ",
    "category": "Europa",
    "art": "politik",
    "ort": {
@@ -188,66 +263,56 @@
    }
   },
   {
-   "title": "Estland zweifelt, ob die Nato 2030 bereit ist",
-   "summary": "Der estnische Verteidigungsminister fragt, ob das Bündnis einen russischen Angriff bis 2030 abwehren könnte.",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "category": "Europa",
+   "title": "Afghanistan meldet Angriffe auf Einrichtung in Pakistan",
+   "summary": "Afghanistan sagt, seine Angriffe in Pakistans Provinz Belutschistan hätten eine Einrichtung getroffen, die mit dem Geheimdienst ISI verbunden sei. Pakistan bestreitet Opfer.",
+   "url": "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack",
+   "source": "Fox News",
+   "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
-    "name": "Tallinn",
-    "lat": 59.44,
-    "lon": 24.75
-   },
-   "hamburg": "Hamburg ist ein wichtiger Nato-Logistikstandort, Debatten über Bereitschaft betreffen auch Hafen und Bundeswehr vor Ort."
-  },
-  {
-   "title": "Tschechien: Ein Jahr Regierung Babiš",
-   "summary": "Ukraine-Hilfen wurden gestrichen, Medien und Kulturschaffende stehen unter Druck, so die Bilanz nach einem Jahr.",
-   "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-   "source": "tagesschau",
-   "category": "Europa",
-   "art": "politik",
-   "ort": {
-    "name": "Prag",
-    "lat": 50.08,
-    "lon": 14.44
+    "name": "Kabul",
+    "lat": 34.53,
+    "lon": 69.17
    }
   },
   {
-   "title": "Syrien zwei Jahre nach Assad: Euphorie ist Realität gewichen",
-   "summary": "Das Land ist weitgehend zerstört, die Regierung hat kein Geld. Vor Ort bauen die Menschen selbst wieder auf.",
-   "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
-   "source": "tagesschau",
+   "title": "China richtet hohen Beamten hin",
+   "summary": "Der Mann soll über Jahrzehnte Schmiergelder in großer Höhe angenommen haben. Die Todesstrafe wird bei Korruption selten vollstreckt, in diesem Fall aber doch.",
+   "url": "https://www.spiegel.de/ausland/china-hoher-beamter-wegen-bestechung-und-veruntreuung-hingerichtet-a-fd200b07-9c1c-47e5-a12d-d208c3c00d53#ref=rss",
+   "source": "Spiegel",
    "category": "Weltpolitik",
    "art": "politik",
    "ort": {
-    "name": "Damaskus",
-    "lat": 33.51,
-    "lon": 36.29
-   },
-   "hamburg": "Viele Syrer leben in Hamburg, die Lage im Herkunftsland spielt für Rückkehr-Debatten eine Rolle."
+    "name": "Peking",
+    "lat": 39.9,
+    "lon": 116.41
+   }
   },
   {
-   "title": "Megaspeed: Chips im Wert von Milliarden nach China geschleust?",
-   "summary": "Ein mit Megaspeed verbundener Manager wurde in den USA angeklagt. Es geht um Nvidia-Chips.",
-   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft"
+   "title": "Myanmar: Gewalt gegen Rohingya hält an",
+   "summary": "Nach dem Genozid-Urteil geht die Gewalt weiter. Auch Rebellenarmeen, die gegen die Junta kämpfen, verfolgen die muslimische Minderheit.",
+   "url": "https://www.nzz.ch/international/myanmars-rohingya-morden-geht-trotz-igh-urteil-weiter-ld.10087203",
+   "source": "NZZ",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Naypyidaw",
+    "lat": 19.76,
+    "lon": 96.08
+   }
   },
   {
-   "title": "Hamburg: Surfwelle im Hafen genehmigt",
-   "summary": "Die schwimmende Welle an der Elbmeile ist genehmigt, laut SAT.1 ab 2028 geplant.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUM0aVo0enNhMk1pUHNtazFZbkdqMFBtMFRqR3ZEeHZaVksxdEdvbEVrMzUwTVdDeGJMVlVoVHd3dlR2eWJnQ2tlVWs3bzJIZkR4eDN5SUhmOXc4QU5MRHcyaXpCLWNfODNFSW1YeFE1ZFZXck83d2ZSYkRBaGVlXzhiVjV6QVk1VHlsaFhvWXNhRUF1X2NxemkxeVk1NGJE?oc=5",
-   "source": "SAT.1 Regional",
+   "title": "Brückenteil schwimmt aus dem Hamburger Hafen",
+   "summary": "Der 2.500 Tonnen schwere Mittelteil der beschädigten Freihafenelbbrücke wurde mit der Flut abtransportiert.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmFBVHlHZ1gydFc4OGw0dFoxNnFkeTlhY0tMUkc0ZnZOSENxb2ZEYjRxYWNuMkYyMC1TeFhDMWhxMUdzMWt1cFV0dXN2OVh3aDBWNGtkeG9WZjZOOHZQNUViVEwzeDlJU24tLUNzR2hqUjB0blNvUGpFMVE5bnl6WEQtNkQzWkNocHhCY1VueVlRWUR1WVE?oc=5",
+   "source": "DIE ZEIT",
    "category": "Hafen & Schifffahrt",
-   "art": "wirtschaft",
    "ort": {
     "name": "Hamburg",
     "lat": 53.55,
     "lon": 9.99
-   }
+   },
+   "hamburg": "Die Sperrung der Norderelbe für den Abtransport betrifft den Schiffsverkehr im Hafen."
   }
  ]
 }
