@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T05:19:31.565Z",
+ "fetched": "2026-12-10T05:22:04.020Z",
  "hours": 48,
  "sources": [
   {
@@ -60,21 +60,25 @@
    "name": "deutsche-startups.de (Google News)",
    "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
    "ok": true,
-   "items": [
-    {
-     "title": "+++ Marc Ebinger +++ DeepTech +++ Jochen Schweizer +++ Signature Unlimited +++ STARK +++ KI +++ - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGYzZy01RGtzNHk5R2x3dVdUb3RScUpaMTR2Rk9oV2x2blJ3Z1BVX2k0cG95cjFWTkVqaXoyMmdQeXNrQThkcEk4b3lPZU4tbWEzRS14aDVETXE0MDB4bTh3eFdOUUFmY1lHdE04bWxUbzQ5UXA4Y1ZJdDFHVDJSTVNSUFljVl9nbU1WVkljUnNPSS04SGgyZ0RsQW1pTU9BQzNuUkctSkNpLVNwMGN3dml3?oc=5",
-     "date": "2026-12-09T07:13:28.000Z",
-     "text": "+++ Marc Ebinger +++ DeepTech +++ Jochen Schweizer +++ Signature Unlimited +++ STARK +++ KI +++ deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    }
-   ]
+   "items": []
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Jensen Huang kann sich vor US-Kongress nicht erinnern – Jon Stewart zerlegt Nvidia-Chef",
+     "url": "https://www.businessinsider.de/gruenderszene/media/jensen-huang-kann-sich-nicht-erinnern-jon-stewart-zerlegt-nvidia-chef/rnm1h5s/",
+     "date": "2026-12-09T19:00:00.000Z",
+     "text": "Jon Stewart hat genug von Jensen Huangs ständigen „Ich weiß es nicht“-Antworten. In der Ausgabe seiner „Daily Show“ vom Montagabend nahm der Comedian und Moderator die jüngste Aussage des Nvidia-Chefs vor dem US-Kongress auseinander und warf ihm vor, bei Investoren eine gänzlich andere Rolle einzunehmen."
+    },
+    {
+     "title": "„Die Attacken werden häufiger und heftiger“: Wie die Startup-Welt deutsche Infrastruktur vor Sabotage schützen will",
+     "url": "https://www.businessinsider.de/gruenderszene/sabotageangriffe-auf-deutsche-infrastruktur-wie-startups-und-vcs-reagieren/b9r4jnt/",
+     "date": "2026-12-09T10:38:07.000Z",
+     "text": "Ein Abend im August am Flughafen Leipzig/Halle: Zwischen ukrainischen Frachtmaschinen liegt eine Drohne, präpariert mit Sprengstoff und Zündmechanismus. Die Drohne wird gefunden, zu einer Explosion kommt es nicht – vier Wochen später macht die Bundesregierung Russland dafür verantwortlich."
+    }
+   ]
   },
   {
    "name": "EU-Startups",
