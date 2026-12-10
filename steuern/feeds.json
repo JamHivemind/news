@@ -1,19 +1,12 @@
 {
- "fetched": "2026-12-10T05:17:39.587Z",
+ "fetched": "2026-12-10T05:19:33.796Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Schenkungsteuer - markt intern",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFMwRnlIQjE5YXk2UURxNGZjZkRFb3Y4b1pFbmZkLUVIbE9TRzBVbnlmaVNraXNrQUlRMWxnblRMVTM2Rkp6MlF0Z09hY2tyTVhGWTQtN1puc2xra1ZObmtDeVVub2xzUllHZjZBbENnM2o2UTNrR0U4LWt2SF9oX05pMVozZ2JxOXpiV19WbWphdUctVVl5cjA5a3I?oc=5",
-     "date": "2026-12-10T04:48:01.000Z",
-     "text": "Schenkungsteuer markt intern",
-     "via": "markt intern"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -128,9 +121,16 @@
   },
   {
    "name": "Google News: Gewerbesteuer",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Faulbach senkt Gewerbesteuer-Hebesatz - main-echo.de",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURULWVEODZsdGVkb1FKWk5ZSGY1NVZBa0YyR2QteWI1NGVTUXZRODBGcU03aF9zZGNDOUpvYmsyaUJnRC1pMXQ5UUpUcGFaVXNwbDRKQnpEWEZMYVhrOTNiNWdpMmVUeXpLZ28yVjRvS2hDeUhIWndhVkhNdFRMZmpORllVbW5LeEtpd2l4WWY5UTRlbHo2RlNGWDlnU3M?oc=5",
+     "date": "2026-12-09T09:58:31.000Z",
+     "text": "Faulbach senkt Gewerbesteuer-Hebesatz main-echo.de",
+     "via": "main-echo.de"
+    }
+   ]
   },
   {
    "name": "Google News: Sonderwirtschaftszonen",
