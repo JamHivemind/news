@@ -388,6 +388,10 @@
    [
     "2026-12-10",
     125.57
+   ],
+   [
+    "2026-12-11",
+    126.33
    ]
   ],
   "MSFT": [
@@ -646,6 +650,10 @@
    [
     "2026-12-10",
     441.6
+   ],
+   [
+    "2026-12-11",
+    440.13
    ]
   ],
   "GOOGL": [
@@ -904,6 +912,10 @@
    [
     "2026-12-10",
     271.98
+   ],
+   [
+    "2026-12-11",
+    267.96
    ]
   ],
   "META": [
@@ -1162,6 +1174,10 @@
    [
     "2026-12-10",
     649.34
+   ],
+   [
+    "2026-12-11",
+    682.17
    ]
   ]
  },
@@ -1174,41 +1190,41 @@
  "hf": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 8103,
-   "downloads": 214555,
+   "likes": 8390,
+   "downloads": 244580,
    "task": "image-text-to-text"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 3254,
-   "downloads": 22053345,
+   "likes": 3362,
+   "downloads": 24144575,
    "task": "image-text-to-text"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 2609,
-   "downloads": 6120465,
+   "likes": 2892,
+   "downloads": 7178563,
    "task": "image-text-to-text"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 1455,
-   "downloads": 2238683,
+   "likes": 1651,
+   "downloads": 2793716,
    "task": "image-text-to-text"
   },
   {
    "id": "baidu/Unlimited-SVG",
-   "likes": 3099,
-   "downloads": 35075,
+   "likes": 3129,
+   "downloads": 36815,
    "task": "image-text-to-text"
   },
   {
-   "id": "CohereLabs/cohere-transcribe-2.0",
-   "likes": 793,
-   "downloads": 15019,
-   "task": "automatic-speech-recognition"
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "likes": 765,
+   "downloads": 3749,
+   "task": "image-to-image"
   }
  ],
- "updated": "2026-12-11T05:24:43.528Z",
+ "updated": "2026-12-11T17:01:56.992Z",
  "updatedDay": "2026-11-06"
 }
