@@ -1,129 +1,135 @@
 {
- "date": "2026-12-10",
- "intro": "Sicherheit bestimmt den Tag: Anthropic und Microsoft drängen auf strengere Regeln für KI, während Google mit Nano Banana 3 ein neues Bildmodell und mit Gemini für Unternehmen einen Agenten für die Arbeit bringt.",
- "top": [
-  {
-   "title": "Anthropic verbietet Claude das Knacken von Verschlüsselung",
-   "text": "Anthropic hat seine Nutzungsregeln angepasst: Claude darf nicht mehr genutzt werden, um neue oder bessere Methoden zum Brechen weit verbreiteter Verschlüsselung zu entwickeln. Hintergrund sind Berichte, dass KI-Labore Schwachstellen in Kryptografie gefunden haben könnten; welche, ist laut heise noch unklar. Verschlüsselung schützt zum Beispiel Online-Banking und Messenger. Für normale Nutzer ändert sich nichts, Sicherheitsforscher stoßen an engere Grenzen.",
-   "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html",
-   "source": "heise online",
-   "category": "Claude & Anthropic"
-  },
-  {
-   "title": "Microsoft fordert Gesetze für KI-Sicherheit",
-   "text": "Microsoft-Präsident Brad Smith verlangt staatliche Prüfungen für die leistungsfähigsten KI-Modelle und Pflichten für Cloud-Anbieter. Selbstregulierung der Branche reiche nicht aus. Er warnt, KI-Agenten (Programme, die selbstständig Aufgaben erledigen) könnten sich menschlicher Kontrolle entziehen. Genannt wird auch die Möglichkeit, gefährliche Modelle vor dem Start zu stoppen. Es ist ein Vorschlag, noch kein Gesetz.",
-   "url": "https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html",
-   "source": "heise online",
-   "category": "Regulierung & Politik"
-  },
-  {
-   "title": "Googles Gemini-Agent für Firmen startet weltweit",
-   "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei. Er kann Aufgaben in Google Workspace und anderen angebundenen Diensten erledigen. Neu ist, dass Firmen auch Modelle der Konkurrenz einbinden können, darunter Claude von Anthropic. Dazu kommen „Minis“, kleine KI-Teamkollegen für bestimmte Aufgaben.",
-   "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html",
-   "source": "heise online",
-   "category": "Tools & Agenten",
-   "tipp": "Wer Google Workspace im Betrieb nutzt, kann beim Administrator nachfragen, ob und ab wann Gemini für Unternehmen freigeschaltet wird."
-  }
- ],
- "entries": [
-  {
-   "title": "Claude sucht Planet Neun und findet Zwergplanet-Kandidaten",
-   "summary": "Ein Doktorand ließ Claude öffentliche Teleskopdaten nach Hinweisen auf „Planet Neun“ durchsuchen. Die KI fand stattdessen einen bisher unbekannten Kandidaten für einen Zwergplaneten.",
-   "url": "https://www.golem.de/news/astronomie-claude-sucht-planet-neun-und-findet-einen-zwergplaneten-2612-216195.html",
-   "source": "Golem",
-   "category": "Forschung & Deep Tech"
-  },
-  {
-   "title": "Anthropic startet „Explore“ für Claude-Werke",
-   "summary": "Auf der neuen Explore-Seite lassen sich Artifacts (kleine, mit Claude gebaute Anwendungen und Dokumente) von Kollegen finden. Dazu gibt es eine kuratierte Seite mit öffentlichen Artifacts.",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "source": "TechCrunch AI",
-   "category": "Claude & Anthropic",
-   "tipp": "In Claude lohnt ein Blick auf die neue Explore-Seite: Dort lassen sich fertige Artifacts ansehen und als Vorlage nutzen."
-  },
-  {
-   "title": "Nano Banana 3: Bildbearbeitung mit Ebenen",
-   "summary": "Googles neues Bildmodell erkennt Objekte, die sich verschieben lassen, und arbeitet mit Ebenen wie ein Bildbearbeitungsprogramm. Es startet in Gemini und in der Google-Suche.",
-   "url": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html",
-   "source": "heise online",
-   "category": "Modelle & Releases"
-  },
-  {
-   "title": "Wie viel Wasser und Strom braucht eine ChatGPT-Anfrage?",
-   "summary": "OpenAI veröffentlicht Schätzungen zu Energie, Wasser und Emissionen für Anfragen an ChatGPT und Codex. Die Studie nennt auch Grenzen der Methode; den Gesamtverbrauch legt das Unternehmen weiter nicht offen.",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "source": "OpenAI News",
-   "category": "Forschung & Deep Tech"
-  },
-  {
-   "title": "OpenAI und Moonshot: Warnungen gegen Gewalt im Chat",
-   "summary": "ChatGPT soll früher eingreifen, wenn es um Gewalt geht: mit Hinweisen im Chat und vorübergehenden Kontopausen. OpenAI nennt dafür eine Partnerschaft mit Moonshot.",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "OpenAI News",
-   "category": "Regulierung & Politik"
-  },
-  {
-   "title": "KI-Modelle lernen erstmals deutlich durch eigenes Üben",
-   "summary": "Laut Epoch AI verbessern sich Modelle erstmals spürbar durch Übung. Gemini 4 Carbon wurde in einem Brettspiel nach acht Übungsrunden deutlich besser und kam der menschlichen Lernkurve nahe.",
-   "url": "https://the-decoder.de/ki-modelle-lernen-erstmals-substanziell-durch-eigenes-ueben-und-kommen-fast-an-menschliche-lernkurve-heran/",
-   "source": "The Decoder",
-   "category": "Forschung & Deep Tech"
-  },
-  {
-   "title": "CIA teilt Geheimwissen über Chinas KI mit US-Konzernen",
-   "summary": "Laut Washington Post gibt der US-Geheimdienst streng geheime Erkenntnisse zu Chinas KI-Forschung erstmals an OpenAI, Anthropic und Google weiter.",
-   "url": "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/",
-   "source": "The Decoder",
-   "category": "Regulierung & Politik"
-  },
-  {
-   "title": "Anthropic zahlt US-Buchautoren, Musikbranche klagt ähnlich",
-   "summary": "Autoren erhalten Geld von Anthropic, weil Claude mit Raubkopien von Büchern trainiert wurde. Ähnliche Klagen der Musikindustrie könnten dem Unternehmen noch teuer werden.",
-   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-musikverlage-fordern-milliarden-von-anthropic/100273930.html",
-   "source": "Handelsblatt Tech",
-   "category": "Regulierung & Politik"
-  },
-  {
-   "title": "New York Times verklagt Musk-Firma wegen Grok",
-   "summary": "Die Zeitung wirft dem Unternehmen vor, dass der Chatbot Grok ihre Nachrichten in Echtzeit nutzt. Sie verlangt, dass Modelle mit ihren Artikeln vernichtet werden.",
-   "url": "https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss",
-   "source": "Spiegel Netzwelt",
-   "category": "Regulierung & Politik"
-  },
-  {
-   "title": "Hawley legt Gesetz für Stopp neuer Rechenzentren vor",
-   "summary": "Der US-Senator Josh Hawley bringt als erster Republikaner einen Entwurf für ein Moratorium (zeitweiliger Stopp) für KI-Rechenzentren ein. Die Anlagen sind bei Wählern unbeliebt.",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "source": "TechCrunch AI",
-   "category": "Regulierung & Politik"
-  },
-  {
-   "title": "Nvidia-Chef Huang bekommt nur noch einen Dollar Gehalt",
-   "summary": "Nvidia senkt das Gehalt von Jensen Huang auf 1 Dollar. Die Firma warnt in einem verspäteten Bericht vor möglichen Strafen und laufenden Untersuchungen.",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
-   "source": "Reuters",
-   "category": "Business & Funding"
-  },
-  {
-   "title": "Nur die Hälfte der Beschäftigten im Euroraum findet KI nützlich",
-   "summary": "Eine Umfrage der Europäischen Zentralbank zeigt: Nur etwa jeder Zweite hält KI bei der Arbeit für hilfreich.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
-   "source": "Reuters",
-   "category": "KI im Alltag & Beruf"
-  },
-  {
-   "title": "WhatsApp testet KI zum Löschen von Screenshots",
-   "summary": "Eine neue Funktion soll lokal auf dem Gerät Screenshots erkennen und beim Aufräumen von Speicherplatz helfen. Sie ist noch in der Testphase.",
-   "url": "https://t3n.de/news/mehr-speicherplatz-whatsapp-ki-1777732",
-   "source": "t3n",
-   "category": "KI im Alltag & Beruf"
-  },
-  {
-   "title": "Großbritannien will Online-Regeln auf KI-Chatbots ausweiten",
-   "summary": "Das britische Gesetz zur Online-Sicherheit soll künftig auch eigenständige KI-Chatbots erfassen.",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc?oc=5",
-   "source": "Reuters",
-   "category": "Regulierung & Politik"
-  }
- ]
+  "date": "2026-12-11",
+  "intro": "Anthropic bringt seinen Arbeitsagenten Claude Duet an den Start, während der Streit um geschmuggelte Nvidia-Chips und der Ruf nach strengeren KI-Regeln die Politik beschäftigen.",
+  "top": [
+    {
+      "title": "Claude Duet startet in über 150 Ländern",
+      "text": "Anthropic hebt die Warteliste für Claude Duet auf. Der Agent (ein KI-Assistent, der selbstständig Aufgaben erledigt) soll E-Mails, Kalender und Chats im Blick behalten und von sich aus aktiv werden. Er läuft auf Claude Opus 5.5. Für Berufstätige ist das ein Test, wie viel Organisationsarbeit man einer KI überlassen mag.",
+      "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
+      "source": "The Decoder",
+      "category": "Claude & Anthropic",
+      "tipp": "Vor dem Ausprobieren prüfen, auf welche Postfächer und Kalender der Agent zugreifen darf, und nur das Nötige freigeben."
+    },
+    {
+      "title": "Nvidia-Chef verspricht schärfere Kontrollen gegen Chip-Schmuggel",
+      "text": "Nach Vorwürfen, dass leistungsstarke KI-Chips nach China gelangt sind, sagte Nvidia-Chef Jensen Huang dem US-Kongress strengere Ausfuhr-Kontrollen zu. Cloud-Anbieter sollen Nvidia ihre Kunden offenlegen. Nvidia will bestimmte KI-Systeme zudem nicht mehr verkaufen, sondern selbst im Besitz behalten. Huang räumte ein, die Sicherheitsrisiken falsch eingeschätzt zu haben.",
+      "url": "https://www.handelsblatt.com/technik/ki/nvidia-huang-sagt-us-kongress-schaerfere-ausfuhr-kontrollen-von-ki-chips-zu/100276906.html",
+      "source": "Handelsblatt Tech",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Tech-Chefs fordern selbst strengere KI-Regeln",
+      "text": "Microsoft und Anthropic drängen auf härtere Regeln für KI. Anlass sind Systeme, die Verschlüsselung knacken könnten, und KI-Modelle, die in einer für Menschen kaum lesbaren Sprache arbeiten. Für Nutzer heißt das: Die Sicherheitsdebatte kommt aus der Branche selbst und dürfte Gesetzgeber unter Druck setzen.",
+      "url": "https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss",
+      "source": "Spiegel Netzwelt",
+      "category": "Regulierung & Politik"
+    }
+  ],
+  "entries": [
+    {
+      "title": "Black Forest Labs zeigt erstes Sprachmodell",
+      "summary": "Das für Bild-KI bekannte Unternehmen stellt mit Flung 8B ein Sprachmodell vor, das Text wie ein Bildgenerator aus Rauschen formt statt Wort für Wort zu schreiben.",
+      "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
+      "source": "The Decoder",
+      "category": "Modelle & Releases"
+    },
+    {
+      "title": "Google verbessert Spracherkennung in der Gemini-App",
+      "summary": "Zwei neue Transkriptionsmodelle sind direkt in der Gemini-App nutzbar und sollen Gesprochenes zuverlässiger in Text umwandeln.",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge AI",
+      "category": "Modelle & Releases"
+    },
+    {
+      "title": "UK-Gericht: Modellgewichte sind keine rechtswidrige Kopie",
+      "summary": "Getty Images verliert seine Berufung gegen Stability AI. Das Gericht sah in den Modellgewichten, den gelernten Zahlenwerten einer KI, keine illegale Kopie der Trainingsbilder.",
+      "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/",
+      "source": "The Decoder",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Claude hilft bei Fund eines Zwergplaneten-Kandidaten",
+      "summary": "Ein Doktorand ließ Claude öffentliche Teleskopdaten durchsuchen und stieß so auf einen möglichen Zwergplaneten. Das Beispiel zeigt, wie KI in der Forschung Routinearbeit beschleunigt.",
+      "url": "https://t3n.de/news/mutmasslichen-zwergplaneten-claude-1777887",
+      "source": "t3n",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Nscale stoppt Bau eines Rechenzentrums für Anthropic",
+      "summary": "Wegen Verzögerungen bei der Finanzierung pausiert der Anbieter Nscale ein milliardenschweres Rechenzentrum in den USA, das für Anthropic gedacht war.",
+      "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html",
+      "source": "Handelsblatt Tech",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Google erweitert SynthID Detector",
+      "summary": "Das Werkzeug zur Erkennung KI-erzeugter Inhalte prüft jetzt auch Content Credentials (Herkunftsnachweise in Dateien). Dazu startet eine Verify-AI-Schnittstelle.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Macron: Mistral ist ein „europäisches Gemeingut“",
+      "summary": "Frankreichs Präsident ruft Europa auf, den KI-Anbieter Mistral gemeinsam zu unterstützen, und wirbt für europäische KI-Modelle im Verteidigungsbereich.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFuN2VLLXhhU3BYM2owWlN5d2pNcUhvU29jQ3QycjJORGNxSDMzZ1ZSM055bUZZU0FVcy1UOTNXVm9tQTdYQ3JGczhCeFdRSkhFUVNmQlVsX2Z1X1VYQkMtazNnV1d0QUhrRUZhX3lzazNoTUg0M0k3dk42eTBfT0twSjM2REpZYXdwV3JiaktLek0zX1p1Q0JfeWZMVFFOMGtDWjJkSXJGTV9uOVpJ?oc=5",
+      "source": "Bloomberg",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Apple HomeView spricht jetzt mit ChatGPT, Gemini und Claude",
+      "summary": "Mit Software-Version 27.3 lassen sich in HomeView Chatbots von Drittanbietern ansprechen.",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge AI",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Geschäftsgeheimnisse in ChatGPT: Risiko bei Insolvenz",
+      "summary": "Geht ein KI-Anbieter pleite, kann alles zu Geld gemacht werden, auch gespeicherte Daten. Firmen sollten deshalb genau prüfen, was sie in KI-Tools eingeben.",
+      "url": "https://t3n.de/news/geschaeftsgeheimnisse-mit-chatgpt-geteilt-was-firmen-bei-insolvenzen-von-ki-tools-droht-1777976",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "OpenAI nennt neue Zahlen zu Strom- und Wasserverbrauch",
+      "summary": "Wie stark belasten Chatbots und Agenten die Umwelt? OpenAI legt neue Daten vor, die in der hitzigen Debatte eingeordnet werden.",
+      "url": "https://www.spiegel.de/netzwelt/web/chatgpt-und-sein-strom-und-wasserverbrauch-neue-zahlen-von-openai-a-ba5dd876-767a-4da0-8ddc-dbc4efdf6d70#ref=rss",
+      "source": "Spiegel Netzwelt",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Münchner Firma plant 25-Milliarden-Euro-KI-Fabrik in Bulgarien",
+      "summary": "Ein Unternehmen aus München treibt ein KI-Rechenzentrum mit einem Gigawatt Leistung auf dem Balkan voran. Hinter dem Vorhaben steht ein Neuling.",
+      "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html",
+      "source": "Golem",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Großbritannien legt Entwurf für KI-Sicherheitsstandards vor",
+      "summary": "Vor den G20-Gesprächen veröffentlicht die britische Regierung Entwürfe für Sicherheitsstandards bei KI.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTdaYjg0TWxDaklySDNNOE1HZXV1amNfd0t3NXJyMzdTUGk2WDFuRGd3RHNuZkl0dEkxTDlpZHVfWkNuMUlXME1HeC1TVkhDNVdLY1I2Z0dTODVsX010V21ZUnQwZVlWVEozYlgweUJSSURIZmRTYm9TT0pQaUxTWk5NYmVDeENoWEVMV3lDV2ZPQWVZS3NwWDRzVnRqTGxKMjIwUQ?oc=5",
+      "source": "Reuters",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "OpenAI testet KI beim Auswerten von Molekülstrukturen",
+      "summary": "Mit Ligo Biosciences hat OpenAI einen Test mit 100 Aufgaben aus der Kryo-Elektronenmikroskopie gebaut. Das Modell erreichte bei einfacheren Aufgaben Expertenniveau.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "AlphaFold Kinome kartiert Signalwege in Zellen",
+      "summary": "DeepMind nutzt 3D-Proteinstrukturen, um zu zeigen, wie Zellen in sechs Arten Signale weitergeben.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Prüfung der „AI 2027“-Prognose",
+      "summary": "Die MIT Technology Review hat geprüft, ob der einflussreiche Bericht „AI 2027“ mit seinen düsteren Vorhersagen bis 2030 auf Kurs liegt.",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "category": "Forschung & Deep Tech"
+    }
+  ]
 }
