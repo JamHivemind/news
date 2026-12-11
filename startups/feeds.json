@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T17:01:06.324Z",
+ "fetched": "2026-12-11T19:09:55.321Z",
  "hours": 48,
  "sources": [
   {
@@ -53,7 +53,14 @@
   {
    "name": "Gründerszene",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Karriere bei einer Großbank: Sechs Top-Manager verraten ihre wichtigsten Erfolgsregeln",
+     "url": "https://www.businessinsider.de/gruenderszene/karriere-startup/sechs-top-manager-verraten-ihre-wichtigsten-erfolgsregeln/v0frlls/",
+     "date": "2026-12-11T19:00:00.000Z",
+     "text": "Sechs neue Managing Directors der Citigroup erzählen, welche Wendepunkte ihren Aufstieg prägten – und warum ein starrer Karriereplan eher bremsen kann."
+    }
+   ]
   },
   {
    "name": "EU-Startups",
@@ -139,8 +146,14 @@
    "ok": true,
    "items": [
     {
-     "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-     "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+     "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+     "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+     "date": "2026-12-11T06:13:00.000Z",
+     "text": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up."
+    },
+    {
+     "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+     "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
      "date": "2026-12-10T22:56:36.000Z",
      "text": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex."
     },
@@ -184,14 +197,50 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Startup-Szene in Hamburg boomt: Immer mehr Neugründungen - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdTJBVVpkc3ZEb2wwNjJsTTRTcE5TLWUtVlEtLWNfeUg5SnBDRkFwTE1vaXFXMmV1YUF5X2s1M01KUmU0SEE4Z0s2YnlyRFlHODNIYU5yc1RVRktERFktT2ZVajZuVlgzWG9RN2tYQ2tVYlJLN1lGV0xTQmExSGNJcGc4eHE0cXlHVTl3YWo5S0RGQWc?oc=5",
+     "date": "2026-12-11T16:00:00.000Z",
+     "text": "Startup-Szene in Hamburg boomt: Immer mehr Neugründungen NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Stärkster Zuwachs aller Großstädte – Hamburg überholt München - Hamburg.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZsdTF6QmRPTzd1a21XNzhlRTFvdUQzTlhEMGhtU3YweHU4R0tlRm40bTdscVNIZmRLUGJOWlRTdGtIYVllWGljWjl1OXlPVy1leDFuNVdFMUlIU0xNSTJFS19mOHMwZWhFMVRKUkJyQWdoUkV6UUtlbWJYeTFjSG1KNDBaNHdEX0dTbXZVODZhM3Ezc2V2NU96QlRsNDFlOWs2WERuVTBKY1JNREFkT05vampsVVFScTJLLQ?oc=5",
+     "date": "2026-12-11T09:45:00.000Z",
+     "text": "Stärkster Zuwachs aller Großstädte – Hamburg überholt München Hamburg.de",
+     "via": "Hamburg.de"
+    },
+    {
+     "title": "Hamburg & Schleswig-Holstein: Start-up-Gründungen in Hamburg verdoppelt - n-tv.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWdWbU9JVzVsUVFyZE5fVzBWczFqZnpkSjRWTmxWTjZMMUlpU2JsNVZJT1pqN1BscmxkeFIwbkkwdjdwbHl1VFBnSVJ5QkltSFJQN1ZYd3Y4OXlrWUxiSURDaS1NR3AwTUJKbVVCVDZRdHA1bEh3QXl5UllCRGFRNTRyMXVnYWZFbHNhaFB0SXlsN0ZuS2piS1VzMmRvd0t2M0dfdi1xcHhjLTkyMy0wUnFKWUIyVGZwZkJfWQ?oc=5",
+     "date": "2026-12-11T10:52:30.000Z",
+     "text": "Hamburg & Schleswig-Holstein: Start-up-Gründungen in Hamburg verdoppelt n-tv.de",
+     "via": "n-tv.de"
+    },
+    {
+     "title": "Axel Springers PREMIUM-GRUPPE beteiligt sich an KI-Startup scaile - Startbase",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnRmeHZFUTZmZUxNMFRtRVFrc0YtOXcwMVlfMEVhWldIT2NKWDhhME5icGZwZnViWmY1blBqMkN6a0dlcEhvaVczS0xaR3ZLLVJodVFxVnNIZ3dpWWlUQnNMXy00MGNuclYwaUVPT3JLVFVqeG5NS0NONVFzS0xZZGx3bktlTUxfd1dwZTFBQXowYWZ0bHAyYmdSV2c?oc=5",
+     "date": "2026-12-07T13:00:00.000Z",
+     "text": "Axel Springers PREMIUM-GRUPPE beteiligt sich an KI-Startup scaile Startbase",
+     "via": "Startbase"
+    },
+    {
+     "title": "Axel Springer investiert in KI-Fähigkeiten und erwirbt ein Startup aus Hamburg - it boltwise",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEl3cHY3RFBrRGpRN1VyYld1b29SUzBLdktybFl3WjBScGRVeTc5SERqQWI1ZjV1YmdfRERZUDRvemxTVjBhRDQtbV9ZTnlvRHhnX2pQYTJWZHNoZDdoWS1WNmF6M21VckVJQkFUU1p4X19hOW1XWE9JcVkyM0tjR2w0OGtyQlpQOGx6VFRacEtMLTNoX0Q4TmRTUXBCWjBBd1NvNzlvS3ZBV2ZBbm5DMQ?oc=5",
+     "date": "2026-12-08T14:08:38.000Z",
+     "text": "Axel Springer investiert in KI-Fähigkeiten und erwirbt ein Startup aus Hamburg it boltwise",
+     "via": "it boltwise"
+    }
+   ]
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Finanzierungsrunden deutscher Startups mit Betrag",
+   "ok": true,
    "items": []
   }
  ]
