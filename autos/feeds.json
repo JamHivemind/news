@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-11T00:31:14.159Z",
+ "fetched": "2026-12-11T02:38:22.685Z",
  "hours": 48,
  "sources": [
   {
    "name": "Auto Bild",
    "ok": true,
    "items": [
+    {
+     "title": "Das ist AMGs erste Elektro-C-Klasse",
+     "url": "https://www.autobild.de/artikel/mercedes-amg-c-53-4matic-2026-elektrische-c-klasse-mit-680-ps-a06ca3d-28933963.html",
+     "date": "2026-12-11T01:05:00.000Z",
+     "text": "Jetzt wird die elektrische C-Klasse sportlich: Mercedes-AMG bringt den C 53 mit 680 PS und mehr als 1000 Nm Drehmoment."
+    },
     {
      "title": "Ist dieser 29 Jahre alte Mercedes 700.000 Euro wert?",
      "url": "https://www.autobild.de/artikel/mercedes-s-600-1997-zeitkapsel-versteigert-0a4d570-28936337.html",
@@ -179,20 +185,225 @@
      "url": "https://www.autobild.de/artikel/nissan-nx7-hybrid-suv-fuer-china-mit-riesenreichweite-zum-kleinen-preis-28939519.html",
      "date": "2026-12-10T05:05:00.000Z",
      "text": "Ein Auto mit über 1600 Kilometern Reichweite ist schon selten genug. Nissan bietet mit dem NX7 in China ein SUV an, das genau diese Werte verspricht. Umgerechnet kostet er gerade einmal 20.000 Euro. Kommt er auch nach Deutschland?"
-    },
-    {
-     "title": "Diese Fahrfehler ruinieren Ihre Kupplung",
-     "url": "https://www.autobild.de/artikel/kupplung-tipps-defekte-haeufige-fehler-verschleiss-und-werkstattkosten-sparen-16857043.html",
-     "date": "2026-12-10T05:00:00.000Z",
-     "text": "Eine neue Kupplung kann die Haushaltskasse empfindlich belasten. AUTO BILD erklärt, mit welcher Fahrweise Sie vorzeitigen Verschleiß und teure Reparaturen vermeiden können."
     }
    ]
   },
   {
    "name": "Auto Bild Klassik (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur Klassiker, Youngtimer, Preise und Wertentwicklung. Doppelte mit dem Auto-Bild-Feed nur einmal.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Warum enthielt uns BMW diesen handgeschalteten M5 Touring mit V8 jahrelang vor? - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2xkaDk4Ujg1NXh5amdLbFlYNTNhR2F0MGxlZ254MURmTkZCVVNKcUZSeUhsU3dUYy1UbWg3bTNDTVlOSmsxRTh0UUF1XzdNZ2JtM3ZjcjNCWGdCcmhfb2JHSFdOY1FfWHNWUzVnaEJvZTNKdmstLUZQTEtrbE5Wc0dJYVNmUV9EeWJRaW9ya0w?oc=5",
+     "date": "2026-12-09T05:29:00.000Z",
+     "text": "Warum enthielt uns BMW diesen handgeschalteten M5 Touring mit V8 jahrelang vor? Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Hyundai Inster im privaten Leasing: nur 88 Euro pro Monat! - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ25WY21ONkFSczZOOXFjRFY4RVA5NFBEVjdnTWF3d2dsUmVsT3pHbUxIUWY4Zy1qZVJJa3VxZ042WXFiZXlndk1ablBuX0w0d2pGRDRiVmFtNEp1a0ZvcmlZMUVUOW1UWkNNcXJmMm9COVpGWjVhQVlzZjMwMmhFbVZEeGtiU3c?oc=5",
+     "date": "2026-12-10T11:23:00.000Z",
+     "text": "Hyundai Inster im privaten Leasing: nur 88 Euro pro Monat! Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Formel 1: Urteil im Fall Norris vs. Russell steht fest - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFJacjQ5LTBHOW1Ga29QZzZtVjVmOU9VNkFCeWltMGs0VEgyaU50ZGo5WXdpWS1ScWxISW03UW1EdG5tSlVCUEl4STlzQjA2b0RBaWpsWHdHNUdjZnFzZXVWSmtnVlJ0WGRxRFVfSVcxejNFZW9vbEtUT0YwX1Ficko5eXBfNlBsQXM3SlFKSUE2Z0VXMFl3U0dhZ1pMUGcxRTJaclJkUXUyblU?oc=5",
+     "date": "2026-12-10T17:58:00.000Z",
+     "text": "Formel 1: Urteil im Fall Norris vs. Russell steht fest Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Wenn man sein Kind SO nennt, gibt's einen Kia geschenkt - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDZCYWxlOS1lRUxCR1lHMEtZZmNJZzVtN0IyNkg1ZG1SYktPVlgwOEdOaUlSRFVyR0g2bkQtbDFwa0phaXlyd1lGc0lFTFJON2lOUEFBc05aTlNaczZjLUlUamt0V0V2dWZ5OTVBLWlxTzFJSnR1Z2ZBTWtkbk1leWJnTnlXcXkxSDFTZFBzQmJkci1UY3U2enVLTzQxZw?oc=5",
+     "date": "2026-12-10T15:34:00.000Z",
+     "text": "Wenn man sein Kind SO nennt, gibt's einen Kia geschenkt Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Preis gesenkt: Dieses schicke Mercedes-SUV hat 245 PS - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0d0c2kyQ28zX0Roa1VHSlJVeXhnY2tNNUl5OUpLSEJkeVUwbVRvX05aSVl0VzNGZWtQOEIyc0xVUDhFZ0paOUt0U0Z2NWV3TmhraWFQRDNGWjNld0JuRHBFMGxERThrLXJ5TTNPb3JKRFVtanc4Zm4tbm4xRDlPaTZnSVkwUThVYXY0LWRMb2R5aXVUbDFmOERlMWZaRVNWb2hLcUNiMnoxRG1HQk1SbWx3?oc=5",
+     "date": "2026-12-09T09:43:00.000Z",
+     "text": "Preis gesenkt: Dieses schicke Mercedes-SUV hat 245 PS Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "1666 Kilometer Reichweite für unter 20.000 Euro? Der Nissan NX7 macht's möglich! - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXVkX2pvRDI0dzgxYkMxaDcyNWhwa0dHWWxnMFdxRDJkSVJ1dUE0TGtld2djUHYtczc5Tk83Vk9GMnIteklBQmRqNGdFV3hoSW5LMndBWkFVYTRBOFFjcHF3VmFrN1d1aGxsVWUxdG02YzJZY01ZMjk3aVFDcXJNc1RCRkdPZGhZWi1qaGdPcm56QWIxSEZfUFlVdDYwWWtMU0l5Tk5ZMENzVExwYXBJZjB2YlV1QnlH?oc=5",
+     "date": "2026-12-10T05:05:00.000Z",
+     "text": "1666 Kilometer Reichweite für unter 20.000 Euro? Der Nissan NX7 macht's möglich! Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Formel 1: So teuer kommt Audi das Finale zu stehen - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc3ZwZzU4Y2xRMkFFaDF0aTQ2aDVObmdOTkpNRnk4UHFuakNRMEZ0bWVpX3dCUjI4Q1ZoSW5SZjNILThBVG1fYjNEY0xYeEdqLUpONEgzWGZrQ0o1aV9icTBEMFpfbWxfeVRMZ3gxVkVQT2FhS25lWjFxaHd3ZVNJSzJkZ05WaW9EWVMxRHBUZHhTMGhHeUVSV0t2MWpsWGZuUDlDRWN3?oc=5",
+     "date": "2026-12-10T21:01:00.000Z",
+     "text": "Formel 1: So teuer kommt Audi das Finale zu stehen Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "333 PS und viel Platz: So günstig gibt es den Cupra Leon Sportstourer im Leasing - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmV4a1NncVR5S3pna0ljeDUySWhiOUJZTi05QTA1Z1B1TWg3a2RZN1pjalpKNkdhYURxbzN0ZFppUTZLUngwb0o5azJYT1FGeXN2LUFTdzNtTlBUMDI5cUk3a3VZWHNLQ29iS2VMbk1UUmFfczRSQk5ETW8xb3pLQkNoU3RfeDJVYlFITDVvQ21jbjdrb2tsZGF4YjlyNG04OFVSSXB2TkNidVF1X2lpeE4tWVpNdw?oc=5",
+     "date": "2026-12-10T10:25:00.000Z",
+     "text": "333 PS und viel Platz: So günstig gibt es den Cupra Leon Sportstourer im Leasing Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Günstiger als Aldi: Schnellladen für alle Marken für 39 ct/kWh - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaGtuLVFKVVZBb3dmWXlXOUF4ajFzLVZSWWs4UjJVd2ZfYnhndm1wMEd6ZHZ5MmRtcnJZcUNTQXFrVDRnZzVsLUszWnR2eTNza1NQdi1odGc2VFdQX1dlMlRKTEtGSi1ILV9fbkpoOGtlbXJRVy1KOXJYSHZnQTlmWlBpZ05jbUxuZEN6dlVQQlhwdnJMLUljWDJ3VG5HTWs?oc=5",
+     "date": "2026-12-10T17:05:00.000Z",
+     "text": "Günstiger als Aldi: Schnellladen für alle Marken für 39 ct/kWh Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Was das Reifenlabel verschweigt: Zehn Meter mehr Bremsweg! - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWN3ZTdzb0IxczQ0MkM2TUpKczhHUU4wc1A1LWhacG92REhBVHFqcFVpbGZqMktUZWpGRDdsMkZadG9CVEZjcFVvNjlCX0JWNUxmMmgwNjlkR1psUW1fSVdOWnBnS2JzVlk3bkNyNkJZUEhYUUVXMUxrck5IWG1XR0p1NWw4Rkkzb2t0dVZEU25Kc1l3?oc=5",
+     "date": "2026-12-10T23:00:00.000Z",
+     "text": "Was das Reifenlabel verschweigt: Zehn Meter mehr Bremsweg! Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Stadttauglicher Stromer von Hyundai: Das kostet der neue Ioniq 3 im Leasing - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2pRa0g3N2o1ekRfZzJ3SXNwdldhbTJxU19WVXlVWWxVNU1tcFMxSElkV3hpTDU4Y19SWm1Yb0RlemVTbTdTbW9MSVNBWXp1V2FVRkJ1VVF2aVg4WkZ4VEloRVBjQVVQbjNVTkpCM1NZTVc0NmRrZGwwaGxiMDlUYkVFOGtFb3RUblcyUGZvaEJoMjdRWnBQRW9CWnpaVWZzVVNlZDZkWGQ?oc=5",
+     "date": "2026-12-09T12:09:00.000Z",
+     "text": "Stadttauglicher Stromer von Hyundai: Das kostet der neue Ioniq 3 im Leasing Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "VWs günstigstes Elektroauto: Ein Patent verrät jetzt mehr - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZnREWG50LXFHLTBEYXdqSnVycWVtOWdING8zeTRrTlpOSjBUekVZbm83c2lTa19CanlNbWUwaXNZYWx0Z3VUTHBZNl9NQm13QUw0MjJDNjQ2Um5qQjdwYk5zalFqZUF2dlcyc1M4ZVZXVDBGdzM0LVpEVnpKM3Z4djIzRW1BZ3pMX0cxYUE4VWFlWDIyd3A0UDdRdEVQUQ?oc=5",
+     "date": "2026-12-10T15:56:00.000Z",
+     "text": "VWs günstigstes Elektroauto: Ein Patent verrät jetzt mehr Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Spucken E-Autos zukünftig auch Flammen? - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlpBSFdfUHlWOFhQQmNzZDViRW41SGlwUFJ1NFNENnRWRmRZR2k0OEthb2FfUFBwLXRDQUc1ZHBibnltNEJoWjhwYmlrTnRLSEw5S0JqQUZxMkRVeEpMdHRNWUY5RTBOQmUtd2h6ZEtyeVFyVjNlOVlfdFdIV0V2MFVWZ0VFOEdRVzlTa3pjVlhjcFJwWkk2M1VHaDBCdk0tN1NDdUpESks2QQ?oc=5",
+     "date": "2026-12-10T06:00:00.000Z",
+     "text": "Spucken E-Autos zukünftig auch Flammen? Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Fast neuer VW ID.3 Neo bereits über 4000 Euro günstiger - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWduYWZTWVFtaHMxX0plZ05CZTVmMHZsdkdidFlOaVVxTkJ3LTA0N1N0cEg2Sl9sN2pJYjMwaDdER3lvTkhXZ2ZpQ1FKekpBWF9TVUJnQU9ZanFwTDZPTjZqMGJDdUdGc1N0NERsb0FSN1dRMnJjZEstcFJqWFNhQTY1cUpVSl9KaF8xUnE4NGNHSmRxR2FRazFoZ2tOY2lGanc?oc=5",
+     "date": "2026-12-09T12:34:00.000Z",
+     "text": "Fast neuer VW ID.3 Neo bereits über 4000 Euro günstiger Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Seltener VW Golf 1 GTI aus zweiter Hand zu verkaufen - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjNROVJNb3N4cV9Gd0NXb01zTGhDY2Y2dkNHZWVQckU3Wkdxc0haOUk1WVNEei1pRTNkM2dnVWtGYmNlVGYwQXQzVWo0X0huYWllQ05FaS1SdkV4MXV2ckVDRGpMc2dHbnh5NHFhS1FTdmF0aXJfeVJETWIySmRYaEtXallDWWdWVFROT0g4b1BFUlhRc1k4OUhYUmxZa3lHQ0ZhY00wRE9lQXRzTXlN?oc=5",
+     "date": "2026-12-10T14:57:00.000Z",
+     "text": "Seltener VW Golf 1 GTI aus zweiter Hand zu verkaufen Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Ford Explorer: Geräumiges Elektro-SUV mit hohem Wertverlust - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHRtOFQ4aWNNMjhGYkZIUGJyUEhDZ2VFZFNFWEFrUEtWVk9rQ3I2d2ZhQUxINEVqQWxxcUtLbTd3S3N4UEZQd3B2RDRkaHgxc0d0bGdUMjBmTjFoT25LMEhNdUo5VnZHeUVyaUlYVHpKbXBmaldEQTV6aExCaS01ZGpCenVKdVFVbWc?oc=5",
+     "date": "2026-12-10T15:05:00.000Z",
+     "text": "Ford Explorer: Geräumiges Elektro-SUV mit hohem Wertverlust Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Was Ferrari beim Luce heute anders machen würde - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUZXV3BvUDM2ZGlxOVJnY0RYZkJPbkdRR2ludkk3WVZEd3AxRUJwSm5ENGNxY1VlUGpKcHc1TEdiWW9LSW9wQUZnV29QUnVRTmNkQ01lbHFhNzdlbWVPR3BibGwxWDgyWW9FVVpReUhudGpxRWNFQlRaekRQNVByZ0V4cm5obEx4TmMxbEIyUURGcTF2eXpvSm1SVFJTX1Y0WDRhMUE2dEZBLXBPVU9iMQ?oc=5",
+     "date": "2026-12-10T09:27:00.000Z",
+     "text": "Was Ferrari beim Luce heute anders machen würde Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "300 PS für unter 24.000 Euro! Audi SQ2 aus erster Hand - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1dGZkRwOGVoWklXMGlpRTAtZlR2LWVEdXdwUENnNU5CQ29KcXpHMF9sd3lLZmFTYW1oZUh0VWFnb0RFdU83Vnl0M3M4eXpia0tRZ2dEWURPel9Kc2YzMXVsUVRaZUdVS0ZrZ2JvVVhVcU1aZjRNekFDYlIzUUdYM3hRWktJUVJzZ0ljNjM2Xy03OHc0aTZCck9Sak9ka3V4RFh3VnM0M2trUmtOY1E?oc=5",
+     "date": "2026-12-09T12:39:00.000Z",
+     "text": "300 PS für unter 24.000 Euro! Audi SQ2 aus erster Hand Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "SUV-Alternative mit 160 PS und 13.0000 Euro Wertverlust - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbnNEWFlmNzFSbHVSVzRpUHpiZGFsanhKUVJlZElORV84cHFQTDNWTWpfMU1oeERVamgwcmNjMUlwRHFZSVdVczhfYWI3NTlwVTJwMXZ5X3BtV08wYmIyMms4aV9sdWw1WjhOZnRfOHBmeFJpQURwaGdwUERwZDY1UWN3Ymg2emVsX3V2dWMxN0pEX3FYVzAxcERSSnpmNXVmdlE?oc=5",
+     "date": "2026-12-10T08:05:00.000Z",
+     "text": "SUV-Alternative mit 160 PS und 13.0000 Euro Wertverlust Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Junger Opel Frontera Hybrid über 12.000 Euro günstiger - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb01LY3ZGQnFuTEw5NHNUQldVeUM4VUFHRlVQckFEV0hFZ1ZHTUItMjZ0bm9DV2o4cGIxSnVwbFJaRndueDBVTkJ4aGQzRUZraEFoVzNTTlU3c2dkWEgzQmVVRHcybU9RYWJnU0ZrZ3RFdlJGTmg4ZFNpYm5xVlhqdUQzaV9pVzl0TUpSY1ZXcDR1SkFKeWFfdkZpZE9QUQ?oc=5",
+     "date": "2026-12-10T14:58:00.000Z",
+     "text": "Junger Opel Frontera Hybrid über 12.000 Euro günstiger Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Familienkombi mit 132 PS bei Carwow für unter 12.000 Euro - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXBJbmVqMHZPRjhueERtVndjVFZzRmsxYjVhOTh4M0JxelJLZ2xoTm9vNzNhY3RwVkVqRnJobi1yaDVNTE9xT2NZS1RkYlJ5ZDY2OEdhREF2eklZa0RmTndSX0xyY3JWV2xzb29HcWM2b1pBQjR0TDlXTnpCcmdWWmNBTHV2bEN6ekhKU05ULVBqS2c?oc=5",
+     "date": "2026-12-09T15:22:00.000Z",
+     "text": "Familienkombi mit 132 PS bei Carwow für unter 12.000 Euro Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Fast neuer Familienkombi mit 145 PS zum Schnäppchenpreis - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0JkX3NUMVNTZEZNWVo3Tmh2QWplNFowYWxKSTF4LWdWUWY4X2EyLUJScV81Q3I5THpkc2ppQkc2a2ZLWlg4Ym91dW56VU5ST3MwRjFXTEVDOEZYdHgtb1dXRkdYMXk3bVo1WFo5aFF0MHJQYW5wWm9IY0FiYWtRVFA1Q0hsNWEyXzlINVMwUjN4d24x?oc=5",
+     "date": "2026-12-10T11:16:00.000Z",
+     "text": "Fast neuer Familienkombi mit 145 PS zum Schnäppchenpreis Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Fast 27.000 Euro günstiger! Gebrauchter Ford Ranger Wildtrak im Angebot - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2FEa0VaVy1yd3BJNlhoN05sNmtPQVZQZktQZ3lfWkJDVHJKNjJfNDJJLTNQRVlUTER6bU1OSHlDQ0NYSjVvaUZ3NWVmVUgtY3pORmlYMnBLRlJpNmJBQ1gzeE50SFh6X0hScVpMaXVYT243dGY5aXZ5Nk5SNkFHczVzT01LTFh0cWI0Z3BVNlg0aWxOcE9kYjhlb3lMZw?oc=5",
+     "date": "2026-12-09T10:57:00.000Z",
+     "text": "Fast 27.000 Euro günstiger! Gebrauchter Ford Ranger Wildtrak im Angebot Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Citroën ë-C3 Aircross: Leasing über 36 Monate im Faktencheck - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHJHcldlUWloNnc0N183SEVZdWxXU1dFZFY1UExWeFpNSzE1eEwzeVc4RnV6SjBERFl0dFh6azJwSUVSUUxkdnNkS2E1VUFJMU5TYy1wbDBnWkVYTDFRV0cyTTRkRTZ6SG9tWTJIWHZwRTdjWEhJR1dXN2p3dHByZ2ZxYjJvTnF6VWJreDBjMFV3bmlQM0hfb25XOTQxZUNoQUdv?oc=5",
+     "date": "2026-12-09T16:00:00.000Z",
+     "text": "Citroën ë-C3 Aircross: Leasing über 36 Monate im Faktencheck Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Edel-E-SUV von Audi ab 449 Euro netto pro Monat leasen - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRC05QnhyaWdwamxELThOaEI0YUFtUXBZNkxJTXRidk02cUxGWER3NmhWb1J1QnQwaVptY21xMDV3b1FCZkhGRW0wOV9NUGJTeGxlN0UxSXBub3hHWVRUQkNqOUFjU2liaFZ2RmUxZFBkeTZweVhMZ1V5Q1F0U2ZrWlpoYW5KRFBhMF80?oc=5",
+     "date": "2026-12-09T10:50:00.000Z",
+     "text": "Edel-E-SUV von Audi ab 449 Euro netto pro Monat leasen Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Auto-Youtuber attackiert deutsche Autobauer! Was ist dran an der Kritik? - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa19nVVBYdVJwc1hUTGN1Szg5U0plckJPbnRvb0xDbk84ejdyZEUyNjFfcjhxSHBVbjFUVkJYNm5qNjF1NmtGdlhudFJ2RzFlZE9JQXQtSkFuVG5vSXRYZGxEYWJxeVBuRUJhZlFaVG5BZ0NQR0xCaW9qbGEtZldhOHdiM1ZMdVlaNDctNXFzU0QwYnJSYXczLXV5cTJOc1U1UTM4VTZncnB3VW4wX1B3UHZsTFdkV25I?oc=5",
+     "date": "2026-12-10T13:27:00.000Z",
+     "text": "Auto-Youtuber attackiert deutsche Autobauer! Was ist dran an der Kritik? Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Neuer Nissan Skyline: Erlkönig verrät erste Details - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFFHNXZZU0FseThoTU5CSWNlOUpoalN1SWp1Vmw3c2wteTdweW5uRmV4bXhNTC1tc0xDc1VCdEZPRzd3eDc5UWJPaFBCOC03ZGZRY204Z1hsVHZyalpmZVFmNnlvNWc2cG9rWWY2YkxhMXdKYVZXbTZ4RzJXelF5QlNpbGtNWWpQYWE4Rkx1aGlPVENBMDAw?oc=5",
+     "date": "2026-12-09T05:25:00.000Z",
+     "text": "Neuer Nissan Skyline: Erlkönig verrät erste Details Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Wann soll ich nach Ende der 12-Uhr-Regel tanken? - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlBjb0ZfdEVIMWNDel9WMlhYZS1jVWFZbVRaLTFOS00wWDQtME1TZGQzRENJRTNYV0NSX1dUWl9xUHBXSWxucnFnRy14RTNpeHg2NGRjVzBjNEJyUDBsa19jV0l1NVBIa2V4NTR4VVhMLXVEYV9uUlRsUEptaHM5dU5FYTc3VHFBQi1fRngtNmFYa1JPdWc1MWQ1dmtSajRPc3pIYlBaajVQeTFsUktVanBZZU5RUnFQ?oc=5",
+     "date": "2026-12-10T18:52:00.000Z",
+     "text": "Wann soll ich nach Ende der 12-Uhr-Regel tanken? Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Neuer AMG C 53: gleiche Leistung, aber viel günstiger als der C 63 S - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmNQZWZBUm40MXJIWnVoenJudWd6X2hKZUZXNXJ4X1BQdmFyVDNnRVNJN3R2aEg0d3FwYjUwWlE3d0VEQzdpRUtMR1ljTm4yV053V3hHYzNHS2FjWFFwYlNPZ1Q4MmpvVWN3WE1yWFhIRktuYmJoMFpUT2FEYkxpMUNDWlBYOUUtZ0QwaVNRMmpPNlN6clRlU1ZNUlhPOHVRMGxNX2Iyb25zME9DU2JGbU9falJrQQ?oc=5",
+     "date": "2026-12-11T01:05:00.000Z",
+     "text": "Neuer AMG C 53: gleiche Leistung, aber viel günstiger als der C 63 S Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Anbieter EnBW gibt Stromsteuersenkung weiter - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNXYUp2X2FnakpzTHRBU1YteHNSLVVtY2ZyTHVpaTR3OTlvUFFrZ1haZFFMOFZ6NlRlUEhXQVRDNTJyZDVmdTBZZXUteDdjdHRyREY0R2wyRzFrXzRxd0gzNXlFMGplcllzMlhkajc4eXVqc0F2OEhTTDBJUHZEUnROQWF5SUs2QWRKMXM5ZllCVTk0MktFOVViUQ?oc=5",
+     "date": "2026-12-10T18:59:00.000Z",
+     "text": "Anbieter EnBW gibt Stromsteuersenkung weiter Autobild.de",
+     "via": "Autobild.de"
+    }
+   ]
   },
   {
    "name": "auto motor und sport (Google News)",
@@ -201,7 +412,7 @@
     {
      "title": "Formel 1: Neue Forbes-Zahlen: So viel ist das Audi-F1-Team mittlerweile wert - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mWWk4dl9vTTJqUHllWFZzTWNXbk16aTY3cXcyWXVqT2pRMkVBVmdJOFcyaUJUY3d1am9iUmdjVndoOVZqOEttM0E0NllwenI1ZnhzUHEwNDRqaHB1SVNYZi1Wamc1ZVVYNVFZZjBjaHc?oc=5",
-     "date": "2026-12-10T05:48:45.000Z",
+     "date": "2026-12-10T11:54:33.000Z",
      "text": "Formel 1: Neue Forbes-Zahlen: So viel ist das Audi-F1-Team mittlerweile wert Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
@@ -227,6 +438,13 @@
      "via": "Auto Motor und Sport"
     },
     {
+     "title": "Warum Kurzstrecken auch für Elektroautos ein Problem sind - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDN6UDVXdDVGcUdKRnFlT1FuMWdlREFsZU1MNUIzVUFfWFNTT193Q2VFUk5CX1lYTE9wT2hCeU83ZUZQNXpwaEFZS1BMMEhJdEMzRGtETUNWTGRoYUZyTmt2bEdmUFlodTFMWUtfaE53OXdCM3RvZGpBYkdLdFF3M3hvbDA0SHN1UWVKT2Q5bUpoU1VjSUx1dGE3eWdxNjNFOFZmaTNIWVp3LXF2TERJRXlhSmo4OTVIS1lKTjZUeWQ4NGM3ZUxiMWNlWG1nNURSNUE?oc=5",
+     "date": "2026-12-10T08:08:02.000Z",
+     "text": "Warum Kurzstrecken auch für Elektroautos ein Problem sind Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
      "title": "Neue EU-Vorschriften für vernetzte Autos: Brüssel plant Zwangs-Flugmodus für Autos - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDJtVkJuc2FmYWVkaEQ3QUtxVnYwWVJjSFY5NUszTThWQ2ZneGJfN3JmSFJPdGRYSmZ5UXdmUzY5M09RMzVKTXVQQ3pjOHdLcjI1a2pMUG9FMXkzOTE2eDNPLWhFZ1liVHNXTnUyWmNINGtzYzRYQTVDaTR0TXAyblhjQXFOM0hkUDFjVzVLUEdTalFyb3FFeVJfU2YteXM5WW93SmR3WmZIZ3pUUHdLY0FocTMya0h1a2J2Qm5uemFKYks2dF91MQ?oc=5",
      "date": "2026-12-09T05:30:01.000Z",
@@ -234,17 +452,10 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeElwRXFNV2NzMVhwMVRwYnBqWHBESDFPLWZ2TkhRR0R6cGpicTk1YWVvMkN4ZldxLVVUbkYzdHJwZ1hBOHdmZ01EajFYRFJNaUE2dUVnYVpsd0tVU1MxQmdOQ09Oa0V0UFVDWl9MbC1wWVgzUkFNVUhnM1RKbFQzNE95U0loSTBwdlZoZVRjQU82ZWl4Mm5KWVBncDFkQzU2V2phNG1KOXg5eUpldks4Y2RwclpQMFlJLTVTMg?oc=5",
-     "date": "2026-12-09T04:59:41.000Z",
-     "text": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
-     "title": "Warum Kurzstrecken auch für Elektroautos ein Problem sind - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDN6UDVXdDVGcUdKRnFlT1FuMWdlREFsZU1MNUIzVUFfWFNTT193Q2VFUk5CX1lYTE9wT2hCeU83ZUZQNXpwaEFZS1BMMEhJdEMzRGtETUNWTGRoYUZyTmt2bEdmUFlodTFMWUtfaE53OXdCM3RvZGpBYkdLdFF3M3hvbDA0SHN1UWVKT2Q5bUpoU1VjSUx1dGE3eWdxNjNFOFZmaTNIWVp3LXF2TERJRXlhSmo4OTVIS1lKTjZUeWQ4NGM3ZUxiMWNlWG1nNURSNUE?oc=5",
-     "date": "2026-12-10T08:08:02.000Z",
-     "text": "Warum Kurzstrecken auch für Elektroautos ein Problem sind Auto Motor und Sport",
+     "title": "Skoda-Neuheiten 2027: Ein Jahr nur mit Facelifts? - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0dPQmtRbzlvc1Y3V3o4V2d4bjNjRWF1a2k4TFVGVDdZLVBZYy0wV3dqWHpVcjFqd052T1lIOC1NbG5XZW43dE44b01COTNGWkl6Um9WUk9VN2JJYnJiNnFGMUZvUG8yaFpnT2RnS1oxZFZEUmJ3VlpKR3NYcFpROXd0RjR4MjFFRkpXTEFDeXVYNHRrWGFB?oc=5",
+     "date": "2026-12-10T07:07:57.000Z",
+     "text": "Skoda-Neuheiten 2027: Ein Jahr nur mit Facelifts? Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -255,17 +466,17 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Skoda-Neuheiten 2027: Ein Jahr nur mit Facelifts? - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0dPQmtRbzlvc1Y3V3o4V2d4bjNjRWF1a2k4TFVGVDdZLVBZYy0wV3dqWHpVcjFqd052T1lIOC1NbG5XZW43dE44b01COTNGWkl6Um9WUk9VN2JJYnJiNnFGMUZvUG8yaFpnT2RnS1oxZFZEUmJ3VlpKR3NYcFpROXd0RjR4MjFFRkpXTEFDeXVYNHRrWGFB?oc=5",
-     "date": "2026-12-10T09:36:16.000Z",
-     "text": "Skoda-Neuheiten 2027: Ein Jahr nur mit Facelifts? Auto Motor und Sport",
+     "title": "Maserati-Zukunft: Neuer Levante, neuer Quattroporte und exklusiver Trident - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmhxcHZ4cDIwR1UwcjhmX19RZ1lweW5MLVlVUWpCT0Nzd3RjNFpzOEtxVEQ5RDFLeUpKeXJURER5Mi1JUHBMTkVxckphVUdSN1ozYWhCeVNnWGp1T25NTm44WTA1LWx5cGlpaFM4ZXhqbTJ5TGtmejRqSUo2WnpzY2lLd09JUmxSSkRLZlltbHF5QjJLQ21Pd3J0NmtWWXgzT1E?oc=5",
+     "date": "2026-12-10T15:33:33.000Z",
+     "text": "Maserati-Zukunft: Neuer Levante, neuer Quattroporte und exklusiver Trident Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Maserati-Zukunft: Neuer Levante, neuer Quattroporte und exklusiver Trident - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmhxcHZ4cDIwR1UwcjhmX19RZ1lweW5MLVlVUWpCT0Nzd3RjNFpzOEtxVEQ5RDFLeUpKeXJURER5Mi1JUHBMTkVxckphVUdSN1ozYWhCeVNnWGp1T25NTm44WTA1LWx5cGlpaFM4ZXhqbTJ5TGtmejRqSUo2WnpzY2lLd09JUmxSSkRLZlltbHF5QjJLQ21Pd3J0NmtWWXgzT1E?oc=5",
-     "date": "2026-12-10T00:33:54.000Z",
-     "text": "Maserati-Zukunft: Neuer Levante, neuer Quattroporte und exklusiver Trident Auto Motor und Sport",
+     "title": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeElwRXFNV2NzMVhwMVRwYnBqWHBESDFPLWZ2TkhRR0R6cGpicTk1YWVvMkN4ZldxLVVUbkYzdHJwZ1hBOHdmZ01EajFYRFJNaUE2dUVnYVpsd0tVU1MxQmdOQ09Oa0V0UFVDWl9MbC1wWVgzUkFNVUhnM1RKbFQzNE95U0loSTBwdlZoZVRjQU82ZWl4Mm5KWVBncDFkQzU2V2phNG1KOXg5eUpldks4Y2RwclpQMFlJLTVTMg?oc=5",
+     "date": "2026-12-09T04:59:41.000Z",
+     "text": "Regierung plant Ende ab 1.1.2027: 12-Uhr-Regel an der Tankstelle vor dem Aus Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -283,17 +494,17 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlBUcWVEZ3ZoZzVsSHp4ckpmV1QzWVlwbHNiM3hJUE5RQ1ZrY3VBV25CMndNbVhPc3JkSVNBUjZlRjVxSDBPVlhDS040djJRWl96TFRtSFcwTTctanlqTmNuT1pMeWtNSDQtSzBrWVlQVUFaa3BIb0N1cXh5WkdlT1VjWmd1aFFtbUZYc2lhNDNWVkR2MkJ1bkJ2T21BZ0ZQ?oc=5",
-     "date": "2026-12-09T12:56:28.000Z",
-     "text": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
      "title": "Toyota TRD Super Street Concept: Extrascharfer GR86 - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSC16aEFUMWpRbVJPclJSMEZ1eThmQktpS0lhX0RZaF82T0Z0WVYwQi15YTBod1FhR3hOZjJzNTNsY0FrSFBjRzdmZ3d2SV9KVG5aYmoyT2kzUF9ub3BDcEU5aGZlbmhJeGV2bjQ5bDlDb0FqRnNTNWZyV0xEZEpibENkLUtPTW56M0Rkem85U3VweGFGaTBYd0ZGSnV4dw?oc=5",
      "date": "2026-12-10T14:22:12.000Z",
      "text": "Toyota TRD Super Street Concept: Extrascharfer GR86 Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
+     "title": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlBUcWVEZ3ZoZzVsSHp4ckpmV1QzWVlwbHNiM3hJUE5RQ1ZrY3VBV25CMndNbVhPc3JkSVNBUjZlRjVxSDBPVlhDS040djJRWl96TFRtSFcwTTctanlqTmNuT1pMeWtNSDQtSzBrWVlQVUFaa3BIb0N1cXh5WkdlT1VjWmd1aFFtbUZYc2lhNDNWVkR2MkJ1bkJ2T21BZ0ZQ?oc=5",
+     "date": "2026-12-09T12:56:28.000Z",
+     "text": "Diese Entscheidung würde der Ferrari-Chef heute anders treffen Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -334,15 +545,8 @@
     {
      "title": "Alle Updates und Verbesserungen im Golf-8-Infotainment im Überblick - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0EwUGUwd0tHTEYzaldqSkY0NEh6UTZ2OGtpbzhCOTFIcTdQRXJXRjhkY2d5S2thbHBVaHZPX2xXT1ZVZTh0ajNnT1VYcUFyZldrdlM0TWtxdFZ1aTBUMFdJWHFlTUVkckcyWVE2Q09lRjQxbzF2MUFyMXc2OGprQTNCM2RqalJnU0o1dUhxamZCalJKQThjOVRPZ2FrSDJqOWxiT0F5QzQ5bDF0Q1FlRTRyalBuTWFpVE1JbTlGZw?oc=5",
-     "date": "2026-12-10T09:26:41.000Z",
+     "date": "2026-12-10T07:48:01.000Z",
      "text": "Alle Updates und Verbesserungen im Golf-8-Infotainment im Überblick Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
-     "title": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdm9FUndQODR1OFZKLXhXMGZiOUJTX0FGM29rMDh4a3JEQlRmLTEzWDNIb0RqcWU3dHBQTzZkdmZlWUl0M0xfaWZZcGNwZ3JPOHZucnpzdzAwcDhIdnU0U2RFS09Ia2NpRHY4X0pVSFRmamp1QlhiYTBUeDhJT0lBYTNwUWpFWktqX3lYc2toYVBuREFHbHZFUkh5aHgzX09na3Fib05n?oc=5",
-     "date": "2026-12-09T11:59:34.000Z",
-     "text": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -381,6 +585,13 @@
      "via": "Auto Motor und Sport"
     },
     {
+     "title": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdm9FUndQODR1OFZKLXhXMGZiOUJTX0FGM29rMDh4a3JEQlRmLTEzWDNIb0RqcWU3dHBQTzZkdmZlWUl0M0xfaWZZcGNwZ3JPOHZucnpzdzAwcDhIdnU0U2RFS09Ia2NpRHY4X0pVSFRmamp1QlhiYTBUeDhJT0lBYTNwUWpFWktqX3lYc2toYVBuREFHbHZFUkh5aHgzX09na3Fib05n?oc=5",
+     "date": "2026-12-09T11:59:34.000Z",
+     "text": "EuroNCAP-Crashtest: Dacia Striker patzt, ID. Polo schwächelt Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
      "title": "Sternzeichen Stier: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZzZCTHYtWGlNQXZMbkNDaktkaWVabEpsVjZySGVOM1pFYU1uUmJwZUVOT29fMFlXcmRhWVVhdmdlZmxoRG9xRlpFWFFWRGxSelpnVDZZTGVRN19oTHRNNHB1MDFOd1BMMHA1R2VDRHJSOVFWdFNuWGtHVjRDalF6YkZkVQ?oc=5",
      "date": "2026-12-10T05:35:19.000Z",
@@ -402,10 +613,10 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "VW ID. Cross Kaufberatung: Welche Ausstattung passt am Besten? - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hQkU3RTNrMmJ6UG9nUkNSdVFaY3RocUpVbWNWamxVVE9CSUNtZkVxc0Z2MEw5RE82TjBVeGJyNmtzRk9Xc3dhRDI4Y3JyZmFlUEtxV056RjdlbXo1ZzNZS25oRm82WGZET1ZlMXc2VmsyOEN2LXV3QzdvNXo5dw?oc=5",
-     "date": "2026-12-09T09:08:51.000Z",
-     "text": "VW ID. Cross Kaufberatung: Welche Ausstattung passt am Besten? Auto Motor und Sport",
+     "title": "Sternzeichen Steinbock: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3NjWUxRMVBoSUFrRVZONUQwandGSER6WnBUWEdDbmUtbUZlSVBNbVI2M2pvaVRUWjV1UjFBSnBMRXp2R0k1X3RrSjNmVjhTUW5GbHc0Q0FQRmlsQ1FWb0xpeUR0b1dyd2drR0MwMzhEUEFhcFo0RDNRcl9jLVJyREpCN2Z2aE91?oc=5",
+     "date": "2026-12-10T05:35:20.000Z",
+     "text": "Sternzeichen Steinbock: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     }
    ]
@@ -917,6 +1128,18 @@
    "ok": true,
    "items": [
     {
+     "title": "Weg mit dem Verbrenner-Aus",
+     "url": "https://nius.de/guten-morgen-deutschland/weg-mit-dem-verbrenner-aus",
+     "date": "2026-12-11T02:00:03.000Z",
+     "text": "Die sogenannte Klimapolitik wird zur Glaubensfrage erhoben, hinter der alle rationalen Argumente zurücktreten und für die auch der Niedergang der deutschen Autoproduktion in Kauf genommen wird."
+    },
+    {
+     "title": "„Denk ich an Deutschland in der Nacht …“",
+     "url": "https://nius.de/kommentar/denk-ich-an-deutschland-in-der-nacht",
+     "date": "2026-12-11T01:00:01.000Z",
+     "text": "„Denk ich an Deutschland in der Nacht …“ Dies sind die Anfangszeilen eines berühmten Gedichtes von Heinrich Heine in dem Zyklus „Nachtgedanken“. Der erste Vers geht mit den Worten weiter: „…dann bin ich um den Schlaf gebracht.“"
+    },
+    {
      "title": "Merzdämmerung!",
      "url": "https://nius.de/nius-live/merzdaemmerung",
      "date": "2026-12-11T00:00:03.000Z",
@@ -1083,18 +1306,6 @@
      "url": "https://nius.de/nachrichten/manuela-schwesig-will-spd-chefin-werden-ministerpraesidentin-kuendigt-kandidatur-an",
      "date": "2026-12-09T18:49:26.000Z",
      "text": "Die Ministerpräsidentin erklärte ihre Bewerbung am Mittwoch in einer Videobotschaft. Bislang hatte sie Ambitionen auf den Parteivorsitz öffentlich zurückgewiesen."
-    },
-    {
-     "title": "Iglu-Forscherin: Kinder können nicht mehr selbstverständlich genug Deutsch",
-     "url": "https://nius.de/politik/iglu-forscherin-deutsch-grundschule",
-     "date": "2026-12-09T16:32:29.000Z",
-     "text": "Jedes vierte Grundschulkind kann kaum lesen. Iglu-Forscherin McElvany fordert verbindlichen Sprachunterricht."
-    },
-    {
-     "title": "NASA will Sonnenstürme besser verstehen: Start frühestens 2027",
-     "url": "https://nius.de/ausland/nasa-sonnensturm-mission-2027",
-     "date": "2026-12-09T16:25:07.000Z",
-     "text": "Rocket Lab und Impulse Space sollen Sonnenstürme für die NASA erforschen. Wer was liefert, ist noch offen."
     }
    ]
   },
@@ -1103,6 +1314,13 @@
    "focus": "Nur Rückrufe von Autos und Motorrädern, nicht von anderen Produkten.",
    "ok": true,
    "items": [
+    {
+     "title": "VW Phaeton: Rückruf für bis zu 467 Autos in Deutschland - Netz Trends",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GYXhWamlPMHRCemdWX0NBTVUxeE5lX1FqNmpybzQ3ckktRVgwaVEyMWpDY0VVek02bWl6MjdPeHVhcHlzZTRxR3JxbEIydWI2Sm1ad1Q4MFpQd2g3Y0I5eWYxQUZqbGpIbERnM3J3?oc=5",
+     "date": "2026-12-10T23:45:00.000Z",
+     "text": "VW Phaeton: Rückruf für bis zu 467 Autos in Deutschland Netz Trends",
+     "via": "Netz Trends"
+    },
     {
      "title": "Porsche ruft Tausende Autos zurück: Airbag kann plötzlich auslösen! - ADAC",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjZFpGSDRQWEJxeG55aURwWkVWY2EwWGxXVnc1SnZFZkhLVW5JR0ZneUpCZnBxLU9oclBRVFUzUWNzZUo5X3NMR3ppYUp1N2tUeXR2MzdHazZLWU12Mmg1eHp3RkY?oc=5",
@@ -1116,13 +1334,6 @@
      "date": "2026-12-08T14:17:00.000Z",
      "text": "Airbag-Fehlauslösung möglich: Rückruf für Porsche 911 und Panamera heise online",
      "via": "heise online"
-    },
-    {
-     "title": "Honda-Rückruf: Bis zu 17 Autos müssen erneut zum Airbagtausch - Netz Trends",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXcmV2bXlFLUVYWFFmTzJldWVMdWxlbG5pd2h5TFAteEVvLXVFR1JleVhtS3gxeUFpTmk4MEhLYUxRc1loRlZzeWxHTEtmWTBGQjNHQjEtX0JvQlJBYmFQdFFHemdyZW5nenRDUmppN3puNzN2eGYwdg?oc=5",
-     "date": "2026-12-10T13:04:00.000Z",
-     "text": "Honda-Rückruf: Bis zu 17 Autos müssen erneut zum Airbagtausch Netz Trends",
-     "via": "Netz Trends"
     },
     {
      "title": "Rückruf bei Porsche: Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück - DIE ZEIT",
@@ -1167,17 +1378,17 @@
      "via": "WirtschaftsWoche"
     },
     {
-     "title": "Toyota-Rückruf: Bis zu 63.100 Autos in Deutschland betroffen - Netz Trends",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXgxZXpMWWVnM0NrUV82S3MwQUJyaG5yRGhoNWhrUzhLRmZrdnpxejVjSmNUMzlCVWtHTi1IVlFkOEZJSVpMVjNvMkllYnh3XzVzRlRrcXVRVHdGQmxxN3hGTmVXOFY1QWVNSjlwcWxtcEh0dExtbzNWZW1jNmhrRkFB?oc=5",
-     "date": "2026-12-09T01:01:00.000Z",
-     "text": "Toyota-Rückruf: Bis zu 63.100 Autos in Deutschland betroffen Netz Trends",
-     "via": "Netz Trends"
-    },
-    {
      "title": "Alfa Romeo Tonale: Bis zu 198 Autos wegen Brandgefahr im Rückruf - Netz Trends",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZbFFGWHhoSWNMaFp2UFg3enpBeXdTNkEtZGRJTWhsM0ZHdTRaZldkREc3R1N5VmNPVVlGMjl6ZkVlNDVnOFU1MkVRbFNBeGJ3TW5GSC1yM3dWcElrcEtUTm9Ra2o4MEZidFVkaHBDQ2kxZm1sZ0FF?oc=5",
      "date": "2026-12-08T18:11:00.000Z",
      "text": "Alfa Romeo Tonale: Bis zu 198 Autos wegen Brandgefahr im Rückruf Netz Trends",
+     "via": "Netz Trends"
+    },
+    {
+     "title": "Toyota-Rückruf: Bis zu 63.100 Autos in Deutschland betroffen - Netz Trends",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXgxZXpMWWVnM0NrUV82S3MwQUJyaG5yRGhoNWhrUzhLRmZrdnpxejVjSmNUMzlCVWtHTi1IVlFkOEZJSVpMVjNvMkllYnh3XzVzRlRrcXVRVHdGQmxxN3hGTmVXOFY1QWVNSjlwcWxtcEh0dExtbzNWZW1jNmhrRkFB?oc=5",
+     "date": "2026-12-09T01:01:00.000Z",
+     "text": "Toyota-Rückruf: Bis zu 63.100 Autos in Deutschland betroffen Netz Trends",
      "via": "Netz Trends"
     },
     {
@@ -1193,20 +1404,6 @@
      "date": "2026-12-09T10:33:24.000Z",
      "text": "Gefahr: Porsche ruft über 50.000 Autos zurück weekend.at",
      "via": "weekend.at"
-    },
-    {
-     "title": "Gefahr für Autofahrer – Mega-Rückruf bei Porsche betrifft über 50.000 Autos - Heute",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajdlUndtcDg1QTg4cWkzclJNTnN4Ukx2WVRqcHQtQmM5c05RZHlMOTA1MFd2NmQ0UmhJeUlZN1lkX083R0F2cE9ReG9OY2hJelh3RDZZMUY5b1h6eGFZdGVtTVpfTndHVXBvQjRwUGhvLUdjUXJ4TTVpTnhfRWFteTVrYzhSbUxyX0JKdDF3?oc=5",
-     "date": "2026-12-08T13:29:00.000Z",
-     "text": "Gefahr für Autofahrer – Mega-Rückruf bei Porsche betrifft über 50.000 Autos Heute",
-     "via": "Heute"
-    },
-    {
-     "title": "Brandgefahr: VW-Konzern ruft weiteres Elektroauto zurück - Teltarif",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQlQxTXRrN0tTVkpWTmgtM0RUbWZ3d0h6VlRfWGlwR2J5Z19Db1hrckZnNkFsSmZsNERFZ1VSdU5PdEZVTEZDTHZ4Mmh6aWs1LWRkYzNXN1VhR1BUSTM2U3BqaVJvMktnaTREWDBqbl9vLTdXakhFVnVzTW5QTldNWW1wR1c0SGlWMXc?oc=5",
-     "date": "2026-12-08T17:00:00.000Z",
-     "text": "Brandgefahr: VW-Konzern ruft weiteres Elektroauto zurück Teltarif",
-     "via": "Teltarif"
     }
    ]
   },
@@ -1326,13 +1523,6 @@
      "via": "Motorsport-Total.com"
     },
     {
-     "title": "Mit bunten Lichterketten durch die Weihnachtszeit: Darum fahren geschmückte Sportwagen durch Porta - Mindener Tageblatt",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdGlVRWxpbjFWVDhNel9QTlRyLW0tM0swSWNkVlVfai1NU2hyX3g0dW1VOTdQZVZoVEYzWmREcU1tNlN1TElsdldWbHZEbjEzMmVXZUtOTnNMQ19pLVliNEZUX19hRHhwUlZFUkhxRDJVa2JYREN2NFpjTENpck5JVjduTVR5QkJXZGVvSGI1VDFqYWJMWll1aGM5SEdfZzNya3hwVDZXZ2tLX2xRaG05eFFZYmp2WG5qOHRLZjEyanpLTDNqRW02cElkbC1DdDB3Z0dXNmd0LVZKeUNtYU9lOEVVX3pOM3Z5dkQ0?oc=5",
-     "date": "2026-12-10T17:30:00.000Z",
-     "text": "Mit bunten Lichterketten durch die Weihnachtszeit: Darum fahren geschmückte Sportwagen durch Porta Mindener Tageblatt",
-     "via": "Mindener Tageblatt"
-    },
-    {
      "title": "230.000 Euro an Baum gesetzt: McLaren nach Unfall total zerstört - MDR.de",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnI4ejVldWVvanRnVm1MbjdhTWI5X2xIOTdZa2o4M09FdVAtRnZqdUxWUmhwb0dIZFowdnVSSlk5Ym5RWW1kaXB5bUNRNExwNWFCMHFkdkc0bFFVdFFUYU1JTEpxdTlabkdSTVg4SWhTU2RNVW5WQWljQkp3bkM0ai1EY2JzS0dLNkNJNW9yMXlxd1paajVyNG53MkNOUDlhSl9TbjNBZE9YZVl0UWE1RGNWYkkxZDc5Q20w?oc=5",
      "date": "2026-12-09T14:30:00.000Z",
@@ -1340,11 +1530,18 @@
      "via": "MDR.de"
     },
     {
-     "title": "Audi erprobt elektrischen Sportwagen auf Basis des Concept C - ecomento.de",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUW51MjdNODltWkJKUTNoV2hfdzlZM2RRTGpRWDBac2dVc1VNQ2lVZGpTNF9nbjQ2ZmZCdkhPb1hJNDRKUEFOakdSclEyOXNYWi0wQnoxWXRGekZTbXFleFFCUGJ1UTlmZHhMWm9nUVpEVUZIR0xzNWZZLVBuZWNXbllzZXlPOUdpdGQ5a2tycUJZazRublVB?oc=5",
-     "date": "2026-12-10T09:29:15.000Z",
-     "text": "Audi erprobt elektrischen Sportwagen auf Basis des Concept C ecomento.de",
-     "via": "ecomento.de"
+     "title": "Grail Galahad: Hypercar vom Auspuffbauer - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5SUp1ME1rSXl2ZTBjZU5hbzlnNjNrRFlkS1BqM295WDNsMWNDMHZCOGxoMWR2amdJdWFZeXMyWEdxVE9OOHNmZmtWcFg4akxmcjZrVklKMXJkdHd2RnV6TGVUOE93VlFDeVBvVS1XRktpeFRya1hmcg?oc=5",
+     "date": "2026-12-08T06:32:41.000Z",
+     "text": "Grail Galahad: Hypercar vom Auspuffbauer Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
+     "title": "Mit bunten Lichterketten durch die Weihnachtszeit: Darum fahren geschmückte Sportwagen durch Porta - Mindener Tageblatt",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdGlVRWxpbjFWVDhNel9QTlRyLW0tM0swSWNkVlVfai1NU2hyX3g0dW1VOTdQZVZoVEYzWmREcU1tNlN1TElsdldWbHZEbjEzMmVXZUtOTnNMQ19pLVliNEZUX19hRHhwUlZFUkhxRDJVa2JYREN2NFpjTENpck5JVjduTVR5QkJXZGVvSGI1VDFqYWJMWll1aGM5SEdfZzNya3hwVDZXZ2tLX2xRaG05eFFZYmp2WG5qOHRLZjEyanpLTDNqRW02cElkbC1DdDB3Z0dXNmd0LVZKeUNtYU9lOEVVX3pOM3Z5dkQ0?oc=5",
+     "date": "2026-12-10T17:30:00.000Z",
+     "text": "Mit bunten Lichterketten durch die Weihnachtszeit: Darum fahren geschmückte Sportwagen durch Porta Mindener Tageblatt",
+     "via": "Mindener Tageblatt"
     },
     {
      "title": "Audis neuer Elektro-Sportwagen: Bilder zeigen getarnten Prototypen Projekt C-Sport - Stimme",
@@ -1354,11 +1551,11 @@
      "via": "Stimme"
     },
     {
-     "title": "Grail Galahad: Hypercar vom Auspuffbauer - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5SUp1ME1rSXl2ZTBjZU5hbzlnNjNrRFlkS1BqM295WDNsMWNDMHZCOGxoMWR2amdJdWFZeXMyWEdxVE9OOHNmZmtWcFg4akxmcjZrVklKMXJkdHd2RnV6TGVUOE93VlFDeVBvVS1XRktpeFRya1hmcg?oc=5",
-     "date": "2026-12-08T06:32:41.000Z",
-     "text": "Grail Galahad: Hypercar vom Auspuffbauer Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
+     "title": "Audi erprobt elektrischen Sportwagen auf Basis des Concept C - ecomento.de",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUW51MjdNODltWkJKUTNoV2hfdzlZM2RRTGpRWDBac2dVc1VNQ2lVZGpTNF9nbjQ2ZmZCdkhPb1hJNDRKUEFOakdSclEyOXNYWi0wQnoxWXRGekZTbXFleFFCUGJ1UTlmZHhMWm9nUVpEVUZIR0xzNWZZLVBuZWNXbllzZXlPOUdpdGQ5a2tycUJZazRublVB?oc=5",
+     "date": "2026-12-10T09:29:15.000Z",
+     "text": "Audi erprobt elektrischen Sportwagen auf Basis des Concept C ecomento.de",
+     "via": "ecomento.de"
     },
     {
      "title": "WEC 2030 Hypercar-Regeln: Eine Plattform ersetzt LMH und LMDh - Formula Live Pulse",
@@ -1508,13 +1705,6 @@
      "via": "Motorsport-Magazin.com"
     },
     {
-     "title": "CBN wird Internetpartner der IESF für die WEC 2026 - destroy all fanboys!",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02NjlYVE12dTM3eER6T2xhLXZ2SVQxLVBTdWdHU2ljSkhrRUpUaHJnYXZlc3JCU3JJNWtpbHR2b283X0JETFdsZ3dmS1lzY1ppRlROcC04NkNrT3ZJNWZGOS1lbGptcVVqZWhnSWduNnJrcE9GVS1Zd3VKSQ?oc=5",
-     "date": "2026-12-10T19:23:28.000Z",
-     "text": "CBN wird Internetpartner der IESF für die WEC 2026 destroy all fanboys!",
-     "via": "destroy all fanboys!"
-    },
-    {
      "title": "Lone Star Le Mans - SPEEDWEEK.com",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ab1gxSVRGM29mV2d4NnFHZDVQSkZ3eThKQzlkblF6ZDhvQ2xSSnA3MW5jVEdxTEc1N1JLWGVSM0lQYXdMUl9mX2s2aktOTUUtVGthSFZsU1phVW1GYk1KaVRJZ3NtbUk0ZHc?oc=5",
      "date": "2026-12-09T11:31:01.000Z",
@@ -1529,18 +1719,18 @@
      "via": "Joyn"
     },
     {
+     "title": "CBN wird Internetpartner der IESF für die WEC 2026 - destroy all fanboys!",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02NjlYVE12dTM3eER6T2xhLXZ2SVQxLVBTdWdHU2ljSkhrRUpUaHJnYXZlc3JCU3JJNWtpbHR2b283X0JETFdsZ3dmS1lzY1ppRlROcC04NkNrT3ZJNWZGOS1lbGptcVVqZWhnSWduNnJrcE9GVS1Zd3VKSQ?oc=5",
+     "date": "2026-12-10T19:23:28.000Z",
+     "text": "CBN wird Internetpartner der IESF für die WEC 2026 destroy all fanboys!",
+     "via": "destroy all fanboys!"
+    },
+    {
      "title": "WEC-Starterliste 2027 mit 35 Fahrzeugen in Hypercar und LMGT3 - Motorsport-Total.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWNlR1JSLVZrWTFEYWZObl9RdHhaX2xwY05scGZicEt2VWg2OTdZX2Fwemg1T3hhSkFJUGZuZDFDOU54MnV4Z0dZS0xkMzliS2lVbXlPYXZOMVhUdG1rMHdhUEdUUXNiQWI3cTdJZ2xCWkYxenRJLXBEVEthSmRGbndmZWM5T20xVW84LWlyN3pyQUVnWHRIV25BNExGT2xsazUtNkduYU9xcjU1Rzl3Um1R?oc=5",
      "date": "2026-12-08T11:05:10.000Z",
      "text": "WEC-Starterliste 2027 mit 35 Fahrzeugen in Hypercar und LMGT3 Motorsport-Total.com",
      "via": "Motorsport-Total.com"
-    },
-    {
-     "title": "Vier gewinnt: Starkes Motorsportjahr 2026 für das österreichische Porsche Quartett Preining, Bachler, Lietz, und Lechner Racing - Porsche Holding newsroom",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQcVBFRHFSU1lRRTZWZ1B4UFRLVUx5OEFzaHBGdE1hTlZEX1YwUjhpVENvaXhESG5Xb2liM3JVR3hWYWZDNjFZWXFzUUdteG8yd1ZTSmlaTlBSXy1UV0tFQjlKVE42bWI2OFc3bXhZelVWTWpRTlFTbGdlbEJ1WlhoN1hIZ1R4b3hyWGFhQXN5d0I5OWV6UFZ1a3pxUUtmUWhQdzZwM0VBdm42RDBaTC02eTZBazliWWJ5Rjd5MWpfbGN1VFRQYkRNMFVkTjhCRlhBY3F0WExzb3c2b1dBbDJuaVJFTklfWjBCRjBWdmhPY2M4Sks4V0hGYVZxZ21Vc2JUR1pEamVXdG41eXhWVFJycW5HNGtTXzRpME9rSDZ3M1lrZW5H?oc=5",
-     "date": "2026-12-10T09:36:22.000Z",
-     "text": "Vier gewinnt: Starkes Motorsportjahr 2026 für das österreichische Porsche Quartett Preining, Bachler, Lietz, und Lechner Racing Porsche Holding newsroom",
-     "via": "Porsche Holding newsroom"
     },
     {
      "title": "WEC 2030 Hypercar-Regeln: Eine Plattform ersetzt LMH und LMDh - Formula Live Pulse",
@@ -1555,6 +1745,13 @@
      "date": "2026-12-09T12:07:10.000Z",
      "text": "Audi-Comeback in der DTM: Sind 2027 sogar drei R8 LMS GT3 am Start? Motorsport-Total.com",
      "via": "Motorsport-Total.com"
+    },
+    {
+     "title": "McLaren benennt 2027 Le-Mans-Hypercar-Besatzungen für #59 und #95 - Formula Live Pulse",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdC16b0REZlltTUdkVDhYaURnTm00TWI1RU1ha2FNSXhhVVBNNWJVbThNSDVzeVcxTW1BMV9SRXZJVjRUb1dNR3l2LUhMcU5EREdsbWZnUUJ3d1lVamcxajU0Xy0zbklBNkRReGRhUjRoYU01SFNobmRobXhXa253emxCQmlKc2pwdGpXcGZfNW1obWNCTTVpYTU3VHo?oc=5",
+     "date": "2026-12-09T15:00:01.000Z",
+     "text": "McLaren benennt 2027 Le-Mans-Hypercar-Besatzungen für #59 und #95 Formula Live Pulse",
+     "via": "Formula Live Pulse"
     },
     {
      "title": "BMW bestätigt Marco Wittmann für IMSA: Ist das DTM-Aus jetzt unausweichlich? - Motorsport-Total.com",
@@ -1592,18 +1789,18 @@
      "via": "Motorsport-Total.com"
     },
     {
-     "title": "McLaren benennt 2027 Le-Mans-Hypercar-Besatzungen für #59 und #95 - Formula Live Pulse",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdC16b0REZlltTUdkVDhYaURnTm00TWI1RU1ha2FNSXhhVVBNNWJVbThNSDVzeVcxTW1BMV9SRXZJVjRUb1dNR3l2LUhMcU5EREdsbWZnUUJ3d1lVamcxajU0Xy0zbklBNkRReGRhUjRoYU01SFNobmRobXhXa253emxCQmlKc2pwdGpXcGZfNW1obWNCTTVpYTU3VHo?oc=5",
-     "date": "2026-12-09T15:00:01.000Z",
-     "text": "McLaren benennt 2027 Le-Mans-Hypercar-Besatzungen für #59 und #95 Formula Live Pulse",
-     "via": "Formula Live Pulse"
-    },
-    {
      "title": "FIA veröffentlicht WEC-Starterliste 2027 mit 35 Autos im Feld - Formula Live Pulse",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWM5WU1NUWxrNFdsRDZjSFF5R0x3ZnBsVm14STVOZmhrR0hzYlV1a0E1NDltcDdrYm5INlBQZzQwMnJfV0RyQkFmSXhaMWJNbU1OM2pBYkhOaFNjWC0xc1d3VHdYcUVOVWF6d1pGZ3pJSUg0TFRQWnp5Wm5sX2hUUG01YVhkd3owRVJVRk9ya2VVemF0Q0RWYzZB?oc=5",
      "date": "2026-12-08T12:32:35.000Z",
      "text": "FIA veröffentlicht WEC-Starterliste 2027 mit 35 Autos im Feld Formula Live Pulse",
      "via": "Formula Live Pulse"
+    },
+    {
+     "title": "Vier gewinnt: Starkes Motorsportjahr 2026 für das österreichische Porsche Quartett Preining, Bachler, Lietz, und Lechner Racing - Porsche Holding newsroom",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQcVBFRHFSU1lRRTZWZ1B4UFRLVUx5OEFzaHBGdE1hTlZEX1YwUjhpVENvaXhESG5Xb2liM3JVR3hWYWZDNjFZWXFzUUdteG8yd1ZTSmlaTlBSXy1UV0tFQjlKVE42bWI2OFc3bXhZelVWTWpRTlFTbGdlbEJ1WlhoN1hIZ1R4b3hyWGFhQXN5d0I5OWV6UFZ1a3pxUUtmUWhQdzZwM0VBdm42RDBaTC02eTZBazliWWJ5Rjd5MWpfbGN1VFRQYkRNMFVkTjhCRlhBY3F0WExzb3c2b1dBbDJuaVJFTklfWjBCRjBWdmhPY2M4Sks4V0hGYVZxZ21Vc2JUR1pEamVXdG41eXhWVFJycW5HNGtTXzRpME9rSDZ3M1lrZW5H?oc=5",
+     "date": "2026-12-10T09:36:22.000Z",
+     "text": "Vier gewinnt: Starkes Motorsportjahr 2026 für das österreichische Porsche Quartett Preining, Bachler, Lietz, und Lechner Racing Porsche Holding newsroom",
+     "via": "Porsche Holding newsroom"
     },
     {
      "title": "Le Havre gegen Le Mans – Tipp, Prognose & Quoten am 12.12.2026 | KI-Analyse - Bild Sportwetten",
@@ -1627,17 +1824,17 @@
      "via": "Motorsport-Total.com"
     },
     {
-     "title": "Ein Blick hinters Visier: Baudoin Detout und Jamie Day - Motorsport-Total.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmZvejhzYVFTeEtkOENwR3lUSTllSUs1ODJTakpobG85Nk93aWhfUmFkdWJQMG41V0I5aUhwa2hXbF9qeEhWRXk5dzdNZjZZSEtBVFh2cDlVQlJ3bzF0eHJlWUdJRFh4NElUN2JoOUZEWmlsSGdad0VJTkl0ZXZZZlhxVzFtbF81SUt2cERvVVJ5QzNycTM5LS13dlk3MkUtbHd3bU1uOHhCZTZWWFVFaw?oc=5",
-     "date": "2026-12-08T15:15:35.000Z",
-     "text": "Ein Blick hinters Visier: Baudoin Detout und Jamie Day Motorsport-Total.com",
-     "via": "Motorsport-Total.com"
-    },
-    {
      "title": "Valentino Rossi startet auch 2027 bei den 12 Stunden von Bathurst - Motorsport-Total.com",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTmZXS29SWURjRUx0V0VqeUU5YjI2S2R5Z0JDbUFHVmNjamN2bm1EMmZWeUpWRlIyb3BhU2xpa2VrUW83U3V1QVVEQ1pWWXY5b0NLOU1BU2RTRy1vSEp6eU9sOW9sbUZWTndES0dvS282QkdrUExTZU1zQkwzbGdUMEtLY20tSjVFdHB6d09rZzZQVGxtWGpsTnNQOEVpbjFuQ3Zod0Z1N0ZGdTRJMVhKNjFqLWNUZ0VYTHBIREs2ZFJlak53c29sV3ZTWHhxR0dCdWdGYXlGbDgwQQ?oc=5",
      "date": "2026-12-08T15:51:02.000Z",
      "text": "Valentino Rossi startet auch 2027 bei den 12 Stunden von Bathurst Motorsport-Total.com",
+     "via": "Motorsport-Total.com"
+    },
+    {
+     "title": "Ein Blick hinters Visier: Baudoin Detout und Jamie Day - Motorsport-Total.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmZvejhzYVFTeEtkOENwR3lUSTllSUs1ODJTakpobG85Nk93aWhfUmFkdWJQMG41V0I5aUhwa2hXbF9qeEhWRXk5dzdNZjZZSEtBVFh2cDlVQlJ3bzF0eHJlWUdJRFh4NElUN2JoOUZEWmlsSGdad0VJTkl0ZXZZZlhxVzFtbF81SUt2cERvVVJ5QzNycTM5LS13dlk3MkUtbHd3bU1uOHhCZTZWWFVFaw?oc=5",
+     "date": "2026-12-08T15:15:35.000Z",
+     "text": "Ein Blick hinters Visier: Baudoin Detout und Jamie Day Motorsport-Total.com",
      "via": "Motorsport-Total.com"
     },
     {
@@ -1671,8 +1868,8 @@
   },
   {
    "name": "Google News: Szene Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Treffen, Messen, Ausfahrten und Szene-Neuigkeiten in Hamburg und Norddeutschland. Rubrik Szene & Termine. Keine Unfall- oder Polizeimeldungen, keine Tuner-Kontrollen.",
+   "ok": true,
    "items": []
   }
  ]

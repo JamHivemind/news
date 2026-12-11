@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T00:31:59.770Z",
+ "fetched": "2026-12-11T02:39:04.307Z",
  "hours": 48,
  "sources": [
   {
@@ -52,9 +52,17 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "+++ Marc Ebinger +++ DeepTech +++ Jochen Schweizer +++ Signature Unlimited +++ STARK +++ KI +++ - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGYzZy01RGtzNHk5R2x3dVdUb3RScUpaMTR2Rk9oV2x2blJ3Z1BVX2k0cG95cjFWTkVqaXoyMmdQeXNrQThkcEk4b3lPZU4tbWEzRS14aDVETXE0MDB4bTh3eFdOUUFmY1lHdE04bWxUbzQ5UXA4Y1ZJdDFHVDJSTVNSUFljVl9nbU1WVkljUnNPSS04SGgyZ0RsQW1pTU9BQzNuUkctSkNpLVNwMGN3dml3?oc=5",
+     "date": "2026-12-09T07:13:28.000Z",
+     "text": "+++ Marc Ebinger +++ DeepTech +++ Jochen Schweizer +++ Signature Unlimited +++ STARK +++ KI +++ deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    }
+   ]
   },
   {
    "name": "Gründerszene",
@@ -260,8 +268,8 @@
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Finanzierungsrunden deutscher Startups mit Betrag",
+   "ok": true,
    "items": []
   }
  ]
