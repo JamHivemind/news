@@ -1,223 +1,12 @@
 {
- "fetched": "2026-12-10T17:52:08.685Z",
+ "fetched": "2026-12-11T00:31:45.543Z",
  "hours": 48,
  "sources": [
   {
    "name": "Anthropic (Google News)",
-   "focus": "Neue Claude-Modelle, Funktionen, Claude Code, Produkt-Updates. Bevorzugt Einträge von anthropic.com",
-   "ok": true,
-   "items": [
-    {
-     "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
-     "date": "2026-12-10T12:38:02.000Z",
-     "text": "Dario Amodei: Person of the Year 2026 Time Magazine",
-     "via": "Time Magazine"
-    },
-    {
-     "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward - Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdldlNTNxOWV2MEZJanBmNnJ6el91cE5Cc0pIS2xRTjJxMEhpRmhocmRCd0JPSDVNRl9WekptTnFqQVI5cGxfZXd1UExwWUJEODJSSWJPWl8zY0RnVHM3UEZidVh0Tm1QN2lmcVNJcFF4bWJJS1FQXzZyRUhFclItVmphaGgtYXhNc1lKWWtuaTJHUUJtX1F3ZFZKaTBKZmJodkVuYk1tbkE4TnNRdVFEcThuTVNyZE5JOWxsaW1ibUNxbkZSc0F0dTRsQ2xDVm5PTEE?oc=5",
-     "date": "2026-12-10T16:03:10.000Z",
-     "text": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward Yahoo Finance",
-     "via": "Yahoo Finance"
-    },
-    {
-     "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-     "date": "2026-12-10T09:28:33.000Z",
-     "text": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch Bloomberg",
-     "via": "Bloomberg"
-    },
-    {
-     "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
-     "date": "2026-12-10T14:24:25.000Z",
-     "text": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "EXCLUSIVE: TIME Names Anthropic CEO Dario Amodei 2026’s Person of the Year - TODAY.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWk1WGFqMFB6eDVqbjdIOXQ2TExuSzEtNFlqZTNMX1ZuMlg5ck5SWUlQa2lEWW1sN3o3TlhvcmdobmZUSmg1M1VQNWVpREozSGppM1EtRW1yQlNFTks3NWZJcWRLNG9fVE1EbUtPbTE2LVRwMTUyd0VzSlZtbXJZYl9Idkg4QlhQdkpYVHNyRld1MjQ?oc=5",
-     "date": "2026-12-10T12:39:14.000Z",
-     "text": "EXCLUSIVE: TIME Names Anthropic CEO Dario Amodei 2026’s Person of the Year TODAY.com",
-     "via": "TODAY.com"
-    },
-    {
-     "title": "Prediction: Anthropic Stock Will Do This After the Dec. 15 Lock-Up Expiration, According to History - Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQk92STlzbGp5RFd5Tzl6NmRsVWdjbF80YXFpVjNOQ0xRMngzV1JLR3FRV0dTRC11OHBLT29HN0lWQ3pyN3E3bmFoMDlPR09NZ3owMEwwTFlPQ2NzNnlqd09Sd0ZuV2xLaDlnM1FDakU1WjdtQmxiUEJBaUdZSWowZG4zNGZuNHhEZWZDYUZLeEM4LUo4VEIwU1hoYnBYbmdvbTg0N3RwQngweFZmV05Wa2lRVQ?oc=5",
-     "date": "2026-12-10T12:24:00.000Z",
-     "text": "Prediction: Anthropic Stock Will Do This After the Dec. 15 Lock-Up Expiration, According to History Nasdaq",
-     "via": "Nasdaq"
-    },
-    {
-     "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
-     "date": "2026-12-10T11:55:45.000Z",
-     "text": "Citing safety concerns, Anthropic delays its next Claude model Mashable",
-     "via": "Mashable"
-    },
-    {
-     "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures - The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5",
-     "date": "2026-12-10T15:15:00.000Z",
-     "text": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures The Guardian",
-     "via": "The Guardian"
-    },
-    {
-     "title": "Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns - Wccftech",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOHg4NjJTZ0o1X29Rd3F3SVhtd3NVQnFsajB5UEplY04zRl9ld2VCSmVOZXdjcExpS0xzNXZEcUZmNVZYUnpyeVgweFF3Ri1XREFIMWxPX2lHX0xOQ2MyR0xfanBzanpySWgxYXVTQnl6ZDJWamg3d3VZZnkzTFdPQ3ZUcEptUm5ZMXdTQmJKVFBRTkZ6MENydDJYa3lnZjJiV3c5dDVJbEUtUWtMY2NiMzRlMjZXRUZTdTVLTGdWOEZLUVdQTWxRWFAzQ3Bhdm5jYWpWOWNhNk1jMXJablN1WlRaNkRwMG5O0gHuAUFVX3lxTE9EUDhVWWhoYzk4cVYtV3NkdTVuTll1T2NfRFdnOGpQYW10czJhanktanpqRlFNalh5OHF3UzdaOHpad0wxZl93eXVxTU5Eb19TZ29meE5HcUdiSlk1Vm9vUDdTaHJHM3V2SUJtN3RKbHlLNnVLLWg3SmE1TjEtN2sxRzlNWE5Rd3VyWmw1OWpPYl9PaG1rZUR5WEdxU2I3cEE5ZzBsR2NBSGhPRThneFJZd0J0QUppbGFIYTdBaExuam1CWmtMaHhsWDkzNEJ0TEtGQVYzbkF4cXBWV0FsVHFlNEp5eVgzUG1HRjF1Q2c?oc=5",
-     "date": "2026-12-10T12:26:39.000Z",
-     "text": "Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns Wccftech",
-     "via": "Wccftech"
-    },
-    {
-     "title": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG5TNVZpYndYV0x5Y09MTGN6aUowU00yMFNBX3NUaFkxVjRlQ0hqYW1mdm9MOUtBMWpvS29tOTc0cmZvdzg5Z3BybnVaTENYWE5JLTFnWEtqNVlBVHJ1c1ViZUx4RUNIRE9ROGNmUkNrT2JsdGZsMnM3N1BPRmp1dllqUW0yN2tIU04yV3BieDFQaGl5aTBMdll30gGfAUFVX3lxTFBna0M1ZWZMeDNneVlTYm5UZmNRYW5WRFRpMTZwMi1lQk8zM0ItZktZMW0xcVNOYVVvS0dQN0ZrX1ZHUkRhdjMtejlTcm14UjYyOF9rV1F0SExCWXVhSXMzSlJEVVpaZTV1LWxGWDRYT3d4aEVmSmRieHBZQlYzaEFkLVl3WmJlOXg4MTFpdlhWeG1wSFVVS0RtLWhLNy1qRQ?oc=5",
-     "date": "2026-12-10T16:10:44.000Z",
-     "text": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year ABC News - Breaking News, Latest News and Videos",
-     "via": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’ - CNBC",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOamNIU1dRb1dmaXFvY1I4ckZZckZ1Zm1VSVR6SUtUX2RzNWFkZERmSjdidy14d212YlBwa2VTdV9uUl9DM1RMVTBYcDhWT1paUjRoMHRfWTVGUmpCZGY3UFZ3V180RDBmYlNZTVRtX0dMWjJUWkdDcElTVVR0UVNXRU5vdVVwRGQ1UUpzc3J1bW1RNzlNZy00VXlQQ3YwRlk4Um5mU2VB?oc=5",
-     "date": "2026-12-10T17:00:54.000Z",
-     "text": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’ CNBC",
-     "via": "CNBC"
-    },
-    {
-     "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction - MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5",
-     "date": "2026-12-10T15:23:00.000Z",
-     "text": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction MarketWatch",
-     "via": "MarketWatch"
-    },
-    {
-     "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year - Time Magazine",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQS11NWxuRlI4eHRLNUdpY0FWSmNJNXhEOHg0bk54Xzg3b0xWOW1uTHltaDhrTHpPQVFWc2lKcVdLZFVzMlBQX19hanlvRU1YYjRLX244ZjlKNklXSjk3QlNUSTBmdmxxZFRVYWtwQVA1bG5xN2hUVlR3YTVYTDFrVlc3QkFSX2c?oc=5",
-     "date": "2026-12-10T12:38:09.000Z",
-     "text": "Why Dario Amodei Is TIME’s 2026 Person of the Year Time Magazine",
-     "via": "Time Magazine"
-    },
-    {
-     "title": "Anthropic CEO named Time person of the year - The Hill",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0RKSzdaMHJ0YmhGNUZGZ2lsUVlUSlFzX285SUZxdUtCMlpkek5NQWRvNWt3cGtKLTNsM2YxY2Zwd1RDc29tN2ROMXdPVW95UUJLaFFfVlRmZnFQNFNqMEtiU0FwSlRSNGxpRk9mSjdmc3BONUVvRVB1T3B5ZmJLVjBtT05qT0NYZHQ3V2xRQdIBlAFBVV95cUxOV1lZUmtwT1RWUTItQktEdk4tRktkcVZFRnRBb3N4ZEFQdnd5Z2o0NXMteWRGV2pLSXhKLUdoZWxnV2hDUEgwUERjRi1ITTZsRTM4aW5mN3BzTzUwUlVTVmNubk8zQUxjS3V2d1d3WWQwQWRmY3A1cGJySWZIdjdSdUlWcDRZcHhZcll4OFBTVUhCVnlS?oc=5",
-     "date": "2026-12-10T15:45:00.000Z",
-     "text": "Anthropic CEO named Time person of the year The Hill",
-     "via": "The Hill"
-    },
-    {
-     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - TechCrunch",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5",
-     "date": "2026-12-10T14:58:02.000Z",
-     "text": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites TechCrunch",
-     "via": "TechCrunch"
-    },
-    {
-     "title": "Anthropic Stock Is a Buy but It Can Use Even More Than $900B in AI Spending - Barron's",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZS3hTcFd0eTZ0UUZ2cXZCUGpiN0U1U1RtYTk3bURIaEpRVXZkQ20yTjBrWmtIcnJrOFNOdU5TUFBRQ0pkcFAtT3JmMWNRWjdGdkVMYlBHQXd1Q3RKVHdzNEJnT2hEV2lkQ2lZUmU0M21kLVN2d3lPcmwyY2hfUQ?oc=5",
-     "date": "2026-12-10T13:47:00.000Z",
-     "text": "Anthropic Stock Is a Buy but It Can Use Even More Than $900B in AI Spending Barron's",
-     "via": "Barron's"
-    },
-    {
-     "title": "Sunday: 60 Minutes interviews Anthropic's Dario Amodei - CBS News",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HS1E0QmlIbDktSC1CV3pOU3UweThEdEU0MHVBeTRvVHNQVFdLSFdwTjNsMXVNaHo2dXR4NHMyMnFacHB2T2NKTDIySnZralNGQmo2ZUZ0VmR3TVJfSUtWYTJzNmp1OUZRTHE3LQ?oc=5",
-     "date": "2026-12-10T16:05:00.000Z",
-     "text": "Sunday: 60 Minutes interviews Anthropic's Dario Amodei CBS News",
-     "via": "CBS News"
-    },
-    {
-     "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup - WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
-     "date": "2026-12-10T06:20:00.000Z",
-     "text": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup WSJ",
-     "via": "WSJ"
-    },
-    {
-     "title": "303 million Anthropic shares are about to hit the market. Investors should be nervous. - Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORjJJQXVnN1J5dksya2tjalVsOUFnT1RGcEEya0lDOGtIWE1oN1o4X2Z3dFhaemtZNVhCa2Y1ajZVclV2Ti16SW9ucDBGeXNYRnNSaV9zcmY3dFJsM2Mtc2dTb3ZpUklRMlJ2RnpyLTBobTBEbXUxUHU0clpHNWxYSk9FWUFWc1NrOHJXR05vVEdPTEhMZ3hpcmNXRHlqb0F5UVBKcmhMZWtVa3djQldNVXpfWlBuS1JvNVczUENvLVEwRzRBSHlTWGZIQ3pSU2NoQ29mMUd0MC14NW85M19QNV9R?oc=5",
-     "date": "2026-12-10T13:14:58.000Z",
-     "text": "303 million Anthropic shares are about to hit the market. Investors should be nervous. Yahoo Finance",
-     "via": "Yahoo Finance"
-    },
-    {
-     "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-     "date": "2026-12-10T14:43:13.000Z",
-     "text": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "Anthropic Stock Shows It's Possible to Create Generational Wealth With AI Stocks - Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmxCSFdLWDZtTGxrZzNYV1YySi1rUU1Ud3Z0dUw5S3plRGZ0U29BYURiYUhBVjhRczNxdXNPa0NNaDN4UGNwVTNpdlhPOWJhMUtCRHEtZEwwa2ZnSmFua2NzakhuREhOdnZBTi1QYXRfMGNtQ0w2RXZld2xjQVlENDZ4WWp5U2JVYjlTVS1vakJPMEx6dTVWVENpNF9HQURpNUJ4aXFn?oc=5",
-     "date": "2026-12-10T14:36:00.000Z",
-     "text": "Anthropic Stock Shows It's Possible to Create Generational Wealth With AI Stocks Nasdaq",
-     "via": "Nasdaq"
-    },
-    {
-     "title": "Why Time named Anthropic CEO Dario Amodei its 2026 Person of the Year - Scripps News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMl9Ua2M1VVJjM1NZZXlVU0tPTFE4MmRrWC05dWQ3RVhSUzRZaF9OMmRydUlpS0Y5d2lieF85VWhHVmtrUVQwNUtzVmN6XzdCemZHNHdUQ2xRRUE5SlgxT2lSUjlMM2gwa0J4YUo5ZTBmV3hSQnJkaDN3d2ZHMklLa1NFYnFTQ3gybWtyRnJyc3g1b3ZVSzZNN3ZCZUpGVFlDTkhYeFVINlA?oc=5",
-     "date": "2026-12-10T15:30:11.000Z",
-     "text": "Why Time named Anthropic CEO Dario Amodei its 2026 Person of the Year Scripps News",
-     "via": "Scripps News"
-    },
-    {
-     "title": "Anthropic CEO, SF native Dario Amodei named Time's Person of the Year - ABC7 Bay Area",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiU1RwbUFSOGx1bkRyejRUbFZuZnRsSXFlYUFnSU1zTTE1VGo1OVdkLWhpYTB1ckItN1pKNHdYZldVQWlfbS02OXVRUXRGanRCTUE?oc=5",
-     "date": "2026-12-10T14:53:48.000Z",
-     "text": "Anthropic CEO, SF native Dario Amodei named Time's Person of the Year ABC7 Bay Area",
-     "via": "ABC7 Bay Area"
-    },
-    {
-     "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market - Barron's",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVI4eFk4SzN2MGFGQlF1TzdYSExSTVFaWjg1UVUwSjJENWN1b2QyM2ttTUdUVXdYRS1SaG45V3dLaTVRZ25mbmlNRXJTZTl1dXcyZTY2dlBzbS1hcUFKalRDVDA?oc=5",
-     "date": "2026-12-10T17:37:00.000Z",
-     "text": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today’s Market Barron's",
-     "via": "Barron's"
-    },
-    {
-     "title": "Elon Musk says there's 'little hope' for neoclouds after Nscale pauses $45 billion Anthropic data center - Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0NzNFJwV2VIZjZET3cwOTlZVWNhcnp2bkpxX2Mwc3otMk1oaGxQR09GallVOG5nVktzVGhMczd6cjcwWktYczNZRHU5dGJidW9FYng0YXZSdDZQUm4zWGEzSFYxS3lpT3FZZXRoVnMxRngxSEtlRU02Ym1QZmpmUUdnTGlucThKS0NZdElESmpFS21PQjdYbEIxZE85S1ZDQUhGZTVzUG84YUZx?oc=5",
-     "date": "2026-12-10T15:22:00.000Z",
-     "text": "Elon Musk says there's 'little hope' for neoclouds after Nscale pauses $45 billion Anthropic data center Business Insider",
-     "via": "Business Insider"
-    },
-    {
-     "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
-     "date": "2026-12-09T19:59:22.000Z",
-     "text": "Pretraining Data Can Play a Large Role in Misalignment Anthropic Alignment Science Blog",
-     "via": "Anthropic Alignment Science Blog"
-    },
-    {
-     "title": "Time reveals its 2026 Person of the Year - KTRE",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81bDRCSDRaTVVmTEZheVVzTHNFWEFnZUlaX0x1TlZ1Q1gwSExtcmIzMUN2enFkNGt0OW5HdWhVUEhqSzJTTDQ4c1psaFdaQ3ZGRkVvaFU3ZEg0ZDFERjdYZ2NNak1wcHlPRUhVejJGc0hQRkhK0gGIAUFVX3lxTE4xWUh4MXN3OHlxX1hsTkdYd0ZSa0lHZkFmV0Y0ZVRfNWJSN25jYU1yRUlyM1c0MGpneW4wemQ0Q3h2bjZpcDcxaVJCTjhzQkwxVy1nbkZVcHNMQWJENXIxcFpsR1JvSFlCZEdQajVBcmN5YUpEMXd2S1AweXF4SHh6ZllDYmtrQkw?oc=5",
-     "date": "2026-12-10T14:33:00.000Z",
-     "text": "Time reveals its 2026 Person of the Year KTRE",
-     "via": "KTRE"
-    },
-    {
-     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTFJXzVmZW1MRGhNTThsWERvMXM1by1tM3BOV0p4SjRBX3d4dmI0ZUtSdGNlTUlNXzFlYjhPSGExZDhyOU02WkRBSWNzX1dXWVF5Q1ZsUjNDcUFrcE5nVHpsMmRDbDdyVndpTDl6R3pnM0NfWHN6eUVnOHJMVi0tTU5lTDYwNnhNbnRZODlkU0xrbFRvSGd2aXhqRGRCdw?oc=5",
-     "date": "2026-12-10T14:58:02.000Z",
-     "text": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites Yahoo Finance",
-     "via": "Yahoo Finance"
-    },
-    {
-     "title": "Anthropic IPO six times oversubscribed: what retail investors can realistically expect - investingLive",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1RGSnFrb3dsbnFwaUZ1cV92UzVHbjlsV1UweExVNThXYVl1TUpITjFacTNJUVZQbTc0NVRBU3MySVNYdWlNSGdzLWplTXpHbGZGamVoWkRmR0NEM3AwSmxSSV9QZ3o1UWdpWWdQSG1QM19BM3JJdUJsZ0hjTmkyMmlHUHRPMUZKRDY4YlpqWGtmVGQydF81V1pVS09lMUVZcmpxYlFnMFVOcjZxNnM2WDFzakpRTUg3UnN3?oc=5",
-     "date": "2026-12-10T10:56:44.000Z",
-     "text": "Anthropic IPO six times oversubscribed: what retail investors can realistically expect investingLive",
-     "via": "investingLive"
-    },
-    {
-     "title": "Anthropic Leader Dario Amodei Named Time Magazine’s 2026 Person Of The Year - Deadline",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDJfT0hjOHdkV3VDai1mZHEyR09tUjZES0hkVzZGdnZjSVNJRW1oOHJhOXVvbm1ZTUd2ck4zeUg5ZUZxVkNPNjlXLVB3b3h4Q3I1WG5Fc2hTUlRRM3RzUThFZnVWRFdGMzF6ZzRQTVNFc1VWclNaTE5jYVlxOW5hOGxybU1OLTlCUGNkM2ozVQ?oc=5",
-     "date": "2026-12-10T15:10:00.000Z",
-     "text": "Anthropic Leader Dario Amodei Named Time Magazine’s 2026 Person Of The Year Deadline",
-     "via": "Deadline"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "OpenAI News",
@@ -236,6 +25,18 @@
      "text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
     },
     {
+     "title": "Additional privacy information for Australian users",
+     "url": "https://openai.com/policies/au-privacy-information",
+     "date": "2026-12-10T12:00:00.000Z",
+     "text": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+     "title": "Reconstructing molecular structures with AI",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+     "date": "2026-12-10T08:00:00.000Z",
+     "text": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+    },
+    {
      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
      "date": "2026-12-09T18:00:00.000Z",
@@ -252,12 +53,6 @@
      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
      "date": "2026-12-09T09:00:00.000Z",
      "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-     "title": "Scaling a coordinated response to critical vulnerabilities",
-     "url": "https://openai.com/index/vulnerability-response-with-ai",
-     "date": "2026-12-08T18:00:00.000Z",
-     "text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     }
    ]
   },
@@ -327,6 +122,12 @@
    "ok": true,
    "items": [
     {
+     "title": "The Open Data Behind Nemotron Models",
+     "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+     "date": "2026-12-10T19:15:09.000Z",
+     "text": ""
+    },
+    {
      "title": "Training the next Olmo with Google Cloud TPUs",
      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
      "date": "2026-12-10T15:05:52.000Z",
@@ -367,12 +168,6 @@
      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
      "date": "2026-12-09T17:04:49.000Z",
      "text": ""
-    },
-    {
-     "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-     "url": "https://huggingface.co/blog/recall-eval",
-     "date": "2026-12-09T00:00:00.000Z",
-     "text": ""
     }
    ]
   },
@@ -381,6 +176,24 @@
    "focus": "Finanzierungen, Übernahmen, Produktstarts",
    "ok": true,
    "items": [
+    {
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "date": "2026-12-10T21:20:03.000Z",
+     "text": "The embattled Nvidia CEO testified in Congress for the third time this month."
+    },
+    {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "date": "2026-12-10T21:14:59.000Z",
+     "text": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+    },
+    {
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "date": "2026-12-10T18:49:39.000Z",
+     "text": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+    },
     {
      "title": "Instinct brings its AI agent to Google Messages with RCS support",
      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -403,7 +216,7 @@
      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
      "date": "2026-12-10T14:58:02.000Z",
-     "text": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic."
+     "text": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
     },
     {
      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -482,24 +295,6 @@
      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
      "date": "2026-12-09T17:00:00.000Z",
      "text": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
-    },
-    {
-     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-     "date": "2026-12-09T16:30:00.000Z",
-     "text": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
-    },
-    {
-     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-     "date": "2026-12-09T15:25:26.000Z",
-     "text": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
-    },
-    {
-     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-     "date": "2026-12-09T14:30:00.000Z",
-     "text": "Google has launched its own breed of cute little AI helpers."
     }
    ]
   },
@@ -508,6 +303,30 @@
    "focus": "KI in Alltagsprodukten (Handy, Suche, Assistenten)",
    "ok": true,
    "items": [
+    {
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "date": "2026-12-10T21:59:56.000Z",
+     "text": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]"
+    },
+    {
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "date": "2026-12-10T21:28:16.000Z",
+     "text": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]"
+    },
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "date": "2026-12-10T19:29:32.000Z",
+     "text": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]"
+    },
+    {
+     "title": "Cryptography for normies",
+     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "date": "2026-12-10T17:37:01.000Z",
+     "text": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]"
+    },
     {
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
@@ -543,30 +362,6 @@
      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
      "date": "2026-12-09T14:30:00.000Z",
      "text": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]"
-    },
-    {
-     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-     "date": "2026-12-09T12:00:00.000Z",
-     "text": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]"
-    },
-    {
-     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-     "date": "2026-12-08T21:31:00.000Z",
-     "text": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]"
-    },
-    {
-     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-     "date": "2026-12-08T19:40:46.000Z",
-     "text": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]"
-    },
-    {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "date": "2026-12-08T18:21:20.000Z",
-     "text": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]"
     }
    ]
   },
@@ -595,7 +390,13 @@
    "ok": true,
    "items": [
     {
-     "title": "Neues Leck beim Portal NIUS: Kunden- und Bezahldaten abgeflossen",
+     "title": "HTC schließt Developer-Portal, beendet Bootlader-Entsperrung",
+     "url": "https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html",
+     "date": "2026-12-10T22:43:00.000Z",
+     "text": "HTC sperrt sein Developer-Portal HTCdev zu. Wer Software downloaden oder Bootloader entsperren möchte, spute sich!"
+    },
+    {
+     "title": "Kunden- und Bezahldaten abgeflossen: Neues Leck beim Portal NIUS",
      "url": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html",
      "date": "2026-12-10T17:36:00.000Z",
      "text": "Mehrere tausend Datensätze zu Kunden, dazu Kontonummern und Verträge, finden sich im Leck. Womöglich griffen Aktivisten über eine alte Sicherheitslücke an."
@@ -767,12 +568,6 @@
      "url": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html",
      "date": "2026-12-09T18:45:00.000Z",
      "text": "HP stattet seine Business-Notebooks mit Software aus, die KI-Agenten im Netzwerk verteilt. Wolf Security erkennt nun hingegen die unautorisierte KI-Nutzung."
-    },
-    {
-     "title": "Datenschutzvorfall bei Parteitag der Grünen",
-     "url": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html",
-     "date": "2026-12-09T16:55:00.000Z",
-     "text": "Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat."
     }
    ]
   },
@@ -781,6 +576,24 @@
    "focus": "KI im Beruf, Tools für den Arbeitsalltag",
    "ok": true,
    "items": [
+    {
+     "title": "Schutz vor Hackern und KI-Fälschungen: Kodak bringt Mikrofilm zurück",
+     "url": "https://t3n.de/news/kodak-bringt-mikrofilm-zurueck-1778142",
+     "date": "2026-12-10T20:57:01.000Z",
+     "text": "Vor dem Hintergrund zunehmender KI-gestützter Cyberattacken holt Kodak eine analoge Speichermöglichkeit aus der Versenkung. Ab 2027 will der US-Konzern die Mikrofilm-Produktion wieder aufnehmen. Damit könnten Daten 500 Jahre überdauern."
+    },
+    {
+     "title": "Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App",
+     "url": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135",
+     "date": "2026-12-10T18:29:15.000Z",
+     "text": "Meta hat den Start des im September 2026 angekündigten Bezahlabos für seine Videobearbeitungs-App Edits bekannt gegeben. Edits Plus soll 4,99 US-Dollar kosten und Nutzer:innen mehr Speicher sowie höhere KI-Nutzungslimits bieten."
+    },
+    {
+     "title": "Black Forest Labs kauft das Züricher Robotik-Start-up Mimic für dreistelligen Millionenbetrag",
+     "url": "https://t3n.de/news/black-forest-labs-zuericher-robotik-start-up-mimic-millionenbetrag-1778102",
+     "date": "2026-12-10T18:01:57.000Z",
+     "text": "Das für Bild-KI bekannt gewordene Unternehmen Black Forest Labs expandiert in die Robotik. Laut Medienberichten kaufen die Schwarzwälder das Züricher Start-up Mimic Robotics. Es soll sich um die bisher größte Übernahme dieser Art in Europa handeln."
+    },
     {
      "title": "Wie eine KI aus alten Teleskopbildern einen Zwergplaneten-Kandidaten fischt",
      "url": "https://t3n.de/news/mutmasslichen-zwergplaneten-claude-1777887",
@@ -822,24 +635,6 @@
      "url": "https://t3n.de/news/social-media-planung-mit-ki-tabelle-content-hub-redaktionsplan-2027-1777657",
      "date": "2026-12-10T08:00:52.000Z",
      "text": "Wer pflegt schon gern Excel-Listen? In der aktuellen Folge von t3n MeisterPrompter erfährst du, wie du die Aktualisierung mit KI sinnvoll automatisierst. Dazu bekommst du eine Vorlage für einen Social-Media-Redaktionsplan."
-    },
-    {
-     "title": "Nvidia: Chipkonzern rechnet mit \"erheblichen\" Strafen – und kürzt Gehalt des Firmenchefs",
-     "url": "https://t3n.de/news/nvidia-chipkonzern-huang-gehalt-strafen-1777880",
-     "date": "2026-12-10T07:30:50.000Z",
-     "text": "Der kurz vor Ablauf einer Gnadenfrist doch noch veröffentlichte Quartalsbericht von Nvidia listet neue Probleme auf. Für Konzernchef Jensen Huang gibt es derweil eine drastische Gehaltskürzung."
-    },
-    {
-     "title": "Mehr als 1.000 Tote in Reichweite der Kameras: Wie die KI-Überwachung an der US-Grenze versagt",
-     "url": "https://t3n.de/news/mehr-als-1-000-tote-in-reichweite-der-kameras-wie-die-ki-ueberwachung-an-der-us-grenze-versagt-1777691",
-     "date": "2026-12-10T06:30:35.000Z",
-     "text": "Überwachungstürme an der Grenze zwischen den USA und Mexiko sollten schnelle Reaktionen bei Grenzüberschreitungen garantieren und Menschenleben retten. Zahlreic"
-    },
-    {
-     "title": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
-     "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623",
-     "date": "2026-12-10T06:00:08.000Z",
-     "text": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet bist."
     }
    ]
   },
@@ -847,6 +642,30 @@
    "name": "The Decoder",
    "ok": true,
    "items": [
+    {
+     "title": "Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und günstiger",
+     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/",
+     "date": "2026-12-10T20:43:33.000Z",
+     "text": "Google veröffentlicht Gemini Transcribe 1 und Gemini Transcribe Live 1, zwei Text-zu-Sprache-Modelle, die genauer, schneller und bis zu 36 Prozent günstiger sind als die Vorgänger. Im Streaming-Ranking von Artificial Analysis erreicht die Live-Variante Platz drei, die Wortfehlerrate sinkt auf 2,58 Prozent. Der Artikel Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und günstiger erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten",
+     "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
+     "date": "2026-12-10T20:01:21.000Z",
+     "text": "Anthropic hebt die Warteliste für seinen proaktiven KI-Arbeitsagenten Claude Duet auf und startet in mehr als 150 Ländern. Die App läuft auf Claude Opus 5.5, nutzt einen eigenen Cloud-Browser und greift auf über 15.000 Schnittstellen zu. Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz gehen allerdings vorerst leer aus. Der Artikel Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten erschien zuerst "
+    },
+    {
+     "title": "Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell",
+     "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
+     "date": "2026-12-10T19:08:48.000Z",
+     "text": "Black Forest Labs veröffentlicht mit Flung 8B sein erstes Sprachmodell, aufgebaut wie ein Bildgenerator, der Text aus Rauschen formt, statt Wort für Wort zu schreiben. Das Freiburger Unternehmen erzeugt bis zu 6,5 Token pro Durchlauf und verliert dabei weniger Qualität als vergleichbare Diffusionsmodelle. Langfristig soll der Ansatz Text und Bild in einem Modell vereinen. Der Artikel Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell erschien zuerst auf The De"
+    },
+    {
+     "title": "UK-Gericht urteilt: KI-Modellgewichte sind keine rechtswidrige Kopie",
+     "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/",
+     "date": "2026-12-10T18:14:31.000Z",
+     "text": "Getty Images verliert seine Berufung im britischen Urheberrechtsstreit gegen Stability AI. Das Berufungsgericht urteilte einstimmig: Modellgewichte enthalten keine Kopien des Trainingsmaterials. Was keine Kopie enthalte, könne auch keine rechtswidrige Kopie sein. Doch die KI-Rechtslage ist damit keineswegs geklärt. Der Artikel UK-Gericht urteilt: KI-Modellgewichte sind keine rechtswidrige Kopie erschien zuerst auf The Decoder ."
+    },
     {
      "title": "Forscher findet mit Claudes Hilfe in nur fünf Stunden einen neuen Zwergplaneten-Kandidaten in öffentlichen Daten",
      "url": "https://the-decoder.de/forscher-findet-mit-claudes-hilfe-in-nur-fuenf-stunden-einen-neuen-zwergplaneten-kandidaten-in-oeffentlichen-daten/",
@@ -882,30 +701,6 @@
      "url": "https://the-decoder.de/openais-chatgpt-text-wasserzeichen-ist-fuer-den-erkennungsalltag-unbrauchbar/",
      "date": "2026-12-09T20:08:00.000Z",
      "text": "OpenAIs Textwasserzeichen textGrain erkennt rund 90 Prozent unveränderter GPT-5.4-Texte – doch schon das Löschen von 20 Prozent der Wörter drückt die Rate auf 47 Prozent. Selbst einfache Synonymersetzungen schwächen die Erkennung deutlich. Für den Alltagseinsatz dürften die Werte kaum ausreichen, zumal OpenAI selbst den Zielkonflikt zwischen Erkennbarkeit und Textqualität einräumt. Der Artikel OpenAIs ChatGPT-Text-Wasserzeichen ist für den Erkennungsalltag unbrauchbar erschien zuerst auf The Dec"
-    },
-    {
-     "title": "US-Geheimdienst versorgt KI-Konzerne erstmals mit streng geheimen Informationen",
-     "url": "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/",
-     "date": "2026-12-09T18:58:59.000Z",
-     "text": "Die CIA teilt laut Washington Post streng geheime Erkenntnisse über Chinas KI-Forschung mit führenden US-Unternehmen wie OpenAI, Anthropic und Google. Dafür wurde eigens eine neue Einheit gegründet. Der Kurswechsel bricht mit der langjährigen Regel, keine Spionageergebnisse an Privatfirmen weiterzugeben – und signalisiert, dass Washington den KI-Wettbewerb mit Peking nun auch geheimdienstlich führt. Der Artikel US-Geheimdienst versorgt KI-Konzerne erstmals mit streng geheimen Informationen ersch"
-    },
-    {
-     "title": "OpenAI: Internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser",
-     "url": "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/",
-     "date": "2026-12-09T18:25:07.000Z",
-     "text": "OpenAI hat ein internes KI-Modell mit Simulationsaufgaben aus Strömungsmechanik, Strukturmechanik und Robotik trainiert, um technische Entwürfe eigenständig zu optimieren. Bei ungesehenen Aufgaben – etwa Luftwiderstand, Fahrradrahmen und Roboterhände – verdoppelte sich die Leistung mit mehr Rechenzeit nahezu. OpenAI sieht darin die Grundlage für neue Fähigkeiten der nächsten Modellgeneration. Der Artikel OpenAI: Internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser erschi"
-    },
-    {
-     "title": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
-     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/",
-     "date": "2026-12-09T17:26:34.000Z",
-     "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei und lässt ihn neben eigenen Modellen auch Claude von Anthropic und künftig OpenAI-Modelle nutzen. Der Agent wählt das passende Modell automatisch und arbeitet mehrstufig in der Cloud, auch bei geschlossenem Laptop. Neue spezialisierte \"Minis\" sollen als KI-Teamkollegen mit eigener Firmen-E-Mail agieren. Der Artikel Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein ersch"
-    },
-    {
-     "title": "KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche Lernkurve heran",
-     "url": "https://the-decoder.de/ki-modelle-lernen-erstmals-substanziell-durch-eigenes-ueben-und-kommen-fast-an-menschliche-lernkurve-heran/",
-     "date": "2026-12-09T12:07:12.000Z",
-     "text": "Laut Epoch AI verbessern sich KI-Modelle erstmals deutlich durch eigenes Üben: Gemini 4 Carbon erzielt nach acht Übungsrunden im Brettspiel Earthborne Rangers 7,2 zusätzliche Ziele, das entspricht 80 Prozent des menschlichen Lerngewinns. Allerdings misst der Test eher gesammeltes Faktenwissen als echtes Spielgeschick. Der Artikel KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche Lernkurve heran erschien zuerst auf The Decoder ."
     }
    ]
   },
@@ -914,6 +709,12 @@
    "focus": "Nur die neueste AINews-Ausgabe. Daraus die echten Neuigkeiten ziehen, als Link die verlinkte Original-Ankündigung nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+     "url": "https://latent.space/p/lovable/",
+     "date": "2026-12-10T21:51:50.000Z",
+     "text": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ..."
+    },
     {
      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
      "url": "https://latent.space/p/decision-models-security/",
@@ -945,6 +746,18 @@
    "focus": "Nur wenn es ein neues Modell oder Werkzeug konkret einordnet",
    "ok": true,
    "items": [
+    {
+     "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+     "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+     "date": "2026-12-10T23:29:13.000Z",
+     "text": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Tags: schema-migrations , sqlite , sqlite-utils"
+    },
+    {
+     "title": "sqlite-utils 4.3",
+     "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+     "date": "2026-12-10T23:17:18.000Z",
+     "text": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change t"
+    },
     {
      "title": "Quoting Claude Model 4",
      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
@@ -986,24 +799,6 @@
      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
      "date": "2026-12-09T04:01:29.000Z",
      "text": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases "
-    },
-    {
-     "title": "The Datasette JSON API (Datasette Advent Day 8)",
-     "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-     "date": "2026-12-08T23:58:28.000Z",
-     "text": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette"
-    },
-    {
-     "title": "Earshot: speech to text that stays on your device",
-     "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-     "date": "2026-12-08T22:38:00.000Z",
-     "text": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's the Hugging Face Spaces demo , which loaded "
-    },
-    {
-     "title": "Quoting Anthropic",
-     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-     "date": "2026-12-08T19:17:25.000Z",
-     "text": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography"
     }
    ]
   },
@@ -1018,6 +813,30 @@
    "focus": "KI in Gesellschaft, Kultur, Politik",
    "ok": true,
    "items": [
+    {
+     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+     "date": "2026-12-11T00:00:13.000Z",
+     "text": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters."
+    },
+    {
+     "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+     "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+     "date": "2026-12-10T23:21:20.000Z",
+     "text": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony."
+    },
+    {
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "date": "2026-12-10T20:31:32.000Z",
+     "text": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations."
+    },
+    {
+     "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+     "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+     "date": "2026-12-10T18:38:50.000Z",
+     "text": "The risks of secret, machine-only language are only getting stronger as AI models get smarter."
+    },
     {
      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
@@ -1053,12 +872,6 @@
      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
      "date": "2026-12-09T13:00:00.000Z",
      "text": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities."
-    },
-    {
-     "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-     "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-     "date": "2026-12-09T11:45:00.000Z",
-     "text": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?"
     }
    ]
   },
@@ -1067,6 +880,12 @@
    "focus": "Einordnung, Technik verständlich erklärt",
    "ok": true,
    "items": [
+    {
+     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+     "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+     "date": "2026-12-10T19:48:22.000Z",
+     "text": "Panos Panay hints at smart glasses and various form factors."
+    },
     {
      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
@@ -1078,30 +897,6 @@
      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
      "date": "2026-12-09T21:15:28.000Z",
      "text": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
-    },
-    {
-     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-     "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-     "date": "2026-12-08T19:53:50.000Z",
-     "text": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
-    },
-    {
-     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-     "date": "2026-12-08T19:44:47.000Z",
-     "text": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
-    },
-    {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "date": "2026-12-08T19:22:29.000Z",
-     "text": "NYT wants all Grok models trained on its articles destroyed."
-    },
-    {
-     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "date": "2026-12-08T17:53:05.000Z",
-     "text": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
     }
    ]
   },
@@ -1152,12 +947,6 @@
      "url": "https://www.spiegel.de/netzwelt/australien-regierung-feiert-hoehere-bussgelder-gegen-social-media-konzerne-a-7fbee03d-9244-4949-8f7c-2981088d15ce#ref=rss",
      "date": "2026-12-09T03:24:00.000Z",
      "text": "99 Millionen Dollar an Bußgeld schrecken sogar Facebook und Co. ab. Laut australischer Regierung setzen Netzwerke das Verbot für Kinder und Jugendliche konsequenter um, seit die Strafen schärfer sind. Nächstes Ziel: KI-Chatbots."
-    },
-    {
-     "title": "Deutscher Entwicklerpreis 2026: »Anno 117« als bestes deutsches Spiel ausgezeichnet",
-     "url": "https://www.spiegel.de/netzwelt/games/deutscher-entwicklerpreis-2026-anno-117-als-bestes-deutsches-spiel-ausgezeichnet-a-3ba24a6b-2c60-402d-a9e6-66212cb2b758#ref=rss",
-     "date": "2026-12-08T21:36:00.000Z",
-     "text": "Mit Aufbaustrategie im Römischen Reich gewinnt Ubisoft Mainz beim Deutschen Entwicklerpreis. Die meisten Auszeichnungen aber sahnt ein Ex-Praktikant genau dieses Studios ab."
     }
    ]
   },
@@ -1221,6 +1010,12 @@
    "focus": "Nur Meldungen mit KI-Bezug",
    "ok": true,
    "items": [
+    {
+     "title": "EU-Notifizierungsverfahren: Telekom kritisiert unbegr�ndete Sicherheitseinstufung von ...",
+     "url": "https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html",
+     "date": "2026-12-10T17:52:01.000Z",
+     "text": "Erstmals sind Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur �ffentlich geworden. ( Telekom , Huawei )"
+    },
     {
      "title": "Anzeige: Mit KI bestehende Software ohne Programmierung nachbauen",
      "url": "https://www.golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html",
@@ -1394,12 +1189,6 @@
      "url": "https://www.golem.de/news/projekt-nyx-anduril-soll-wingman-drohnen-fuer-britische-apaches-bauen-2612-216216.html",
      "date": "2026-12-10T10:37:02.000Z",
      "text": "Das US-R�stungsunternehmen Anduril soll im britischen Projekt Nyx unbemannte Begleiter f�r Apache-Kampfhubschrauber entwickeln. ( Drohne , Politik )"
-    },
-    {
-     "title": "Mel Brooks: Trailer von Spaceballs 2 macht sich �ber Dune, Marvel und Avatar lustig",
-     "url": "https://www.golem.de/news/mel-brooks-trailer-von-spaceballs-2-macht-sich-ueber-dune-marvel-und-avatar-lustig-2612-216218.html",
-     "date": "2026-12-10T10:24:02.000Z",
-     "text": "Mel Brooks selbst ist im kommenden Spaceballs: The New One zu sehen. Und Lord Helmchen fliegt in einem penisf�rmigen Raumschiff durchs All. ( Star Wars , DIY - Do it yourself )"
     }
    ]
   },
@@ -1409,8 +1198,14 @@
    "ok": true,
    "items": [
     {
-     "title": "Finanzierungsprobleme: Nscale stoppt Bauarbeiten von KI-Rechenzentrum für Anthropic",
-     "url": "https://www.handelsblatt.com/technik/it-internet/finanzierungsprobleme-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html",
+     "title": "Nvidia: Huang sagt US-Kongress schärfere Ausfuhr-Kontrollen von KI-Chips zu",
+     "url": "https://www.handelsblatt.com/technik/ki/nvidia-huang-sagt-us-kongress-schaerfere-ausfuhr-kontrollen-von-ki-chips-zu/100276906.html",
+     "date": "2026-12-10T20:59:24.000Z",
+     "text": "Cloud-Anbieter sollen Nvidia ihre Kunden offenlegen. Huang räumt ein, dass er die Sicherheitsrisiken seiner Affäre falsch eingeschätzt habe."
+    },
+    {
+     "title": "Finanzierung: Nscale stoppt Bauarbeiten von KI-Rechenzentrum für Anthropic",
+     "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html",
      "date": "2026-12-10T17:40:53.000Z",
      "text": "Der Infrastruktur-Anbieter Nscale setzt den Bau eines milliardenschweren Rechenzentrums in den USA vorerst aus. Verzögerungen bei einer Finanzierungszusage von Nvidia verschärfen die Krise."
     },
@@ -1497,18 +1292,6 @@
      "url": "https://www.handelsblatt.com/technik/it-internet/nvidia-megaspeed-ermoeglicht-us-ermittlern-zufolge-chip-schmuggel/100276248.html",
      "date": "2026-12-09T07:13:44.000Z",
      "text": "Dem Unternehmen wird vom US-Justizministerium vorgeworfen, unter Exportkontrollen stehende Technologie nach China umzuleiten. Dabei geht es insbesondere um die Chips eines Unternehmens."
-    },
-    {
-     "title": "Künstliche Intelligenz: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
-     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
-     "date": "2026-12-09T00:02:55.000Z",
-     "text": "Die Beschränkungen gelten selbst für geprüfte IT-Sicherheitsexperten. Sie erfassen auch Forschung an Verfahren, die vor Angriffen mit Quantencomputern schützen sollen."
-    },
-    {
-     "title": "Cybersicherheit: Anthropic schränkt KI-Nutzung zum Knacken von Verschlüsselungen ein",
-     "url": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-anthropic-schraenkt-ki-nutzung-zum-knacken-von-verschluesselungen-ein/100276153.html",
-     "date": "2026-12-08T19:52:32.000Z",
-     "text": "Der KI-Entwickler Anthropic verschärft seine Schutzmaßnahmen. Seine Modelle Claude dürfen nicht mehr zum Entwickeln von Methoden gegen Verschlüsselungen dienen."
     }
    ]
   },
@@ -1528,20 +1311,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
      "date": "2026-12-09T22:32:08.000Z",
      "text": "Trump meets with AI advisers, corporate executives about AI-powered hacks Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "French startup Alatyr targets first data centre in space by 2030 - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5",
-     "date": "2026-12-09T03:37:58.000Z",
-     "text": "French startup Alatyr targets first data centre in space by 2030 Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "COMMENTARY: AI meets its match. The rising cost of money - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmpXOWlwN21jbFlHcVA4ckhZTlRqUktpOXBHekpGYkRrRS1VbnJLZVVWNFMtT1F5UUR3RlFEREQtSFpQVWY3QzM0ZFNYaFExVGk1bTFpV0lTeVlUSlpibGQ3M0JlNFdFSmM4OGFhZDV0c3d2bnU2MWIxZU9zU2o1UVF6bmxSN3hoS2xuYUNDdzV6YlNBOXhlV0pUMW9Ob0ZYUWYwRDY4VFM?oc=5",
-     "date": "2026-12-08T23:30:30.000Z",
-     "text": "COMMENTARY: AI meets its match. The rising cost of money Reuters",
      "via": "Reuters"
     },
     {
@@ -1566,13 +1335,6 @@
      "via": "Reuters"
     },
     {
-     "title": "UK plans to extend online safety law to standalone AI chatbots - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc?oc=5",
-     "date": "2026-12-08T19:25:22.000Z",
-     "text": "UK plans to extend online safety law to standalone AI chatbots Reuters",
-     "via": "Reuters"
-    },
-    {
      "title": "Indian central bank panel proposes framework to prepare financial sector for quantum threats - Reuters",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVktOWR5cHNlNnN0aDR0TEREQVNQWmIxbXJUT1RqZGRRTkZYTkpVNDRBREdHSzQ4U3NZOVdNa0VOV1AxRGxicm5YajFYZ052ZU0xUGczU1A3T2tzT1NhcXktTWJUcEo3U0NndjNqVVVkYkxQZUdVWldCS1ozOVd4ZVV5eGJiYlJ6bnZ3bElFUThIVXBublBjSHlLeFVQUEhCMlFvenRxSm9VdHRlT3hMU3E0WlRPNnhIRWdmcUJxemVCMTlzdWo4M2R3?oc=5",
      "date": "2026-12-09T08:22:48.000Z",
@@ -1594,24 +1356,10 @@
      "via": "Reuters"
     },
     {
-     "title": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5",
-     "date": "2026-12-08T21:13:43.000Z",
-     "text": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet Reuters",
-     "via": "Reuters"
-    },
-    {
      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand - Reuters",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
      "date": "2026-12-10T05:57:43.000Z",
      "text": "TSMC's November revenue jumps 63.5% y/y on AI demand Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
-     "date": "2026-12-10T16:15:48.000Z",
-     "text": "Getty Images loses appeal in UK copyright lawsuit over AI image generator Reuters",
      "via": "Reuters"
     },
     {
@@ -1636,10 +1384,17 @@
      "via": "Reuters"
     },
     {
-     "title": "Mexico central bank warns of trade uncertainty, rising financial-market stress - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbzM0bm1aU1djbWlvSlZiVTY4bGJ2dmkxZ21fcEVjX0xsRlNvRUtPZ0Y3RExROXNoXzZvd2NDRG5TakNqU204cVNTa0RWdDNBVlI5NnJXd1BVcWwtTEw5dEhVOFBjeFJJcHAxWkFod0g3LWRlbUppZTlWanQ5NkxBS0xaakdxWE4zQlVSZGUxLWdHbEZxRUFkN092NnZockE3dGhnRndnaXNuU1hkcE1HcUY1OGNFa3BZLXRxUFRQdUZQSVk?oc=5",
-     "date": "2026-12-09T22:22:25.000Z",
-     "text": "Mexico central bank warns of trade uncertainty, rising financial-market stress Reuters",
+     "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
+     "date": "2026-12-10T23:29:06.000Z",
+     "text": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
+     "date": "2026-12-10T16:15:48.000Z",
+     "text": "Getty Images loses appeal in UK copyright lawsuit over AI image generator Reuters",
      "via": "Reuters"
     },
     {
@@ -1659,8 +1414,15 @@
     {
      "title": "Rogo hits $3.75 billion valuation on strong demand from Wall Street banks - Reuters",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGRfWUg2UVNnNDN5Nm5uTTBZTVV2dWowSElrTV9LUDNJUW5sd1ZxRmtERURfcWtUdHpoRHRmeldnNUZFZEYyZXBOTzNxUXh6M21ZTWxUUVZXNW1OSlI0LW5oRzhZTTNmbEtLQmFsY3R3Vms2cEFFUHhUcC1KN2NyX3QyLTVBcFpMUVQ5VlhpMDdJNVdCdlJqbEFYSW1wcGx3cGdSNk9CSlVwdGhRTFBvb051VnFmbGM5dXBN?oc=5",
-     "date": "2026-12-10T12:09:43.000Z",
+     "date": "2026-12-10T18:15:00.000Z",
      "text": "Rogo hits $3.75 billion valuation on strong demand from Wall Street banks Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+     "date": "2026-12-10T21:16:46.000Z",
+     "text": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown Reuters",
      "via": "Reuters"
     },
     {
@@ -1673,7 +1435,7 @@
     {
      "title": "Britain to boost offensive cyber capabilities with £2.5 billion investment - Reuters",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZzJ3ZlZRUmNHNjRNTnB5QjNqX19wMThIamF6UDRQZHI2M0JubVBrOVl0NmpJcmpMbERJUTI0RVdJc1dnWkhyLTlRZU9qZmxzeVMwMWdwbDQ4N1lCbC10TTJ6M2l2V0lWdnYzLWUtUVBlZUVJR2p5VFp0VzFrRGp2ZHlDQ0Rxb0ZmQVpaWFZ2NWtWM29JbXNSWVp6VDU2MmhVMmh6dFp6Qkt5YnozcUlneTkxVk55MzN1Ty1JWWFLOA?oc=5",
-     "date": "2026-12-09T06:10:39.000Z",
+     "date": "2026-12-09T06:08:00.000Z",
      "text": "Britain to boost offensive cyber capabilities with £2.5 billion investment Reuters",
      "via": "Reuters"
     },
@@ -1699,20 +1461,6 @@
      "via": "Reuters"
     },
     {
-     "title": "Australia calls for global response to wave of AI-fuelled hacks - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDI0cXA2cVBhSXNFT3JIYzZhM1NJNnpra2piTDlaa2dVNEJDaEh6X25QLW5BTWxKM2NIY05ua2ZqZGtvZUt0aEtRV3ExRy03U2lpLXJFREJVVlI3SEtBUDBHcUFFSkxHUEVRb1BJTVJqREpsOEU4bV9SMGlhTUpEZEJEQXpqVGprQVRubmUyMXVVV1ZEV2VWQWdTeW9iN0VFNHl2OWRZUEtEUVk0?oc=5",
-     "date": "2026-12-10T10:14:12.000Z",
-     "text": "Australia calls for global response to wave of AI-fuelled hacks Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjc5QjNzX1Z0cDNmREtPa3FNQU1KaF9RSVhqSzAxQURUUUFVc19YSHhIc2Z3RHVvY05BRWVrVFpXZ2I0SkZUSFV0TkRKRXAzMFBXN0VONGI0azZLd05MM3JmWmt3akJfOXFEcHc5MENWTHVJaTN2MTBXWkY1YnV2ZU5qRlM0TlNvVFNoYWNsN1pvYXNOV2pYTEwzXzQxSUltVmlsUXZYb2VLdXdYRm9LYnZXTEJwUHNadzRZ?oc=5",
-     "date": "2026-12-08T18:02:54.000Z",
-     "text": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO Reuters",
-     "via": "Reuters"
-    },
-    {
      "title": "Asian equities see third month of foreign outflows as investors reassess AI bets - Reuters",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnltYmJtQ2lHNDlGLVJ5RVRUTWNpQ2RHbF8ycXZHZk13cDNHN3BtQ0RUMXlvZE9JZGNRTE0wWkdRNGoydkxSU0EwazNfZWdlbFlKaWwxV2tUb09ETFBlT1lkaHBteGFhY1FJbXBSLWJKODdLazN3QXRBaGhreGwwNjhjcGl3S0d5bXZKc054ckMwVlhqNkN2LXpGd2puSUtybFdBSVpSU2FmaGhBeWZ4dmwyVjJvTEFaMWJmSnlkbw?oc=5",
      "date": "2026-12-10T07:49:39.000Z",
@@ -1727,236 +1475,67 @@
      "via": "Reuters"
     },
     {
+     "title": "Australia calls for global response to wave of AI-fuelled hacks - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDI0cXA2cVBhSXNFT3JIYzZhM1NJNnpra2piTDlaa2dVNEJDaEh6X25QLW5BTWxKM2NIY05ua2ZqZGtvZUt0aEtRV3ExRy03U2lpLXJFREJVVlI3SEtBUDBHcUFFSkxHUEVRb1BJTVJqREpsOEU4bV9SMGlhTUpEZEJEQXpqVGprQVRubmUyMXVVV1ZEV2VWQWdTeW9iN0VFNHl2OWRZUEtEUVk0?oc=5",
+     "date": "2026-12-10T10:14:12.000Z",
+     "text": "Australia calls for global response to wave of AI-fuelled hacks Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Law firm cries foul over fees in $1.5 billion Anthropic settlement - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3JXSFFKTmJxdkJfX1d3NWVEencxcExjOFBEVnRVeF80TW51cGFQd1RCWWJTMnZBOTViUVRmYWRiVDBfVVZTRWpvT05aUnFxR2NGcF9uM0dlUl9kTnN3ZmtTT0s3V2c1S09QU2JiaFpFS2ZhVGdHemd0Qy1WdFktZXFFc095Qm1zRVJnRjJUcGExeVdPam9sRGo0S2RNVy1uNDNLUHFJQW1Nd0lLSjFlM2VLTXI?oc=5",
+     "date": "2026-12-10T18:32:58.000Z",
+     "text": "Law firm cries foul over fees in $1.5 billion Anthropic settlement Reuters",
+     "via": "Reuters"
+    },
+    {
      "title": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFFUX2g3S0wxUkRiSC1ZWjhMU3lCR0FlSWVFd3hSMV96TS1uQzZNcnRWR3FaaTV5TEpfRE5iVmhkVW1aQTZocUl5R2N4c2FGNl9aeUVtS0pqNWNrTk1DQUJCYW5yRUJLc0JiZHJLSHZNNmI5dmh3TkNkOXB1dVpGcUhLQ05PVXRBZjVRSWl3?oc=5",
      "date": "2026-12-10T15:12:49.000Z",
      "text": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Australia says cyberattacks threaten to deepen economic woes - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+     "date": "2026-12-10T21:45:37.000Z",
+     "text": "Australia says cyberattacks threaten to deepen economic woes Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Chinese executive charged in US Nvidia chip case says company operating normally - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5",
+     "date": "2026-12-10T15:58:30.000Z",
+     "text": "Chinese executive charged in US Nvidia chip case says company operating normally Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFZZdERHSFEzcXl3MFRpRWZJWUlQRkV5VUowaUdLWlZ3Y0xuUFB5eklaVlVxWUJtUXM1MV9NNkdwNmFhWXVleHR4UUh1bm8tX1owajlkd2pUaGE5OHVpWXNicmlKbDNNVU9mSVlYQ0JYOHdsRV90cHJGNmpqczBpb0laamRGYk5iMmZiSWo4cWJZZmkta25IQVlmNG01RVdJUEVGUms0WFB0MUpVMVhMdC1neDJFSEJwRzRyN3o0S0l0QkhKNkJrRQ?oc=5",
+     "date": "2026-12-10T17:40:21.000Z",
+     "text": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals Reuters",
      "via": "Reuters"
     }
    ]
   },
   {
    "name": "KI-Sicherheit & Regulierung (Google News)",
-   "focus": "Aufrufe, Gesetzentwürfe, Prüfpflichten, Vorfälle; Primärquelle bevorzugen",
-   "ok": true,
-   "items": [
-    {
-     "title": "Britain publishes draft AI safety standards before G20 talks - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTdaYjg0TWxDaklySDNNOE1HZXV1amNfd0t3NXJyMzdTUGk2WDFuRGd3RHNuZkl0dEkxTDlpZHVfWkNuMUlXME1HeC1TVkhDNVdLY1I2Z0dTODVsX010V21ZUnQwZVlWVEozYlgweUJSSURIZmRTYm9TT0pQaUxTWk5NYmVDeENoWEVMV3lDV2ZPQWVZS3NwWDRzVnRqTGxKMjIwUQ?oc=5",
-     "date": "2026-12-10T15:16:36.000Z",
-     "text": "Britain publishes draft AI safety standards before G20 talks Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work? - Tech Policy Press",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX0l5U2FfR0Nwc29GT3F0VlhOcXQ5SmJqcDcxTzA3SkNCTGJOa2dJS3ozbi1mano2N04wcGI5NTBQZUhzYktZQ0Y2eUZqRDR0d29TS1hMbXl0ZWlJUmg2T3VQQXE2bDNReFRWWUVLR1FMNGxkV0tvTUV1OThkUENnM2lDS1BiOW9rak5MV2ViX1dFckROdHVZMWJZN3Z2RUhEREU0?oc=5",
-     "date": "2026-12-10T14:56:26.000Z",
-     "text": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work? Tech Policy Press",
-     "via": "Tech Policy Press"
-    },
-    {
-     "title": "Strict liability and mandatory insurance for AI developers could improve AI safety - Brookings",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1FPN2hCT3NYUFJZQTJsNVIyNE0xeTFGX3FjbGUxQWNEcE10QzJLcllkT08ySkh3aGRORmQzbzFoQU9sZXdpY2Z4U1ZST3RFWHh4MlhXTU80R3hzbGJBQVYtam5XQzhhLVFuWmQybVBrbThHUnZWSGgyVFhVVnhCSUVYZ2NMSFZ3ejRfLU1yNFd2WG4yM2x4QWN6NHhJaVdiNlhzUG8zQ0NBRFQya1ZWMlF5TWpSZXlmU3c?oc=5",
-     "date": "2026-12-09T20:21:14.000Z",
-     "text": "Strict liability and mandatory insurance for AI developers could improve AI safety Brookings",
-     "via": "Brookings"
-    },
-    {
-     "title": "EC-Council’s New Framework Offers AI Regulation with Human Oversight - www.entrepreneur.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGRlbW9SODJ3dXZBckVYNnpFdTZFVm9HVUs3UFdJZzNEc1NnSU0xOFUtclRoLUQxVGstME54YlhPY20za1VIYXlnNHRHVDVmZHlrQTdPVWxGenNpT01pemtTeV9WN2t4dDlpaXVNeE1yQTlfYWFhM09mOVhMeWtFeXRiSGtfRkh2MThTNDVqY0I2VTQzYzJxNmhQbVQzdmtIbTNFSS1mUlQ4Mm9xUmNSaFZ2Sm43UQ?oc=5",
-     "date": "2026-12-10T13:08:00.000Z",
-     "text": "EC-Council’s New Framework Offers AI Regulation with Human Oversight www.entrepreneur.com",
-     "via": "www.entrepreneur.com"
-    },
-    {
-     "title": "Microsoft Asks Congress For An AI Safety Law That Favors The AI Leaders - Forbes",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2Vmb2djeDRKaXljdmd1OTBGVjdQckxoelhkMWhiQS1UOWlUT3h0cERXelZLbjJZQ3N3Nmdva0NTeVhDaXlqUDJsbXRzTU93emd5ZEF3dzUzZkxhU1ZuM0pYcTBmZEJZV3RibW03Y21zTy1kYmhIWGRyTjhxRmhtUmxJR1VCVVRuVHp6WTQyM0xWQ3pkTzdjUnBfYmI2eWdQZnFVQXJUaURnRklZV0ZRbG1aazVPdnhRZUVrbnl3ZFk?oc=5",
-     "date": "2026-12-10T13:28:57.000Z",
-     "text": "Microsoft Asks Congress For An AI Safety Law That Favors The AI Leaders Forbes",
-     "via": "Forbes"
-    },
-    {
-     "title": "Britain publishes draft AI safety standards before G20 talks - Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZXNfZktqOVJXczItOGVROFR1Unl3Q2pVMWJiMDdIakNIazRVXzhtUlJuWE1VaExHLThXdlZHLWlRQ3p6U09CZ1ZkN0w4bGI4MmxWZkQySUF1ekIyT0xRckZkRDVIUktyWXpvRHlpNmRfS2EwLWx6dVMzbkt1UXRLNFZDdWVtMEpuNGc?oc=5",
-     "date": "2026-12-10T14:21:37.000Z",
-     "text": "Britain publishes draft AI safety standards before G20 talks Yahoo Finance UK",
-     "via": "Yahoo Finance UK"
-    },
-    {
-     "title": "Dario Amodei AI Safety Laws: 60-90 Day Wait Plan - shattered.io",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVdIMXhaTzYxc3pxM2FibDZrOE93dHZ2eWFKbDg3SHlUNkR0Y213NjZZTG9IcTh2enhhTjh4Z0oxekU4M1U1MTZpODlKV0l5QnFLVGNlZzRKNl9JT2RYWnYxWXgyNHR4MU9wMkE5UGZpYUFROUMyNnh5SlNxZUlaRGFTUzloaUtRSW5kbmhUYw?oc=5",
-     "date": "2026-12-10T14:45:23.000Z",
-     "text": "Dario Amodei AI Safety Laws: 60-90 Day Wait Plan shattered.io",
-     "via": "shattered.io"
-    },
-    {
-     "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff - SiliconANGLE",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZEV0OE9zWktOdUZVdmxkVUI5ckg4Z3ItNHBMd1p0SUZKTFVTelZsd19YTmk4YUZTXzIwQWsyYUpVQlhsTVktcmVkRElsYnpGcjhsX2xzNGU1YU5leWxDOXV3MDRCRG1oU2dyd0JQZDRVbFlyNzVqc1ZCWk5YY2JDRGo5cjc1XzRVNWhpWWUxckZJWjgxTE5Cd0dBYU5aeGE0ZmpzdHpibUx0NVQ2MFRKXzZnRW9yUVcyV3U5NXFsbTA3bVMxRHhaWEh4Z0Vud1BMVzFzRUZOOWgtNHk4X3YxVllTcw?oc=5",
-     "date": "2026-12-10T03:42:00.000Z",
-     "text": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff SiliconANGLE",
-     "via": "SiliconANGLE"
-    },
-    {
-     "title": "Bill Gates meets with lawmakers as AI safety concerns remain in focus - kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORWNoS1hnd3loRzdGWVdqRFBVNkxKZWdWUzh3ZVE2WlZRd2tUUDVKMEFmVTdQNFpmU1J4b1k5N3JKMVdDeXJoLW5QYXN4cUVwQUZyNWw5aGF5SHNCajNKRWhHQjNWRFM3SlM4VjFSUmxQS0pTbnR5eWR5ZTEtcVh1UEd2X2k2VmRjek1zOFV2WnM4UnczUUNSNWtteHFIUGJndnU3cE5xZmowM0wtLUFFRUFjSGNlQWROa2MtaUNCM0NLY3FGTXpNZlU0NWI5cFEyRV9zRjRyT05rRnJFdVE4Q0pGSmRmOENzX0NDSQ?oc=5",
-     "date": "2026-12-10T12:49:20.000Z",
-     "text": "Bill Gates meets with lawmakers as AI safety concerns remain in focus kens5.com",
-     "via": "kens5.com"
-    },
-    {
-     "title": "The Hackers Proving That AI-Safety Guardrails Are a Joke - The Atlantic",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlFVVmo0UmdtamRqWTJpTy1GbnBObUc2VFpXcGdwN3pTVTV2d1FOVHVNWmh5VzY2Zjl5bkdQTU5nV3hraFNST3laUEctSEZMSVZydzlVUXhmVTl5N29RcnpzN1VSMW8wb0xuRzB5MjFxOWN1S3RWN0ZxWXMzTFlUZXhvQkQ?oc=5",
-     "date": "2026-12-09T20:00:45.000Z",
-     "text": "The Hackers Proving That AI-Safety Guardrails Are a Joke The Atlantic",
-     "via": "The Atlantic"
-    },
-    {
-     "title": "Magic lays off a third of staff and rejects a $10 billion valuation in a major AI safety pivot - Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHU5cHFiWDJkTzN6X0kya1pNWW1fMUtNenF3ZFgwa196TVlzUVA0OWVreXhjRVF2UTlVZlpYelYxSjdaTHZRMURwWFdPVnJETGk3R09yNUdQWWVmQ284blkwdlVNSWgyWTQtYUNOeWtaR0FIdlRFUEdwV2JCMDNLQzVR?oc=5",
-     "date": "2026-12-10T01:12:00.000Z",
-     "text": "Magic lays off a third of staff and rejects a $10 billion valuation in a major AI safety pivot Business Insider",
-     "via": "Business Insider"
-    },
-    {
-     "title": "AI regulation tops early agenda in Sacramento - cbs8.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVRoLXlrWk92VDl6bWIzR0IwYjNEcXE0QTRFZXR5dmc5SnJHMWdReHdUUTJuQ3lZNnhhNXBnVm1HdFlFVjBpQmlpNFdFeTBiNXl2bFI1VzJ5QmJwd2RoTXYwc2Z4eHlQNFRwUjBuVTg0anhIVU9XRUY2OVByeTJNTWZybEVFc2M3NUZGMml2dGw5NXVOMnJKbFg0Mi1zY3NsdGpfNzRlRzNfQlpSTW1PdVJZUnF3OEstd0NRVDVvU1doUkVTUmQwQmhvd05QNjhP?oc=5",
-     "date": "2026-12-10T02:29:00.000Z",
-     "text": "AI regulation tops early agenda in Sacramento cbs8.com",
-     "via": "cbs8.com"
-    },
-    {
-     "title": "California state lawmakers introduce 2027 AI safety bills - IAPP",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTVlZQ2RYVTFLdFNYQkpJejJXcWxVSV9YR3pFLWlaNk96S05vallrXzNoMlBrSmZLOWFLUHVCcnV0WkVaTWk5amZsa19IVEdpNnVtTHphV1ZNS0NMLWY2Wk1QdTBYaHBuVmRRZ2I2NjA4bzJ5N2pscUxKNUJXLXV3OVc2RzRqekJK?oc=5",
-     "date": "2026-12-08T18:34:45.000Z",
-     "text": "California state lawmakers introduce 2027 AI safety bills IAPP",
-     "via": "IAPP"
-    },
-    {
-     "title": "Britain publishes draft AI safety standards ahead of G20 talks - TradingView",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR0xSd0xaZ2x2cjlRbWY5QjQwTFNYTXc0aE5MSkczYWloWnQ1N0poM2lBdUc1anRWS1ZhVWFaQUl0RlJxMU1CWDFzSEhEc2w2Uk51eDNtR3N3Y0d1NERCSFVacVVOM0dzc052R282dGZncEE4cTYxTWNCa1ZQRjNkdzFCMGpxZDhJODc3ckYyaGt2bnRBbXc2YkVSMTZqYUpnRGVIS0F1eHJfeWlKcUI1SzRQTHpITUpNS0JYU3BjZGNfLTA4b3J0QmstU3Y?oc=5",
-     "date": "2026-12-10T13:59:44.000Z",
-     "text": "Britain publishes draft AI safety standards ahead of G20 talks TradingView",
-     "via": "TradingView"
-    },
-    {
-     "title": "Microsoft’s AI safety framework treats AI agents as insider risks - Help Net Security",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlVaUjRWU2x1aEQ3VmJtM016WWdGQlRRX2NFcjI4cElQeERuWFRfcDZ4SkVxT2dZRS1zNHdnX3BGUVBfOUxsQU1ESHVRRnU4dkZQRWd2MlpQQUJuNTk0a2pFWjNDcF9RWDZkMW42Z2E2X1d0RE93azdiOVVfd1NxaGpTcHNoUEJjTjkw?oc=5",
-     "date": "2026-12-09T07:30:53.000Z",
-     "text": "Microsoft’s AI safety framework treats AI agents as insider risks Help Net Security",
-     "via": "Help Net Security"
-    },
-    {
-     "title": "November 2026 – EU climate resilience proposals, UK deforestation regulation consultation, Australia’s AI safety legislation - S&P Global",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEY0REJQMmN5VHgyOU5saEt2Si1LX2ZiXzhxQWRoSkFFZF9rX1R2WWFIeTQyNGQ5WGVGMjZKZGxlWHBIdWR4V2V5UUpKNnN5a3JsVFRtOHNyajRwWWF5ejJxT2x1V0FaYTl1M2RscnJCVVNpc2dCRENtQ1B3eWVqd2hXTHFIWE92akE?oc=5",
-     "date": "2026-12-10T11:02:40.000Z",
-     "text": "November 2026 – EU climate resilience proposals, UK deforestation regulation consultation, Australia’s AI safety legislation S&P Global",
-     "via": "S&P Global"
-    },
-    {
-     "title": "Microsoft urges AI safety laws as oversight risks grow - Hürriyet Daily News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0h5UzNRQS0xRURDYjVjMUZTbUFVbUJIRTRNeHdDMFZHYjR5Zk1KS1VscnpjMFpOUzYxZ28tSS12aHhaRXJRalVlYkk5Y1QwN0JMUGwycjJ1bk9SRmRQbEpJNkdISTFpZjBOdHBtUUI2dWZJbE0xT1EwRkVHV1otaWFyNS1HTndZbmVMSEtWWGNySTZaMDhLQk8zMA?oc=5",
-     "date": "2026-12-10T02:55:26.000Z",
-     "text": "Microsoft urges AI safety laws as oversight risks grow Hürriyet Daily News",
-     "via": "Hürriyet Daily News"
-    },
-    {
-     "title": "Microsoft Lays Out AI Safety Guidelines and Warns That Agents Are Now Able to Communicate with Each Other in a Language Humans Can’t Understand - The FPS Review",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMV9GVmhxTzBhSThqbzl4cG5SVXNsdGRUbGtZcTZzekJlSm5kR3dqWjc5Z0N6dTJ5RUFZOWFGOWZwcHVoZlVYT3FLYWZnLVVrWTcyaXVWTnR0NTR2dnB5MnUwUW5Gd0VadThUNnd6LWNCTFNobnpqNGdWWnlKUllJODN1NDdMeHRLU05hTzNhVEJzcHI4Q3JjSHJzdUVZZmV5RWZCMGw2dmQ3WmNlS0lUQlltTkpsNHIyUXFYanlPVHNNS1MwcFlrMXZiaE13ZGExRE1xMDBYcjM4bVp1dmNveE1MYm5zUGJtNmdVd3RmdjdGaVQzZHc4NHhXU2hQWkc3cm9ocFRfVEswSkl3enNqRg?oc=5",
-     "date": "2026-12-10T12:47:23.000Z",
-     "text": "Microsoft Lays Out AI Safety Guidelines and Warns That Agents Are Now Able to Communicate with Each Other in a Language Humans Can’t Understand The FPS Review",
-     "via": "The FPS Review"
-    },
-    {
-     "title": "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation - Fierce Healthcare",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQclhRaS1HcEc0c0ZEM2lYNFhmNENzMnNOVDQ2eEFWNXpjeEpfSHhETjdfejBkNUhUTUJmNl9SV1BYNDJYaGtPMW9oNHFTR0RFTFdwZmZud0pLTUhWaGtKd0tPT1pMOUNSN1gyRkhxZ1FqM0NCcVZtSDlLLWpQdWpnY19XamJlYTNyT2hzcENIdjJHX0tyMjg0TW5QajRjMS1vdjdZY2l3NExLcEVPSmcxdG42SWpBN3pvR25ibWMwNXc?oc=5",
-     "date": "2026-12-08T20:00:00.000Z",
-     "text": "Microsoft’s Brad Smith says ‘AI safety can’t wait,’ urges federal regulation Fierce Healthcare",
-     "via": "Fierce Healthcare"
-    },
-    {
-     "title": "UK drives global conversation on AI safety as AISI sets out best practice - GOV.UK",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG12WF9NR3hvQ2EtR1dFYnVEX2JDd2J6VzZCelhBTTRzY0p3M1FnQ0x6dzRYT1dGNnljcHc1bDJLZ1YtWHJuWEJ0VzhMOWNOTDkzMmRDTjRfR1NTeFdjRWFKZTA2QjRYdmFsYmhLdTRnX3BoeF81TmJSdDE5VzRjc29MUTFFelpkMlk3bmVJcktEZWxySlpNdzh2T24yOXV4V2ZrTXpZdWpuSEtn?oc=5",
-     "date": "2026-12-10T13:59:31.000Z",
-     "text": "UK drives global conversation on AI safety as AISI sets out best practice GOV.UK",
-     "via": "GOV.UK"
-    },
-    {
-     "title": "Dario Amodei named Time's Person of the Year as AI safety concerns mount - Ynetnews",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cjl3UENuVWVIODJqUF9RLUZNVFhJblNDSVlVaGhGTFBSNXpuTzBOeG92NUY0c2RIT1VsOE83T05GV19aZTY2NHc2RWZZVFZScndhZGREWjBldS1JaWNaNVprdFh4NkNDNzhVTQ?oc=5",
-     "date": "2026-12-10T17:38:21.000Z",
-     "text": "Dario Amodei named Time's Person of the Year as AI safety concerns mount Ynetnews",
-     "via": "Ynetnews"
-    },
-    {
-     "title": "UN human rights chief urges AI regulation amid growing risk concerns - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5",
-     "date": "2026-12-09T09:44:41.000Z",
-     "text": "UN human rights chief urges AI regulation amid growing risk concerns Reuters",
-     "via": "Reuters"
-    },
-    {
-     "title": "Microsoft Calls for Greater AI Safety Regulations - Security Magazine",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1k1MWxpaFdzdS1pcFNJTWJpaElpNG1aSWNOMG5mZzJnSUhoRTR3aWRkU2JQYnFaV3NyU1gtUTZzVktjUXpnMC1tNHA1dVRVZzRoTkJWVEJCaHdFSC1yTlljU1BFWEMwQklPbzMxakl6Z0k0N3IwQjRJaWpQTFJScEJ5aUd5NjBhc3lDZG1PQkVtUzB1Mm1yTVptZVZfNGM?oc=5",
-     "date": "2026-12-09T16:00:00.000Z",
-     "text": "Microsoft Calls for Greater AI Safety Regulations Security Magazine",
-     "via": "Security Magazine"
-    },
-    {
-     "title": "Microsoft’s AI Safety Proposal: Implications for Data Centers - Data Center Frontier",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3NQZnllTzdrdDRsSWhKd2ZXWFNveTE0MldCeWotZGFRNmJlTHYtV0RHT0sweGE4MzJ4cUdoNTdCM0NERUkwYnVBWENJd1o1cndjT24wTk9OdTBDMkxPZm9NR0VETVFHT3RXbVp6UFk4a2lwSnhrSWg4RE45b3JjbWR0clFEdGRzeF9KUlJFN054ZFREdXBIOEctNF9sRlJnTnB1S2xUSGIyTUhRSFpneHpDLXlicXVWa3c3Z0stSVZvUFVxWGRWb2lR?oc=5",
-     "date": "2026-12-09T15:38:30.000Z",
-     "text": "Microsoft’s AI Safety Proposal: Implications for Data Centers Data Center Frontier",
-     "via": "Data Center Frontier"
-    },
-    {
-     "title": "Microsoft president calls for AI regulation: ‘We should not wait’ - Route Fifty",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd3RtWGZHU3l5YUd3S0RDZnd6UUZ1QzR1SzNZZVFKM25GdUdvaG9CWVJZMFJHQ1pPUktqWGZVQklUYUxjMkVabFNWekJaU3hmMFpkclQ2Yk1qei1oVG9Hb2lvcnZuMnZic2twazRtMHJwbDVrZXhxUkNnRk01MlFyVmVKaGY4UlFfNzlsR0EyMFI3OG9ZZ1dJNjc4S0lTcXljUjRvWFpfYTBmTndNT1hHdjEzZ2VNeG9ad09zU3JZMnVqTXM2b1MxeDhpaTJjRE81ZHJ4bWJ4Ny1lbHd6ZFdodGI1WQ?oc=5",
-     "date": "2026-12-09T16:00:00.000Z",
-     "text": "Microsoft president calls for AI regulation: ‘We should not wait’ Route Fifty",
-     "via": "Route Fifty"
-    },
-    {
-     "title": "Axios Live: Sen. Elissa Slotkin pushes for immediate congressional action on AI safety - Axios",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS1NkZlhxdmZwVk1nV3g4bWJMRldSUjdIUjJaRDY3X0d5Ulg3Q1otSXYwZzVGbjlaOWJIMl9TQkgwTWZ5STJTVmdVemcyemtQSnk3NkVsT205c0UtbDJZWTFVUUREZlpxUHlmTWU1SXBEU2J5MG1KT1ZGVFFEVTF0NElicUk1R191ZTB2bl9RdkpoY2RLS2VZMHRzaVVDSnZ0dXZQd1R0S21Fb2VRdzQ4ejNfdzZhQV9m?oc=5",
-     "date": "2026-12-09T16:00:19.000Z",
-     "text": "Axios Live: Sen. Elissa Slotkin pushes for immediate congressional action on AI safety Axios",
-     "via": "Axios"
-    },
-    {
-     "title": "Microsoft President Joins Industry Calls for AI Safety Guardrails and Urges 'Legal Limits' - Broadband Breakfast",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1d1NUNWR2hsZml3NWpnSTI4WXBhcVJ6UFNIZFNqYUdSNXd5TUwxNWN5dlkxSXlyVkViVmVPSDJDX3JzaWlFVlAxT2NwZXRpNE1ObGljMkxRN3ptT0pMMzZjdV8xVEdTekJZTVJURVNzdWZQSXRjN1RPMWFiUmkwMHZKMnRETTJUcllIZjZWbEFoMl9nMVltbU5ySnc5RVFaMVJfckFSTXhjSTNzNVEtWmVOa09OTmR0NTBjOQ?oc=5",
-     "date": "2026-12-09T00:25:46.000Z",
-     "text": "Microsoft President Joins Industry Calls for AI Safety Guardrails and Urges 'Legal Limits' Broadband Breakfast",
-     "via": "Broadband Breakfast"
-    },
-    {
-     "title": "Microsoft's AI Regulation Push Faces Practical Hurdles - BankInfoSecurity",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTEZ0Mnk5Y3RvR1BKWDFCU0xrcWNYY09WUms3V2cycUdLLXh6ZjlXSmpJV3h1cC1ieGNSM3Fyd0dsY1pMa1pWUXJTQUhYRmNXbmZuTm9ZUG9OdDFMaTVnTk9XMndBWHAxM1FkTlRfa3ZtdE9HMU1QWXdmM1V3anZDb1ZzczNsMjBHREtUa0dqQUxaUkowZl9BS1V3?oc=5",
-     "date": "2026-12-09T22:47:05.000Z",
-     "text": "Microsoft's AI Regulation Push Faces Practical Hurdles BankInfoSecurity",
-     "via": "BankInfoSecurity"
-    },
-    {
-     "title": "Support for an assault weapons ban, AI regulation, and more: December 4-7, 2026 Economist / YouGov Poll - YouGov",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDFDX0UtMEk1WFJ1YzhnS2ozTWNMZWJlU3EwLU5Ic2trdGFnd0QyM0xoZjFXOVYtaGNfYjBGbXJha3NLY2R4dUVNLVQ3WE1XbzdKUW92RHhQbEJER2pxeURaQ3VVM3dUc09iSzJ1TVFvcnR3NjItM2Z2Yi1BSEVhYWVGbHQ2ZlJEX0hHbHlzaVZqb0ZWVEVmZm53aWlHWkxkQUYyMGJIc0VPOGlIMkd5eG12ano5akxNQWFVNEVsU1BGYkNPdzFjU19EajNxaFVOWFIw?oc=5",
-     "date": "2026-12-09T18:31:48.000Z",
-     "text": "Support for an assault weapons ban, AI regulation, and more: December 4-7, 2026 Economist / YouGov Poll YouGov",
-     "via": "YouGov"
-    },
-    {
-     "title": "UN rights chief renews call for tighter AI regulation - Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHpWdW5oU2ZUNDdQRnBzM0ZQdWt1bE9FZVZJakg4dDQzVEYxcUstT3JRXzBIUUt6VFczUVlXQzMzcF96TnVsM19URWZJQThoMkpJYzVHYTJGS1dRNmVSVmFKQkFIUy1jR3lVSWM4bjhURm0zYnpqTXlHWU5kal9FQXhMclR0bVRXNEVUS1hJckREczdZY2dKVFlvc2EyZWpXZnJqaUM0VdIBrAFBVV95cUxPSk9OTFkyZE5menRYN0REQnRwNm1nbmYtVEhpMDhhcnI0R3BuQTR4LVV4bENXSEVfTDl4RjJwMlRKbGpENU5NN3duTVRCMkRMOTdqNjM1WVQ5blNqc0EzY3Rvdm9HZGlQdEZZejhOVjd0VmxxNm56Y0YyVXY3eVJxY3RFMXVBbVlBc0JJYnUySEdDTWQ4UXBkbng2SjBGR0pac0k3SUd5RjJwWnR6?oc=5",
-     "date": "2026-12-09T17:00:03.000Z",
-     "text": "UN rights chief renews call for tighter AI regulation Al Jazeera",
-     "via": "Al Jazeera"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Mistral & europäische KI (Google News)",
    "focus": "Europäische KI-Anbieter",
    "ok": true,
    "items": [
+    {
+     "title": "Macron Urges Use of European AI Frontier Models for Defense - Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFuN2VLLXhhU3BYM2owWlN5d2pNcUhvU29jQ3QycjJORGNxSDMzZ1ZSM055bUZZU0FVcy1UOTNXVm9tQTdYQ3JGczhCeFdRSkhFUVNmQlVsX2Z1X1VYQkMtazNnV1d0QUhrRUZhX3lzazNoTUg0M0k3dk42eTBfT0twSjM2REpZYXdwV3JiaktLek0zX1p1Q0JfeWZMVFFOMGtDWjJkSXJGTV9uOVpJ?oc=5",
+     "date": "2026-12-10T16:05:50.000Z",
+     "text": "Macron Urges Use of European AI Frontier Models for Defense Bloomberg",
+     "via": "Bloomberg"
+    },
     {
      "title": "Mistral AI est un \"bien public européen\" derrière lequel l'Europe doit \"faire bloc\" (Macron) - TradingView",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jSXI2TG1zRzNPRTV1bjJlOHZ0a2JKMmhUNXdDaFF3TVAwRlU4MDhJTFc4Wmx6TVFoaWJmTDJ1SlpPdWF6NGpWd0hDMFlkb1JiOE81eE9la0dtUWhyWWpWVk5JSQ?oc=5",
@@ -1972,18 +1551,11 @@
      "via": "Howl.Link"
     },
     {
-     "title": "Macron Urges Use of European AI Frontier Models for Defense - Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFuN2VLLXhhU3BYM2owWlN5d2pNcUhvU29jQ3QycjJORGNxSDMzZ1ZSM055bUZZU0FVcy1UOTNXVm9tQTdYQ3JGczhCeFdRSkhFUVNmQlVsX2Z1X1VYQkMtazNnV1d0QUhrRUZhX3lzazNoTUg0M0k3dk42eTBfT0twSjM2REpZYXdwV3JiaktLek0zX1p1Q0JfeWZMVFFOMGtDWjJkSXJGTV9uOVpJ?oc=5",
-     "date": "2026-12-10T11:00:28.000Z",
-     "text": "Macron Urges Use of European AI Frontier Models for Defense Bloomberg.com",
-     "via": "Bloomberg.com"
-    },
-    {
-     "title": "Macron Calls for European Support to Fund Mistral - Brief IA",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdkFtUC1TbWlHYndrOFM4LVUxVk1Zc2w2MHdIRGJwREl6aDFFN2dsdHd3R29CYlJXX09BRnQxZFBJQ25yVjVHS3BIcG1Hd2VEV0tqcVdVNWpqMElpeEllWndmeXdnT1NtcmZxNEo5T3F6ZWg2UFJxblRhdjBsSWVrTUJKLVNSaFhMRkFvOVpjNkdBaUhP?oc=5",
-     "date": "2026-12-10T15:13:28.000Z",
-     "text": "Macron Calls for European Support to Fund Mistral Brief IA",
-     "via": "Brief IA"
+     "title": "Macron calls on Europe to jointly support Mistral AI - Serbian News Media",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VVnBxYnVtQU9aUnl6UThjS2JENWxtcG5DR3VFZ2k5V0JtaDhWcUZHX1NMeEVvcjhqUTRYMXQ3SVMyQ2s2N2RKd1FvWVZHTHFfRk1qSWVEN1NLSWNpLTAyei02WmFhekwxbEQxb1pXckFMLVpPeFRJ?oc=5",
+     "date": "2026-12-10T18:42:44.000Z",
+     "text": "Macron calls on Europe to jointly support Mistral AI Serbian News Media",
+     "via": "Serbian News Media"
     },
     {
      "title": "How TCS & Mistral Bring Physics AI to Vehicle Crash Testing - Manufacturing Digital",
@@ -1991,6 +1563,13 @@
      "date": "2026-12-09T17:28:18.000Z",
      "text": "How TCS & Mistral Bring Physics AI to Vehicle Crash Testing Manufacturing Digital",
      "via": "Manufacturing Digital"
+    },
+    {
+     "title": "Macron Calls for European Support to Fund Mistral - Brief IA",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdkFtUC1TbWlHYndrOFM4LVUxVk1Zc2w2MHdIRGJwREl6aDFFN2dsdHd3R29CYlJXX09BRnQxZFBJQ25yVjVHS3BIcG1Hd2VEV0tqcVdVNWpqMElpeEllWndmeXdnT1NtcmZxNEo5T3F6ZWg2UFJxblRhdjBsSWVrTUJKLVNSaFhMRkFvOVpjNkdBaUhP?oc=5",
+     "date": "2026-12-10T15:13:28.000Z",
+     "text": "Macron Calls for European Support to Fund Mistral Brief IA",
+     "via": "Brief IA"
     },
     {
      "title": "Emmanuel Macron calls on Europe to support Mistral AI, the “European public good” and the continent’s chance to compete with the US and China in the field of AI - Informat.ro",
@@ -2007,13 +1586,6 @@
      "via": "CRN Asia"
     },
     {
-     "title": "TCS-Mistral Crashtral partnership in auto engineering - NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3FhZ0pTMnZQY3FMMTB1Umt2ajhNTS1SX3F3NjVMVGdoZHBoTXFTYlpBRjdQdDVBeTVUdFNTTE9TZWlNWWp0VWlBY2hqakk3S2c3VnltMUhjVzhuX3U1OFRTMElIVUZUT0NjbVUtcDhfdXJnRllvandtNWpraDBjRkR6M2g4QVpC?oc=5",
-     "date": "2026-12-10T17:16:37.000Z",
-     "text": "TCS-Mistral Crashtral partnership in auto engineering NeoTeo",
-     "via": "NeoTeo"
-    },
-    {
      "title": "Open Source AI Models: 5 Labs Ship, gpt-oss Idles 16 Months - shattered.io",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMU56eWdyWWdSLWJDWjdYLWpONXRrZzJkOXE4Q1ZtVUNNRlpPTG9WRDhHWThMVzNuSDY1TGtWOEpsMGh6MDAzdWhpMk51R1FsSzR3VHVNYURQZVIzeE4waEVONVotSkNncWFDZEo0RXhxWEI3NjVvbElOaWl4ekExQ21STlZsZndIWHZiWVNzNA?oc=5",
      "date": "2026-12-10T05:18:47.000Z",
@@ -2026,6 +1598,13 @@
      "date": "2026-12-10T14:51:57.000Z",
      "text": "Macron called for military investments using AI to prepare for a \"new era of warfare\" Українські Національні Новини (УНН)",
      "via": "Українські Національні Новини (УНН)"
+    },
+    {
+     "title": "TCS-Mistral Crashtral partnership in auto engineering - NeoTeo",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3FhZ0pTMnZQY3FMMTB1Umt2ajhNTS1SX3F3NjVMVGdoZHBoTXFTYlpBRjdQdDVBeTVUdFNTTE9TZWlNWWp0VWlBY2hqakk3S2c3VnltMUhjVzhuX3U1OFRTMElIVUZUT0NjbVUtcDhfdXJnRllvandtNWpraDBjRkR6M2g4QVpC?oc=5",
+     "date": "2026-12-10T17:16:37.000Z",
+     "text": "TCS-Mistral Crashtral partnership in auto engineering NeoTeo",
+     "via": "NeoTeo"
     },
     {
      "title": "Amazon Ergo Is Now the Best Western Open-Weight Model - www.trendingtopics.eu",
@@ -2047,6 +1626,13 @@
      "date": "2026-12-10T14:26:32.000Z",
      "text": "France's Macron calls for military transformation as AI transforms warfare RFI",
      "via": "RFI"
+    },
+    {
+     "title": "Macron’s European AI defense plan, explained - NeoTeo",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05MFNDUmN0cmRsWnBxZE0xN3VQQVhaMTdQbl9nR3VGUk04cUxjWjVuR2tTY25RWndjb21mV2o4VU9sNVIzOWNyUzZ1eS1rNTJ1c2tLeWlGUVNWQ0JHazFYS2MwVFdYN2RhOTJOMHJnWHlGZWpNbkdoQlJKTVZ1QQ?oc=5",
+     "date": "2026-12-10T22:04:33.000Z",
+     "text": "Macron’s European AI defense plan, explained NeoTeo",
+     "via": "NeoTeo"
     },
     {
      "title": "TCS, Mistral Partner on Physics AI for Automotive Engineering - Machine Maker",
@@ -2084,6 +1670,20 @@
      "via": "MLQ.ai"
     },
     {
+     "title": "Macron Warns of a ‘Fifth Age of War’ and Urges Europe to Back Mistral AI - upday News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUZsTFFwVmZuZXpRYXJ1VktxU1VkbjRMTUZoLWViZFJjZGZQX19LLUY2UUQxRnRiVUlYRGN0TVNLNW5NT05admJKV0lQUjY5WGJLeFN5cmtrX2Y0VUxESmM1MjRZSjJKMWlrTFcwZ0NNbXY4MTdLb29vZ2Y1UEZqR3pzNm5IUl9NSXVsVTY1Zk9wZlduS1dMeC1lZkJkeG5PVlVtd2x3?oc=5",
+     "date": "2026-12-10T14:00:38.000Z",
+     "text": "Macron Warns of a ‘Fifth Age of War’ and Urges Europe to Back Mistral AI upday News",
+     "via": "upday News"
+    },
+    {
+     "title": "Mistral AI Urges EU-Wide AI Liability Harmonisation Before European Parliament Committee - Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ1duTFVVeTZZUXJaSDhUT19KVGUtTjU4OUlTVkhmdUVzNk5USWFfNFpCSTY4R1VJekJJQkwtZFFldWMtM1puOVJSWjF3THJKcDlROXRqUDB5UUJXZGQ3UVlCZ1lYNWo5NFV5NG9IOHZsNG11eXlnREI3OEs0Qm9Ia0FrdGN4QQ?oc=5",
+     "date": "2026-12-10T21:15:00.000Z",
+     "text": "Mistral AI Urges EU-Wide AI Liability Harmonisation Before European Parliament Committee Wisevoter",
+     "via": "Wisevoter"
+    },
+    {
      "title": "Mistral Staff Up 133% to 1,238; Leavers Went to OpenAI First - FourWeekMBA",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanpzcS1VWVAxRG9iNXpKeG42UnMxcXQxUXZHSnJFMmtBUDljOUZXSzhOSEVhSGV5clNtZU5sYkg1OUUyU0NkSjRjV1ZnaVd1c1BFODVPQmVNRFVRLUhOY1RwcUxzbzNpSWdTRGtEakluWWtSd19TUlhIcUUzRXlkWGRFRndVQnJxTG9tX193?oc=5",
      "date": "2026-12-09T13:41:17.000Z",
@@ -2096,13 +1696,6 @@
      "date": "2026-12-09T10:59:00.000Z",
      "text": "Tata Consultancy Services Develops Automotive Crash Model With Mistral's Physics AI Wisevoter",
      "via": "Wisevoter"
-    },
-    {
-     "title": "TCS rises on becoming first systems integrator to build custom solutions with Mistral’s Crash Dynamics model - Udaipur Kiran",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2dXeHFuTVJlSVo2NWhuVjZGcEJEcE1qUGxrcUtOel9mSG4xY0VrempEeW1XVE8zZG81M09RN1gxamhMaVhvcFRwMVVkN2luWXdzOEJNdndvdnVjLXRHYXkyNTR4amU0V09DdmN4aW5Camx6MkFITXJJTnBaZDkxUGJoRW40d3FlRkVCNF9XbG1wdWR5T0N6bkhrNmNiWWZMbzZaWWRWdFcxWGp6akxwakduOU1jREJ0enV4Y29xYUVwSTRjdHRLM3FweDVodw?oc=5",
-     "date": "2026-12-09T06:09:28.000Z",
-     "text": "TCS rises on becoming first systems integrator to build custom solutions with Mistral’s Crash Dynamics model Udaipur Kiran",
-     "via": "Udaipur Kiran"
     }
    ]
   }
