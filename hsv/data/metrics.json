@@ -551,6 +551,20 @@
    },
    {
     "pos": 6,
+    "id": 91,
+    "team": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "pts": 20,
+    "sp": 13,
+    "w": 5,
+    "d": 5,
+    "l": 3,
+    "g": 22,
+    "o": 25,
+    "diff": -3
+   },
+   {
+    "pos": 7,
     "id": 134,
     "team": "SV Werder Bremen",
     "short": "Bremen",
@@ -564,7 +578,7 @@
     "diff": 5
    },
    {
-    "pos": 7,
+    "pos": 8,
     "id": 198,
     "team": "SV 07 Elversberg",
     "short": "Elversberg",
@@ -576,20 +590,6 @@
     "g": 26,
     "o": 27,
     "diff": -1
-   },
-   {
-    "pos": 8,
-    "id": 91,
-    "team": "Eintracht Frankfurt",
-    "short": "Frankfurt",
-    "pts": 19,
-    "sp": 13,
-    "w": 5,
-    "d": 4,
-    "l": 4,
-    "g": 20,
-    "o": 24,
-    "diff": -4
    },
    {
     "pos": 9,
@@ -705,20 +705,6 @@
    },
    {
     "pos": 17,
-    "id": 87,
-    "team": "Borussia Mönchengladbach",
-    "short": "Gladbach",
-    "pts": 8,
-    "sp": 13,
-    "w": 2,
-    "d": 2,
-    "l": 9,
-    "g": 17,
-    "o": 32,
-    "diff": -15
-   },
-   {
-    "pos": 18,
     "id": 80,
     "team": "1. FC Union Berlin",
     "short": "Union Berlin",
@@ -730,6 +716,20 @@
     "g": 11,
     "o": 32,
     "diff": -21
+   },
+   {
+    "pos": 18,
+    "id": 87,
+    "team": "Borussia Mönchengladbach",
+    "short": "Gladbach",
+    "pts": 6,
+    "sp": 13,
+    "w": 1,
+    "d": 3,
+    "l": 9,
+    "g": 18,
+    "o": 34,
+    "diff": -16
    }
   ],
   "progress": {
@@ -1255,6 +1255,10 @@
     [
      12,
      5
+    ],
+    [
+     13,
+     6
     ]
    ],
    "91": [
@@ -1305,6 +1309,10 @@
     [
      12,
      19
+    ],
+    [
+     13,
+     20
     ]
    ],
    "95": [
@@ -1674,7 +1682,7 @@
     ]
    ]
   },
-  "fetched": "2026-12-12T17:53:25.115Z"
+  "fetched": "2026-12-12T23:18:49.301Z"
  },
- "updated": "2026-12-12T17:53:25.115Z"
+ "updated": "2026-12-12T23:18:49.301Z"
 }
