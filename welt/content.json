@@ -1,114 +1,179 @@
 {
-  "date": "2026-12-11",
-  "intro": "Israel hat nach einer knappen Abstimmung einen neuen Regierungschef, Russland beschießt Kiew mit ballistischen Raketen, und im US-Kongress wächst der Widerstand gegen den Iran-Krieg.",
+  "date": "2026-12-12",
+  "intro": "Über die Feiertage sollen in der Ukraine zweimal für drei Tage die Waffen schweigen, in Israel löst Gadi Eisenkot Benjamin Netanjahu ab, und am Golf bleibt die Lage rund um die Straße von Hormus angespannt.",
   "regionen": {
-    "Europa": "Russland greift die Ukraine weiter mit Raketen an, Selenskyj warnt vor einer Aufrüstung in Kaliningrad, und Ursula von der Leyen will 2029 aufhören.",
-    "Nahost": "In Israel löst Gadi Eisenkot Netanjahu ab, im Iran-Krieg bleibt die Lage offen, und in Saudi-Arabien gibt es Huthi-Angriffe.",
-    "Asien": "China nimmt ein weiteres großes Kriegsschiff in Dienst und setzt im Südchinesischen Meer Wasserwerfer gegen ein philippinisches Schiff ein.",
-    "Amerika": "Das US-Repräsentantenhaus stimmt gegen den Iran-Krieg; die Regierung fürchtet um Trumps Autorität als Oberbefehlshaber.",
-    "Afrika": "Im Sudan kämpfen Armee und RSF seit April 2023 um die Macht, Millionen sind auf der Flucht."
+    "Europa": "Moskau und Kiew zeigen sich offen für zwei kurze Feuerpausen, doch in Kyjiw starben bei einem Autobombenanschlag vier Militärangehörige, und die EU erhöht den Druck auf die Ukraine bei Reformen.",
+    "Nahost": "In Israel ist Netanjahu abgelöst, am Golf bombardiert der Iran laut FAZ jetzt auch Tankschiffe im Golf von Oman.",
+    "Asien": "Im Handelsstreit mit den USA läuft die Waffenruhe am 10. Januar aus; China äußert sich bisher nicht zu einer Verlängerung.",
+    "Amerika": "Die USA wenden einen Regierungsstillstand ab, Maryland ruft wegen Cyberangriffen den Notstand aus, und Washington erhöht den Druck auf Kuba."
   },
   "top": [
     {
-      "title": "Eisenkot löst Netanjahu als Israels Regierungschef ab",
-      "text": "Das israelische Parlament hat dem früheren Generalstabschef Gadi Eisenkot mit 58 zu 50 Stimmen das Vertrauen ausgesprochen. Damit endet die Ära Netanjahu. Eisenkot kündigt einen Neuanfang und eine Untersuchung des Hamas-Überfalls an, seine Koalition ist breit, aber auf eine knappe Mehrheit gestützt. Merz, Macron und Trump gratulierten.",
+      "title": "Feuerpausen zum Jahreswechsel: Moskau und Kiew zeigen sich offen",
+      "text": "Nach Gesprächen mit Donald Trump signalisieren Wladimir Putin und Wolodymyr Selenskyj Bereitschaft zu zwei zeitlich begrenzten Waffenruhen. Die Kämpfe sollen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar ruhen. Details sind offen; auch ein Gefangenenaustausch ist im Gespräch. Gleichzeitig geht der Krieg weiter: Bei Angriffen in der Ukraine starben laut BBC 29 Menschen.",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-trump-putin-feuerpause-waffenruhe-weihnachten-kiew-li.3585810",
+      "source": "Süddeutsche Zeitung",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Ukraine (Kyjiw)",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "hamburg": "Zwei kurze Pausen ändern an Energiepreisen und der Lage von Geflüchteten in Deutschland erst einmal wenig.",
+      "stimmen": [
+        {
+          "source": "BBC",
+          "richtung": "mitte",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/video6b1c3fc8d8b5a556c436d92d/ukraine-krieg-putin-stimmt-mehrtaegiger-waffenruhe-zu-gefangenenaustausch-steht-offenbar-kurz-bevor.html"
+        },
+        {
+          "source": "Fox News",
+          "richtung": "rechts",
+          "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
+        }
+      ]
+    },
+    {
+      "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+      "text": "Das israelische Parlament hat dem früheren Generalstabschef Gadi Eisenkot mit 58 zu 50 Stimmen das Vertrauen ausgesprochen. Er führt eine Minderheitsregierung, die als wackelig gilt. Netanjahu ruft seine Anhänger zu Protesten auf. Donald Trump hat Eisenkot nach Washington eingeladen.",
       "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
       "source": "tagesschau",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
-        "name": "Israel",
+        "name": "Israel (Jerusalem)",
         "lat": 31.77,
-        "lon": 35.22
+        "lon": 35.21
       },
-      "hamburg": "Deutschland setzt auf eine Entspannung im Nahen Osten; Bundeskanzler Merz hat den neuen Premier bereits beglückwünscht.",
+      "hamburg": "Der Ölpreis fiel laut Berichten auch wegen des Machtwechsels; an der Zapfsäule kommt das laut NIUS kaum an.",
       "stimmen": [
         {
           "source": "taz",
           "richtung": "links",
-          "url": "https://taz.de/Regierungswechsel-in-Israel/!6237637/"
+          "url": "https://taz.de/Regierungswechsel-in-Israel/!6234356/"
         },
         {
-          "source": "WELT",
+          "source": "FAZ",
           "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/plus6b1b30f8cb5b5040a94f4fba/gadi-eisenkot-israels-neuer-premier-heiler-und-hardliner.html"
+          "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkots-regierung-wie-lange-haelt-die-wackelige-koalition-201767286.html"
         },
-        {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
-        }
-      ]
-    },
-    {
-      "title": "Russland trifft Brücke in Kiew mit ballistischen Raketen",
-      "text": "Bei einem Angriff mit ballistischen Raketen wurde in Kiew eine wichtige Brücke getroffen. In Saporischschja wurde ein Wohnhaus getroffen, zehn Menschen wurden verletzt. Präsident Putin sagte in seiner Jahres-Fragestunde, die Eroberung des Ostens der Ukraine sei unvermeidlich, und kündigte an, den Krieg bis zum Sieg fortzusetzen.",
-      "url": "https://www.welt.de/politik/ausland/article6b1b5d2dcb5b5040a94f503b/ukraine-krieg-terroristische-mittel-russland-trifft-kiewer-bruecke-bei-angriff-mit-ballistischen-raketen.html",
-      "source": "WELT",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "hamburg": "Deutschland unterstützt die Ukraine; Berlin hat über Unicef 50 Millionen Euro für Winterhilfe bereitgestellt.",
-      "stimmen": [
         {
           "source": "BBC",
           "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/wladimir-putin-tv-show-im-faktencheck-so-redet-er-sich-den-ukrainekrieg-schoen-a-eab02148-28ee-4e8d-b715-14d7e44134dc#ref=rss"
-        },
-        {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/russia-forces-poised-storm-major-ukrainian-city-kyiv-mocks-fake-war-claims"
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "US-Repräsentantenhaus stimmt gegen den Iran-Krieg",
-      "text": "Das Repräsentantenhaus hat eine Resolution gegen den Krieg beschlossen, obwohl die Republikaner dort noch die Mehrheit haben. Trump hatte Iran ohne Zustimmung des Kongresses angreifen lassen. Im Weißen Haus fürchtet man, dass dies seine Autorität als Oberbefehlshaber schwächt. Ein Bericht legt nahe, dass das US-Militär vorab skeptisch war.",
-      "url": "https://www.spiegel.de/ausland/us-repraesentantenhaus-beschliesst-resolution-gegen-irankrieg-a-98cf7646-8548-47d8-8719-a017381775b1#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
+      "title": "Iran weitet Angriffe auf Tankschiffe aus",
+      "text": "Teheran bombardiert laut FAZ jetzt auch Tankschiffe im Golf von Oman. Das soll die Erfolge des US-Einsatzes in der Straße von Hormus zunichtemachen (Hormus ist eine wichtige Meerenge für Öl-Transporte). Das US-Repräsentantenhaus hat eine Resolution gegen den Irankrieg beschlossen, weil Trump ohne Zustimmung des Kongresses angreifen ließ.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/iran-greift-mehr-schiffe-jenseits-der-strasse-von-hormus-an-201764106.html",
+      "source": "FAZ",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
       "ort": {
-        "name": "USA",
-        "lat": 38.91,
-        "lon": -77.04
+        "name": "Straße von Hormus",
+        "lat": 26.57,
+        "lon": 56.25
       },
-      "hamburg": "Der Krieg belastet laut Spiegel die Weltwirtschaft; das betrifft Energiepreise und den Außenhandel über den Hamburger Hafen.",
+      "hamburg": "Angriffe auf Öl-Tanker verunsichern die Märkte und können Sprit- und Heizölpreise in Deutschland beeinflussen.",
       "stimmen": [
         {
-          "source": "SZ",
+          "source": "Spiegel",
           "richtung": "links",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-fbi-patel-russland-iran-li.3593852"
+          "url": "https://www.spiegel.de/ausland/us-repraesentantenhaus-beschliesst-resolution-gegen-irankrieg-a-98cf7646-8548-47d8-8719-a017381775b1#ref=rss"
         },
         {
-          "source": "Focus",
+          "source": "Reuters",
           "richtung": "mitte",
-          "url": "https://www.focus.de/politik/ausland/hochrangiger-us-kommandeur-warnte-trump-vor-kriegsplaenen-gegen-den-iran_7f116062-1729-4bea-90a7-d437aafc4077.html"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
         },
         {
-          "source": "The Telegraph",
+          "source": "Fox News",
           "richtung": "rechts",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlB5NS1sYnRGN2N3MklGSHEwQ1hZZm01T0dfclJfdTB2a3pVM0VpZDRTLVVENzJYRi1jN21adHg4elV0QWQ5Q25mMmo0S0wtS2xHZUhwYmYwRVZvMTNuX01aWldCWXlfSFFlSHRQdjlpb0pjVy1xX3pfZDgycVFYQy1zVEFZSTd2UjZaTDhTbVV2a3lmMmZrY2h0ak9JU0I3Y19yVU1NeUFjSS1Mb0dz?oc=5"
+          "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report"
         }
       ]
     }
   ],
   "entries": [
     {
-      "title": "Von der Leyen will 2029 aufhören",
-      "summary": "Die EU-Kommissionspräsidentin strebt keine dritte Amtszeit an und will mehr Zeit mit der Familie verbringen. Wer folgt, ist offen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/von-der-leyen-strebt-keine-verlaengerung-an-der-kommissionsspitze-an-201765193.html",
-      "source": "FAZ",
+      "title": "Kyjiw: Autobombe tötet vier Militärangehörige",
+      "summary": "Bei einer Explosion in der Innenstadt starben ranghohe Militärs; die Ukraine macht Russland verantwortlich. Zusätzlich töteten Angriffe auf Busse in einer Stadt laut BBC mindestens 25 Menschen.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Kyjiw",
+        "lat": 50.45,
+        "lon": 30.52
+      }
+    },
+    {
+      "title": "Milwaukee: Angreifer mit Hakenkreuz-Weste tötet Mann vor Moschee",
+      "summary": "Ein 19-Jähriger erschoss vor einem islamischen Zentrum einen Menschen; die Polizei spricht von einem gezielten Angriff auf Muslime. Der Täter wurde laut BBC erschossen.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Weltpolitik",
+      "art": "konflikt",
+      "ort": {
+        "name": "Milwaukee, USA",
+        "lat": 43.04,
+        "lon": -87.91
+      }
+    },
+    {
+      "title": "US-Kongress wendet Regierungsstillstand ab",
+      "summary": "Kurz vor Fristende hat auch der Senat einen Übergangshaushalt beschlossen. Es fehlt nur noch die Unterschrift von Präsident Trump, der sie rasch signalisiert hat.",
+      "url": "https://www.berliner-zeitung.de/article/shutdown-abgewendet-us-kongress-verabschiedet-haushaltsgesetz-10693787",
+      "source": "Berliner Zeitung",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Washington, D.C.",
+        "lat": 38.91,
+        "lon": -77.04
+      }
+    },
+    {
+      "title": "Maryland ruft wegen Cyberangriffen den Notstand aus",
+      "summary": "Erstmals verhängt ein US-Bundesstaat wegen Hackerangriffen den Notstand. Betroffen ist die Arbeitslosenversicherung; die Nationalgarde soll helfen.",
+      "url": "https://www.spiegel.de/ausland/usa-bundesstaat-maryland-verhaengt-notstand-nach-cyberangriffen-a-cac917a4-09c6-4d8a-899d-a855fd05c048#ref=rss",
+      "source": "Spiegel",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Annapolis, USA",
+        "lat": 38.98,
+        "lon": -76.49
+      },
+      "hamburg": "Auch deutsche Behörden und Firmen sind Ziel von Cyberangriffen, der Fall zeigt, wie ernst Notfälle werden können."
+    },
+    {
+      "title": "Trump stoppt Atom-Deal mit Saudi-Arabien",
+      "summary": "Ohne diplomatische Annäherung an Israel soll es keine Zusammenarbeit beim zivilen Atomprogramm geben. Trump fordert von Riad den Beitritt zum Abraham-Abkommen.",
+      "url": "https://www.welt.de/politik/ausland/article6b1cab048324fcf23b741242/abraham-abkommen-trump-stoppt-atom-deal-mit-saudi-arabien-und-macht-annaeherung-an-israel-zur-bedingung.html",
+      "source": "WELT",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Riad",
+        "lat": 24.71,
+        "lon": 46.68
+      }
+    },
+    {
+      "title": "EU-Kommission kritisiert Reformtempo der Ukraine",
+      "summary": "In einem Brief wirft die Kommission Kiew Versäumnisse vor: Nur rund 15 Prozent der vereinbarten Maßnahmen seien abgeschlossen. Das erhöht den Druck in der Debatte um den EU-Beitritt.",
+      "url": "https://www.welt.de/politik/ausland/article6b1c6cd08324fcf23b7410f1/ukraine-eu-kommission-beklagt-versaeumnisse-bei-reformen-offenbar-in-ungewoehnlich-scharfem-ton.html",
+      "source": "WELT",
       "category": "Europa",
       "art": "politik",
       "ort": {
@@ -118,150 +183,118 @@
       }
     },
     {
-      "title": "Selenskyj warnt vor Aufrüstung in Kaliningrad",
-      "summary": "Laut russischen Geheimdokumenten plant Russland 40.000 Soldaten in dem Gebiet, das an Polen und Litauen grenzt. Selenskyj erinnert an ähnliche Schritte auf der Krim vor 2022.",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-kaliningrad-russland-li.3585810",
-      "source": "Süddeutsche Zeitung",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Kaliningrad",
-        "lat": 54.71,
-        "lon": 20.51
-      },
-      "hamburg": "Das Gebiet liegt an der Ostsee und grenzt an NATO-Partner; das betrifft Sicherheit im Ostseeraum."
-    },
-    {
-      "title": "Ukrainischer Notenbankchef reicht Rücktritt ein",
-      "summary": "Pyschnyj hat seinen Rücktritt eingereicht, das Parlament muss die Entlassung noch beschließen.",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-nationalbankchef-pyschnyj-reicht-ruecktritt-ein-faz-110683325.html",
-      "source": "FAZ",
-      "category": "Krieg & Konflikte",
-      "art": "politik",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      }
-    },
-    {
-      "title": "Saudischer Kronprinz sagt G20-Gipfel in Miami ab",
-      "summary": "Nach Huthi-Angriffen, bei denen ein Einschlag am Kingdom Tower in Riad 13 Menschen verletzte, bleibt Mohammed bin Salman zu Hause.",
-      "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
-      "source": "Fox News",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Riad",
-        "lat": 24.71,
-        "lon": 46.68
-      }
-    },
-    {
-      "title": "Iran: Verbleib von angereichertem Uran ungeklärt",
-      "summary": "IAEA-Chef Grossi sagt, Inspektoren hätten den Überblick über Irans angereichertes Uran verloren. Katar und Pakistan vermitteln in Gesprächen mit Trump.",
-      "url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
-      "source": "Fox News",
-      "category": "Weltpolitik",
-      "art": "konflikt",
-      "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      }
-    },
-    {
-      "title": "EU plant Iran-Sanktionen nach Cyberangriff auf Kühlanlagen",
-      "summary": "Im Herbst wurden Kühlanlagen von Supermärkten in mehreren europäischen Ländern angegriffen. Ähnliche Vorfälle meldeten mindestens elf weitere Länder.",
-      "url": "https://www.focus.de/politik/eu-plant-sanktionen-gegen-den-iran_eba00d9a-0962-4a00-a639-b76d0ef9e76d.html",
-      "source": "Focus",
+      "title": "Russische Teams werden von EU-Sportwettbewerben ausgeschlossen",
+      "summary": "Die neuen EU-Sanktionen treffen auch den Sport: Russische Mannschaften dürfen nicht mehr in der EU antreten. Für Einzelsportler soll es Ausnahmen geben.",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
+      "source": "tagesschau",
       "category": "Europa",
       "art": "politik",
       "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
+        "name": "Brüssel",
+        "lat": 50.85,
+        "lon": 4.35
+      },
+      "hamburg": "Betrifft auch Wettkämpfe in Deutschland: Russische Teams dürfen dort künftig nicht mehr starten."
+    },
+    {
+      "title": "Niederlande: Kein AKW in Eemshaven, neuer Standort im Süden",
+      "summary": "Der Ministerrat hat sich für einen Standort unweit der belgischen Grenze entschieden. Eemshaven an der deutschen Grenze ist damit vorerst nicht mehr im Rennen.",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
+      "source": "tagesschau",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Eemshaven, Niederlande",
+        "lat": 53.44,
+        "lon": 6.83
+      },
+      "hamburg": "Ein AKW-Neubau direkt an der deutschen Grenze ist damit vorerst vom Tisch."
+    },
+    {
+      "title": "Kuba: USA erhöhen den Druck auf die Führung",
+      "summary": "Laut einem US-Beamten haben Mitglieder des Regimes in Washington um sicheres Geleit gebeten. Zuvor hieß es, den Machthabern drohe bei fehlendem Exil ein US-Militäreinsatz.",
+      "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+      "source": "Fox News",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Havanna",
+        "lat": 23.11,
+        "lon": -82.37
       }
     },
     {
-      "title": "Hamburg erwartet Kreuzfahrt-Rekord",
-      "summary": "Über 1,5 Millionen Kreuzfahrtgäste kommen 2026 nach Hamburg, 2027 sollen es noch mehr werden.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTcycTlySkxhd3hwcnJQMmVIOUdyQjI5NDhLY2M1M3VlM3EzQTA3UUp0UVd4a2R5LXMteXY3SUZkV18xOHotZzJVd3A5dWwxY0tsdkVubWJMNU95OTNwM01HSlNlZXFfemZpdGo5RVZibGt5NzZfRVMzVnRBWjRwVzRBbHRkWEkyUlFUVTFYdnVaZHJOYVJHRU03eVVwNkRuSS03R244ZUgta18xNVhhd2JnN1hwSHpu?oc=5",
-      "source": "Schiffe und Kreuzfahrten",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
+      "title": "Kanada baut einen eigenen Auslandsgeheimdienst auf",
+      "summary": "Premier Mark Carney vertraut laut NZZ dem US-Geheimdienst nicht mehr voll und will eigene Agenten ins Ausland schicken, ohne „Lizenz zum Töten“.",
+      "url": "https://www.nzz.ch/international/mark-carney-baut-kanadas-cia-auf-eine-antwort-auf-trumps-feindseligkeiten-ld.10090028",
+      "source": "NZZ",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Hamburg",
-        "lat": 53.55,
-        "lon": 9.99
-      },
-      "hamburg": "Mehr Schiffsanläufe heißen mehr Betrieb am Terminal in der HafenCity."
+        "name": "Ottawa",
+        "lat": 45.42,
+        "lon": -75.7
+      }
     },
     {
-      "title": "Experten warnen vor Problemen bei Deutschlands Gasspeichern",
-      "summary": "Der kalte Winter hat die Speicher schneller geleert als erwartet. Experten warnen laut Bild vor einem Versorgungsproblem.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZUNhZGlPaE01N1FqSUJCbl9KRDZBdnVtME5mR2JrNTZ6Rmh3VkFqMUx3RVpzSmNmcnhrUmd4VnExajR5UmNZNW5QQ3E3Z1VILS1jMVlvRC1tWk1fV1NWVHVrbU1vLVlIeUw1cHYtenRHRjlxT1ZhT3Y3VHVDNnR4bkZsajh5djlkV0JCanFwVGFwNXZSeEF6WktacXlNdm9jZ2ZLY2JlVS00WDRiNFJDWTA2MDlUaFhaU3BhRE1yUjBqOWs?oc=5",
-      "source": "Bild",
+      "title": "Europas Rüstungsfirmen wachsen schneller als die in den USA",
+      "summary": "Ukraine-Krieg und die angespannten Beziehungen zu Washington treiben den Boom. Laut NZZ führt an den USA trotzdem kein Weg vorbei, und KI-Firmen drängen ins Waffengeschäft.",
+      "url": "https://www.nzz.ch/international/europas-ruestungsbranche-boom-durch-ukraine-krieg-und-eu-milliarden-ld.10088600",
+      "source": "NZZ",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft"
+    },
+    {
+      "title": "Handelsstreit USA–China: Waffenruhe läuft am 10. Januar aus",
+      "summary": "Trump verspricht, die Pause zu verlängern, und will große Sojabohnen-Käufe. China äußert sich vor einem Besuch von Xi in den USA nicht dazu.",
+      "url": "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil",
+      "source": "Fox News",
       "category": "Wirtschaft & Handel",
       "art": "wirtschaft",
       "ort": {
-        "name": "Deutschland",
-        "lat": 52.52,
-        "lon": 13.4
-      },
-      "hamburg": "Betrifft Heizkosten und Energiepreise in ganz Deutschland."
-    },
-    {
-      "title": "Cyberangriff trifft Australiens Regierung",
-      "summary": "Premier Albanese will Kunden und Infrastruktur schützen; ein großer Händler blieb offline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Canberra",
-        "lat": -35.28,
-        "lon": 149.13
-      }
-    },
-    {
-      "title": "China stellt 13.000-Tonnen-Zerstörer in Dienst",
-      "summary": "Die „Zhuhai“ ist das elfte Schiff des Typs 055 und hat 112 Raketenstartzellen.",
-      "url": "https://www.focus.de/politik/ausland/china-stellt-13-000-tonnen-kriegsschiff-in-dienst-flotte-der-zerstoerer-vom-typ-055-waechst-auf-11-schiffe-an_a3c2a44e-7892-4c51-a41d-07c373942f17.html",
-      "source": "Focus",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "China",
+        "name": "Peking",
         "lat": 39.9,
         "lon": 116.41
+      },
+      "hamburg": "China ist ein wichtiger Handelspartner für den Hamburger Hafen; neue Zölle würden auch hier spürbar."
+    },
+    {
+      "title": "IEA: Ölmarkt mit kleinerem Überschuss 2027",
+      "summary": "Die Internationale Energieagentur erwartet, dass das Überangebot auf dem Ölmarkt im Jahr 2027 kleiner ausfällt.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
+      "source": "Reuters",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft"
+    },
+    {
+      "title": "G20 tagen ab Montag in Trumps Golfclub bei Miami",
+      "summary": "Im Mittelpunkt stehen Handelskonflikte, Künstliche Intelligenz und die Kriege in der Ukraine und im Iran. Putin bleibt laut Bericht fern.",
+      "url": "https://www.epochtimes.de/politik/ausland/trump-laedt-zum-g20-gipfel-nach-miami-fuenf-knackpunkte-a5687481.html",
+      "source": "Epoch Times",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Miami, USA",
+        "lat": 25.76,
+        "lon": -80.19
       }
     },
     {
-      "title": "China setzt Wasserwerfer gegen philippinisches Schiff ein",
-      "summary": "Die USA verurteilen den Vorfall im Südchinesischen Meer. Manila wirft Peking unerlaubte Forschung in seiner Wirtschaftszone vor.",
-      "url": "https://www.focus.de/politik/ausland/die-usa-verurteilen-chinas-einsatz-von-wasserwerfern-gegen-schiffe-der-philippinischen-kuestenwache_97aaa15c-f219-4499-a24c-ba2b73445a07.html",
-      "source": "Focus",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Manila",
-        "lat": 14.6,
-        "lon": 120.98
-      }
+      "title": "Hacker erbeuten Daten von 575.000 Billigflug-Kunden",
+      "summary": "Betroffen sind Kunden von Ryanair, Wizz Air und Jet2: Namen, Kontaktdaten und Buchungsnummern. Offenbar war ein Zahlungsdienstleister das Einfallstor.",
+      "url": "https://www.welt.de/vermischtes/article6b1caf56c7eb3296e00eb4e5/cyberattacke-ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-575-000-billigflieger-kunden.html",
+      "source": "Welt (Startseite)",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "hamburg": "Wer ab Hamburg mit diesen Airlines gebucht hat, sollte auf Phishing-Mails achten."
     },
     {
-      "title": "Sudan: Armee und RSF kämpfen weiter",
-      "summary": "Seit April 2023 kämpfen Armee und RSF-Miliz um die Macht, Zehntausende wurden getötet, Millionen sind auf der Flucht.",
-      "url": "https://www.nzz.ch/international/machtkampf-im-sudan-armee-erobert-laut-regierungsangaben-den-praesidentenpalast-zurueck-ld.1734114",
-      "source": "NZZ",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Sudan",
-        "lat": 15.5,
-        "lon": 32.56
-      }
+      "title": "Mehr als 360 Kreuzfahrt-Anläufe in Hamburg",
+      "summary": "t-online sieht einen überraschenden Trend: Hamburg bleibt bei Kreuzfahrten gefragt.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaXNMU1J3OUZCRy1UejRtdEkzbnNjUjRtdHlTS3JGTlBQYTNhWklicDVBVUJmRjlqOWNPdWlITnVLZTJxVDg3alRvcE5wNXBFU0ppNVR0WEllVnE2Nkh0dDdIZElvcmdScC05UU9hRUViYmdsVnNxelVfc0tyOEFYSk9EWmhFRHdEVHZ3cU5CbWd5bHNRck5zQTFnUXJieWtWZ0NVcV9tZ1NGVmJoMWRranRBMTM5YXhfdlZYZG9NcUZpSnN6aE14UzdTc2NQdzRM?oc=5",
+      "source": "Hafen Hamburg (Google News)",
+      "category": "Hafen & Schifffahrt",
+      "hamburg": "Mehr Anläufe bedeuten mehr Betrieb im Hafen und mehr Gäste in der Stadt."
     }
   ]
 }
