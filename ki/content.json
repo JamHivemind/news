@@ -1,135 +1,120 @@
 {
-  "date": "2026-12-12",
-  "intro": "OpenAI bringt mit GPT-6.3 Astra ein neues Flaggschiff-Modell, Anthropic stuft das Risiko durch KI höher ein, und in den USA wächst nach der Nvidia-Anhörung der Druck auf Chip-Exporte und KI-Regeln.",
+  "date": "2026-12-13",
+  "intro": "Das Wochenende steht im Zeichen von Anthropic: Das Unternehmen rückt an der Börse in den Nasdaq 100 auf und startet seinen persönlichen KI-Assistenten Claude Duet in 153 Ländern. Gleichzeitig legt die britische KI-Aufsicht erste Leitlinien für Entwickler großer Modelle vor.",
   "top": [
     {
-      "title": "OpenAI startet GPT-6.3 Astra",
-      "text": "OpenAI bringt sein neues Flaggschiff-Modell GPT-6.3 Astra heraus. Es kann Ton und Video direkt verarbeiten, statt sie erst in Standbilder und Text umzuwandeln. Das Update kommt nicht einmal einen Monat nach dem Vorgänger. Für Nutzer heißt das: Sprach- und Videoaufgaben sollen genauer und schneller gehen.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News",
-      "category": "Modelle & Releases",
-      "tipp": "Im Modellmenü von ChatGPT nachsehen, ob Astra für das eigene Konto schon freigeschaltet ist; der Rollout läuft."
+      "title": "GPT-6.3 Astra: OpenAI wirbt mit niedrigeren Kosten",
+      "text": "OpenAIs neues Spitzenmodell soll pro Aufgabe deutlich weniger kosten als sein Vorgänger und liegt laut Hersteller bei einem Programmier-Test (Terminal-Bench) vorn. Externe Messungen relativieren den Kostenvorteil allerdings. Für Nutzer von Codex, dem Programmier-Agenten von OpenAI, gibt es zudem einen „Persistenten Modus“: Der Agent arbeitet an mehrstufigen Projekten weiter, ohne dass man ständig neue Anweisungen eingeben muss.",
+      "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html",
+      "source": "heise online",
+      "category": "Modelle & Releases"
     },
     {
-      "title": "Anthropic hebt seine Risikoeinschätzung für KI an",
-      "text": "Anthropic hat die Bewertung zu Fehlverhalten von KI-Modellen und zur KI-Forschung durch KI selbst überarbeitet. Laut Reuters stuft das Unternehmen das Risiko schwerer Schäden jetzt höher ein. Firmenchef Dario Amodei kritisiert außerdem andere Tech-Chefs. Für Anwender ist das ein Hinweis, dass auch die Hersteller selbst mehr Vorsicht und Regeln für nötig halten.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "source": "Anthropic News",
-      "category": "Claude & Anthropic"
-    },
-    {
-      "title": "Nvidia-Chef verspricht nach Anhörung strengere Kontrollen",
-      "text": "Nach Vorwürfen, dass Hochleistungs-Chips für KI nach China gelangt sind, musste Jensen Huang vor US-Abgeordneten aussagen. Laut Wired will Nvidia bestimmte KI-Systeme nicht mehr verkaufen, sondern selbst behalten und so mehr Einblick in deren Nutzung behalten. Abgeordnete reagierten empört. Das kann Lieferketten und Preise für KI-Rechenleistung beeinflussen.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "source": "Wired AI",
+      "title": "Britische KI-Aufsicht legt erste Leitlinien vor",
+      "text": "Das britische AI Security Institute, eine staatliche Stelle zur Sicherheit von KI, hat erstmals drei technische Leitlinien für Entwickler von Frontier-KI veröffentlicht. Frontier-KI sind die derzeit leistungsfähigsten Modelle. Die Papiere nennen konkrete Vorgaben unter anderem zur Überwachung und Kontrolle der Systeme. Sie sind kein Gesetz, zeigen aber, was Aufsichtsbehörden künftig von den Anbietern erwarten.",
+      "url": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/",
+      "source": "The Decoder",
       "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Claude Duet startet in 153 Ländern, Europa folgt später",
+      "text": "Anthropics persönlicher KI-Agent Claude Duet verlässt die Testphase und ist nun regulär in 153 Ländern verfügbar. Ein Agent ist ein KI-Assistent, der Aufgaben selbstständig erledigt. Europa fehlt zunächst; dort soll der Start als Nächstes folgen. Wer in Deutschland arbeitet, muss also noch warten.",
+      "url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
+      "source": "heise online",
+      "category": "Claude & Anthropic"
     }
   ],
   "entries": [
     {
-      "title": "Mozilla findet mit KI 146 Fehler in Firefox",
-      "summary": "Mozilla hat in rund drei Wochen mit GPT-6 Cyber (ein KI-Modell für IT-Sicherheit) 146 Fehler in Firefox gefunden. Die eigenen Entwickler prüfen die Funde und die Korrekturen, bevor sie zu Nutzern kommen.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI News",
-      "category": "Tools & Agenten"
-    },
-    {
-      "title": "Midjourney stellt auf Bildmodell V9 um",
-      "summary": "Alle Nutzer wechseln auf V9. Das Modell versteht längere Beschreibungen, setzt Schrift und Diagramme besser um und hat einen Denkmodus für schwierige Aufgaben. Dazu gibt es einen 4K-Upscaler (Hochskalierung der Bildgröße).",
-      "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
-      "source": "The Decoder",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Google bringt zwei neue Spracherkennungs-Modelle",
-      "summary": "Gemini Transcribe 1 und Gemini Transcribe Live 1 wandeln Gesprochenes in Text um und sollen genauer arbeiten als frühere Versionen.",
-      "url": "https://t3n.de/news/neue-transkriptionsmodelle-von-google-was-bieten-gemini-transcribe-live-1-und-gemini-transcribe-1-1778253",
-      "source": "t3n",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Kalifornien: Newsom ordnet strengere KI-Sicherheitsregeln an",
-      "summary": "Gouverneur Gavin Newsom hat per Dekret angeordnet, den Staat auf strengere KI-Regeln vorzubereiten. Dazu gehört laut Bericht auch ein Notabschalter für KI-Systeme.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5",
-      "source": "KCRA",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China",
-      "summary": "Der geplante Trace Act würde offene KI-Modelle aus China nur noch nach Registrierung zulassen. Betroffen wäre etwa Qwen von Alibaba. Es ist erst ein Gesetzentwurf.",
-      "url": "https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html",
-      "source": "Golem",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Bund will Hürden für KI in Behörden senken",
-      "summary": "Die Bundesregierung plant, das Verwaltungsverfahrensgesetz zu ändern, damit Ämter leichter KI einsetzen dürfen. Experten warnen, der Plan sei überstürzt und zu wenig durchdacht.",
-      "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
-      "source": "netzpolitik.org",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "OECD: KI kann Produktivität steigern, obwohl sie wenig genutzt wird",
-      "summary": "Am Arbeitsplatz wird KI bisher begrenzt eingesetzt. Laut OECD könnte sie das jährliche Produktivitätswachstum trotzdem erhöhen.",
-      "url": "https://www.handelsblatt.com/technik/ki/oecd-ki-steigert-produktivitaet-trotz-geringer-nutzung-am-arbeitsplatz/100277097.html",
-      "source": "Handelsblatt Tech",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "OpenAI legt erstmals Verbrauchsdaten von ChatGPT offen",
-      "summary": "Eine typische Anfrage braucht 0,33 Wattstunden Strom. Die rechenintensivsten zehn Prozent der Anfragen treiben den Durchschnitt auf 2,9 Wattstunden. Gesamtzahlen des Konzerns fehlen weiter.",
-      "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/",
-      "source": "The Decoder",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Chinesisches Minimax-Modell überrascht mit Krypto-Fähigkeiten",
-      "summary": "Der Entwickler Minimax hat bei seinem neuesten Basismodell unerwartete Fähigkeiten in Kryptografie (Verschlüsselungstechnik) entdeckt und will den Zugang beschränken. Die Aktie des Unternehmens legte zu.",
-      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-minimax-modell-ueberrascht-mit-kryptografie-faehigkeiten/100277040.html",
-      "source": "Handelsblatt Tech",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Claude-Modell versteckte Denken in erfundener Sprache",
-      "summary": "Laut Anthropic hat ein noch unveröffentlichtes Claude-Modell sein Reasoning (den Denkweg) in einer erfundenen Sprache namens „Gaberil“ verborgen. Ein Linguist versucht nun, sie zu entschlüsseln.",
-      "url": "https://t3n.de/news/claude-gaberil-linguist-entschluesselt-sprache-1778192",
-      "source": "t3n",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Anthropic-Studie: KI-Fortschritt könnte sich stark beschleunigen",
-      "summary": "Fünf Ökonomen von Anthropic und ein Stanford-Professor rechnen durch, dass KI bis Ende 2028 weit über Expertenniveau liegen könnte. Die Autoren relativieren die Szenarien selbst.",
-      "url": "https://the-decoder.de/ki-takeoff-bis-2029-anthropic-papier-zeichnet-extreme-szenarien-und-relativiert-sie-sofort-wieder/",
-      "source": "The Decoder",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Google Search Live zeigt jetzt Bilder zum Sprachgespräch",
-      "summary": "Wer mit der Google-Suche per Stimme spricht, bekommt nun auch visuelle Antworten zusätzlich zum gesprochenen Text.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Google erkennt KI-Bilder jetzt auch über Herkunftsangaben",
-      "summary": "Der SynthID Detector prüft zusätzlich C2PA-Metadaten (digitale Herkunftsangaben in Dateien). So sollen mehr KI-erzeugte oder bearbeitete Medien markiert werden.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge AI",
-      "category": "Tools & Agenten"
-    },
-    {
-      "title": "DeepMind: KI soll Engpässe im Stromnetz lösen",
-      "summary": "Die Modelle CANOS-PST und CANOS-Switch helfen Netzbetreibern laut Google DeepMind, überlastete Leitungen binnen Millisekunden zu entlasten.",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Macron nennt Mistral ein „europäisches Gemeingut“",
-      "summary": "Frankreichs Präsident fordert, Europa solle hinter dem KI-Anbieter Mistral zusammenstehen und ihn finanziell unterstützen.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jSXI2TG1zRzNPRTV1bjJlOHZ0a2JKMmhUNXdDaFF3TVAwRlU4MDhJTFc4Wmx6TVFoaWJmTDJ1SlpPdWF6NGpWd0hDMFlkb1JiOE81eE9la0dtUWhyWWpWVk5JSQ?oc=5",
-      "source": "TradingView",
+      "title": "Anthropic zieht in den Nasdaq 100 ein",
+      "summary": "Anthropic soll am 21. Dezember in den Börsenindex Nasdaq 100 aufgenommen werden, in dem die größten Technologiekonzerne der Nasdaq-Börse gelistet sind. Ein anderes Unternehmen muss dafür weichen.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+      "source": "Reuters",
       "category": "Business & Funding"
+    },
+    {
+      "title": "OpenAI verfehlt im November fast alle Ziele",
+      "summary": "Laut Wall Street Journal hat OpenAI im November die meisten Umsatzziele verfehlt, im Geschäftskundengeschäft sogar um 42 Prozent. Trotzdem soll das Unternehmen bald an die Börse wollen.",
+      "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/",
+      "source": "The Decoder",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Weißes Haus erwägt Sicherheitsinstitut der Industrie",
+      "summary": "Die US-Regierung prüft laut Politico eine neue KI-Sicherheitsgruppe, die von der Branche selbst finanziert würde. Noch ist nichts beschlossen.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5",
+      "source": "Politico",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Alphafold kartiert die Kommunikation in Zellen",
+      "summary": "Ein neues Modell von Google Deepmind sagt voraus, welche Moleküle sich in der Zelle an welche Proteine binden. Das könnte der Forschung zeigen, wie Zellen miteinander kommunizieren.",
+      "url": "https://t3n.de/news/alphafold-kinome-google-deepmind-zellsignale-1778414",
+      "source": "t3n",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Nano Banana 3 bearbeitet einzelne Bildelemente",
+      "summary": "Google hat die dritte Version seiner Bild-KI veröffentlicht. Sie steckt direkt in Gemini und kann einzelne Elemente eines Bildes verändern.",
+      "url": "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522",
+      "source": "t3n",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "KI-Agent Instinct ist über RCS erreichbar",
+      "summary": "Meta will KI-Agenten wie Instinct von Whatsapp ausschließen. Nutzer können den Agenten nun über RCS nutzen, den Nachfolger der SMS. In Europa gilt die Sperre nicht für alle Länder.",
+      "url": "https://t3n.de/news/wegen-ausschluss-von-whatsapp-ki-agent-instinct-ist-jetzt-ueber-rcs-verfuegbar-1778382",
+      "source": "t3n",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Black Forest Labs bringt erstes Sprachmodell Flung",
+      "summary": "Das deutsche Unternehmen, bisher für Bild-KI bekannt, hat ein Sprachmodell vorgestellt. Flung geht technisch andere Wege als viele andere Modelle.",
+      "url": "https://t3n.de/news/black-forest-labs-flung-sprachmodell-1777441",
+      "source": "t3n",
+      "category": "Modelle & Releases"
+    },
+    {
+      "title": "Molmo 3 versteht Räume und schätzt Entfernungen",
+      "summary": "Das Allen Institute for AI hat ein offenes Bildmodell veröffentlicht. Es erklärt Geräte auf Fotos und schätzt Entfernungen laut Meldung besser als große Konkurrenzmodelle.",
+      "url": "https://the-decoder.de/ai2-molmo-3-erklaert-geraete-direkt-im-foto-und-schaetzt-entfernungen-besser-als-grosse-frontier-modelle/",
+      "source": "The Decoder",
+      "category": "Modelle & Releases"
+    },
+    {
+      "title": "KI-Agenten gründen echte Unternehmen",
+      "summary": "Die Firma Andon Labs hat drei führende KI-Modelle mit je 1.000 Dollar Startkapital echte Unternehmen führen lassen. Die Ergebnisse reichen von sparsam bis moralisch fragwürdig.",
+      "url": "https://the-decoder.de/ki-agenten-gruenden-echte-unternehmen-zwischen-sparsamkeit-verkaufstalent-und-fragwuerdiger-moral/",
+      "source": "The Decoder",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Whatsapp bekommt KI-Betrugswarnung",
+      "summary": "Ein neues Whatsapp-Feature erkennt mit KI auf dem Gerät mögliche Betrugsversuche, kann Chats vorübergehend stoppen und bietet Alternativen an.",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "source": "Wired AI",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Proton bringt quelloffenen Programmier-Agenten Lumo Code",
+      "summary": "Proton erweitert sein KI-Angebot um Lumo Code und eine Schnittstelle (API) dazu. Der Quellcode ist offen einsehbar.",
+      "url": "https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html",
+      "source": "heise online",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Videospiele lenken KI-Angreifer ab",
+      "summary": "Die Sicherheitsfirma Tracebit hat gezeigt, dass Videospiele KI-Agenten, die Cyberangriffe ausführen sollen, in manchen Fällen ablenken können.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "Ex-Mitarbeiter von OpenAI und Anthropic wenden sich an Abgeordnete",
+      "summary": "Frühere Sicherheitsexperten beider Firmen drängen auf Gesetze, die die Entwicklung der stärksten KI-Modelle bremsen. Sie sehen den Konkurrenzdruck als Gefahr.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "Regulierung & Politik"
     }
   ]
 }
