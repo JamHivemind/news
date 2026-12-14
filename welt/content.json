@@ -1,289 +1,239 @@
 {
-  "date": "2026-12-13",
-  "intro": "Nach der Explosion in einer serbischen Sprengstofffabrik mit elf Toten und mehr als 1.700 Verletzten trauert das Land. In der Ukraine zeichnen sich Feuerpausen über die Feiertage ab, in Israel eskalieren die Proteste nach dem Regierungswechsel, und in Miami beginnt der G20-Gipfel.",
+  "date": "2026-12-14",
+  "intro": "Der G20-Gipfel in Trumps Golfresort bei Miami beginnt, ohne Putin und Selenskyj vor Ort. Zugleich sorgen eine Explosion in einer serbischen Munitionsfabrik, das Erdbeben in Nordwestchina und die neue Regierung in Israel für Schlagzeilen.",
+  "rueckblick": "Die Woche begann mit dem Machtkampf in Israel, wo Gadi Eisenkot Benjamin Netanjahu ablöste und nun eine fragile Regierung führt. In Sachsen-Anhalt wurde die erste AfD-Landesregierung vereidigt, in Hamburg gingen am Samstag Zehntausende dagegen auf die Straße. Aus dem Ukraine-Krieg kamen Signale für mögliche Feuerpausen zum Jahreswechsel, aus Serbien am Wochenende die Nachricht von der Explosion in einer Sprengstofffabrik bei Belgrad mit inzwischen 14 Toten.",
   "regionen": {
-    "Europa": "Serbien trauert nach dem Unglück in einer Sprengstofffabrik bei Belgrad, in Belgien ist die Regierung am Haushaltsstreit zerbrochen, und in der Ukraine könnten über die Feiertage die Waffen schweigen.",
-    "Nahost": "Zwei Tage nach dem Machtwechsel in Israel kommt es in Tel Aviv zu gewaltsamen Zusammenstößen, während im Gazastreifen und im Jemen die Luftangriffe weitergehen.",
-    "Asien": "Japan legt einen Verteidigungsplan über 410 Milliarden Dollar vor, und in Bangladesch enden alte Schiffe der russischen Schattenflotte im Abwrackhafen.",
-    "Amerika": "In Miami beginnt der G20-Gipfel mit Putin per Video, US-Vizepräsident Vance ruft das Ende des Globalismus aus, und in Nicaragua soll es Staatschef Ortega schlecht gehen.",
-    "Afrika": "Nach der Bootskatastrophe vor Senegal mit über 200 Toten trauert der Fischerort Bargny, und Ägypten erhält nach dem Abschluss der IWF-Prüfungen 2,3 Milliarden Dollar frei."
+    "Europa": "Serbien trauert nach der Explosion in der Munitionsfabrik, Belgiens Regierung ist über den Haushalt gestürzt, und die EU-Außenminister planen neue Russland-Sanktionen.",
+    "Nahost": "In Israel bildet Eisenkot eine neue Regierung und stößt auf Proteste, im Libanon tobt ein Machtkampf der Hisbollah, und im Gazastreifen fordern die UN mehr Winterhilfe.",
+    "Asien": "Ein Erdbeben im Nordwesten Chinas fordert Dutzende Tote, in Indien werden nach einer Explosion in einer Kohlegrube mindestens 60 Arbeiter vermisst.",
+    "Amerika": "In Florida beginnt der G20-Gipfel, und US-Vizepräsident Vance erklärt die Ära des Globalismus für beendet."
   },
   "top": [
     {
-      "title": "Explosionen in Sprengstofffabrik bei Belgrad: elf Tote",
-      "text": "In einer Sprengstofffabrik nahe Belgrad hat es mehr als zehn Detonationen innerhalb von 15 Minuten gegeben. Elf Menschen starben, mehr als 1.700 wurden verletzt, ganze Straßenzüge liegen in Trümmern. Serbien hat drei Tage Staatstrauer angeordnet. Die Ursache ist unklar, der Verteidigungsminister schließt Sabotage nicht aus.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
+      "title": "G20-Gipfel in Trumps Golfresort bei Miami beginnt",
+      "text": "Die Staats- und Regierungschefs der 20 großen Volkswirtschaften treffen sich im Golfresort Doral des US-Präsidenten. Die USA setzen andere Schwerpunkte als frühere Gastgeber; die Staaten wollen zugleich die schwache Weltkonjunktur ankurbeln, doch das Misstrauen zwischen China und den USA gilt als Risiko. Putin wird nur per Video zugeschaltet, der britische Premier Burnham will ihn dabei mit dem Ukraine-Krieg konfrontieren.",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
+      "source": "tagesschau",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Belgrad (Serbien)",
-        "lat": 44.82,
-        "lon": 20.46
+        "name": "Miami, USA",
+        "lat": 25.76,
+        "lon": -80.19
       },
-      "hamburg": "Bundeskanzler Merz, Außenminister Wadephul und die EU-Kommission haben Serbien Hilfe angeboten.",
+      "hamburg": "Hamburg lebt vom Welthandel; Streit über Zölle und Handelswege zwischen den großen Wirtschaftsmächten spürt der Hafen besonders.",
       "stimmen": [
         {
-          "source": "Spiegel",
+          "source": "taz",
           "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss"
+          "url": "https://taz.de/Gipfel-Treffen-in-Miami/!6238094/"
         },
         {
           "source": "WELT",
           "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b1cedc7c7eb3296e00eb6f0/serbien-explosionen-in-sprengstofffabrik-verteidigungsminister-schliesst-sabotage-nicht-aus.html"
+          "url": "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/g20-ohne-putin-und-selenskyj-der-gipfel-von-miami-kommt-zu-einem-heiklen-moment-in-der-ukraine-diplomatie.html"
         },
         {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
+          "source": "Spiegel",
+          "richtung": "links",
+          "url": "https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss"
         }
       ]
     },
     {
-      "title": "Ukraine: Feuerpausen über Weihnachten und Neujahr zeichnen sich ab",
-      "text": "Nach getrennten Telefonaten mit US-Präsident Trump signalisieren Russland und die Ukraine Zustimmung zu Feuerpausen über die Feiertage. Laut taz wären es insgesamt neun Tage, auch ein Gefangenenaustausch ist geplant. Die Angriffe gehen vorerst weiter. Präsident Selenskyj lud Trump nach Kiew ein und zeigte sich enttäuscht, dass die Ukraine nicht zum G20-Gipfel eingeladen wurde.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
+      "title": "Israels neue Regierung kündigt Abkehr von Netanjahus Außenpolitik an",
+      "text": "Wenige Tage nach dem Machtwechsel rechnet der neue Außenminister Jair Lapid mit der Außenpolitik seines Vorgängers ab und kündigt einen Kurswechsel an. Regierungschef Gadi Eisenkot plant eine Untersuchung des Hamas-Angriffs vom 7. Oktober, der sich Netanjahu stets verweigert hatte. Zugleich gab es Proteste gegen die neue Regierung mit Festnahmen und verletzten Polizisten.",
+      "url": "https://www.welt.de/politik/ausland/article6b1ee82bd86eb1fbaaa19692/katastrophales-missmanagement-israels-neue-regierung-kuendigt-abkehr-von-netanjahus-aussenpolitik-an.html",
+      "source": "WELT",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Kyjiw (Ukraine)",
-        "lat": 50.45,
-        "lon": 30.52
+        "name": "Israel",
+        "lat": 31.77,
+        "lon": 35.22
       },
       "stimmen": [
         {
           "source": "taz",
           "richtung": "links",
-          "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238042/"
+          "url": "https://taz.de/Israels-neue-Regierung/!6237960/"
         },
         {
-          "source": "WELT",
+          "source": "Reuters",
+          "richtung": "mitte",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
+        },
+        {
+          "source": "Apollo News",
           "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/video6b1d05e5c7eb3296e00eb8a6/ukraine-krieg-ein-weihnachtsfrieden-koennte-der-anfang-des-friedens-sein-selenskyj-hofft-auf-durchbruch.html"
+          "url": "https://apollo-news.net/ausschreitungen-nach-regierungswechsel-in-israel-32-festnahmen-und-fnf-verletzte-polizisten/"
         }
       ]
     },
     {
-      "title": "Israel: Gewalt bei Protesten nach dem Regierungswechsel",
-      "text": "Zwei Tage nach dem Amtsantritt von Ministerpräsident Eisenkot sind in Tel Aviv Anhänger und Gegner der neuen Regierung auf die Straße gegangen. Die Kundgebungen schlugen in Gewalt um, die Polizei setzte Wasserwerfer ein und nahm mehrere Menschen fest. Der abgelöste Netanjahu kündigte vor seinen Anhängern an, sich zurück an die Macht zu kämpfen.",
-      "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
-      "source": "Fox News",
-      "category": "Weltpolitik",
-      "art": "politik",
+      "title": "Serbien: 14 Tote nach Explosionen in Munitionsfabrik",
+      "text": "Bei den Explosionen in der Fabrik in Barič nahe Belgrad starben 14 Menschen, mehr als 1.700 wurden verletzt, Tausende sind weiter nicht in ihren Häusern. Die Ursache ist unklar, Behörden warnen vor Spekulationen; Sabotage wird laut WELT nicht ausgeschlossen. Serbien hat drei Tage Staatstrauer ausgerufen und die Sicherheit an Militäranlagen verschärft.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Krieg & Konflikte",
+      "art": "katastrophe",
       "ort": {
-        "name": "Tel Aviv (Israel)",
-        "lat": 32.09,
-        "lon": 34.78
+        "name": "Belgrad, Serbien",
+        "lat": 44.79,
+        "lon": 20.45
       },
       "stimmen": [
         {
-          "source": "Spiegel",
+          "source": "Süddeutsche Zeitung",
           "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/tel-aviv-israels-polizei-setzt-wasserwerfer-gegen-demonstranten-ein-a-3fe2a18c-0fae-4bff-871c-5d4ce8b1cd26#ref=rss"
+          "url": "https://www.sueddeutsche.de/politik/auf-den-punkt-podcast-serbien-explosion-russland-li.3595393"
         },
         {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b1ec1faf3313e1952ccacb3/nach-explosion-in-baric-serbien-verstaerkt-sicherheitsvorkehrungen-an-militaereinrichtungen.html"
+        },
+        {
+          "source": "FAZ",
+          "richtung": "rechts",
+          "url": "https://www.faz.net/aktuell/politik/ausland/nach-bari-was-steht-es-um-serbiens-verhaeltnis-zu-russland-201771331.html"
         }
       ]
     }
   ],
   "entries": [
     {
-      "title": "G20 in Miami: Putin kommt nur per Video",
-      "summary": "Trump zufolge wird Russlands Präsident Putin dem Gipfel per Zoom zugeschaltet, Außenminister Lawrow reist nach Miami. Die Ukraine ist nicht eingeladen.",
-      "url": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Miami (USA)",
-        "lat": 25.76,
-        "lon": -80.19
-      },
-      "hamburg": "Der Hamburger Hafen lebt stark vom Handel mit den USA und China; Streit der beiden Länder trifft Lieferketten."
-    },
-    {
-      "title": "Vance ruft das „Ende des Globalismus“ aus",
-      "summary": "Vor dem G20-Gipfel kündigt der US-Vizepräsident an, Produktion in die USA zurückzuholen. Er nimmt auch die Beschäftigung ausländischer Fachkräfte ins Visier.",
-      "url": "https://www.welt.de/politik/article6b1dc326c406446a2f0049d6/vor-dem-g-20-gipfel-die-aera-des-globalismus-ist-vorbei-vance-will-produktion-in-die-usa-zurueckholen.html",
+      "title": "Erdbeben im Nordwesten Chinas fordert viele Tote",
+      "summary": "Die Angaben gehen auseinander: Die tagesschau nennt mindestens 39 Tote, WELT unter Berufung auf örtliche Behörden mindestens 61. Das Beben hatte laut WELT die Stärke 5,8; Schnee und Erdrutsche erschweren die Rettung.",
+      "url": "https://www.welt.de/vermischtes/article6b1f50f78324fcf23b743983/beben-der-staerke-5-8-erdbeben-erschuettert-nordwesten-chinas-todesfaelle-und-viele-verletzte.html",
       "source": "WELT",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
       "ort": {
-        "name": "Washington (USA)",
-        "lat": 38.91,
-        "lon": -77.04
-      },
-      "hamburg": "Eine Politik, die Produktion in die USA holen will, kann Zölle und Handelsströme verändern, was für die Exportnation Deutschland und den Hafen ein Risiko ist."
+        "name": "Nordwestchina",
+        "lat": 36.06,
+        "lon": 103.83
+      }
     },
     {
-      "title": "Belgiens Regierung tritt zurück",
-      "summary": "Premier Bart De Wever hat nach monatelangem Streit um den Haushalt seinen Rücktritt erklärt. Die Fünf-Parteien-Koalition ist damit am Ende.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "title": "Indien: Explosion in Kohlegrube, 60 Arbeiter vermisst",
+      "summary": "In einer unterirdischen Kohlemine gelten mindestens 60 Arbeiter als vermisst. Indische Medien melden ein erstes Todesopfer.",
+      "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
+      "source": "Spiegel",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
+      "ort": {
+        "name": "Indien",
+        "lat": 28.61,
+        "lon": 77.21
+      }
+    },
+    {
+      "title": "Iran: Minen treffen fünf Tanker in der Straße von Hormus",
+      "summary": "Das behauptet Iran, die USA bestreiten, dass überhaupt Schiffe getroffen wurden. Die Angaben sind damit unbestätigt.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+      "source": "Reuters",
+      "category": "Hafen & Schifffahrt",
+      "art": "konflikt",
+      "ort": {
+        "name": "Straße von Hormus",
+        "lat": 26.57,
+        "lon": 56.25
+      },
+      "hamburg": "Die Meerenge ist ein wichtiger Weg für Öltransporte; Störungen dort können Energie- und Spritpreise auch in Deutschland beeinflussen."
+    },
+    {
+      "title": "Belgiens Regierung tritt nach Haushaltsstreit zurück",
+      "summary": "Die Fünf-Parteien-Koalition von Premier De Wever scheiterte monatelang am Sparpaket. König Philippe nahm den Rücktritt an; ob es Neuwahlen gibt, ist offen.",
+      "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "source": "tagesschau",
       "category": "Europa",
       "art": "politik",
       "ort": {
-        "name": "Brüssel (Belgien)",
+        "name": "Brüssel, Belgien",
         "lat": 50.85,
         "lon": 4.35
       }
     },
     {
-      "title": "Puigdemont kehrt nach neun Jahren nach Spanien zurück",
-      "summary": "Der katalanische Separatist, der nach dem verbotenen Referendum 2017 nach Belgien floh, wurde in Barcelona von Tausenden Anhängern empfangen. Er will weiter für Unabhängigkeit kämpfen.",
-      "url": "https://www.nzz.ch/international/er-wollte-katalonien-von-spanien-losloesen-nun-kehrt-carles-puigdemont-nach-neun-jahren-im-exil-zurueck-ld.10089837",
-      "source": "NZZ",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Barcelona (Spanien)",
-        "lat": 41.39,
-        "lon": 2.17
-      }
-    },
-    {
-      "title": "Gaza: Luftangriffe trüben die Hoffnung nach dem Regierungswechsel",
-      "summary": "Ärzte retteten ein Baby aus dem Bauch seiner bei einem israelischen Luftangriff getöteten Mutter. Die Angriffe haben die vorsichtige Hoffnung nach Eisenkots Amtsantritt erschüttert.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "title": "Libanon: Hisbollah liefert sich Machtkampf mit der Regierung",
+      "summary": "Im Land herrscht laut tagesschau Ausnahmezustand, die iranisch unterstützte Miliz steht unter Druck. Die Frage ist, ob ein neuer Bürgerkrieg droht.",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
+      "source": "tagesschau",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Gaza",
+        "name": "Beirut, Libanon",
+        "lat": 33.89,
+        "lon": 35.5
+      }
+    },
+    {
+      "title": "UN fordern mehr Winterhilfe für den Gazastreifen",
+      "summary": "Den Menschen im Gazastreifen fehlt es am Nötigsten, die Kälte verschärft die Lage. Der UN-Nothilfekoordinator verlangt eine zügige Aufstockung der Hilfe.",
+      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-gaza-vereinte-nationen-humanitaere-hilfe-winter-li.3591188",
+      "source": "Süddeutsche Zeitung",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Gazastreifen",
         "lat": 31.5,
         "lon": 34.47
       }
     },
     {
-      "title": "Iran-Krieg: Huthi melden mindestens 55 Tote bei saudischen Luftangriffen",
-      "summary": "Der NZZ-Ticker zum Krieg in Iran nennt neue Angriffe und Gegenangriffe. Die Huthi sprechen von mindestens 55 Toten durch saudische Luftschläge.",
-      "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
-      "source": "NZZ",
+      "title": "Jemen: Dutzende Tote bei saudischem Angriff auf Haftanstalt",
+      "summary": "Das melden von den Huthi kontrollierte Medien. Eine unabhängige Bestätigung liegt im Reuters-Teaser nicht vor.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+      "source": "Reuters",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Sanaa (Jemen)",
+        "name": "Sanaa, Jemen",
         "lat": 15.37,
         "lon": 44.19
       }
     },
     {
-      "title": "Ukraine: Blockade im Schwarzen Meer bedroht Landwirte",
-      "summary": "Russische Angriffe auf Frachtschiffe verhindern fast alle Getreideexporte. Viele Bauern drohen pleitezugehen. Die EU will helfen, doch alternative Handelswege sind teuer.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
-      "source": "tagesschau",
+      "title": "Vance vor G20: „Die Ära des Globalismus ist vorbei“",
+      "summary": "Der US-Vizepräsident wirbt bei Konzernchefs für „wirtschaftlichen Patriotismus“ und fordert Investitionen in amerikanische Arbeitnehmer.",
+      "url": "https://www.epochtimes.de/politik/ausland/vance-vor-g20-zu-konzernchefs-die-aera-des-globalismus-ist-vorbei-a5688900.html",
+      "source": "Epoch Times",
       "category": "Wirtschaft & Handel",
       "art": "wirtschaft",
       "ort": {
-        "name": "Odessa (Ukraine)",
-        "lat": 46.48,
-        "lon": 30.73
-      }
+        "name": "Washington, USA",
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "hamburg": "Eine Abkehr der USA vom freien Handel träfe Exportnation und Hafenstadt, weil Zölle und Handelsbarrieren Warenströme bremsen können."
     },
     {
-      "title": "Verschleppte ukrainische Kinder: Würde wiederherstellen",
-      "summary": "Die Völkerrechtlerin Kateryna Rashevska sagt im taz-Interview, man müsse auf die Bedürfnisse jedes einzelnen Kindes eingehen, um es wieder einzugliedern.",
-      "url": "https://taz.de/Voelkerrechtlerin-ueber-Verschleppungen/!6234432/",
-      "source": "taz",
+      "title": "Putin lobt Atomrakete „Satan 2“ als einsatzbereit",
+      "summary": "Russlands Präsident sagt laut Fox News, das Raketensystem Sarmat sei im Kampfdienst und könne alle Raketenabwehr überwinden. Er warnt Europa, während die G20-Führer anreisen.",
+      "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+      "source": "Fox News",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Kyjiw (Ukraine)",
-        "lat": 50.45,
-        "lon": 30.52
-      }
+        "name": "Moskau, Russland",
+        "lat": 55.76,
+        "lon": 37.62
+      },
+      "hamburg": "Die Drohung betrifft ganz Europa und damit auch Deutschland, das seine Sicherheit und Verteidigung neu ausrichtet."
     },
     {
-      "title": "Nicaraguas Präsident Ortega im Krankenhaus",
-      "summary": "Exilmedien berichten, der 81-jährige Staatschef sei in „sehr ernstem“ Zustand.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/nicaraguas-staatschef-ortega-ins-krankenhaus-eingeliefert-accg-201770743.html",
+      "title": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+      "summary": "Ein Jahr nach dem Terroranschlag versammeln sich Menschen bei Sonnenaufgang am Strand von Sydney. Die BBC beschreibt ein Land, das nach dem Attentat Hoffnung sucht.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/australien-gedenkt-der-opfer-des-terroranschlags-vor-einem-jahr-accg-201772906.html",
       "source": "FAZ",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
-        "name": "Managua (Nicaragua)",
-        "lat": 12.13,
-        "lon": -86.25
+        "name": "Sydney, Australien",
+        "lat": -33.87,
+        "lon": 151.21
       }
-    },
-    {
-      "title": "Japan legt Verteidigungsplan über 410 Milliarden Dollar vor",
-      "summary": "Tokio setzt einen groß angelegten Plan auf, während die USA von Verbündeten mehr Ausgaben fordern.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5",
-      "source": "Reuters",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Tokio (Japan)",
-        "lat": 35.68,
-        "lon": 139.69
-      }
-    },
-    {
-      "title": "Ägypten bekommt 2,3 Milliarden Dollar vom IWF",
-      "summary": "Nach dem Abschluss der letzten Prüfungen durch den Internationalen Währungsfonds kann Ägypten auf die Mittel zugreifen.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
-      "source": "Reuters",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Kairo (Ägypten)",
-        "lat": 30.04,
-        "lon": 31.24
-      }
-    },
-    {
-      "title": "Bootskatastrophe vor Senegal: Fischerort trauert",
-      "summary": "Aus dem Ort Bargny legten im November zwei Boote Richtung Kanarische Inseln ab. Über 200 Menschen starben auf See.",
-      "url": "https://taz.de/Nach-der-Bootskatastrophe-vor-Senegal/!6234366/",
-      "source": "taz",
-      "category": "Weltpolitik",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Bargny (Senegal)",
-        "lat": 14.69,
-        "lon": -17.23
-      },
-      "hamburg": "Die Flucht über den Atlantik zeigt, dass der Migrationsdruck auf Europa anhält."
-    },
-    {
-      "title": "Frankreich: Lisnard fordert Le Pen heraus",
-      "summary": "Cannes' Bürgermeister David Lisnard will bei der Präsidentschaftswahl 2027 antreten und wird für die Rechtspopulistin zu einem Rivalen.",
-      "url": "https://www.t-online.de/nachrichten/ausland/eu/id_101564812/frankreich-david-lisnard-fordert-bei-der-wahl-2027-marine-le-pen-heraus.html",
-      "source": "t-online",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Paris (Frankreich)",
-        "lat": 48.86,
-        "lon": 2.35
-      }
-    },
-    {
-      "title": "Schattenflotte: Geisterschiffe enden im Abwrackhafen von Chittagong",
-      "summary": "Die NZZ besucht einen der größten Abwrackhäfen der Welt, wo Schiffe landen, die unter dem Radar Russlands Öl und Gas verkauften.",
-      "url": "https://www.nzz.ch/international/die-letzte-reise-der-russischen-geisterschiffe-fuehrt-nach-bangladesh-ein-besuch-bei-einem-der-groessten-abwrackhaefen-der-welt-ld.10088781",
-      "source": "NZZ",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Chittagong (Bangladesch)",
-        "lat": 22.34,
-        "lon": 91.83
-      }
-    },
-    {
-      "title": "Hamburg: Eines der größten Ammoniak-Lager der Welt in Wilhelmsburg",
-      "summary": "Der NDR fragt, wie sicher das Lager im Hamburger Hafen ist.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUJlMmp6WW1VUDBhZmZQYlZvOThxY3Z0Q1NTejZxdWFZd0RtQTZTb2I1UEROaXpoXzNfelEzeUlfdEpXc3ZBV05ScVo4N3A1Z0RfeFRuYklXLXRNZy1Bc2g5NDlrbDRYLXhTTWtwenhETWhSaVY3Q0gtdXc5VnNkUWprQTFFR050SUlGOEtmZEJoQUEyTklvemZGdzVGWDdxV3N2RjRXVHB0MEE?oc=5",
-      "source": "NDR",
-      "category": "Hafen & Schifffahrt",
-      "hamburg": "Das Lager liegt in Hamburg-Wilhelmsburg, mitten im Hafengebiet der Stadt."
     }
   ]
 }
