@@ -1,12 +1,223 @@
 {
- "fetched": "2026-12-14T16:15:59.231Z",
+ "fetched": "2026-12-14T18:45:28.788Z",
  "hours": 80,
  "sources": [
   {
    "name": "LTO (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur Urteile und Gesetze mit Bedeutung für Verbraucher, Mieter, Arbeitnehmer und Autofahrer. Stellenanzeigen (Titel mit (m/w/d) oder (w/m/d)), Presseschau, Meldungen über Kanzleien, Juristenausbildung und Personalien überspringen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Praktikantenprogramm: GvW Frühlingscamp — Der Blick hinter die Kulissen einer modernen Wirtschaftskanzlei - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR195N25xeDZyZTBQaElINkZEQWlKWE5Hd2NNaHBnekdRZGpaeDE3YVNxWU1EaldWR3BwRndXeXY4ODliejJ3WVk4QXJ0NzVnNy1Kbmt6Q28yWGR6WW5lU1E1NWNpVEVsN01fWDFLb01tQW05WGRzLWduamwxcWFtc1NXcm0yUDhsNG5VX3dpQXNSUThMdzFxSzlJUXUza01NM05PRlM4OGlzQnVQTGhqaVRZbGN1V2RMRXgyS3hYMXNyaUJDbWdDS21xUXpnM1hOa3hDRkNmaUlpb0xvRURuN1NIb19hbW9ZUHZUajJUZw?oc=5",
+     "date": "2026-12-14T11:10:53.000Z",
+     "text": "Praktikantenprogramm: GvW Frühlingscamp — Der Blick hinter die Kulissen einer modernen Wirtschaftskanzlei Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Mietrechtskommission: Das sind die Vorschläge für Hubig - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcUxCN1F1cHRUeE5RYWszcnZtRk1CMkd3X2s1NHUyenRaNGdfUUVOS0RYNlBHYXJfYjRYa3RzSGRyek1zLWp6enJhUU9KUU5VTmRVUjRCeEpCaGZ1cVozQ29tWVdic2c1RFRyTXZkX0ttSlBYZ0lqc0hhWHJmSGJtWDlOc2hWMWhoV242R1p0TEE1a3NCYk42TTBHVENuRGV2QUh0UWdCZ29uejBneFZCUWhFUndzLV83NU5WbXhkck5peTMyTWg1YjdaUjI3Sl9vYWZjTGNjX2pKZlE?oc=5",
+     "date": "2026-12-14T10:00:00.000Z",
+     "text": "Mietrechtskommission: Das sind die Vorschläge für Hubig Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Financial Control Accountant / Finanzbuchhalter (m/w/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDJCeUtCSGVodXZVd0RMZGZVVEJhbkQ4RGNhOWJXcklyRnh4T2tyZXVuTjdrSmp4NTFaeEJjd2ZsUmtGbXN5TWplT1A0U1BrdXZ0WjVQMEtPemRoOU9JWVJyN2NTb3Y3ODRXNlpyN2pOb0dlc1RObUh1aXoxSkxvTko1VVFXVDdzc0lhcnl1U25rdjNOb2VCLUNJOUhTSEp1MEp3RUxwZU9yb3lWakV4SGVLVXRiWS1JNjhnaTVBeC1mNGhl?oc=5",
+     "date": "2026-12-12T04:07:09.000Z",
+     "text": "Financial Control Accountant / Finanzbuchhalter (m/w/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Hubig zu AfD-Verbot: Arbeitsgruppe soll Chancen prüfen - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDBBdWhSYzhzSUdHVkVXZ3V2YjNZZ3NGRklYZFFucFZHaWdyN0c1aTNkcTBxcnBpa3YxZTk0MjdvN1Yxd0Y3SGlMNVppWWdBMlowVEVCMEZOREJwUmVkQnVGaVh1ZGtZd29RWUtjdzVYZ2pKUWlGa2xDSHg0WkZmaC14V0JVZkk4QXBnRGRlN1dvYnBRMlFYVHdZRUFvVGNBYWhrMjVjSmpSMmRn?oc=5",
+     "date": "2026-12-11T10:53:00.000Z",
+     "text": "Hubig zu AfD-Verbot: Arbeitsgruppe soll Chancen prüfen Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Praktikantenprogramm: GvW Frühlingscamp — Der Blick hinter die Kulissen einer modernen Wirtschaftskanzlei - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUXZBamhrWjFHSGZmYzZYUkhpbmdBR2VwRjRQNXViMEZ4R1pOOEY0cjBWNzNqdzRhSGV2RjI5bVEzcjB2RTdKSDI0eENuOUJWZjIxcGtYM3RnVG10UzBsM2tUSTNZOUtQd08yZG1lYkZLTnlIYkR4d01GcHlRRWRhMjNIVThkUHFGRDVoUzhCSDJIVm9sU3J4bTF4eVpZQXlBdXo3Z2pvQlNQZG5feUVKeUVrTlV2ckQzb3g5N3h1c2lPSGxLZndldE1mTk9jUE5EV3hsbzRVYXZYczJ0azN1MWRVeklYb1BZVXJ4aHRFdw?oc=5",
+     "date": "2026-12-14T11:18:55.000Z",
+     "text": "Praktikantenprogramm: GvW Frühlingscamp — Der Blick hinter die Kulissen einer modernen Wirtschaftskanzlei Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "KlausurenKIste: Muss Geliebte aus der Wohnung raus? - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGtUTHBlWWJ5bWg4UVRiRHJ3OUY4MzZsS0RtdVYyVTJrRGNZUTdVT0NHVEs2ZG12ODRtSTBOMHQ4T2duU2R2enY3M21JY3E3RjJKbllKU2g3TUNrSTVhbVBQeTBMLWkwTFR2VmUzUGR1RmdoZDBfNDFsdS10cVJDcU5VbDhORXZrS3lxV3M5STNlODd4dHdjc3pnNmhDVTBtcHBzTXRnUjE5bkdBcEpzNlJLdWVPQkdMdUZaVXk1NHp5bzRoRVpXZWlR?oc=5",
+     "date": "2026-12-14T10:22:54.000Z",
+     "text": "KlausurenKIste: Muss Geliebte aus der Wohnung raus? Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Rechtsanwältin / Fachanwältin für Miet- und WEG-Recht / Immobilienrecht (m/w/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYWVya1E1ZFEtNlJiQUhsWTctdWpOd3VDZG9qd2hTUkxHOTBUQUhvM19jbzdYSFl6cWFMeC1BYlRpaXJtQmlQTzZQQkdjSlVhTENoXy13aUpucE53V2VhTFp1S21saUo3RWNRNGlHa1Y0VS1SS2pJNjdfWUN5dnNROGUxckVPTjRwTXFabkR4cUo2dDh3QXpWdHk4U3M1VWRhY0Z5VDU4ZjZHVHlZdHE4UWhQalR6ZDVOWEo0blk4LVp3X0huc2E5R0NtNmQtYXphbml2V0FyYnlmWVVHR3hkWC15V3NMVFVJVEo2MTRHN3gta01SVllzUQ?oc=5",
+     "date": "2026-12-14T13:25:57.000Z",
+     "text": "Rechtsanwältin / Fachanwältin für Miet- und WEG-Recht / Immobilienrecht (m/w/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Professur Sozialrecht mit dem Schwerpunkt Versicherung, Leistungen, Berufskrankheiten - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLUpZbF9heUxlczRUSEl0RFJJVk8xRlZqUlZkclVfX3JHbXlKcDkyMHFUY2JwN0V1MHFWZ3NNWndTc1J4UWdUWWdsbm51N3R4WVZmcDluckVqYi1QQWxORDFUZHVTd3RyWU9oN2JJVWFSOUVGdzlXSk1QTG9IMTVWNms3RGhad1kwTHc4R3dBcVJBX2UxSm5wTmhvcnVrTHZLODlISTc1VHpDNkp6VTV6Z3FrYUg4bjhNWjBjXzA3cFRWUDVYbDdSbERnMXl5aUpRdG81Xzh3aFJsZzBlUFZqazBNRGFhNi14RUxEZE9RSjl5dw?oc=5",
+     "date": "2026-12-12T04:31:25.000Z",
+     "text": "Professur Sozialrecht mit dem Schwerpunkt Versicherung, Leistungen, Berufskrankheiten Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "\"Man braucht ein­fach so einen Kin­de­r­ent­füh­rungs­trupp\" - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMGliZXNxMzFNOHVkczkybTQzOW45cklWOXpGSTlQOGJiY0s4ZUlEUW5RVmhXUzMweVZIYlNhdkdVVDI4YTk5Z3JrWWJBcmxuN1RnYk1LYW5rZ1NRUXBOd3E2ZXdmcjdVdndibTdhVTdyYmhxTVk3VmJDWGZhd1hFTUJ4OUpjbjVWbUxqbkg2cWdRZmp0Y1NXblU3X19YaDd4S0lwVGF6YS1fbV8xWXQ3M2k2QXRMT1RFTFFnTkl0NGQ5cUQyTnlHMUs2OA?oc=5",
+     "date": "2026-12-14T14:01:00.000Z",
+     "text": "\"Man braucht ein­fach so einen Kin­de­r­ent­füh­rungs­trupp\" Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Rechtssachbearbeiter (m/w/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUlyc2xOaE5uUldNMnJERFNSMkFxbWE3TXQtWUVsWmJMS2NPWVpKV2UxSWUtN05zOTZPWGF0dDIzQi15cm5lb2h3bnAwMFhGOFBwVklzYlZKbEpmT1lNaW90S1dEYjhLdFZsY09zYV92a1g3VzhTa3BMTzBJWUJtS3otU0wydzRjUEtLekNqNzFkY2d3cDluMFNJQkxYSVRaYmpz?oc=5",
+     "date": "2026-12-12T05:08:54.000Z",
+     "text": "Rechtssachbearbeiter (m/w/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Rechtsanwalt (m/w/d) Medizinrecht - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE9CN1RVelpLSWQ0ZTQtRm1aVnRtZW9tc0NldDNCcmJkcms4MEtUdFBMRWI1SE1teUhKSjJxTmJ1UXJCckFadEsxTml3Nm1PeDFCc3dPdzgwdEpCU2V1MHRCZHhQRWpoa2VjLVFXTzVwYkhTT3EtM3NyNm00eW02M0tONkZlakdSeWhCUmtlUUo5UQ?oc=5",
+     "date": "2026-12-14T07:58:12.000Z",
+     "text": "Rechtsanwalt (m/w/d) Medizinrecht Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Initiativbewerbung als Associate (m/w/d) | München - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMV8xRDRxaEk1VXJfZDVIdHNkc1RoZkFLNnNSZ0xHSVdBRmpPTjRnQ0MwLTA1eXBla0J1b0hhcXFaVDlHaVNxQUtLRmJHNXZMY19JY0NtOEpGeC13SXVXN2ZZT24yWVhFNlpvdnlvU2dqMFoxWWc5QXJ6WEhnYVlmYS1DZ05iZVpTQ3E5Zks5bHdDMVUyYTdReURseGNIY2J5NmhZaW5fWlFjdGp4Y2syMWVscnZzNXItVGNhRw?oc=5",
+     "date": "2026-12-14T10:40:18.000Z",
+     "text": "Initiativbewerbung als Associate (m/w/d) | München Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "LG zum Markenstreit: Nutella erkennt man immer - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUl0b3ZGMDZFZ3ZPYnV6LU0zbUhlUm50UWFnU0IybXFNV1F2TnR0QzNSS1Q3Y3o2WnJhQzdVNHllak5XdDViR0RYMV9MY0s4OTdEWWd2YTRTX1FXdnJPYmNJYWVDMlkxYTUzaU41YzItaVBRZ1ZrSWNPLVNJMjJ6aEN1N29DeU5YSDNXa1ZGajVlbGNSQ3pQVEdYQjRUOU9TOXlCbS14M1pNT1Br?oc=5",
+     "date": "2026-12-11T12:07:00.000Z",
+     "text": "LG zum Markenstreit: Nutella erkennt man immer Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Jurist (m/w/d) für Arbeitsrecht - Teilzeit - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEVtQkxSbklvS1cxMWhUdjNnb0hBdzZjRXlWNjI1cl9SSEJpcE9acGh6VlpocUJSejRwemZHX0tUUXBWazRNQXZIMEI3cU5xRkUwSlBxd1BmblZyaUtxcWN1eHV6R0ZwVVgwWkFTdmdNTVdzcmluUEczZVpxQ1ljcmpOWjlRMWJwZ2dJM3duZ0dxRURPUWxMTlp2QU81VzhORGsybkREUVJjbkVuNlowRFFTMA?oc=5",
+     "date": "2026-12-12T05:08:50.000Z",
+     "text": "Jurist (m/w/d) für Arbeitsrecht - Teilzeit Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Rechtsanwalt (m/w/d) Öffentliches Recht / Verwaltungsrecht (Thema Bildung) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRXFLNGg2QkRDZ2YtNVZqbEl6cExrTC1iaWczTWdTLWZfWjc4RFlMVlc1dmZiLUpONGZrQnBKWS14RGlSd09kZjdCODExNm1fWTBYM0xuamcxc3JNOFotelhpNHdHb0ZXYlZJeEhaTWpIeXlOZi1Pdl9jT0lCenczVnJONEFCTEtxelBPMmVzalhMaklQVFU0c0h2SDd6RVBUZENvOHJmRWVGcUxqT1hwRnlZZ29WRGc0SWd3dmFrSHJPaGkzLUdlN0RUOHBLZDRXRDJwSkEyQW5UYVlPa3NBOWp4WC1kM1E?oc=5",
+     "date": "2026-12-14T09:03:50.000Z",
+     "text": "Rechtsanwalt (m/w/d) Öffentliches Recht / Verwaltungsrecht (Thema Bildung) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "AfD-Jus­tiz­mi­nister Brämer war Neo­nazi / BGH zu bes­tech­li­chem Staats­an­walt / CDU-Aus­schluss von Moh­ring bean­tragt - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYm1lNkJpRVR1VGN1b1MyNTYxR2YtNWd2QWZONXhuSkpYajVDQ3owd0FCNmtYNk5zVkZRWnU5UVJuam1STGllYXdOcWtGaG1SZnlrU1J1ZUV3VXRhdUpDSERtc0xHOUpRUUtDQWJ5VGZiUTlfV3Z4ekczSHcydWRPZ1ZVSFhmZ2YtbE81bnQtb0lJay1wY0NkVDJadVZ4Wjh6MFhMVzg3MEtYMDRfNzFxdElCTFEycUVqcEhPZWZPS1VZQ1hGbUJzMmRXQnQzVTQ?oc=5",
+     "date": "2026-12-14T06:25:00.000Z",
+     "text": "AfD-Jus­tiz­mi­nister Brämer war Neo­nazi / BGH zu bes­tech­li­chem Staats­an­walt / CDU-Aus­schluss von Moh­ring bean­tragt Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Initiativbewerbung als Associate (m/w/d) | Hamburg - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbF94azdWVUVNSWVoVGVJaEFzOHlJMEVyLXBBOHl1WlJoZHhjQ1VQZHQycFJjTlJzOTMtbG1JT0VGVlQ1UzJSNmxzeU9zSUs1Mm80UFhfd0pFd2ZzMEZZLTgzVG9VQ1hJR3dzSWJnVzRZNWlROFJiRzdPYThkdFhGTm9VdldsTWMxX2NBdkI4SHJSMU5xUmx4SGRwM3VybVhDMUE5N0pjWkxyZVgwSG4xX2tDQ1hmRFRYT1E?oc=5",
+     "date": "2026-12-14T10:35:30.000Z",
+     "text": "Initiativbewerbung als Associate (m/w/d) | Hamburg Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "VG legt VerfGH vor: Zu wenig Geld für Richter in NRW? - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnkwRF9zVElic3Jqa2dzLUFpbnFDU2VadC1XZFZDNTZOa1NnYUVYM01TZHFSTFRPNW9IMzhSX0xNVE9ENmZrQms3R2pYcG5OeVFKMEZRWXR0XzdYU1NqZVltRTVIWW1fTW85U1pSbllXb0g2TUpDcTlyX1V0TFpEbXlUTXNSNDBOOVk5UmQtTXZBaTZNdm1pb0FSNmdEVHl2dERHdDh1bTJiWXhNc21COFJrdFJnSDBkQ3p2c3Zn?oc=5",
+     "date": "2026-12-11T13:48:00.000Z",
+     "text": "VG legt VerfGH vor: Zu wenig Geld für Richter in NRW? Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Jurist (m/w/d) Tarif- & Arbeitsrecht - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDk1OXNETUFnM2FpXzJoTWF1ZDNLeVVySDdQTzFxT05YeUdpSUR4dWkyMEJiX3RRRTdZc2hWZTY1WmRqV3BONmNwT0QyX1UtcnQ1OEMwa0xrUzI4cE1xREotUkNnckxWOW42Vzc2SExnaGh4S1FJVzlQN1EyN3Yya3J3MXhfSWF4SFFmTHJxb1JRaER3aktZdFBRV2pUbGpuOXc2S3dVdjQ?oc=5",
+     "date": "2026-12-12T05:08:52.000Z",
+     "text": "Jurist (m/w/d) Tarif- & Arbeitsrecht Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Senior Associate (w/m/d) Arbeitsrecht - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXQtcXlhU0ZhMC1zR24tUmJ3R1JMQ3NNWVZVVjViMUFXV2xxd0dHMWl5NEFrOV84dVd2LTlCbDNybnp6TjVDYVlFTTQxMm1kUHV5ZmRIZ21IcEE3bTR2cjRQQzluS21TVFdXb0V0RXNrcmcxRWNpNnZWVEUyM0JoU3VCMVVKVWhPNXY2cHhKcXFWX3dFY3ZqUWJLVlVEVVZwVWE3Z2d5QVN0Nm9xYktrUm1Gcw?oc=5",
+     "date": "2026-12-12T16:21:06.000Z",
+     "text": "Senior Associate (w/m/d) Arbeitsrecht Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "AfD-Justizminister: Juristische Verbände in Sorge - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDFybGFzS2I5NDAzYlk0eG1Lc1ZBdDBnMEt4dlg2dWlfRHdRc0U5Q3NUT2FHaGItS1FnTVZSYnhZeldZY2lSbnpkWHdYMjJqd3FYc2lxdEJDWXFNN2IxNFhhdlIwUGZsNTBPLTMtRms5LTU1d2ZSRmtxMm5vc0JfZFZkZmZ4U3EtZnN3OTdJSm82S0dYVEVua294aVM0WWNkLXpnd1gyQ04?oc=5",
+     "date": "2026-12-11T14:33:02.000Z",
+     "text": "AfD-Justizminister: Juristische Verbände in Sorge Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Rechtsanwältin / Fachanwältin für Arbeitsrecht (m/w/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVFBiLTRMUXd1ZlNKRi1wOHZEdl9hRGtNUWdnaHlqY2s5TjBsMlByUkpnWkxDclpLVUx4YU1QSFB4bmVJdW81emlUaGdoaE9DRFJETF9QWXJwb2t5SHZuQ1hZaUo4cjRRMy1FZFFmeVNMblpmY3QyVUh6Yzd3UkdTamljZkVBYkNwN3BNZ3IwRmpnUEJUb3JweFRNVlVwUEVXWlN0ZjdjV0dZQjd0SzVUSk1YRjhoYWdxWnB0ZFpFdmFMY0xaSFVpazgwai1EaGFhZXFMX3pSS1ExamZmWTVlaTZ2d3BrZ200aFE?oc=5",
+     "date": "2026-12-14T07:26:07.000Z",
+     "text": "Rechtsanwältin / Fachanwältin für Arbeitsrecht (m/w/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Wis­sen­schaft­li­cher Mitarbeiter (m/w/d) En­er­gy/Kli­ma­schutz - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkpfQ1V2eGxnY2lmMVQ5UVBZdm8ydUdUelU1MmR3U3AyQlVIQ0U0OVo3ZzYzem5kTXRQaDFibUpkSnYwQ01zWVo5aHJvaDRTRW5Qc1Y4S0FTQjFhanNkM01EcXhYNk1FaUswbTBfZHQzWklTNElWZWJFbEhYVWJxUVpBTXIza2dlMlpwdmduQU5qeXZock5mZ29nVE52LU1uU3lQVzZ4UHJqSUphQlhxVnVsdzRkeHZmNkhybmZ5VWtUdw?oc=5",
+     "date": "2026-12-14T13:23:33.000Z",
+     "text": "Wis­sen­schaft­li­cher Mitarbeiter (m/w/d) En­er­gy/Kli­ma­schutz Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Initiativbewerbung als Associate (m/w/d) | Frankfurt - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2h4bHd5Q2lPTXJvbzF5OHpZX0c0dWVzNWstNXNqZVQ3V2ZVRWpzMG9pTF9rcDJQWVg2UF82RW44MGFCZDhRVnZna1BYZl90MzIyaDlmZEZVb3ljdktsNG85TzNKOTVJNTExSk1CSnJUa2w5MWRydWNBS0oxT3FGWWYwS2xUaUZqenQ2SWxjX3hNRy1xbTdNMXZJVXducXROV1BIbFdJUjNCc3lEUlZxUGpQdFFZQjhpZ3h3OElqaDJtdWJ4N2lJb2pR?oc=5",
+     "date": "2026-12-14T10:35:31.000Z",
+     "text": "Initiativbewerbung als Associate (m/w/d) | Frankfurt Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Senior Rechtsanwalt Öffentliches Wirtschaftsrecht (w/m/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1lJc1l3d3FaQXpVWkZLRnBsdGh4dzV0Y0I1QnkteWlTTnRKd21OX3RTdWtSeF9abnNGeU5oekg2S29LLWEwZF9EM3hXQ2Z4VmowX2wwX2pwMG1MMXNsWllFM3hpbDVldnk2N3M2OEJ3SzlhTE5RcFQyUDBFa3cxRTUwS2xVUlVWc2hPM3Nwb1Jfd2hlRXpQaWNpQ0tDNF93amFsR3l2NFhCQ1VFSEFBTnRhbUY5NkdmMmVZMFdmaTJWdw?oc=5",
+     "date": "2026-12-13T04:02:23.000Z",
+     "text": "Senior Rechtsanwalt Öffentliches Wirtschaftsrecht (w/m/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "AfD-Parteienfamilie: Hat das EU-Gremium zu wenig geprüft? - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTEtKc2FnSWZWZGxxSFJtNHRXMDYtY3hJSTFZZTZfeDJybW5ZcGd5RTk2alJBWjBfQTV5cW1xV0J2QjNiNVVVMXFtZGpzekprVkw1dGljUzEyc3pCYm1taklmYjBOV3FIM2JZWEw0Y0Q4S2o4SUF5Zkl1amxOUmtqdkhoQld2WmdWV0FWUEhKU2o0UHU3Y0xGNnNxMWVLWjN4Z2JUbDBtdENaRlhYT1hFano4MW1HczkyXzRDdUJpTzV4SVJuVnBLY0hlYw?oc=5",
+     "date": "2026-12-14T12:33:00.000Z",
+     "text": "AfD-Parteienfamilie: Hat das EU-Gremium zu wenig geprüft? Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Legal Counsel Claims / Kfz-Schadensjurist (m/w/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHNVd194bGw4aDN4aUNXNlpZVTk4cUh0NTZkUHZUUmgxOWFMWUNYdlZPXzkyVnZ1LUU1TGtndlB2aWRSQ2NKMG9SeWNsWXh6NFpPcFl1dE9aQUY2WEtwVTdTbWpOU1hWbW5vaGRVV2xVNWJraFl0enk2c3RNeVlJT3AtNElJM184V0dTbjFkcXhvMlBCNXBWa2lnQ2NrbHBvdTRzTVNRZ094cWhVZ1lKd1p3ZnVoZnpkTUhFenFmZHAyU2M?oc=5",
+     "date": "2026-12-12T23:15:16.000Z",
+     "text": "Legal Counsel Claims / Kfz-Schadensjurist (m/w/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Rechtsanwältin oder Rechtsanwalt (m/w/d) - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXUyWVNHZGcxMnpDU0x2Mk1LOF9VTmVabUhERkJ5RTRqQU1qYU9qUzR4WWVLaXNERTMyazh3Qm51NVh5U2NRU0dOdFQyTC1GbFhHZ2I1Z0RjY2ZMZnJndHRiRUpfM1UxV0Q1bGN5dU9lWGVUdmpwcXZPVmtjclJGLXFlVkZkSjY0VU81akJvZG1vcU96UmNXOWQtWVVsQS1hSERtcFY2cnh4X1BDdHppdVJIVlh4T1k?oc=5",
+     "date": "2026-12-12T14:21:21.000Z",
+     "text": "Rechtsanwältin oder Rechtsanwalt (m/w/d) Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "Sachsen-Anhalt: Was bedeutet die AfD-Regierung für Beamte? - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmZuX3F2cG5hbHJlLVB1RzF5QUhhdkhtZzFXM1Z5ZzBBYzdSVlc4WV8teF9iU1BoM2NIbkdmUTVWZUlGRl8yNnJXc0VqSms0YlRtWkhvU3JmbXk1cG5JMmhsbnBEeUphcTJ4YzQteHZjQmVXX2xxUUZIcDctNGFNRkoyMXZQNGJhWFN6cjJENTJ2MGNQeHVQeWd0eFo?oc=5",
+     "date": "2026-12-11T14:50:00.000Z",
+     "text": "Sachsen-Anhalt: Was bedeutet die AfD-Regierung für Beamte? Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
+     "title": "VOLLJURIST/IN (W/M/D) IM BEREICH STRAHLENSCHUTZ FÜR DIE STRAHLENSCHUTZ- RECHTLICHEN VERFAHREN ZUR LASERFUSION - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbzJiaFVCaGlRdm9YbTFRZHBUd3JGYWF4NFJPdGJaOTdSY29yNTFuX2lTSVpUOGZ0YnpqQ18tM1lNZEwzVUlTSlNoeG9oajdFMURxZlAyZi1CT3g5ZjZTZW5lR0hSUWYzZE1UTE1iRUtJQ2pzTENxbEd1NmZyNzFaZk90dzEwZjhkWkVnMUt6UjZXX0hYMnhfRTY1QmpkOVplZm1XR3QwOGZlbUc2Y0p6VVBrdlhNNXE4dVctb29lWlp1VzItcnR2Z083ejVlc0ttSVdXVlFJb2dUNFJGWWlXQVFRUmx1UEYwVzA5eGdWQQ?oc=5",
+     "date": "2026-12-12T20:50:18.000Z",
+     "text": "VOLLJURIST/IN (W/M/D) IM BEREICH STRAHLENSCHUTZ FÜR DIE STRAHLENSCHUTZ- RECHTLICHEN VERFAHREN ZUR LASERFUSION Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    }
+   ]
   },
   {
    "name": "Stiftung Warentest (Google News)",
@@ -83,18 +294,18 @@
    "ok": true,
    "items": [
     {
+     "title": "Datenleck bei Hotel-Dienstleistern: Verbraucherzentrale warnt vor neuer Betrugswelle per WhatsApp - CHIP",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbXczM3V5dkU3c085X2haRTBicVpaaThIdGttZjlGaVJ0SFF6c3VheE1zRUItUkxjRDEwZk15X2g3UW9qUlMtUjk4TzI2ZVFlUFNaNTQ5VmJhanhvSDJjdnpSMFprWWNGWHVRLUN6ek0xQzhxZm5mZUNUTkRyel9GSWZiZHg4NTFFTzNKMVVMbG1FenhOSmNMODhvLXA3VkN2emVRV1VDcjhHYzVBX0E3UGZVWGtOVTBsb3ROLXZRZGVJWVRtMWNWMndwcDBuX2JIWGh1bHdFVDN5RTVPTGc4QjlKVm83alRRcGFrSlMwRGJDdG0wZnpNakh0d1JmdXJtYWpEMENQZXdmQQ?oc=5",
+     "date": "2026-12-14T16:52:00.000Z",
+     "text": "Datenleck bei Hotel-Dienstleistern: Verbraucherzentrale warnt vor neuer Betrugswelle per WhatsApp CHIP",
+     "via": "CHIP"
+    },
+    {
      "title": "levante-audit.de - Remote-Job IT-Systemprüfung? Jobscamming - Verbraucherzentrale Niedersachsen",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1JUYVd5YTBBQ1owVkp5a2F2dTdBVEJBUmgtVjlPQ05OM3lOa1E3YXdZWEN6blY1c2ZJRVI3cW54MlZtTDJfdHhjeFRCU1cxNmZJeXRiVEVxUmZWZ2F2cERrRjBuYUxsd0k2OXlwcjVub0lTd0Y3cU1qVDhYdU93TGFCdnlwTjRpNXY3TEJQQWhCRlV1T0NEQUIxTzNMNldRS2pubEFZeW9vcndsYnZDeUVSWmZXdC1GekJJ?oc=5",
      "date": "2026-12-14T11:33:12.000Z",
      "text": "levante-audit.de - Remote-Job IT-Systemprüfung? Jobscamming Verbraucherzentrale Niedersachsen",
      "via": "Verbraucherzentrale Niedersachsen"
-    },
-    {
-     "title": "Rückruf von Babynahrung bei Kaufland: Schwere Vorwürfe und Klage eingereicht - HNA",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenMxdTNjZzByUjZxNk9Wdk0taGNBYXVJV2J1bmpCX0lGMm1CN2ZsVEJULWJVc3dRQTVINWZXNUk3VnhNdF9CeFU5UmJJeENMODhKZmg0bkFhckREWERDWGNfY19HQWpGZ1dvckRZZjBHNkNTUjRMZWY4YzVPVUFZSGU5ZThTTUhIel9ZMXJsRWlTRldCWW9Dd1VpY1BMVmRT?oc=5",
-     "date": "2026-12-14T14:31:13.000Z",
-     "text": "Rückruf von Babynahrung bei Kaufland: Schwere Vorwürfe und Klage eingereicht HNA",
-     "via": "HNA"
     },
     {
      "title": "Rundfunkbeitrag ummelden: Wie eine Google-Suche zur Kostenfalle werden kann - MDR.de",
@@ -104,11 +315,11 @@
      "via": "MDR.de"
     },
     {
-     "title": "Widerrufsbutton: Webinar der Verbraucherzentrale am 17.12. - Netz Trends",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzlqYW9NbzVrZ1BETlB5clVfWUFwZ053REhDV2wzQzgta3dJTER0czM2TmxneGlleWtMSnNpeEVjX3VUSTkyc1BhNGllWW0wRkFQVU9MaHk0OFpDYW9pUEJrNVRvRGkwandaVVJVand1STlMZ2traHZCWW9mekMweHRn?oc=5",
-     "date": "2026-12-14T04:57:00.000Z",
-     "text": "Widerrufsbutton: Webinar der Verbraucherzentrale am 17.12. Netz Trends",
-     "via": "Netz Trends"
+     "title": "Rückruf von Babynahrung bei Kaufland: Schwere Vorwürfe und Klage eingereicht - HNA",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenMxdTNjZzByUjZxNk9Wdk0taGNBYXVJV2J1bmpCX0lGMm1CN2ZsVEJULWJVc3dRQTVINWZXNUk3VnhNdF9CeFU5UmJJeENMODhKZmg0bkFhckREWERDWGNfY19HQWpGZ1dvckRZZjBHNkNTUjRMZWY4YzVPVUFZSGU5ZThTTUhIel9ZMXJsRWlTRldCWW9Dd1VpY1BMVmRT?oc=5",
+     "date": "2026-12-14T14:31:13.000Z",
+     "text": "Rückruf von Babynahrung bei Kaufland: Schwere Vorwürfe und Klage eingereicht HNA",
+     "via": "HNA"
     },
     {
      "title": "Verbraucherzentrale startet Sammelklage gegen 1&1 - verbaende.com",
@@ -116,6 +327,13 @@
      "date": "2026-12-11T13:35:00.000Z",
      "text": "Verbraucherzentrale startet Sammelklage gegen 1&1 verbaende.com",
      "via": "verbaende.com"
+    },
+    {
+     "title": "Widerrufsbutton: Webinar der Verbraucherzentrale am 17.12. - Netz Trends",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzlqYW9NbzVrZ1BETlB5clVfWUFwZ053REhDV2wzQzgta3dJTER0czM2TmxneGlleWtMSnNpeEVjX3VUSTkyc1BhNGllWW0wRkFQVU9MaHk0OFpDYW9pUEJrNVRvRGkwandaVVJVand1STlMZ2traHZCWW9mekMweHRn?oc=5",
+     "date": "2026-12-14T04:57:00.000Z",
+     "text": "Widerrufsbutton: Webinar der Verbraucherzentrale am 17.12. Netz Trends",
+     "via": "Netz Trends"
     },
     {
      "title": "Verbraucherzentrale informiert über Neuerungen beim Energieausweis - H@llAnzeiger",
@@ -130,13 +348,6 @@
      "date": "2026-12-11T04:11:00.000Z",
      "text": "Chancen und Risiken der Frühstartrente: Zehn Euro monatlich vom Staat für den Nachwuchs RP Online",
      "via": "RP Online"
-    },
-    {
-     "title": "Verbraucherzentrale gibt fünf Spartipps zum Jahresende - Uelzener Presse",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnNFdWhyTFBuLU52Z1pvcDdwTkw5QlFqb2hCcW1oUU1LN1gzd2pjOFRHUFljeDlNeDhUY0c0eTV0Y3dJVjFDZzhTc2Nac3BWQWlXOVdWQzRYZ2hLZWxGR0M3ODRCQ0FldWE0SVhrOW5VdUFseGo4ekNXSlFpUFlzV2dkQ3RzUzJPQ290dUhJbGFieHp0UFB0T05n?oc=5",
-     "date": "2026-12-11T08:47:00.000Z",
-     "text": "Verbraucherzentrale gibt fünf Spartipps zum Jahresende Uelzener Presse",
-     "via": "Uelzener Presse"
     },
     {
      "title": "Bei winterlichen Temperaturen: Immer mehr Haushalten wird Strom oder Gas abgedreht - hessenschau.de",
@@ -160,18 +371,18 @@
      "via": "Netz Trends"
     },
     {
+     "title": "Verbraucherzentrale gibt fünf Spartipps zum Jahresende - Uelzener Presse",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnNFdWhyTFBuLU52Z1pvcDdwTkw5QlFqb2hCcW1oUU1LN1gzd2pjOFRHUFljeDlNeDhUY0c0eTV0Y3dJVjFDZzhTc2Nac3BWQWlXOVdWQzRYZ2hLZWxGR0M3ODRCQ0FldWE0SVhrOW5VdUFseGo4ekNXSlFpUFlzV2dkQ3RzUzJPQ290dUhJbGFieHp0UFB0T05n?oc=5",
+     "date": "2026-12-11T08:47:00.000Z",
+     "text": "Verbraucherzentrale gibt fünf Spartipps zum Jahresende Uelzener Presse",
+     "via": "Uelzener Presse"
+    },
+    {
      "title": "Zweimal Preise erhöht: Sammelklage gegen 1&1 gestartet - inFranken.de",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdkdiTUtJMWFBODQ4ZldTNHpYVlBtVHI4eU9iN2ZmbGhENHhtNERoR1RNclk4YVFnV1RsdjFEeHpKd3ByMzFWOFg4a004OExjQzdMV2JfZmdqM1VvdTFOTk9ON3JKWmhUMVQtMHFGMmRBVnpPRnZhY3F4VU1HTlNaRGo4bHdLUlc5dTBNWE1nWjRyeVRrTEZjSmNGdUZ0WmJHRXJQeDA4VTR3alNDWW1NdHB6RlZzVk45XzBTNUdfZ21nc0YtUDBESkQteUFybmYwMXZWbEFWU2ZFZzdfR3NHVi1IbWc2bWRDQnNzRHExRldUOEpkWGV4ZXA4RWZrdWhBbjBXVFJvVQ?oc=5",
      "date": "2026-12-13T12:08:55.000Z",
      "text": "Zweimal Preise erhöht: Sammelklage gegen 1&1 gestartet inFranken.de",
      "via": "inFranken.de"
-    },
-    {
-     "title": "Vorsicht vor gefälschten Rentenbescheiden: Betrüger locken mit hoher Rente - ka-news",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZW1zbkhDZDNrN1NpcE1ZcjNWMHBGQ1RIejFrdnFGM1FIcnR4MXoyVWQ4NnJ5b3d2bnB6Qmp1NlJzU255ZVFDTHV1QnR3MFpQMFFkcG9RRk5NcFJaMXRJY1JKLUxrMkVDNXZadERoQkZEaXk1a3FQUHdnYTBOXzBZV2RtVTg2UkdDVDFBZWZqZEhROGg0MTBPSWdqM2RkNWxNRXhTcEV5RlEtVG5QdDE3UG83M3BRYjNVTG5Bc0llU3NyaFU?oc=5",
-     "date": "2026-12-14T14:36:24.000Z",
-     "text": "Vorsicht vor gefälschten Rentenbescheiden: Betrüger locken mit hoher Rente ka-news",
-     "via": "ka-news"
     },
     {
      "title": "Achtung, 2847 Euro von der Rentenversicherung? Fallen Sie nicht auf diese dreiste Masche herein - Merkur",
@@ -181,11 +392,11 @@
      "via": "Merkur"
     },
     {
-     "title": "Auf Mietportal abgezockt: Bielefelderin erlebt böse Überraschung - Neue Westfälische",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUpRWXF2SzNDbWVjR2M1QWhEZENlc1A4UWV2T1o2TWExMnplYWpBRjN6c3VZNEkyQTZxbEZ5MWlRRmt3Y09HbUh0LWNOQTRRNlVjbFRMc3hPRUZzamZXRlhtd1BrOUpHMzV6aUVJbVEyTkRkZm9yWEgtaWdCc0g4bXc3amctdi02N1oydlpsUmtYd3Yta1BtTVc3aVNyWE10LTVncFo0b3V2aldwbWMxNnlHa2pabmYwMEZF?oc=5",
-     "date": "2026-12-14T04:00:00.000Z",
-     "text": "Auf Mietportal abgezockt: Bielefelderin erlebt böse Überraschung Neue Westfälische",
-     "via": "Neue Westfälische"
+     "title": "„300-mal teurer“ – Verbraucherzentrale warnt vor Stromfresser am Weihnachtsbaum - Utopia.de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2RWdXpEaFVydERzek0xZTZybmx4NmxmcEpEclVibWJFMUNkSHFGNl9aaGx1Yl9hNmVCZFE5ZUIxVFU3dC1wSUw1WnpRdTZLa2MyaE5DN0ZreVJVT0RZajVLZWFOZWJhN011T1ZqT0Uwa0lYYVdHdTJ0cExkVUR2NjNEN184MzlWX3lyTWtfOWpvcm9tSjBOckNRSnkyZG9PdjJsMEhhWWVBYW1Wekh5bU5B?oc=5",
+     "date": "2026-12-12T14:56:00.000Z",
+     "text": "„300-mal teurer“ – Verbraucherzentrale warnt vor Stromfresser am Weihnachtsbaum Utopia.de",
+     "via": "Utopia.de"
     },
     {
      "title": "Verbraucherschutz: Beratungsstelle in Plauen zieht um - Freie Presse",
@@ -195,11 +406,18 @@
      "via": "Freie Presse"
     },
     {
-     "title": "„300-mal teurer“ – Verbraucherzentrale warnt vor Stromfresser am Weihnachtsbaum - Utopia.de",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2RWdXpEaFVydERzek0xZTZybmx4NmxmcEpEclVibWJFMUNkSHFGNl9aaGx1Yl9hNmVCZFE5ZUIxVFU3dC1wSUw1WnpRdTZLa2MyaE5DN0ZreVJVT0RZajVLZWFOZWJhN011T1ZqT0Uwa0lYYVdHdTJ0cExkVUR2NjNEN184MzlWX3lyTWtfOWpvcm9tSjBOckNRSnkyZG9PdjJsMEhhWWVBYW1Wekh5bU5B?oc=5",
-     "date": "2026-12-12T14:56:00.000Z",
-     "text": "„300-mal teurer“ – Verbraucherzentrale warnt vor Stromfresser am Weihnachtsbaum Utopia.de",
-     "via": "Utopia.de"
+     "title": "Vorsicht vor gefälschten Rentenbescheiden: Betrüger locken mit hoher Rente - ka-news",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZW1zbkhDZDNrN1NpcE1ZcjNWMHBGQ1RIejFrdnFGM1FIcnR4MXoyVWQ4NnJ5b3d2bnB6Qmp1NlJzU255ZVFDTHV1QnR3MFpQMFFkcG9RRk5NcFJaMXRJY1JKLUxrMkVDNXZadERoQkZEaXk1a3FQUHdnYTBOXzBZV2RtVTg2UkdDVDFBZWZqZEhROGg0MTBPSWdqM2RkNWxNRXhTcEV5RlEtVG5QdDE3UG83M3BRYjNVTG5Bc0llU3NyaFU?oc=5",
+     "date": "2026-12-14T14:36:24.000Z",
+     "text": "Vorsicht vor gefälschten Rentenbescheiden: Betrüger locken mit hoher Rente ka-news",
+     "via": "ka-news"
+    },
+    {
+     "title": "Auf Mietportal abgezockt: Bielefelderin erlebt böse Überraschung - Neue Westfälische",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUpRWXF2SzNDbWVjR2M1QWhEZENlc1A4UWV2T1o2TWExMnplYWpBRjN6c3VZNEkyQTZxbEZ5MWlRRmt3Y09HbUh0LWNOQTRRNlVjbFRMc3hPRUZzamZXRlhtd1BrOUpHMzV6aUVJbVEyTkRkZm9yWEgtaWdCc0g4bXc3amctdi02N1oydlpsUmtYd3Yta1BtTVc3aVNyWE10LTVncFo0b3V2aldwbWMxNnlHa2pabmYwMEZF?oc=5",
+     "date": "2026-12-14T04:00:00.000Z",
+     "text": "Auf Mietportal abgezockt: Bielefelderin erlebt böse Überraschung Neue Westfälische",
+     "via": "Neue Westfälische"
     },
     {
      "title": "Strom sparen im Haushalt: Verbraucherzentrale berät am 14. Dezember - Netz Trends",
@@ -216,18 +434,18 @@
      "via": "etailment"
     },
     {
-     "title": "Fake-Shop oder seriös? Experten raten: Erst anrufen, dann bestellen - Frankfurter Rundschau",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVNYSGp2MjFTNHIwNE9FUlZDX3Z3MGRiSUYwbGdJQnFsb2IwRGc2aFRMZWtMcFhnRm5GeXRfYWowX0o4WFhhNG1VTlh6cXJvNkVmczVGSzVaUHJXRWJSM3FoNThiSC1WYmh0QXpLSUhLOGo1aUNvaHZoOThYcVR3WnhqRGFaUWVNLWk3aDNJSXQ1MU02SWM0c0w0OVZQbXB6WXBDdHhVUkRkd0ZJ?oc=5",
-     "date": "2026-12-13T10:45:45.000Z",
-     "text": "Fake-Shop oder seriös? Experten raten: Erst anrufen, dann bestellen Frankfurter Rundschau",
-     "via": "Frankfurter Rundschau"
-    },
-    {
      "title": "Kaufland-Klage: Aushang bei Babynahrung-Rückruf im Streit - Netz Trends",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0V5aXRUWnZtVnBNMTVSVVN4T1FNWHdZVDJvUXloc1lFTGZkMDEtNFR4UXBxeUlhV1JRSmY2UUtTUW16alVINVRLWFRzMW5OR2dudVQtRWdqbHJ1WTJjNzJuVVQ0R0pkWl9DYTVmczFUWnNLZHNwZFpJUU9FVnlDMEoyYw?oc=5",
      "date": "2026-12-13T07:33:00.000Z",
      "text": "Kaufland-Klage: Aushang bei Babynahrung-Rückruf im Streit Netz Trends",
      "via": "Netz Trends"
+    },
+    {
+     "title": "Gutscheine, Riester-Zulage und Zählerstände – fünf Tipps zum Jahreswechsel - Hasepost",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVAtLXRRb1Q2QkVYSmZtQmpZQy1rNnBmSXRqbE14UlUxTmRoeDRHNmdwXzF0VzdhdnRNUDFDTDJJOFdmR29ZWEF2STVSalM2a0RzMVB1V2hjTk5pS1IxSzdSdFJOY1BuSHRmeGhUSW5mUERhOHdVX19SR1RPNld5eDlCSHotSTZxYTI4WFg5MjNDZnZoSWcyVS02dGtFekFhNExXMg?oc=5",
+     "date": "2026-12-13T18:30:00.000Z",
+     "text": "Gutscheine, Riester-Zulage und Zählerstände – fünf Tipps zum Jahreswechsel Hasepost",
+     "via": "Hasepost"
     }
    ]
   },
@@ -238,7 +456,7 @@
    "items": [
     {
      "title": "AV-Depot - viel Lärm um nichts? - Seite 4 - Altersvorsorge - Finanztip",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1R3YzJvYUxodUp2XzU1VVRQczdmYlBBdmhFX1ZKaUQyLXMxTWlrNTJjVFdmVDhpazlOU2R3SV9FVTl3Sm9IQ2xHcURGbk4tQkp3TEk4QWNHcjlpVzFMeEJxOVNiU081S08xWGZjcjhaeFRqVzMtQ2FKTVRNN08tQndPbUc2VDdpY3FnQ0w1Ym5uNWNvNE1qMTFQRWJac2VNQ0Vv?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZU42T0JoSlNVcGwxcU1fUkJGN0ZXd1pJWThuellKenBDWVNHRjdyQzZUd1RETWsyVG5tS2xfSUpCOTF5RG1ZZUpiOTNobnBFb1ZUN2RRZXVhTGRDRk8xb3JsZU44S3M4S2lMU2dVYi13Qk5JT0FkbTRsRlpkRy1INnYwbHhaSEpKbENzdmlFTDlkblp2MzlZQk9nY1lmQm1sNkpB?oc=5",
      "date": "2026-12-12T11:36:50.000Z",
      "text": "AV-Depot - viel Lärm um nichts? - Seite 4 - Altersvorsorge Finanztip",
      "via": "Finanztip"
@@ -265,10 +483,10 @@
      "via": "Finanztip"
     },
     {
-     "title": "AV-Depot - viel Lärm um nichts? - Seite 3 - Altersvorsorge - Finanztip",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2VxRmZfcjUyaEVWa3BqTy1nR3BkdE03REtuN3M4S1lfbng3cnZIYVpKaldmZVBoS3JRMVNGSV8xRzlTQWE1eGVTMW5VdFJZWmR5Rk5aYnMydkN2MU1HVk1GTC0zWGdaQVhNZ1VlSjNZTExrT2JpN0J6R2pXLXQtQlhsWXVKZ2pJYnpBeXp3WXg1REd2U0ItdkZ4OFZWOEpSdGhF?oc=5",
-     "date": "2026-12-12T11:36:50.000Z",
-     "text": "AV-Depot - viel Lärm um nichts? - Seite 3 - Altersvorsorge Finanztip",
+     "title": "Rebalancing nach größerer Investition vom Tagesgeld Ü60 - Finanztip",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVlkalRTby1ISXM1MWdJbnRfRXEtUmJiZC1NSGVlM1VUU3NvWmlBNzdkV2FiVmxPX3U0dW94c1lJZncyTmdIcy00RlRXTzRzRTJnbHBpZm9ZQ21sRHZRVlZHUmRwSXZ4UHdFSE9MNFZLSFhxMXk4dTM0OUwtMVF5My1SN2lvZ1lMM2djd1U2VVpNTDhodkhfb1JDVU82U2xvNFFyMGhxVmlDVnlOSkQySmVSYjZZcElsLWhUejVGWmhXQQ?oc=5",
+     "date": "2026-12-13T14:39:13.000Z",
+     "text": "Rebalancing nach größerer Investition vom Tagesgeld Ü60 Finanztip",
      "via": "Finanztip"
     },
     {
@@ -279,10 +497,24 @@
      "via": "Finanztip"
     },
     {
+     "title": "Copilot von Finanzfluss, Verknüpfung mit Consors und TradeRepublic? - Finanztip",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN29SN282SWFfQTNFZk8wRVNRZzYzVEcwLTlJZmUyY0NMR3drLWVvS2RJbzhzQXlkR0s2eDcxTUc1WG9HcHFkQUV6S1dTV1NlQ1d6elZna0I4UTdkUTB6QWwtcmxFcWRXOW56YWFkMUJLcGtSakR2U1AwZnRWdjUwbkQ0a3RESFU4dExZc0VEU2tPSzRaamhEQ0hzcDY4ZHRjdUJsY3ZtY3RMYnFQZXd2V1JaMmVYdVM3SV85c1dTWi1xUQ?oc=5",
+     "date": "2026-12-13T12:14:16.000Z",
+     "text": "Copilot von Finanzfluss, Verknüpfung mit Consors und TradeRepublic? Finanztip",
+     "via": "Finanztip"
+    },
+    {
      "title": "Zinsbesteuerung zurückerhalten - Finanztip",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1dxUC1XYXluSC1vUi0tRHlPTkJKSmszSGR4SFpwdlpsVEIwZDNrTE02TlJXaUFvM1E4OWFtbVJWRFFhbkdNb3NQQnpXdVVfVEpCbmcwcTloS0g1dDZ2U0Zfa1ZQaS04ZDhWT3hOWEE1RTNsZkpfSGpidXJTZFIwb3h3UUZsakZjLUVNN2ZFRU5abmM?oc=5",
      "date": "2026-12-13T10:32:26.000Z",
      "text": "Zinsbesteuerung zurückerhalten Finanztip",
+     "via": "Finanztip"
+    },
+    {
+     "title": "Wie würdet ihr folgendes Erbe langfristig investieren? - Finanztip",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUm9PRG9JV1hOS0NhWjJiQnVRd2ZWTEx2X2trZFlNU25abkpZOVZCbzlWeGRmOE11bjF2akNXOThKOUJtUTdDMnlrdnlkOGtCUWZuOENiS0JoT3J5eTNMU0FCc0VCeGxZNzRDaWJKazhsUl9ob2NPZGNlaFJqQnB0YTl4MVF2ZUp3Sm8yMnFZTWlvNklfOU1QOTJKbUV1NHZKSWVvY2tTMFpIU2Y0cWlZQUhn?oc=5",
+     "date": "2026-12-12T20:27:08.000Z",
+     "text": "Wie würdet ihr folgendes Erbe langfristig investieren? Finanztip",
      "via": "Finanztip"
     },
     {
@@ -309,7 +541,7 @@
     {
      "title": "Mehr als 150 Euro Krankenkassenbonus? Wann das Finanzamt Deinen Steuerabzug kürzt - Finanztip",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclBad3ViWTlvNV9EcUVWSS04ZGtxVHR2TDJ0T3RmWFppbDRXWW5OWWNsQVZxUGVUb3Z5WWE1NzdJMVV1MWFpRkVKUUlNcXBEdW1pd2I4VElneHVwYmRKc1RCSWJqNXhPa3VlRUhtT3BWd0k1WGxCYTkySmNUaFNQdlg2WTd2N2gyYkVBcEJScDNmT0FSS20wdzV3?oc=5",
-     "date": "2026-12-14T12:00:00.000Z",
+     "date": "2026-12-14T10:04:04.000Z",
      "text": "Mehr als 150 Euro Krankenkassenbonus? Wann das Finanzamt Deinen Steuerabzug kürzt Finanztip",
      "via": "Finanztip"
     },
@@ -510,17 +742,17 @@
      "via": "Haufe. Intelligenz, die bewegt."
     },
     {
-     "title": "ESRS 1 Allgemeine Anforderungen / 66. - Haufe. Intelligenz, die bewegt.",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU02Tzd4ekVxdEM5Y3g2NlhMaHZXT2hrN0J6Sm9VWW9DYUY2Vi1Jd2RVYnZDalBSdXZPLWJWVmtqOHo2R3c4eVlXeWtIdnFkUUhPdVcxaVF1cG5kckZOSzdfN3hjRmpWeGFsN0RzUnV1Zm5aYnRkWTNlRmxhanJzejN0d2Uza3k3dy1J?oc=5",
-     "date": "2026-12-14T13:58:31.000Z",
-     "text": "ESRS 1 Allgemeine Anforderungen / 66. Haufe. Intelligenz, die bewegt.",
-     "via": "Haufe. Intelligenz, die bewegt."
-    },
-    {
      "title": "ESRS 1 Allgemeine Anforderungen / 65. - Haufe. Intelligenz, die bewegt.",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1VhWVAyUG5kTkQxc0VOclVGSG82TkdhSExIeXVTTVNRV1FYS2dhcGgyaEpYNjBmenBLXzYxcFBQVWx5Xy15Um5SV2ZYQ2YzazVsWDIya25haG1XMnVNWTFPcERDeGxUSG1WcTZTbDEzQTQ4NC1SOFpkaXVPN3hjS3I0NWZhVVJYbjRZ?oc=5",
      "date": "2026-12-14T07:00:34.000Z",
      "text": "ESRS 1 Allgemeine Anforderungen / 65. Haufe. Intelligenz, die bewegt.",
+     "via": "Haufe. Intelligenz, die bewegt."
+    },
+    {
+     "title": "ESRS 1 Allgemeine Anforderungen / 66. - Haufe. Intelligenz, die bewegt.",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU02Tzd4ekVxdEM5Y3g2NlhMaHZXT2hrN0J6Sm9VWW9DYUY2Vi1Jd2RVYnZDalBSdXZPLWJWVmtqOHo2R3c4eVlXeWtIdnFkUUhPdVcxaVF1cG5kckZOSzdfN3hjRmpWeGFsN0RzUnV1Zm5aYnRkWTNlRmxhanJzejN0d2Uza3k3dy1J?oc=5",
+     "date": "2026-12-14T13:58:31.000Z",
+     "text": "ESRS 1 Allgemeine Anforderungen / 66. Haufe. Intelligenz, die bewegt.",
      "via": "Haufe. Intelligenz, die bewegt."
     },
     {
@@ -531,10 +763,10 @@
      "via": "Haufe. Intelligenz, die bewegt."
     },
     {
-     "title": "ESRS G1 Unternehmensführung / Zielsetzung - Haufe. Intelligenz, die bewegt.",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdTBrYThRMDdOTS05VHBhZ2VBRWJGTGlfUWFfejRLbU5OQkR1ME1FaEZ3ZzlDcmxrQ0VaR3UwM2xkYUtpVkdwLVFtOEs2UTg0UnctTnpNa2hadmY2TVBSaHNMdU1YZHRCbjEteGJKUTNDeUk2eVJHYmdwOEVrUWxNUWktTzRqLTZoNWM1UjFn?oc=5",
-     "date": "2026-12-14T07:02:37.000Z",
-     "text": "ESRS G1 Unternehmensführung / Zielsetzung Haufe. Intelligenz, die bewegt.",
+     "title": "ESRS E1 Klimawandel / 9. - Haufe. Intelligenz, die bewegt.",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XTG8xOWRRNDVDaC02bFVkUDh5d0N0NkpXdmFGR0xLclp2cG8tSFl4Y3pfTURMaTlXcmxGemNZTnRYTTNwX1AzS1dkdkhVaHl2MWJWckFRVTFvWjAzUzExU2VqWkVaY2dRenpGcUdxZEhGR25KZDBmNQ?oc=5",
+     "date": "2026-12-14T13:58:29.000Z",
+     "text": "ESRS E1 Klimawandel / 9. Haufe. Intelligenz, die bewegt.",
      "via": "Haufe. Intelligenz, die bewegt."
     },
     {
@@ -571,6 +803,20 @@
    "ok": true,
    "items": [
     {
+     "title": "Fake-Shop für Heizöl: Warnung vor Anzahlungsfalle - Nordsee-Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0QtN3YzN3ItOGI1b0l4dERnWEFLRVRWZnp6akhBNE9mWl8xZ1RiU2dJejBuRTdfRTJLS2tTV1FWcEtraUdhTExSek1Sc2xMTk8xb1BVLTMtYVBZVzVnNTJIXzdXREtDYmZZTkdlVEJTV1Z3aUNrRzl2OEdnZzFRMlR1SmFxNHlILXBPOU1XSTZMbUJnOW9aZ3k3YWp4VnoyQTEwU2NLS3g?oc=5",
+     "date": "2026-12-14T17:29:05.000Z",
+     "text": "Fake-Shop für Heizöl: Warnung vor Anzahlungsfalle Nordsee-Zeitung",
+     "via": "Nordsee-Zeitung"
+    },
+    {
+     "title": "Polizei-News Vogelsbergkreis, 14.12.26: Diebstahl von Kennzeichen, Einbruch, Warnung vor Betrug im Vogelsbergkreis - News.de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYXJvZHk5UUlNdzBWY3VuWjg0MjdXbUFIVS1zcjBnRWRwclc4V3Nlb1loZG5LRGFVQzF5SVZRM215MXpGek1KY1JLMXJKN2E3b3pya2JMQlFZUERwZ0YwMVB5WHJpNm9NSTlSQWlTMTlNLVFnU19rMlo2VnBVU0ZHc2Y3RlpjUFlSbXJvdWRFdjFzcTktQVVzcldJYVlub1VhejFJNkNLY0xxbXJFcU9KOURB?oc=5",
+     "date": "2026-12-14T14:32:02.000Z",
+     "text": "Polizei-News Vogelsbergkreis, 14.12.26: Diebstahl von Kennzeichen, Einbruch, Warnung vor Betrug im Vogelsbergkreis News.de",
+     "via": "News.de"
+    },
+    {
      "title": "Gefälschter Rentenbescheid im Umlauf: Betrüger locken mit horrender Rente - T-Online",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWVGU3U0SHZtMFU0RVBKTXVqZVgwbGh1QWxBMzVLYnBGby00R0ZwMkFzTzZKeHdCd3Z5c1RrYUF5R3VIV3UwWFh3WE1jX2pJVkpwN2FObTdDaWVzOTh5SmszTDlJRHVaNGM1OE82dHl4cV9XSGoyek01SFZyYTJ4aWlPdk1rbkh1S2xvYjZuWk5oeHhkanpwdnlsWFhKVHVESWt4V05hckRWa1RYdDNxei1pM3NoeTdCY2YwemRXOWVmUWxVc3BaOGFEWTFRZFdocC1IZlphdWxlS0k?oc=5",
      "date": "2026-12-13T14:19:36.000Z",
@@ -592,6 +838,13 @@
      "via": "Neue Westfälische"
     },
     {
+     "title": "Majak Auriorum Erfahrungen: Warnung vor majak-auriorum.cfd – ist die Plattform seriös? - Anwalt.de",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzBpR2xTQ2RqLVlwZno0YTZIUHRSZlhtZEtCQm15aFJGZmMwZ19RbmdZYWR4YmJwSGNsRlVNNTBPQVRBN0VCU1J6RHY5NkhSYjRGT1R2TUNYcmh1dXpIbHhoSngtWVRuc0xGM2NvMDRwdWVBdFkweHRzb3A1QWFBcE5BRHVCaGlRdFVoT2YxbjdwUE5KcWxWT0RLRHZOcGFOb19HY0xHMXJPenpTaEpBZnNZVlVUek9JdTlvLU1ISXJ5U2gxeGRsTg?oc=5",
+     "date": "2026-12-12T17:19:06.000Z",
+     "text": "Majak Auriorum Erfahrungen: Warnung vor majak-auriorum.cfd – ist die Plattform seriös? Anwalt.de",
+     "via": "Anwalt.de"
+    },
+    {
      "title": "Rückrufe und Verbraucherwarnung News 2026: Aktuelle Verbraucherschutz-Informationen! - News.de",
      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWnBhdHlyX2ZVLUpRQTV1YURaRW1IQ1k4Y1E3VkpDaG15LVN3LWJtbXdXNTZjUzREUEJockEzSEVsSXlqWWc0MFlSRVlseW9KN2M2YlJGazlkRkZ6dE9fMVh1NGJJdjJ6b1NhdTFWOGtWZ0xIRFBmYjJzVklTd3JvbXpPVlBDQWpoZURrOWJSd0lmN1lJYzFZY3daLWNicHdBVm1iN0huNzRNaXFmM091bW1oZ014WmpJQjl6b3VtMnlxNnlJWHU3LUpuTU9IWW9YTm9XbkY3dG05MUx6QV9QcnhVbnZQRUItTTJ5ZHlSMmN3U2l2ZW1uMERXQm9OcThlcUFkLUlWNzNOMWtLeXBYeUdENEZ6cUZ5UWpGRDFFMkowVHNaZUZMZmpDYzBRdV95NDJBNnFaNFNOdDVTVTNKTWtjMnJWdzNuY0oxTw?oc=5",
      "date": "2026-12-13T08:40:00.000Z",
@@ -604,13 +857,6 @@
      "date": "2026-12-12T15:27:53.000Z",
      "text": "Warnung vor falscher Buchungsbestätigung: Betrüger kennen dein Hotel und deine Reisedaten KOSMO | Eine starke Verbindung!",
      "via": "KOSMO | Eine starke Verbindung!"
-    },
-    {
-     "title": "Majak Auriorum Erfahrungen: Warnung vor majak-auriorum.cfd – ist die Plattform seriös? - Anwalt.de",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzBpR2xTQ2RqLVlwZno0YTZIUHRSZlhtZEtCQm15aFJGZmMwZ19RbmdZYWR4YmJwSGNsRlVNNTBPQVRBN0VCU1J6RHY5NkhSYjRGT1R2TUNYcmh1dXpIbHhoSngtWVRuc0xGM2NvMDRwdWVBdFkweHRzb3A1QWFBcE5BRHVCaGlRdFVoT2YxbjdwUE5KcWxWT0RLRHZOcGFOb19HY0xHMXJPenpTaEpBZnNZVlVUek9JdTlvLU1ISXJ5U2gxeGRsTg?oc=5",
-     "date": "2026-12-12T17:19:06.000Z",
-     "text": "Majak Auriorum Erfahrungen: Warnung vor majak-auriorum.cfd – ist die Plattform seriös? Anwalt.de",
-     "via": "Anwalt.de"
     }
    ]
   },
@@ -639,6 +885,18 @@
    "focus": "Nur Gesetze, Urteile und Gebühren, die Bürger direkt betreffen.",
    "ok": true,
    "items": [
+    {
+     "title": "Was sich im Mietrecht ändern soll - und was nicht",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
+     "date": "2026-12-14T18:04:20.000Z",
+     "text": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang."
+    },
+    {
+     "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
+     "date": "2026-12-14T16:36:55.000Z",
+     "text": "Die AfD will die Medienstaatsverträge in Sachsen-Anhalt kündigen. Am Mittwoch soll über einen ersten Antrag abgestimmt werden. Nun hat sich auch das BSW festgelegt - die Abgeordneten wollen zustimmen."
+    },
     {
      "title": "Gibt es Grenzen für die AfD-Kulturpolitik in Sachsen-Anhalt?",
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-kulturpolitik-100.html",
@@ -766,18 +1024,6 @@
      "text": "Im Januar will die SPD ihre Führung neu aufstellen. Bislang gibt es zwei offizielle Kandidaturen und ein Vielleicht. Wer ist im Rennen - und wer hat die besten Chancen? Hoffnungsträger, Angezählte und Wunschkandidaten - ein Überblick."
     },
     {
-     "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
-     "date": "2026-12-11T09:53:53.000Z",
-     "text": "Der CDU-Bundesvorstand hat den Parteiausschluss des früheren Thüringer CDU-Landeschefs Mohring beschlossen. Mohring ist seit dieser Woche Mitglied der AfD-Minderheitsregierung in Sachsen-Anhalt. Nun befasst sich ein Parteigericht mit dem Fall."
-    },
-    {
-     "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
-     "date": "2026-12-11T08:28:52.000Z",
-     "text": "Eine Bund-Länder-Arbeitsgruppe soll Material für ein AfD-Verbotsverfahren sammeln. Der Antrag soll nächste Woche im Bundesrat eingebracht werden. Man könne nicht \"die Hände in den Schoß\" legen, sagte Bundesjustizministerin Hubig."
-    },
-    {
      "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
      "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
      "date": "2026-12-11T16:40:45.000Z",
@@ -827,6 +1073,18 @@
    "focus": "Nur neue Gesetze, Gebühren, Verbote und Urteile mit Wirkung für Bürger. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Michael Beleites erklärt, warum er in Sachsen-Anhalt mit der AfD zusammenarbeitet",
+     "url": "https://nius.de/politik/agrarminister-beleites-schreiben-afd-zusammenarbeit",
+     "date": "2026-12-14T18:09:09.000Z",
+     "text": "Michael Beleites, der am 8. Dezember 2026 zum Minister für Landwirtschaft und Umwelt in Sachsen-Anhalt ernannt wurde, hat in einem Rundbrief an Freunde und Bekannte seine Entscheidung begründet, als Parteiloser in das Kabinett von Ulrich Siegmund einzutreten. Er versicherte, er bleibe derselbe und werde weiterhin demokratische Positionen vertreten, jede Form von Extremismus verurteilen und die Opfer von Diktaturen würdigen."
+    },
+    {
+     "title": "Texas-Deutsch stirbt langsam aus",
+     "url": "https://nius.de/ausland/usa-texas-deutsch-dialekt-aussterben",
+     "date": "2026-12-14T16:27:17.000Z",
+     "text": "Ein Linguist nimmt seit 25 Jahren die letzten Sprecher auf. Ende der 2030er dürfte die Mundart verstummt sein."
+    },
     {
      "title": "Merz sagt geplante Regierungserklärung ab",
      "url": "https://nius.de/politik/merz-sagt-geplante-regierungserklaerung-ab",
@@ -994,26 +1252,224 @@
      "url": "https://nius.de/gesellschaft/warum-sich-frauen-in-straftaeter-verlieben",
      "date": "2026-12-13T18:19:39.000Z",
      "text": "Hochzeiten hinter Gittern und Liebesbriefe aus dem Gefängnis: Die Influencerinnen Rebecca Brock und Lorra stehen für ein Phänomen, das sich eigentlich weitgehend im Verborgenen abspielt. Für Frauen, die statt auf Tinder hinter Gefängnismauern nach der großen Liebe suchen, gibt es spezielle Portale, über die sie gezielt Kontakt zu inhaftierten Männern aufnehmen können. Doch warum finden manche Frauen ausgerechnet Straftäter attraktiv?"
-    },
-    {
-     "title": "Von der Feministin zum Feindbild – der ungebrochene Mut der J.K. Rowling",
-     "url": "https://nius.de/gesellschaft/mutige-j-k-rowling-portraet",
-     "date": "2026-12-13T13:07:37.000Z",
-     "text": "Man muss vielleicht so reich wie J.K. Rowling sein, um in diesen Tagen seine Meinung sagen zu können. Ihr Privatvermögen wird auf umgerechnet 1,2 Milliarden Euro geschätzt – damit ist die „Harry-Potter“-Schöpferin reicher als Englands König Charles III. Doch selbst in ihren schillerndsten Fantasiewelten hätte sich Rowling nicht ausdenken können, mit welch bösem Zauber in der echten Welt nicht-woke Menschen belegt werden."
-    },
-    {
-     "title": "Schüsse in Berlin-Charlottenburg: Ein Toter und ein Schwerverletzter",
-     "url": "https://nius.de/kriminalitaet/schuesse-in-berlin-charlottenburg-ein-toter-und-ein-schwerverletzter",
-     "date": "2026-12-13T12:06:26.000Z",
-     "text": "Die Beamten fanden auf dem Gehweg einen Mann mit tödlichen Schussverletzungen sowie einen zweiten Mann, der schwer verletzt war. Der Verletzte wurde in ein Krankenhaus gebracht und notoperiert."
     }
    ]
   },
   {
    "name": "WELT Inland (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Tödliche Attacke nach TikTok-Streit – Urteil rechtskräftig - WELT",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG83V2dNQWp0MXVZVVlzTzFGRVFPQlJTd3RUWmdPUlZ6MzJsbnlXZGNacDJHVWpBcW5RSnhhMWJlaHkwdlppcWkzcTVCOTU1eE5vczdyRzlDbjBZRFpKQ0pYVklGSW1xZF9RbTdnbGpFZFp3bEU1YlN5SFMyQkNaWUNlcFZ6ZmZUZkVRbTBjdUZmTU44RGY3X0Rlbk1Jb0NPRmJEMnZ0RlB4bURwTlUwTVBsYlBpcHZITlVoN0RGbUVrekxaZGJvT0FEZVZNdw?oc=5",
+     "date": "2026-12-14T16:12:19.000Z",
+     "text": "Tödliche Attacke nach TikTok-Streit – Urteil rechtskräftig WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Spionage-Urteil gegen Ex-Krah-Mitarbeiter rechtskräftig - WELT",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRFI4OGxMVEpwa1E1UlpZeG9vaFJrRjljVUFxQlU5UHV3M3p3RDVKN0VUOEp1Vkcyb0MzOTJGT2Ftd0xMeXR6NmVma0xIVnQtc2FGVno1eEVGNFZLbTRXdkZoWC0tLWlFRVc2NWpQNmZ1ZVpGd1JuYldGS0RiaFVOQS1sZ2p2NWNFbjliTUVvdFdzdmNxN0E0T3dGTWtET1hlMmIycnFaTWxyUmRHREYydWNZbkp6WkNQYWpBWkkwQ28wR1d3ZVlKNXR3WDc?oc=5",
+     "date": "2026-12-14T10:41:48.000Z",
+     "text": "Spionage-Urteil gegen Ex-Krah-Mitarbeiter rechtskräftig WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Pflegereform beschlossen: Bundestag stimmt für Linnemann-Gesetz – Das ändert sich ab 2027 - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN3dXb2JHQVF4cnF2aldNa3FRNE8tQnUzTjl6LTlaVFV6dW9IenpHaWhNVE1XdFFZWTNXS0VQTk1hdHp6Tll4SlpodTJnNUw2TFY0ZGEyS21IU0lxSjRwUENkQnJkdEJHLWhBTkNma1huLVl0TFJENmpkblE1YjZQOVlOeEFuazRHX0U5eHlCUTZJSjg2THJxSnh5aWFIMnN3UTFsaHpHdU1BS3BxaHg3blJNd1ZubHVzMDA1Zm94QXpJcl9JLUdHeV9MQXcxZWR6ZXhQNFVXYlZHd3o3b1R0T0M4QW5qWkxYVDNNVXRsMkZRZTQ2WW1JNQ?oc=5",
+     "date": "2026-12-11T13:27:15.000Z",
+     "text": "Pflegereform beschlossen: Bundestag stimmt für Linnemann-Gesetz – Das ändert sich ab 2027 WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Linnemann-Gesetz: Bundestag beschließt erste Stufe der Pflegereform - Video - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMm5qWm9ob2FXZ1IyQ3UtalZQZFZzRnR2LUpJNGlDaHhNSTFJeXFmRURlMWpvZTlEa3BleHo4Vk54UXhpZ3hNOWhDbk1sYmxFcktRbF9LT196X3pycFIxNWhJNktDY2xrblUwVnJCQkN0NVFyeFJQTGxwVzgtYnNxMUhIOVJ6bzlmZUJOOWZiMHVmTVE4alNoeUtSanhDOF9NdUEzNFdEaHk2TGJvMmFuV3VUUlp0bG02MGpKU2UxYndtazR2ZEFWOGUtT3F5ekFTZUV6WGtaYmpJdw?oc=5",
+     "date": "2026-12-11T12:37:08.000Z",
+     "text": "Linnemann-Gesetz: Bundestag beschließt erste Stufe der Pflegereform - Video WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Kommunen im Minus - was entscheidet der Staatsgerichtshof? - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRV9ydHZvQUlxUGYtZzdjSVpXRURuOE1IVV93NGtISVc5SUY2TXB3LW9IVTZNNER4Z2J0S0t5NEp4NWt5T2EyODdOVFdvTnYxVFJlT1lSWXE5cEdEajJWQnhPY2NZVDRJTjVzbzloZDJFdG5oZHJTMlAxamM1WVlLNEY3UUJXSUxwQkZ3YmNZc3ltUV9QaXI5TWJVTm1MQTdBQWp0UnI5NkFocnh2M0xZeUY5d3BYMl9acWpTYUprT3VLV3ZKbWttVDQ1Z09XNVBzN2VZ?oc=5",
+     "date": "2026-12-13T04:07:46.000Z",
+     "text": "Kommunen im Minus - was entscheidet der Staatsgerichtshof? WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Wieviel kostet die Weihnachtsgans in diesem Jahr? - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbE5BaEJqT0E1MkEyM0ljSndGaDkyWHdKenl6dHNWVHk3QlpQc2VreS1yMlB3dUQwS3F2M0syYzJtQjhfaE5OUmVPTnlvOWZjM09abTlsWUcyN1hSTjFrajR4cHlZemgyN3ZkZUlNRGpWNU1TcmVNTF9Uc3FFa0RpaDYtS3NFTzg5R2lHdkdEaVp5UVNXenRUT0NjelBDVjNZMHN0MWJQUWxWMDZmdHY4NkhjWHlCWmMwUEJWMXBrNXdKVHNOVDl0Sl84THZQYUR6NGl6TWNTQmpNRmtuV19OUUpnOA?oc=5",
+     "date": "2026-12-12T03:07:53.000Z",
+     "text": "Wieviel kostet die Weihnachtsgans in diesem Jahr? WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Gericht: Kein Bundestagsausweis wegen Russland-Kontakten - WELT",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkJ5NHZlV3FmdHlQaFpNS1V6MmwxQzZDTmpPWHJldlZsS2xnWVBYMl9WVVpWQkZZMjQ1X0ZmR3d1UDJsODhDMjlXSkh0eXFxdlNSZkk2V3J1UVZscXlIOF9PZGxNS3Z0V0NGQVA4VjM1emdCY3RvWDVTSXlvVlJ4VHdzUU9VQjN6UTNGbkR4RHpGUm92RUU4UTZFU1BWeHVqWDNjYUtmdVUxTGdkT0RWSGNsMm4wcnF1a09VT2xoMU4zRnA4WnF1bi1B?oc=5",
+     "date": "2026-12-11T15:01:15.000Z",
+     "text": "Gericht: Kein Bundestagsausweis wegen Russland-Kontakten WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Mordanschlag im Bandenkrieg: Zwölf Jahre Haft - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnloZWVrV0ltR0YxR3g2enZyRzBjS0VSYVNRX0lWcHhIVjctSXFYNkRKcTJUQmVsZExQVlloR2hkcG03T3lrTGxzVFBjTHVhT3VvckFqR1JWUkUtbEZRcTI5NkRZQTZ3UndTMVBZakZSWS1mYWNQakJTT1ZDcUpsSVIwNi1IRkxRU2U2MTBIeGZYRXlaNFNUZHN0NGF1dzdtTUY1Q0JvRXpCaGZuMzlrVnNrTk1Wd0ZENi1vbkxHWjhYUEI3M29kS3pSV2ZtSF9kYy1BWHBxT2JvVTQ2?oc=5",
+     "date": "2026-12-14T12:32:52.000Z",
+     "text": "Mordanschlag im Bandenkrieg: Zwölf Jahre Haft WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Filialnetz der Post hat Lücken, die es nicht geben dürfte - WELT",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2w5VmRXbHlHdXNHU01yZkZBMjdfRzduQnJ3TjBPeWd0bUFPNXQ2c0NqbHlHMEh5YTFBOTdtSk1ybjZKblE4MTQ5UU93bUh4LU1oY3hnaWVwOUxLa2hwbXJlaVZmd3dIcFJaYkJsUG96WGE2THBsbUhHTVNVSDFCRms0Szk3NURpeEhkMjFFdGxFalRURVpTMXV2QTNyU18yZHhUdDdMSko2WlhrYlM3QkU3NVBTRGJXc1h3dHRsVThxWk1CcGp0TUln?oc=5",
+     "date": "2026-12-12T09:35:04.000Z",
+     "text": "Filialnetz der Post hat Lücken, die es nicht geben dürfte WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Erfolgreiche Klage: Wenn die Deutsche Umwelthilfe die einzige grün geführte Regierung beim Klimaschutz vorführt - WELT",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdUFjRzU0YXdzd3VtVVZYbnR2bmR3QzdXNmh2UDFaMGFfQ0VFQy0yWFZ4V2l3c2c1TlQtcHV0RU4wcmdmaXNJTWJ2UWJvWVBjTVpmUzdHMVlQZ3hDamhtdTlNOUpKb0loTl9vZWtYNmd0eGFIMzAzTm1oZXBpUE9DMEl1c3p0dm1yczhGX20yLU1WT1ZFY0l5T2pESzlWQWpnR3FVWU9ldzNuTllSOERfaG40R240Rk5Wd1FWNVF3NlpxR05FYXVOZkpZSFZjb3AyS3o5Z0Y4aGN0eVZpMk91OEpab1N1RGRFTEFNNHFIT0JjMndDSEpCWlBrRWlrWHVBclpXYzdMRWU4T0IxYTdFbmJ2WGltUQ?oc=5",
+     "date": "2026-12-14T15:36:52.000Z",
+     "text": "Erfolgreiche Klage: Wenn die Deutsche Umwelthilfe die einzige grün geführte Regierung beim Klimaschutz vorführt WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Dortmund: Drohende Abschiebung der Dramé-Brüder – 200 Demonstranten fordern Bleiberecht - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcC1lckNoZ01idlY5dUppMi1XY2NiSElRdnZiRU9sN00teTg1Q3ZfMUl2TUtmQ25NZkszQlRkcEdmUFFaTk9mRFkwc0tFSXdPQnJ2NjVfMkRyVkpjYW9vUnhkakZKbTl3SDc5blBqRVJ4OW1pblpkVnZSM1RzX3kzMlRtWWxSM05qQ25NTDlyU1ZQOWtzTHJNYkU3bXQ0SFdLdzloc1VlV1hoV0xUS04xemZDZzJnU2sxN3ljNjdZMnVvcE1ENTd5Q3pTSHZtYTIyUXpUX1h3MXlMMTFKQnowa2tBN19YMnRFbUE?oc=5",
+     "date": "2026-12-12T16:05:17.000Z",
+     "text": "Dortmund: Drohende Abschiebung der Dramé-Brüder – 200 Demonstranten fordern Bleiberecht WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "„Normalisierung inakzeptabel“: Regierungsfraktionen fordern Ausschluss Russlands von Eishockey-WM - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRTJPRE5yOEVnT29wWFhiNTlPQ1lPVDFFMDI5ZEE0ZlJvcWRTcVd1X2RPdTQ5YklHZE5Ud0E1dXFnRmI4bmRZZHVzb3JQdnBNLVVlSlVXeUFYbmxXTlF0QU1OeWxGR3dpU3RPMzNCY1B5ZE5BOTFUSWpUVEthMXJHdDdZbTRnaUZVdTVidThiWU9Pd1JZdlBRTHZBcmdmVFN3V0sxLU4wYkNRT3R3dzJhb0J0b1d5WHlrZ0d2bnZaRzBJeXgyRV9STExuOGRCVWM2S3J6X0ltZFpMdEJNM1hrdVJvdFRJMjBSc0pzS1J2bGpad3VLSGtqRVY2aw?oc=5",
+     "date": "2026-12-11T16:36:05.000Z",
+     "text": "„Normalisierung inakzeptabel“: Regierungsfraktionen fordern Ausschluss Russlands von Eishockey-WM WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Erste AfD-Regierung: „Wenn das Land sich weigert, das Asylgesetz anzuwenden, müsste man über Bundeszwang nachdenken“ - WELT",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQRkRadVhTRlI5OE05T2kzNzNwd2RJV29weGRhNGQ2YlViRzdFY2d0ZENqZVJLOUVzMUo0U0l5SUotSnZEVmMtckhHZTFWb1hOTHdVWUw5NGdyZ2ZEWnF1Q0l6dlJDS191U3RKR3NuYkNmSFMyMUNYdmtKVnBzSjltcWRzbUVtQlV4bk9iLUgtMl9VcDJybTVubGRDX1d3LW9ncXBiMjJuVWxhNUhnUkpYRGFTaU1NQllqOF9aMk91TGw3V2Y3UkNkcUMybjkzY1BRWHR4YkFaSkZxNEM3Q3NCc0R3M1YtcHNNaGVDdWJ3aGFSV1ZVcXVfSnJHZmozVmhPZmc2ZG02Z3Bzc2FCVEVkTDNVLXM0SWNkZ1E?oc=5",
+     "date": "2026-12-14T17:56:39.000Z",
+     "text": "Erste AfD-Regierung: „Wenn das Land sich weigert, das Asylgesetz anzuwenden, müsste man über Bundeszwang nachdenken“ WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Kurz vor Ablauf der Frist: US-Kongress beschließt Haushalt - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOazUycnd0S2U1ZmU0Qk5vV1JBVmdyYkY2M2ZaQUhMUTQ4Z3hvQ1pjVktaYm85T2VCeEM5ajl1V0ZJaXVzbzBFeWpGcXAwOUU3OGQwODNIcEZlQ1FFdnQ3dU1Vc1FyUGNCTjV2RV9mZm9yM2NWUGFSV0N4d01pSjZscXNUemh3NXc2WWxxdl9Dd1lkdVZaYkFadGZnX0U4TEJuamVIT2FFWVZYX3ZCSWlxdFVpNmlJTkZyMWxhcmN6RjI1dE9oTFVEVnhjdHl4WWVKX2tjUWZwTlJUZzBMX2lmTVNiTS1wMnQ0bk05elJpMkM4UmhGQy1Z?oc=5",
+     "date": "2026-12-12T03:37:35.000Z",
+     "text": "Kurz vor Ablauf der Frist: US-Kongress beschließt Haushalt WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Brasiliens Parlament stimmt für Digitalsteuer - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNekVVak1uMVNqRTlaUjczLVJYdHNfOWVsREhEN01ZVmd2UllPaTFpTHhaNFNUQjZyQm5ydmpSeUNtcXEwU3RLcGlndWxqemloZFZrcTFFcnFKYVBnSHIyMnVjQ1pORU9BakdxS2p6SGJrbTZiRkxaTFVnUmY0UUFUejdWVkI3T2xESXoyX3VKZUI5bnRTbFRLYlJSS09TT2dWTFFraVZhZURlNUVYTk1ZS2pWNU5kdUtWMkViNW56Y2loUzZXbWJKYkJuX01iX2h4Nm8wYkgyUVdDQQ?oc=5",
+     "date": "2026-12-11T16:52:52.000Z",
+     "text": "Brasiliens Parlament stimmt für Digitalsteuer WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Die neue 30-Prozent-Schwelle: Warum Vermietern jetzt Ärger droht - WELT",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEJ1MTZyY2lnRkg0MXRoMjNITzFtM3pLYlZtcTd0cnVwS3l1cEo0dkJndVdrWjdFUWt4Uy1oLVVtLURVak1Nc0xHUzVLNktXM1hFSTN6VFQzN001ajREVHBWLWlHcndhSmRGUDM1eWVKSXd0MFRBRU9kQzNxQTZzb2tmSTZVRmZ1SkpkcHg5QnBDWUUyZFpFM3MxSEZtZ0Y2dXFZbTAwYlZMR0ZvOTBwRnYzWlZxaU5zaHFoTTJSNXBTVkw4ZGc?oc=5",
+     "date": "2026-12-14T13:51:01.000Z",
+     "text": "Die neue 30-Prozent-Schwelle: Warum Vermietern jetzt Ärger droht WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Nächste Prozessrunde gegen Bystron zu «Hitlergruß»-Collage - WELT",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWNsT3Jvay00Y0l5WEY1YUVRZlVydy05TjVoNV9Yd0FsR2hlMm5udnMyVElXOWNqOWtDTjljMlp2U0lCaGU5cmRhRjI1aFR3X1FrN2prcExUbUdfajlQTEh1TkZtNkNrZkIwSzZiSzNaSjI3QUYyRkNIalZ2VVFKTmNqTV9qV3M0SUVfbkRVZmlhZkVFeGFscUMzZ05GZDg4Z1FFaUh2NkIzdkR4WHdSRnZhb3Nmc1lEMWlRMXhRX0JrOWhldGlyNUtqa1pYUQ?oc=5",
+     "date": "2026-12-14T16:11:36.000Z",
+     "text": "Nächste Prozessrunde gegen Bystron zu «Hitlergruß»-Collage WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "FC Bayern: Susi Hoeneß offenbart sich – „Dann hätte ich eigentlich gehen müssen ...“ - WELT",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbWlrSEw1NzRPOHUwVUhOVUx1OWVRNFVoMDhCTjZtS1JPcXFKbG45b0RjYWpwS1lLNU9Ic193ZGdsODBwcGxsUmstYUMwQWQ1aWMyaVBpTDl5VmJOc0VRak1vMW45LUFHc1N3dUFrNXZOTXQ3MHZQN3c0dUplM3ZvNk1RaWpNeFpva2tzV1VVdGYtNlBGQ0g4WjMxWnN1VHZyMEdjSEtwcEJzQlItZVlfVFVYd2ZNSjJLVzZSSUU3elJsYkg5a0dQbUw3M3pCdl9sUDVOWDczcXZZTjJCaVA0UnNwd2p5XzZvcUNFbXFqVEtHeV9Cd24yOFhSQkxpaVBrVkttdDJjSGI3RUlQ?oc=5",
+     "date": "2026-12-13T20:35:19.000Z",
+     "text": "FC Bayern: Susi Hoeneß offenbart sich – „Dann hätte ich eigentlich gehen müssen ...“ WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Haushalt beschlossen: Kurz vor Ende der Frist – US-Parlament wendet Shutdown ab - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemRVbXIzS05nQzhUYzFCVVhfZTFMeE5ET29HNG8xZzJmc2Y5U05BX0ZQWVpDdmhQTDBCT1k2ajhNdDZZSDBYeW9yT2c2RUFVM3duemQ0Vzl6b0I0am11RTVDVXdiSlBldHI1ZHZaZVNpbzJnLVpORE1wRThYWnNnaktQaTN4NDBuY3JXVWVtTW9saFRYLVI4VnV5ZWpRazBIaXUtbUEtUVNtT0JJb0FVRl83UzRPbVNJemhVU3R5VUVtbWdvYlIzY2F5YVNtbkhXSV9CSDlQNXZTd19Hd3hJd3pVYw?oc=5",
+     "date": "2026-12-12T03:14:51.000Z",
+     "text": "Haushalt beschlossen: Kurz vor Ende der Frist – US-Parlament wendet Shutdown ab WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Bundesfinanzhof verkündet Entscheidung über Grundsteuer - WELT",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc0xDY2xaX2I1aGhpRlZsUjhqalc1Q20xQkw0TmtjM255c2tEa0FnVHlZMHllMmpmZi1nVFFtamVMTGdHZWNvbU01dlFTR3pwM2ozTkZ6QjFCOFlGZmtRVV9wYnFISHhGMDJaTE9PcjFvWUNKc2RZM3FEUVV3QVYxOUFlalF1ZElydGdpYTVGd2RSNzUyZ2d0amJnSGdXWkVBYW44WnpSUERROVh4TDQ1ZklHalRCQnhhU05qTTVNVmxEaTFqMjhNYXlqaTQ?oc=5",
+     "date": "2026-12-13T08:34:45.000Z",
+     "text": "Bundesfinanzhof verkündet Entscheidung über Grundsteuer WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "„Jahrzehntelange verfehlte Energiepolitik“ – Schweden kritisiert Akw-Abriss in Deutschland - WELT",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQlhoM2FSc3YzMjdNTVFjcTR3Tk9XOVJrYUhFUV9IUlBTRWdXdGRMR1E3ZWZhVjJHeVp1aVlIUWFFYU9pV2FJQ3BzQms3VGJqaHlQdUtza3N0c2xsemhpelFWYlMzN3VJaXBVUVZmNUpRa1M3UmR0Q01SOEs3eWpYM1lyRjllU1RETzlSNjdTbWtjZXNkM3NkcDBEVjd1Yk1XcE4tLUVrbHQ3bW9WSTBHZDFkSUJmNE5uTnBGTVI0M0RjRkNjVUtDcEpLZWxibnV4VVdDbzNPaC1hcm5mT3ByMWJGOWZLSlRVcWpQcWhVRFVlMFhQTDdYUzNvRE1FMy1jdVE?oc=5",
+     "date": "2026-12-14T03:19:24.000Z",
+     "text": "„Jahrzehntelange verfehlte Energiepolitik“ – Schweden kritisiert Akw-Abriss in Deutschland WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Russische Teams werden von Sportwettbewerben in EU verbannt - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMm9pc3BBblcwcG9mSnZQVzlubEk5SnI1b2tTRnFZcC0wb2FmaHFwUFFCeTcyQ2p5Q1N4SGRTcksya3BJSXo0YmQ3NWlZQUN0Z3BSeUpjenhTZkV6ZUd0aURORTVPZWxkMEJoZ2d0X0pCamxlNXpyTkg0NkVkdGNGQ1U0ZVFGSkpjUWJ1OFkxT1JDc3BIYTdOOTQ0Wk1SaWVCX1JPNmpPR2FidkNSNzVRM2NvYm1Xajh4ZzFIWFdjMThiUGd6OWtNT0hZcFRPc0Q5dk53cnZ3MlljVHpkT2VFd3BoR1ZDMUE?oc=5",
+     "date": "2026-12-11T16:11:55.000Z",
+     "text": "Russische Teams werden von Sportwettbewerben in EU verbannt WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Teurer als die Steinkohle – Der milliardenschwere Preis der deutschen Solarpolitik - WELT",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdGR1ak1qY0xKZHRwek9uN2xmNlI0bUlRX2dCYkx2UjRsSzE2WUpPYm45d3haRGdnM2tvNEc1Q0kzU0RhODZzMTd0MXpoWlR4UXpJNzYxSy1JT0oxaThBUmtMUXRjcVdNWmRvTzR3Mmc2NkZyZ3dwcEtQa2pWOFM0X2FwNXdVc1BrTEtmbjk2ejFaY0JiQmNCZkIxUHZZVVZGWUpPX1dYTTBFbEtwV294MG0zYzBVR2g3WERRM2RpUjN2R2c?oc=5",
+     "date": "2026-12-14T13:25:11.000Z",
+     "text": "Teurer als die Steinkohle – Der milliardenschwere Preis der deutschen Solarpolitik WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Shutdown abgewendet: Trump unterschreibt Übergangshaushalt - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZGNyTnZiMFFjLUJ6Q3puSDZ6c1dOcWEycXVxRFRqejIzakJLUi1KMUtQYnpvUThhT25DVFh0cmJjQVR2RmdLMXg1RkFSWDJ3V2x1aVoyVUJ5QVNSVzE1TWMwbnNUaU1Qa3VDR1BpLU5oSDZWV3JZNVczYUFKTnRMdUJpUUxJbWtwaV9mZTU1Y2JoMWZDMkZ1SXFoWGFKN0M0RUQyRkR4MnFoMnp5UFBwWFFtQmw4VHYxeEZaMGU2bHRhVlFrT1lVVkZVQmY1SWxXM3QyUEtZZUl5OEt2bjRTTXZQT1IyVDlCMEViV05YMTZiZDhhYVhN?oc=5",
+     "date": "2026-12-13T03:38:14.000Z",
+     "text": "Shutdown abgewendet: Trump unterschreibt Übergangshaushalt WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Zu lautes Schnitzelklopfen: Gericht gibt Wirt zum Teil recht - WELT",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTjJudlBjYTVjcGthemRTSzZjTUJBNmdnVTYzNXFLN3RKSHJha3pvSk1YaHk1UEZrWEJnRjZmRkhad2EwcF9oMk5UbnFnbW9scnFyTTdoOW5NcHNuMms4OTk0QnRiS3RZMXMyVW9ubXBSZVRfMmRkQ2hzVV9NZDNGZ3FNenUxR010dUJ3RlhGUF9SdDhFMDNrT3ZxTWg1MUdwUFpPWmxDSWRUVWN5R1ZQemN2eGh0QXY4WnVId1BDUjBmZUo3WXdKZU5wbUs1R0E?oc=5",
+     "date": "2026-12-14T17:33:25.000Z",
+     "text": "Zu lautes Schnitzelklopfen: Gericht gibt Wirt zum Teil recht WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Koalition fordert Ausschluss Russlands von Eishockey-WM - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMFJ0bmVkMk85S24wS2ZSRHg2RjMtZE1mOWwyV2VSX1VtQW9MVno3YXhRcTBmZ19wMlgzVHJPUi0xWTB6UW9mREJxMVN0WF95Yndxd0xTTEs1N2FsdUhpNlFqdFZjbEFZVEk3MHdTR0Z3WkZGRWNnekxwUlMyRHBScFhPNlRtdW9ydHQxQVFxZEM4YlprRDY1ZHg0VGJTOUVSOEc0UUctSnpEX3dDOUpxYjAweUEwSGlPbWFzcHg4a3RHbmRjUmtQVk4yZVZweU9aQ1pVMnZ1a1hTOS0wVmN1V1NoZGdoUQ?oc=5",
+     "date": "2026-12-11T15:39:12.000Z",
+     "text": "Koalition fordert Ausschluss Russlands von Eishockey-WM WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Gericht: Tödlicher Wespenstich ist kein Arbeitsunfall - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjRJNTR3S0JxUE0zOXpvVHhmSVJpNGh3Q0pzQW1GVzZOQ1E5Ym81ejhIaHBhSGxuaDVCUDk1dGdPZ0F6cEdWRVNZd1RnZ0xqcFM5RmhScGtKZjZjNDMzUFRmZi1yaHhaWElnZThEbzNQQWlLMTNYN25vY0hEY1pEX3RJYjVlSFlwNWlXY1R3bVc2US1jVDJfM012eVpmc2hoQzhSWUt2V0lnYjNRaFRaVWhQcjJYUHQ4WENZRUR0N2NQYk9BWXAybWVRZkdabEtLZEY4ZWtTLXhCV0NXWlZDaXlCQ0NRbzQ?oc=5",
+     "date": "2026-12-11T11:28:47.000Z",
+     "text": "Gericht: Tödlicher Wespenstich ist kein Arbeitsunfall WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Aus Ökostrom wird Wärme: Neue Anlage bei BASF in Betrieb - WELT",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUYyUjBvUnBSM3FhMTBSSk10dzRPSnJYNDlrYjhQd0R2Y1J3azZUMmlUMDFFblJxMGRuT25teVYwQ0dNZlVSaEttVzcwMzRybzNYQnA4OE1aMlZ0LUR5Rk4zNF9KMlFaYVJvQVoza2loV0hKWHZoaDNlbGxkU0xOU25obWg4Z1UwcmtVMkQyMkl3bmpZcVl1SkpPN3FlLVNlVzVwMzRrUjRBZU1waDhHUUl0b3kxT2dMN0NQRkhSbzNXenJmcnF4ZXE1ci0?oc=5",
+     "date": "2026-12-14T12:21:49.000Z",
+     "text": "Aus Ökostrom wird Wärme: Neue Anlage bei BASF in Betrieb WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Ministerium: Ehrenamtlicher Verkauf bleibt umsatzsteuerfrei - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSEJ5UzVBQ2JRN1A0U21OaUFNT3BoeGVHNFFpbS04UTl5V0oyVHQtcXZ0dmtVT0plSXlxS0dpR3VsVGlZUHc1dDIxYTlhQUcyMWkyM3UzV21PV3JYOWgxdFlHZ3VxdFd3elQyR0haOUZsN1dJZmQ5dFFaOUh5MTRNSlY2eDVZTWVXTVh6ZWNSQkFXb3VJclhaMnF1YU5jX0M1X2JOV2tIWXZHTnAwV2UtWERza1V4cnFSSVBMX0g1azVrOXRNMkRLRE0xWEVhbHBGMTRr?oc=5",
+     "date": "2026-12-14T13:15:24.000Z",
+     "text": "Ministerium: Ehrenamtlicher Verkauf bleibt umsatzsteuerfrei WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Erstes Musterungszentrum der Bundeswehr in Schwerin eröffnet - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSjdLRDhOdk45V0Y0MFRmWGJhVGpPWFZ6UWNQNG9QMFpOLS1KWDVjdGRxTlpiS1FMcUt3YUQzZURneFdBdDJJXzZ6bXgtUVVLZ0d6Smtramc3WEJ4c1Z6UjFkV2NtdDVLLTMxS29GZjlSajNJSUhkcFE0R190aktYSU0wOVVyY3RHRUxNRXVVZW1HRVdOTzdBR25ENy1OVGFNSnRKUmQ0dG5KaWtkeXF1ZlpsTUZOczJGNnZqM1NlVDhKU1RhWkJWSTdaZGhETlZpellPWWIwRDd0VlBaNVhObFdmdFItVVU?oc=5",
+     "date": "2026-12-14T13:57:52.000Z",
+     "text": "Erstes Musterungszentrum der Bundeswehr in Schwerin eröffnet WELT",
+     "via": "WELT"
+    }
+   ]
   }
  ]
 }

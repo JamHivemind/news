@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T16:16:05.697Z",
+ "fetched": "2026-12-14T18:45:34.898Z",
  "hours": 80,
  "sources": [
   {
@@ -140,13 +140,49 @@
    "name": "TechCrunch Startups",
    "focus": "Nur Europa-Bezug oder sehr große Runden",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+     "date": "2026-12-14T17:00:00.000Z",
+     "text": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company […]"
+    }
+   ]
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Startup-Szene in Hamburg boomt: Immer mehr Neugründungen - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdTJBVVpkc3ZEb2wwNjJsTTRTcE5TLWUtVlEtLWNfeUg5SnBDRkFwTE1vaXFXMmV1YUF5X2s1M01KUmU0SEE4Z0s2YnlyRFlHODNIYU5yc1RVRktERFktT2ZVajZuVlgzWG9RN2tYQ2tVYlJLN1lGV0xTQmExSGNJcGc4eHE0cXlHVTl3YWo5S0RGQWc?oc=5",
+     "date": "2026-12-11T16:00:00.000Z",
+     "text": "Startup-Szene in Hamburg boomt: Immer mehr Neugründungen NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "Stärkster Zuwachs aller Großstädte – Hamburg überholt München - Hamburg.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmZsdTF6QmRPTzd1a21XNzhlRTFvdUQzTlhEMGhtU3YweHU4R0tlRm40bTdscVNIZmRLUGJOWlRTdGtIYVllWGljWjl1OXlPVy1leDFuNVdFMUlIU0xNSTJFS19mOHMwZWhFMVRKUkJyQWdoUkV6UUtlbWJYeTFjSG1KNDBaNHdEX0dTbXZVODZhM3Ezc2V2NU96QlRsNDFlOWs2WERuVTBKY1JNREFkT05vampsVVFScTJLLQ?oc=5",
+     "date": "2026-12-11T09:45:00.000Z",
+     "text": "Stärkster Zuwachs aller Großstädte – Hamburg überholt München Hamburg.de",
+     "via": "Hamburg.de"
+    },
+    {
+     "title": "Hamburg & Schleswig-Holstein: Start-up-Gründungen in Hamburg verdoppelt - n-tv.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWdWbU9JVzVsUVFyZE5fVzBWczFqZnpkSjRWTmxWTjZMMUlpU2JsNVZJT1pqN1BscmxkeFIwbkkwdjdwbHl1VFBnSVJ5QkltSFJQN1ZYd3Y4OXlrWUxiSURDaS1NR3AwTUJKbVVCVDZRdHA1bEh3QXl5UllCRGFRNTRyMXVnYWZFbHNhaFB0SXlsN0ZuS2piS1VzMmRvd0t2M0dfdi1xcHhjLTkyMy0wUnFKWUIyVGZwZkJfWQ?oc=5",
+     "date": "2026-12-11T10:52:30.000Z",
+     "text": "Hamburg & Schleswig-Holstein: Start-up-Gründungen in Hamburg verdoppelt n-tv.de",
+     "via": "n-tv.de"
+    },
+    {
+     "title": "Axel Springer investiert in KI-Fähigkeiten und erwirbt ein Startup aus Hamburg - it boltwise",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEl3cHY3RFBrRGpRN1VyYld1b29SUzBLdktybFl3WjBScGRVeTc5SERqQWI1ZjV1YmdfRERZUDRvemxTVjBhRDQtbV9ZTnlvRHhnX2pQYTJWZHNoZDdoWS1WNmF6M21VckVJQkFUU1p4X19hOW1XWE9JcVkyM0tjR2w0OGtyQlpQOGx6VFRacEtMLTNoX0Q4TmRTUXBCWjBBd1NvNzlvS3ZBV2ZBbm5DMQ?oc=5",
+     "date": "2026-12-08T14:08:38.000Z",
+     "text": "Axel Springer investiert in KI-Fähigkeiten und erwirbt ein Startup aus Hamburg it boltwise",
+     "via": "it boltwise"
+    }
+   ]
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
