@@ -129,6 +129,11 @@
    "cs.AI": 89,
    "cs.LG": 116,
    "cs.CL": 64
+  },
+  "2026-12-14": {
+   "cs.AI": 117,
+   "cs.LG": 110,
+   "cs.CL": 66
   }
  },
  "stocks": {
@@ -1174,41 +1179,41 @@
  "hf": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 9288,
+   "likes": 9357,
    "downloads": 290818,
    "task": "image-text-to-text"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2084,
+   "likes": 2108,
    "downloads": 4099129,
    "task": "image-text-to-text"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 3758,
+   "likes": 3779,
    "downloads": 28462711,
    "task": "image-text-to-text"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 3457,
+   "likes": 3496,
    "downloads": 10046735,
    "task": "image-text-to-text"
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev",
-   "likes": 1011,
+   "likes": 1021,
    "downloads": 6432,
    "task": "image-to-image"
   },
   {
    "id": "CohereLabs/cohere-transcribe-2.0",
-   "likes": 970,
+   "likes": 979,
    "downloads": 26424,
    "task": "automatic-speech-recognition"
   }
  ],
- "updated": "2026-12-14T00:56:59.101Z",
+ "updated": "2026-12-14T05:18:29.429Z",
  "updatedDay": "2026-11-06"
 }
