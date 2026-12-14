@@ -1,43 +1,44 @@
 {
-  "date": "2026-12-13",
-  "intro": "Ruhiger Sonntag: Der Wochenrückblick bündelt mehrere Übernahmen und Finanzierungen, und Hamburg baut sein Startup-Angebot mit neuen Programmen aus.",
+  "date": "2026-12-14",
+  "intro": "Ein ruhiger Montag in der Startup-Szene: Aus Hamburg kommt die Meldung, dass es immer mehr Neugründungen gibt. Große Finanzierungsrunden aus Deutschland liegen heute nicht vor.",
   "top": [
     {
-      "title": "Wochenrückblick: Übernahmen, Millionenrunden, Börsengang",
-      "text": "Black Forest Labs übernimmt Mimic Robotics für eine dreistellige Millionensumme. McMakler kauft Homeday, Almedia knackt die Umsatzmilliarde, und Rematiq sammelt 23 Millionen US-Dollar ein. Innok Robotics wagt den Börsengang. Die Meldungen zeigen, dass in der deutschen Szene gerade Zukäufe und Roboter-Startups im Fokus stehen.",
-      "url": "https://www.deutsche-startups.de/2026/12/12/black-forest-labs-mcmakler-almedia-rematiq-emil-kenjo-innok-robotics/",
-      "source": "deutsche-startups.de",
-      "category": "Exits & Übernahmen"
+      "title": "Hamburgs Startup-Szene wächst: immer mehr Neugründungen",
+      "text": "Der NDR berichtet, dass die Gründerszene in Hamburg boomt und es immer mehr Neugründungen gibt. Zahlen und Branchen nennt der Teaser nicht. Für Investoren und Gründer ist das ein Signal, dass der Standort an Breite gewinnt.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdTJBVVpkc3ZEb2wwNjJsTTRTcE5TLWUtVlEtLWNfeUg5SnBDRkFwTE1vaXFXMmV1YUF5X2s1M01KUmU0SEE4Z0s2YnlyRFlHODNIYU5yc1RVRktERFktT2ZVajZuVlgzWG9RN2tYQ2tVYlJLN1lGV0xTQmExSGNJcGc4eHE0cXlHVTl3YWo5S0RGQWc?oc=5",
+      "source": "NDR",
+      "category": "Hamburg & Norddeutschland"
     },
     {
-      "title": "Hamburg baut Startup-Ökosystem aus",
-      "text": "Hamburg erweitert sein Angebot für Gründer über Programme der Förderbank IFB und eine neue Pitch Night. Ein Pitch ist ein kurzer Vortrag, mit dem Gründer Geldgeber überzeugen wollen. Das passt zur Meldung, dass sich die Zahl der Neugründungen in der Stadt zuletzt fast verdoppelt hat.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREg1elhwRDhKTndTVDk0VERrZHBzTkRtYzVvOVFUTnpJZC1JVkt3SnRQUWM1SFZ6eEl1TVRTMTBlNUplb1l4X0YtMVlmLW1vQWg0QklhNjYyeUJzbkQzX1dIMlJOU080T1d1cElOVVJ3REVrR19SOW9zMlg5ZVhGdVBPeWZLNjlNcEZCV2pnMTM0NWNOeFotbXRpVXU4ek1aeFdGRHNFWFliYl80?oc=5",
-      "source": "it boltwise",
-      "category": "Hamburg & Norddeutschland"
+      "title": "Sifted: Diese Humanoiden-Startups beobachten Investoren",
+      "text": "Das Magazin Sifted hat Geldgeber gefragt, welche Startups für humanoide Roboter (Roboter in Menschengestalt) sie im Blick haben. Im Teaser stehen keine Namen oder Beträge; der Artikel ist vermutlich nur für Abonnenten komplett lesbar.",
+      "url": "https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/",
+      "source": "Sifted",
+      "category": "Deep Tech & Forschung"
+    },
+    {
+      "title": "Sifted fragt: Was heißt die Krise der Software-Branche für Wagniskapital?",
+      "text": "Sifted fragt am Beispiel von Dawn Capital, ob der Fonds ein Opfer der „SaaSpocalypse“ ist oder eine Warnung für mittelgroße Risikokapitalgeber. SaaS steht für Software, die man im Abo nutzt. Weitere Details nennt der Teaser nicht.",
+      "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
+      "source": "Sifted",
+      "category": "Europa & Welt"
     }
   ],
   "entries": [
     {
-      "title": "KI-Agenten im Betrieb: Leitplanken, Kosten und Nutzen",
-      "summary": "Sifted widmet sich der Frage, wie Firmen KI-Agenten in der Praxis einsetzen: mit Sicherheitsregeln, Blick auf die Kosten und Nachweis des Nutzens.",
-      "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
+      "title": "Europas Investoren sollten zu Hause großzügiger sein",
+      "summary": "Ein Sifted-Beitrag geht der Frage nach, ob europäische Geldgeber, etwa Pensionsfonds, mehr in heimische Startups investieren sollten. Der Teaser nennt keine Details.",
+      "url": "https://sifted.eu/articles/europe-investing-startups-pension-funds/",
       "source": "Sifted",
       "category": "Europa & Welt"
     },
     {
-      "title": "Venture Debt für Gesundheits- und Biotech-Startups",
-      "summary": "Sifted erklärt, wie Venture Debt, also Fremdkapital für Wachstumsfirmen, Startups aus Medizin und Biowissenschaften unterstützt.",
-      "url": "https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/",
-      "source": "Sifted",
-      "category": "Finanzierungen"
-    },
-    {
-      "title": "Landkarte der „KI-nativen Büroarbeit“: 134 Firmen",
-      "summary": "Sifted hat 134 Unternehmen erfasst, die klassische Bürotätigkeiten mit KI erledigen und nach Aufgaben abrechnen.",
-      "url": "https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/",
-      "source": "Sifted",
-      "category": "Gründungen & Produkte"
+      "title": "StrictlyVC lädt am 4. Februar zu Google X",
+      "summary": "Die Eventreihe von TechCrunch kehrt zurück, mit Astro Teller und Gideon Yu am Googleplex.",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "TechCrunch Startups",
+      "category": "Gründungen & Produkte",
+      "tipp": "Wer Kontakte ins Silicon Valley sucht, kann sich den 4. Februar für das Event vormerken."
     }
   ]
 }
