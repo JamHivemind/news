@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-14T18:45:34.898Z",
- "hours": 80,
+ "fetched": "2026-12-15T03:58:45.026Z",
+ "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
@@ -29,24 +29,6 @@
      "url": "https://www.deutsche-startups.de/2026/12/14/pitch-it-zabr-black-forest-labs-hv-capital-earlybird-amnis-seven-senders/",
      "date": "2026-12-14T06:55:00.000Z",
      "text": "+++ #StartupTicker +++ Startup der Woche: ZABR +++ Black Forest Labs: Vom KI-Bildgenerator zum Roboterbauer +++ HV Capital - die nächste Generation rückt auf +++ Österreichische Post übernimmt Seven Senders +++ Auterion sammelt 150 Millionen ein +++"
-    },
-    {
-     "title": "#Wochenrückblick - +++ Black Forest Labs +++ McMakler +++ Almedia +++ Rematiq +++ Emil +++ Kenjo +++ Innok Robotics +++",
-     "url": "https://www.deutsche-startups.de/2026/12/12/black-forest-labs-mcmakler-almedia-rematiq-emil-kenjo-innok-robotics/",
-     "date": "2026-12-12T09:00:00.000Z",
-     "text": "+++ Wochenrückblick +++ Black Forest Labs übernimmt Mimic Robotics für dreistellige Millionensumme +++ McMakler kauft Homeday +++ Almedia knackt die Umsatzmilliarde +++ Rematiq sammelt 23 Millionen US-Dollar ein +++ Innok Robotics wagt den Börsengang +++"
-    },
-    {
-     "title": "#Gastbeitrag - Wie Startups Talente am Unternehmenserfolg beteiligen",
-     "url": "https://www.deutsche-startups.de/2026/12/11/wie-startups-talente-am-unternehmenserfolg-beteiligen/",
-     "date": "2026-12-11T12:55:00.000Z",
-     "text": "Mitarbeiterbeteiligungen können Startups im Wettbewerb um Talente helfen – aber auch zur Steuerfalle werden. Unternehmer Marvin Großkrüger erklärt, wo die Fallstricke bei ESOP und VSOP liegen und warum ein erfolgreicher Exit noch lange keine Auszahlung garantiert."
-    },
-    {
-     "title": "#Interview - „Wir hatten überhaupt nicht vor zu verkaufen“",
-     "url": "https://www.deutsche-startups.de/2026/12/11/wir-hatten-ueberhaupt-nicht-vor-zu-verkaufen/",
-     "date": "2026-12-11T10:55:00.000Z",
-     "text": "Vom Corona-Boom zum Millionen-Exit: Das Berliner HR-Startup WorkMotion gehört inzwischen zum US-Konzern Upwork (Exit: 130 Millionen). Gründer Felix Steffens spricht über die Schattenseiten schnellen Wachstums, den Weg zur Profitabilität und die Hintergründe des Verkaufs."
     }
    ]
   },
@@ -66,15 +48,9 @@
   },
   {
    "name": "Gründerszene",
-   "ok": true,
-   "items": [
-    {
-     "title": "Von der spontanen Idee zum Silicon Valley: Wie drei Berliner Gründer bei Y Combinator landeten",
-     "url": "https://www.businessinsider.de/gruenderszene/40-grad-fieber-im-yc-interview-trotzdem-bekam-ontora-den-platz-im-batch-2026/767xeb5/",
-     "date": "2026-12-14T07:00:00.000Z",
-     "text": "40 Grad Fieber, kaum drei Tage Vorbereitungszeit und ein Bewerbungsgespräch, das nach gerade einmal acht Minuten vorbei war: Der Weg von Ontora in den Frühjahrsbatch 2026 des US-Accelerators Y Combinator verlief alles andere als reibungslos."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 403",
+   "items": []
   },
   {
    "name": "EU-Startups",
@@ -115,24 +91,6 @@
      "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
      "date": "2026-12-14T05:00:18.000Z",
      "text": ""
-    },
-    {
-     "title": "Graphcore cofounder seeks funds for new AI chip startup — reports",
-     "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/",
-     "date": "2026-12-11T16:06:07.000Z",
-     "text": ""
-    },
-    {
-     "title": "Deploying AI agents in practice: guardrails, token spend, and proving value",
-     "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
-     "date": "2026-12-11T16:04:09.000Z",
-     "text": ""
-    },
-    {
-     "title": "How venture debt is supporting the next generation of healthcare and life sciences success stories",
-     "url": "https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/",
-     "date": "2026-12-11T12:04:00.000Z",
-     "text": ""
     }
    ]
   },
@@ -142,10 +100,16 @@
    "ok": true,
    "items": [
     {
+     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+     "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+     "date": "2026-12-14T19:20:57.000Z",
+     "text": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year."
+    },
+    {
      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
      "date": "2026-12-14T17:00:00.000Z",
-     "text": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company […]"
+     "text": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
     }
    ]
   },
@@ -174,13 +138,6 @@
      "date": "2026-12-11T10:52:30.000Z",
      "text": "Hamburg & Schleswig-Holstein: Start-up-Gründungen in Hamburg verdoppelt n-tv.de",
      "via": "n-tv.de"
-    },
-    {
-     "title": "Axel Springer investiert in KI-Fähigkeiten und erwirbt ein Startup aus Hamburg - it boltwise",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEl3cHY3RFBrRGpRN1VyYld1b29SUzBLdktybFl3WjBScGRVeTc5SERqQWI1ZjV1YmdfRERZUDRvemxTVjBhRDQtbV9ZTnlvRHhnX2pQYTJWZHNoZDdoWS1WNmF6M21VckVJQkFUU1p4X19hOW1XWE9JcVkyM0tjR2w0OGtyQlpQOGx6VFRacEtMLTNoX0Q4TmRTUXBCWjBBd1NvNzlvS3ZBV2ZBbm5DMQ?oc=5",
-     "date": "2026-12-08T14:08:38.000Z",
-     "text": "Axel Springer investiert in KI-Fähigkeiten und erwirbt ein Startup aus Hamburg it boltwise",
-     "via": "it boltwise"
     }
    ]
   },

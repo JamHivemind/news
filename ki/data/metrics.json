@@ -139,10 +139,6 @@
  "stocks": {
   "NVDA": [
    [
-    "2026-09-14",
-    210.96
-   ],
-   [
     "2026-09-15",
     212.17
    ],
@@ -396,14 +392,10 @@
    ],
    [
     "2026-12-14",
-    125.89
+    123.62
    ]
   ],
   "MSFT": [
-   [
-    "2026-09-14",
-    505.41
-   ],
    [
     "2026-09-15",
     497.12
@@ -658,14 +650,10 @@
    ],
    [
     "2026-12-14",
-    432.3
+    428.19
    ]
   ],
   "GOOGL": [
-   [
-    "2026-09-14",
-    349.39
-   ],
    [
     "2026-09-15",
     344.98
@@ -920,14 +908,10 @@
    ],
    [
     "2026-12-14",
-    269.19
+    266.59
    ]
   ],
   "META": [
-   [
-    "2026-09-14",
-    665.6
-   ],
    [
     "2026-09-15",
     670.24
@@ -1182,7 +1166,7 @@
    ],
    [
     "2026-12-14",
-    664.47
+    659.14
    ]
   ]
  },
@@ -1194,42 +1178,42 @@
  },
  "hf": [
   {
-   "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 9514,
-   "downloads": 313071,
-   "task": "image-text-to-text"
-  },
-  {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 1607,
+   "likes": 2180,
    "downloads": 0,
    "task": "image-text-to-text"
   },
   {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "likes": 9664,
+   "downloads": 313071,
+   "task": "image-text-to-text"
+  },
+  {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 3560,
+   "likes": 3653,
    "downloads": 11152849,
    "task": "image-text-to-text"
   },
   {
-   "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 3832,
-   "downloads": 30442817,
-   "task": "image-text-to-text"
-  },
-  {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2136,
+   "likes": 2186,
    "downloads": 4500767,
    "task": "image-text-to-text"
   },
   {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "likes": 3896,
+   "downloads": 30442817,
+   "task": "image-text-to-text"
+  },
+  {
    "id": "ideogram-ai/Ideogram-4.6-dev",
-   "likes": 1065,
+   "likes": 1118,
    "downloads": 7358,
    "task": "image-to-image"
   }
  ],
- "updated": "2026-12-14T18:46:14.485Z",
+ "updated": "2026-12-15T03:59:22.421Z",
  "updatedDay": "2026-11-06"
 }
