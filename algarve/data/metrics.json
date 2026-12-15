@@ -1,15 +1,15 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-15T20:50:32.000Z",
+   "stand": "2026-12-15T22:48:05.924Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-15T20:45",
-     "temp": 14.8,
-     "gefuehlt": 15.2,
-     "wind": 1.8,
-     "boeen": 2.9,
+     "zeit": "2026-12-15T22:45",
+     "temp": 12.3,
+     "gefuehlt": 12,
+     "wind": 4.8,
+     "boeen": 9.4,
      "code": 2,
      "meer": 17,
      "wellen": 0.52,
@@ -24,43 +24,43 @@
       },
       {
        "d": "2026-12-16",
-       "code": 95,
-       "max": 18,
-       "min": 11.4,
-       "regen": 13.2,
-       "boeen": 39.6
+       "code": 63,
+       "max": 17.7,
+       "min": 11.1,
+       "regen": 19.5,
+       "boeen": 47.9
       },
       {
        "d": "2026-12-17",
-       "code": 3,
-       "max": 14.6,
-       "min": 10.4,
-       "regen": 0,
-       "boeen": 31
+       "code": 80,
+       "max": 15.1,
+       "min": 10.2,
+       "regen": 0.2,
+       "boeen": 35.3
       },
       {
        "d": "2026-12-18",
        "code": 80,
-       "max": 18.1,
-       "min": 14.4,
-       "regen": 2.7,
-       "boeen": 42.8
+       "max": 17.1,
+       "min": 12.6,
+       "regen": 1.8,
+       "boeen": 49.7
       },
       {
        "d": "2026-12-19",
-       "code": 61,
-       "max": 18.2,
-       "min": 12.7,
-       "regen": 0.6,
-       "boeen": 62.3
+       "code": 80,
+       "max": 17.9,
+       "min": 12.2,
+       "regen": 0.3,
+       "boeen": 70.2
       },
       {
        "d": "2026-12-20",
-       "code": 1,
-       "max": 16.1,
+       "code": 2,
+       "max": 16.8,
        "min": 10.6,
        "regen": 0,
-       "boeen": 61.1
+       "boeen": 52.2
       },
       {
        "d": "2026-12-21",
@@ -74,62 +74,62 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-15T20:45",
-     "temp": 15.5,
-     "gefuehlt": 15.9,
-     "wind": 4.8,
-     "boeen": 7.2,
-     "code": 1,
+     "zeit": "2026-12-15T22:45",
+     "temp": 16.2,
+     "gefuehlt": 16.2,
+     "wind": 6.9,
+     "boeen": 11.9,
+     "code": 2,
      "meer": 17.4,
-     "wellen": 2.28,
+     "wellen": 2.32,
      "tage": [
       {
        "d": "2026-12-15",
        "code": 3,
        "max": 16.9,
        "min": 12.9,
-       "regen": 0,
+       "regen": 0.1,
        "boeen": 21.2
       },
       {
        "d": "2026-12-16",
-       "code": 80,
-       "max": 18.1,
-       "min": 14.4,
-       "regen": 13,
-       "boeen": 52.2
+       "code": 95,
+       "max": 18,
+       "min": 14.6,
+       "regen": 24,
+       "boeen": 47.2
       },
       {
        "d": "2026-12-17",
        "code": 80,
-       "max": 16.6,
+       "max": 15.8,
        "min": 13.7,
-       "regen": 1.8,
-       "boeen": 44.3
+       "regen": 2,
+       "boeen": 42.8
       },
       {
        "d": "2026-12-18",
        "code": 80,
-       "max": 17.6,
-       "min": 16.4,
-       "regen": 3.4,
-       "boeen": 53.3
+       "max": 17.1,
+       "min": 15.8,
+       "regen": 3.9,
+       "boeen": 58
       },
       {
        "d": "2026-12-19",
-       "code": 3,
-       "max": 17.9,
-       "min": 14.3,
-       "regen": 0.5,
-       "boeen": 76
+       "code": 80,
+       "max": 17.8,
+       "min": 14.1,
+       "regen": 2.6,
+       "boeen": 82.1
       },
       {
        "d": "2026-12-20",
-       "code": 80,
-       "max": 14.8,
+       "code": 2,
+       "max": 16.5,
        "min": 12.6,
-       "regen": 4.75,
-       "boeen": 74.6
+       "regen": 0.1,
+       "boeen": 73.1
       },
       {
        "d": "2026-12-21",
@@ -144,7 +144,7 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-15T20:50:32.903Z",
+   "stand": "2026-12-15T22:48:06.621Z",
    "liste": [
     {
      "typ": "Starkregen",
@@ -156,7 +156,7 @@
    ]
   },
   "risiko": {
-   "stand": "2026-12-15T20:50:33.154Z",
+   "stand": "2026-12-15T22:48:06.857Z",
    "d0": {
     "datum": "2026-12-15",
     "kreise": {
@@ -201,20 +201,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-15T20:50:34.320Z",
-   "liste": [
-    {
-     "ort": "Faro, Loulé, Quarteira",
-     "kreis": "Loulé",
-     "status": "Chegada ao TO",
-     "natur": "Queima",
-     "seit": "15-12-2026 19:13",
-     "leute": 2,
-     "fahrzeuge": 1,
-     "luft": 0
-    }
-   ]
+   "stand": "2026-12-15T22:48:07.901Z",
+   "liste": []
   }
  },
- "updated": "2026-12-15T20:50:34.320Z"
+ "updated": "2026-12-15T22:48:07.901Z"
 }
