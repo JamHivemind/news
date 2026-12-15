@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-15T05:23:13.346Z",
+ "fetched": "2026-12-15T06:40:12.812Z",
  "hours": 48,
  "sources": [
   {
    "name": "tagesschau Wirtschaft",
    "ok": true,
    "items": [
+    {
+     "title": "Marktbericht: Abschied von der Jahresendrally?",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+     "date": "2026-12-15T06:26:10.000Z",
+     "text": "Der DAX dürfte heute mit Kursverlusten in den Handel starten. Viele Tage für eine Jahresendrally bleiben nicht mehr. Vielleicht sorgen die guten Zahlen des SAP-Rivalen Oracle für Kaufstimmung."
+    },
     {
      "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
@@ -84,6 +90,12 @@
    "name": "Spiegel Wirtschaft",
    "ok": true,
    "items": [
+    {
+     "title": "USA: Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
+     "url": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be#ref=rss",
+     "date": "2026-12-15T06:25:00.000Z",
+     "text": "Es geht um Zölle und den Kauf von Flugzeugen: US-Präsident Donald Trump hat in Miami Handelsabkommen mit Indien und Vietnam abgeschlossen. Allein der Deal mit Indien soll mindestens 500 Milliarden US-Dollar umfassen."
+    },
     {
      "title": "Nvidia: Wie wird der Name ausgesprochen? Der US-Chipkonzern erklärt es",
      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-wie-wird-der-name-ausgesprochen-der-us-chipkonzern-erklaert-es-a-d9559309-44e8-432e-b9de-e222597a377e#ref=rss",
@@ -181,7 +193,13 @@
    "ok": true,
    "items": [
     {
-     "title": "Lockerung beim Verbrenner-aus: „Technologieoffenheit könnte 50.000 Arbeitsplätze retten“",
+     "title": "Auflagen und Abgaben: Wirft David Lisnard in Frankreich die Kettensäge an?",
+     "url": "https://www.faz.net/aktuell/wirtschaft/david-lisnard-frankreichs-neuer-hoffnungstraeger-gegen-buerokratie-und-schulden-201774584.html",
+     "date": "2026-12-15T06:12:08.000Z",
+     "text": "Der französische Staat halst Haushalten und Unternehmen immer mehr auf, trotzdem reicht das Geld nicht. Nun gibt es einen neuen Hoffnungsträger."
+    },
+    {
+     "title": "Verbrenner-aus: „Technologieoffenheit könnte 50.000 Arbeitsplätze retten“",
      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/hildegard-mueller-kritisiert-eu-plaene-zum-verbrenner-aus-accg-201771724.html",
      "date": "2026-12-15T05:06:45.000Z",
      "text": "Mit den aktuell diskutierten Veränderungen am europäischen Regelwerk zu E-Autos und Verbrennerantrieb ist die oberste Vertreterin der deutschen Autobranche Hildegard Müller nicht zufrieden. Ihr schwebt anderes vor."
@@ -193,16 +211,16 @@
      "text": "Die „Expertengruppe Mietrecht“ hat ihren Abschlussbericht vorgelegt. Die Bußgeldregelung zu überhöhten Mieten soll verschärft werden. Und für Eigenbedarfskündigungen sollen strengere Regeln gelten."
     },
     {
+     "title": "Business-Ticker: Oracle übertrifft trotz KI-Sorgen Markterwartungen",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen-faz-200452404.html",
+     "date": "2026-12-15T02:38:00.000Z",
+     "text": "Nvidia weist auf korrekte Aussprache des Firmennamens hin +++ Firma klagt gegen Beschluss zu Subventionen für neue Gaskraftwerke +++ alle Neuigkeiten im Unternehmen-Liveblog"
+    },
+    {
      "title": "Mietrechtskommission: Die beste Mietenbremse ist Bauen",
      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html",
      "date": "2026-12-14T20:33:04.000Z",
      "text": "Sowohl für Mieter als auch für Vermieter soll sich die Rechtslage verbessern, so rät es eine Kommission der Justizministerin. Das ist gut – aber nicht genug."
-    },
-    {
-     "title": "Business-Ticker: Oracle übertrifft trotz KI-Sorgen Markterwartungen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen-faz-200452404.html",
-     "date": "2026-12-15T02:38:00.000Z",
-     "text": "Nvidia weist auf korrekte Aussprache des Firmennamens hin +++ Firma klagt gegen Beschluss zu Subventionen für neue Gaskraftwerke +++ Firma klagt gegen Beschluss zu Subventionen für neue Gaskraftwerke +++ alle Neuigkeiten im Unternehmen-Liveblog"
     },
     {
      "title": "Resilienz-Bündnis im Ruhrgebiet: „Bei Drohnenangriffen 110 anzurufen, ist nicht die Lösung“",
@@ -215,12 +233,6 @@
      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
      "date": "2026-12-14T16:12:30.000Z",
      "text": "Ministerpräsident Mitsotakis wird zu Neuwahlen gedrängt. Auf der Regierung lastet der Verdacht, dass sie illegale Software auf Handys installieren ließ. Die Athener Börse gibt nach, weil sie politische Instabilität befürchtet."
-    },
-    {
-     "title": "Wirtschaftsbücher: Ökonomische Trampelpfade",
-     "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/joachim-starbatty-erinnerungen-des-oekonomen-zwischen-hoersaal-und-politik-201752276.html",
-     "date": "2026-12-14T16:00:00.000Z",
-     "text": "Er war Assistent bei Alfred Müller-Armack, später Kritiker der Eurorettung und zeitweise Mitglied der AfD: Der Wirtschaftswissenschaftler Joachim Starbatty blickt in seinen Erinnerungen zurück auf ein Leben zwischen Hörsaal und Politik."
     },
     {
      "title": "Niedrige Speicherstände: Das Gas könnte knapp werden",
@@ -253,22 +265,28 @@
      "text": "Über die Widerspruchslösung wird viel gestritten – nur nicht über die Kernfrage: ob sie hilft. Das kommt in Deutschland viel zu oft vor."
     },
     {
+     "title": "Wirtschaftsbücher: Ökonomische Trampelpfade",
+     "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/joachim-starbatty-erinnerungen-des-oekonomen-zwischen-hoersaal-und-politik-201752276.html",
+     "date": "2026-12-14T16:00:00.000Z",
+     "text": "Er war Assistent bei Alfred Müller-Armack, später Kritiker der Eurorettung und zeitweise Mitglied der AfD: Der Wirtschaftswissenschaftler Joachim Starbatty blickt in seinen Erinnerungen zurück auf ein Leben zwischen Hörsaal und Politik."
+    },
+    {
      "title": "Corona-Schulden der EU: Die Politik maximaler Ausgaben",
      "url": "https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html",
      "date": "2026-12-14T14:37:33.000Z",
      "text": "Es war eine Premiere: Für Nothilfen in der Corona-Pandemie nahm die Europäische Union erstmals gemeinsam Kredite auf, mehr als 570 Milliarden Euro. Was hat der Corona-Fonds gebracht?"
     },
     {
-     "title": "Nach Siegmund-Wahl: Aus der Heimat sind sie teils ganz anderes gewohnt",
-     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-regierung-in-sachsen-anhalt-wie-menschen-mit-migrationshintergrund-reagieren-accg-201765092.html",
-     "date": "2026-12-14T13:28:59.000Z",
-     "text": "Blanke Panik, Flucht oder Entspannung: Was geht in einer tschechischen Pflegerin, einem indischen Studenten und einem halb libanesischen Unternehmer nach der Siegmund-Wahl vor? Ein Besuch vor Ort."
-    },
-    {
      "title": "Was kostet die Welt?: Was läuft schief bei Biontech?",
      "url": "https://www.faz.net/aktuell/wirtschaft/was-kostet-die-welt/was-laeuft-schief-bei-biontech-201771859.html",
      "date": "2026-12-13T14:19:49.000Z",
      "text": "Biontech hat Probleme. Sie machen Milliardenverluste, müssen mehrere Standorte schließen und tausende Mitarbeiter rausschmeißen. Dabei machte die Corona-Pandemie sie noch vor kurzem steinreich. Wie konnte es so weit kommen?"
+    },
+    {
+     "title": "Nach Siegmund-Wahl: Aus der Heimat sind sie teils ganz anderes gewohnt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-regierung-in-sachsen-anhalt-wie-menschen-mit-migrationshintergrund-reagieren-accg-201765092.html",
+     "date": "2026-12-14T13:28:59.000Z",
+     "text": "Blanke Panik, Flucht oder Entspannung: Was geht in einer tschechischen Pflegerin, einem indischen Studenten und einem halb libanesischen Unternehmer nach der Siegmund-Wahl vor? Ein Besuch vor Ort."
     },
     {
      "title": "AOK-Auswertung: Mehr Krankschreibungen bei jungen Männern zum GTA-6-Start",
@@ -311,12 +329,6 @@
      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/kaempfende-froesche-und-tote-rotkehlchen-die-bizarre-welt-viktorianischer-grusskarten-zu-weihnachten-accg-201729700.html",
      "date": "2026-12-13T09:51:59.000Z",
      "text": "Käfer beim Kartenspiel, kämpfende Frösche und tote Rotkehlchen: ein kleiner Exkurs in ein letztes Relikt aus der jahrhundertealten Ära der Briefkultur."
-    },
-    {
-     "title": "Deutsche Bahn: Neuer Fahrplan bringt mehr Sprinter und stabile Preise",
-     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/deutsche-bahn-neuer-fahrplan-bringt-mehr-sprinter-und-stabile-preise-accg-201770797.html",
-     "date": "2026-12-13T05:52:37.000Z",
-     "text": "Mehr Direktverbindungen ins Ausland, dazu neue Sprinter: Ab heute gilt der neue Fahrplan der Deutschen Bahn. Viele Baustellen dürften die Pünktlichkeit weiter drücken."
     },
     {
      "title": "F.A.Z. exklusiv: Der Mittelstand fürchtet untragbare Stromkosten",
@@ -366,6 +378,60 @@
    "name": "Handelsblatt",
    "ok": true,
    "items": [
+    {
+     "title": "Rechenzentren: ABB baut Produktion in Europa für 200 Millionen Dollar aus",
+     "url": "https://www.handelsblatt.com/unternehmen/rechenzentren-abb-baut-produktion-in-europa-fuer-200-millionen-dollar-aus/100277830.html",
+     "date": "2026-12-15T06:32:58.000Z",
+     "text": "Die Aufträge haben sich mehr als verdoppelt, ein Ende ist laut ABB nicht in Sicht. Doch Europas Strombedarf wächst bis 2035 stark – und nicht nur wegen der KI."
+    },
+    {
+     "title": "Regierungserklärung: Siegmund und seine 100-Tage-Pläne für Sachsen-Anhalt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/regierungserklaerung-siegmund-und-seine-100-tage-plaene-fuer-sachsen-anhalt/100277789.html",
+     "date": "2026-12-15T06:17:14.000Z",
+     "text": "Rundfunkverträge kündigen, mehr Abschiebungen, weniger Ministerien: Sachsen-Anhalts AfD-Regierung setzt erste Vorhaben um. Bei welchen Plänen könnte Siegmund auf Hürden stoßen?"
+    },
+    {
+     "title": "Feuchtigkeit im Auto vermeiden: Nasse Matten, beschlagene Scheiben: So wird das Auto trocken",
+     "url": "https://www.handelsblatt.com/mobilitaet/motor/feuchtigkeit-im-auto-vermeiden-nasse-matten-beschlagene-scheiben-so-wird-das-auto-trocken/100277825.html",
+     "date": "2026-12-15T06:00:04.000Z",
+     "text": "Feuchtigkeit im Auto ist gerade im Winter ein Problem. Neben beschlagenen Scheiben drohen Rost und Schimmel. Mit ein paar einfachen Handgriffen und Hausmitteln lässt sich schon viel bewirken."
+    },
+    {
+     "title": "Konjunktur: Chinas Wirtschaft verliert zum Jahresende an Schwung",
+     "url": "https://www.handelsblatt.com/politik/deutschland/konjunktur-chinas-wirtschaft-verliert-zum-jahresende-an-schwung/100277822.html",
+     "date": "2026-12-15T05:53:40.000Z",
+     "text": "Die chinesischen Exporte boomen, doch im eigenen Land halten sich die Verbraucher mit ihren Ausgaben zurück. Auch die Investitionen sinken deutlich."
+    },
+    {
+     "title": "Testament: Familie, Freunde und eine Moderatorin: Das sind Warren Buffetts Erben",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/warren-buffett-familie-freunde-und-eine-moderatorin-das-sind-buffetts-erben/100277818.html",
+     "date": "2026-12-15T05:50:52.000Z",
+     "text": "Mit seiner Beteiligungsgesellschaft hat Warren Buffett Milliarden verdient. Sein nun eingereichtes Testament zeigt, wer das Geld erhält. Das sorgt in den USA für Debatten."
+    },
+    {
+     "title": "+++ Bundespolitik +++: Kevin Kühnert schließt Kandidatur für SPD-Vorsitz aus",
+     "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-kevin-kuehnert-schliesst-kandidatur-fuer-spd-vorsitz-aus/100137034.html",
+     "date": "2026-12-15T05:47:42.000Z",
+     "text": "BSW unterstützt Kündigung der Medienstaatsverträge in Sachsen-Anhalt +++ Bundesregierung einigt sich auf Finanzreform für Autobahn +++ Der Newsblog."
+    },
+    {
+     "title": "Frankreich: Le Pen verspricht niedrigere Steuern für Unternehmen",
+     "url": "https://www.handelsblatt.com/politik/international/frankreich-le-pen-verspricht-niedrigere-steuern-fuer-unternehmen/100277819.html",
+     "date": "2026-12-15T05:46:59.000Z",
+     "text": "Die rechte Präsidentschaftskandidatin skizziert ihren Plan für die Besteuerung von Unternehmen. Die Körperschaftsteuer soll fünf Stufen haben – und auch Großkonzerne könnten profitieren."
+    },
+    {
+     "title": "Gipfel in Miami: Trumps Prunk-Dinner - und was am zweiten G20-Tag ansteht",
+     "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-trumps-prunk-dinner-und-was-am-zweiten-g20-tag-ansteht/100277758.html",
+     "date": "2026-12-15T05:22:29.000Z",
+     "text": "Vielleicht war es das Highlight für Trump bei diesem G20-Gipfel: die ranghohen Gäste bei ihm zu Hause in Mar-a-Lago - seinem Prunkanwesen. Doch sind am zweiten Gipfeltag auch Ergebnisse zu erwarten?"
+    },
+    {
+     "title": "Börse am 15. Dezember: Sechs Punkte, die für Anleger heute wichtig sind",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+     "date": "2026-12-15T05:20:28.000Z",
+     "text": "Nach einem wechselhaften Handel zum Wochenauftakt richten Anleger den Blick auf neue Konjunkturdaten. Vor allem der ZEW-Index und neue US-Inflationsdaten dürften die Anleger beschäftigen."
+    },
     {
      "title": "Morning Briefing Podcast: Anleihen: Unternehmen leihen sich Rekordsummen",
      "url": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-anleihen-unternehmen-leihen-sich-rekordsummen/100277813.html",
@@ -427,16 +493,16 @@
      "text": "Bei der Beschaffung von Schutzmasken zu Beginn der Corona-Pandemie griff der Staat zu umstrittenen Methoden. Rund 90 Klagen laufen noch dazu. Jetzt entscheidet der Bundesgerichtshof in vier Fällen."
     },
     {
+     "title": "+++ G20-Gipfel in USA +++: Trump lobt Merz: Stärkste Rede bei G20-Gipfel",
+     "url": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html",
+     "date": "2026-12-15T04:30:00.000Z",
+     "text": "Kanzler an Lawrow: „Wie viele Soldaten wollen Sie noch opfern für diesen Krieg?“ +++ USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam +++ Der Newsblog."
+    },
+    {
      "title": "Asien: Chinas Wirtschaft verliert zum Jahresende an Schwung",
      "url": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-wirtschaft-verliert-zum-jahresende-an-schwung/100277790.html",
      "date": "2026-12-15T04:18:11.000Z",
      "text": "Chinas Industrieproduktion wuchs im Jahresvergleich um 4,6 Prozent und verfehlte damit die Prognose der Analysten. Auch in anderen Bereichen schwächelt die Volkswirtschaft."
-    },
-    {
-     "title": "Gipfel in Miami: Trumps Prunk-Dinner - und was am zweiten G20-Tag ansteht",
-     "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-trumps-prunk-dinner-und-was-am-zweiten-g20-tag-ansteht/100277758.html",
-     "date": "2026-12-15T04:18:07.000Z",
-     "text": "Vielleicht war es das Highlight für Trump an diesem G20-Gipfel: die Gipfelgäste bei ihm zu Hause in Mar-a-Lago - seinem Prunkanwesen. Doch sind am zweiten Gipfeltag auch Ergebnisse zu erwarten?"
     },
     {
      "title": "Gereiztheit: Stresstoleranz: Warum so dünnhäutig?",
@@ -481,14 +547,8 @@
      "text": "Auf EU-Ebene wird über die Zulassung von Teslas fortgeschrittenem Fahrassistenten entschieden. Der Werksleiter der Tesla-Autofabrik in Deutschland spricht schon vom nächsten Schritt."
     },
     {
-     "title": "Regierungserklärung: Siegmund und seine 100-Tage-Pläne für Sachsen-Anhalt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/regierungserklaerung-siegmund-und-seine-100-tage-plaene-fuer-sachsen-anhalt/100277789.html",
-     "date": "2026-12-15T04:00:06.000Z",
-     "text": "Rundfunkverträge kündigen, mehr Abschiebungen, weniger Ministerien: Sachsen-Anhalts AfD-Regierung setzt erste Vorhaben um. Bei welchen Plänen könnte Siegmund auf Hürden stoßen?"
-    },
-    {
-     "title": "Sparcheck: Scalable Capital bietet sechs Prozent aufs Tagesgeld, lohnt sich das?",
-     "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/sparcheck-scalable-capital-bietet-sechs-prozent-aufs-tagesgeld-lohnt-sich-das/100277669.html",
+     "title": "Sparcheck: Scalable Capital bietet sechs Prozent aufs Tagesgeld – lohnt sich das?",
+     "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/sparcheck-scalable-bietet-sechs-prozent-aufs-tagesgeld-lohnt-sich-das/100277669.html",
      "date": "2026-12-15T04:00:05.000Z",
      "text": "Die Neobank Scalable Capital setzt mit ihrem aktuellen Tagesgeldzins eine neue Bestmarke unter den Wettbewerbern. Das Angebot soll vor allem eine Kundengruppe ansprechen."
     },
@@ -497,54 +557,6 @@
      "url": "https://www.handelsblatt.com/politik/international/trumps-g20-gipfel-merz-attackiert-russland-aber-streckt-auch-die-hand-aus/100277779.html",
      "date": "2026-12-15T03:52:17.000Z",
      "text": "Der Bundeskanzler reagiert beim G20-Gipfel mit einer veränderten Tonlage auf Putins Auftritt. Kann das Fortschritte auf dem Weg zu einem Ende des Ukraine-Krieges bringen?"
-    },
-    {
-     "title": "Raumfahrt: Von Europa ins All: Das sind die neuen Pläne der Esa",
-     "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-von-europa-ins-all-das-sind-die-neuen-plaene-der-esa/100277781.html",
-     "date": "2026-12-15T03:47:05.000Z",
-     "text": "Alleine kann Europa seine Astronauten nicht ins All bringen. Das will die Esa bei einer Tagung ändern. Was das mit den USA zu tun hat und warum Europa auch eine eigene All-Station bekommen könnte."
-    },
-    {
-     "title": "Kriselnder Autobauer: VW und IG Metall setzen Tarifverhandlungen in Zwickau fort",
-     "url": "https://www.handelsblatt.com/politik/deutschland/kriselnder-autobauer-vw-und-ig-metall-setzen-tarifverhandlungen-in-zwickau-fort/100277775.html",
-     "date": "2026-12-15T03:15:05.000Z",
-     "text": "Nullrunden, Arbeitszeit, Zulagen: Angesichts der Krise in der Autoindustrie verlangt VW von seinen Beschäftigten Einschnitte. Die IG Metall wehrt sich. Nun gehen die Verhandlungen in die zweite Runde."
-    },
-    {
-     "title": "Elektronikmarktkette: Alle Saturn-Filialen schließen bundesweit – nur eine bleibt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/elektronikmarktkette-alle-saturn-filialen-schliessen-bundesweit-nur-eine-bleibt/100277773.html",
-     "date": "2026-12-15T03:01:05.000Z",
-     "text": "Vor Jahren gab es mal mehr als 150 Saturn-Filialen in Deutschland. Ganz verschwinden soll die Marke aber nicht. Was der Mutterkonzern plant und was sich nach der Übernahme von JD.com ändern soll."
-    },
-    {
-     "title": "Physische KI: Wie ein Mittelständler aus Gießereidaten ein KI-Geschäft aufbaut",
-     "url": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmer/physische-ki-wie-ein-mittelstaendler-aus-giessereidaten-ein-ki-geschaeft-aufbaut/100272318.html",
-     "date": "2026-12-15T03:00:43.000Z",
-     "text": "Henning Fehrmann verbindet das Wissen aus seiner Gießerei mit KI, um Werkstoffe schneller zu entwickeln. Nun will er damit auch anderen im globalen Wettlauf helfen."
-    },
-    {
-     "title": "Kommentar: Unterwerfungsgesten? Nicht mit Merz und Klingbeil",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-unterwerfungsgesten-nicht-mit-merz-und-klingbeil/100277733.html",
-     "date": "2026-12-15T03:00:41.000Z",
-     "text": "Kanzler und Vizekanzler sind souverän mit Trumps wilder G20-Präsidentschaft umgegangen. Warum zeigen sie nicht auch innenpolitisch so viel Entschlossenheit?"
-    },
-    {
-     "title": "Märkte: Goldman-Sachs-Manager erwartet Anstieg von Börsengängen",
-     "url": "https://www.handelsblatt.com/unternehmen/start-ups/maerkte-goldman-sachs-manager-erwartet-anstieg-von-boersengaengen/100277091.html",
-     "date": "2026-12-15T03:00:38.000Z",
-     "text": "Christian Resch leitet das Growth-Equity-Geschäft von Goldman Sachs. Bei der Finanzierung von Unternehmen kann er auf einen neuen Sechs-Milliarden-Dollar-Fonds zugreifen."
-    },
-    {
-     "title": "Militär: Chinas Armee – gute Show, aber wenig Erfahrung im Kampfeinsatz",
-     "url": "https://www.handelsblatt.com/politik/international/militaer-chinas-armee-gute-show-aber-wenig-erfahrung-im-kampfeinsatz/100275985.html",
-     "date": "2026-12-15T03:00:36.000Z",
-     "text": "Auf der Airshow in Zhuhai zeigte Peking Kriegsschiffe, Kampfjets und humanoide Kampfroboter. Doch Korruption bremst die Rüstungsindustrie. Wie leistungsfähig ist Chinas Militär bereits?"
-    },
-    {
-     "title": "Kommentar: Lieber eine Rente in Höhe X als nix",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-lieber-eine-rente-in-hoehe-x-als-nix/100276816.html",
-     "date": "2026-12-15T03:00:34.000Z",
-     "text": "Das Altersvorsorgedepot ist nicht perfekt. Doch die Förderung sollte sich niemand entgehen lassen. Wie der Riester-Nachfolger dem ganzen Land helfen kann."
     }
    ]
   },
@@ -597,18 +609,18 @@
      "via": "ZDFheute"
     },
     {
-     "title": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de - SZ.de",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlqMlNIRDhKNHJYV004Tl96alprVGoxY3hUZWxKM2pKN1R4MHFza2dCcTRnSHJCeDNOUDdKWnhOTkVsVGhnVXNzN0FSSGNOUEFtNGQtMFlfcC1nOWhVTFpYcU4yUENIQlJCaDFfQVhsb2lpdVBrVTZIYWhrbUhZY2R5SlFjSVZVVHJsd2p3MG4zUVFEcXZHcXF2aUdaWmZIVDdsbUpORjRTOEJNYlRuZGVCT2pybEZJaXc?oc=5",
-     "date": "2026-12-14T10:46:31.000Z",
-     "text": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de SZ.de",
-     "via": "SZ.de"
-    },
-    {
      "title": "Ifo-Konjunkturprognose: Ifo Institut senkt Konjunkturprognose auch für die nächsten Jahre - DIE ZEIT",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2RTZ2MxQTFxTXZtRmRkYlpoZnlGaDdIRkN3UnpRV1NJZnowYWJZYmMzb3J1N3lLWXh3OERpRnFOWG1JS0xhZzh5NFN5TXV0b0F0MThESUtyTlZhWVpuNEQ3ZGNIV0E0RXZlZ194Q0NGT0JMYlNjV1piTDRfZWktZzdEZFVkUnIwSmhuNmp4UjNUdkVSVEFpdnBZclMwOXoxamNCd1FScHR2TzA?oc=5",
      "date": "2026-12-14T10:52:34.000Z",
      "text": "Ifo-Konjunkturprognose: Ifo Institut senkt Konjunkturprognose auch für die nächsten Jahre DIE ZEIT",
      "via": "DIE ZEIT"
+    },
+    {
+     "title": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de - SZ.de",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlqMlNIRDhKNHJYV004Tl96alprVGoxY3hUZWxKM2pKN1R4MHFza2dCcTRnSHJCeDNOUDdKWnhOTkVsVGhnVXNzN0FSSGNOUEFtNGQtMFlfcC1nOWhVTFpYcU4yUENIQlJCaDFfQVhsb2lpdVBrVTZIYWhrbUhZY2R5SlFjSVZVVHJsd2p3MG4zUVFEcXZHcXF2aUdaWmZIVDdsbUpORjRTOEJNYlRuZGVCT2pybEZJaXc?oc=5",
+     "date": "2026-12-14T10:46:31.000Z",
+     "text": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de SZ.de",
+     "via": "SZ.de"
     },
     {
      "title": "Konjunktur: Der teure Scheinaufschwung der deutschen Wirtschaft - WELT",
@@ -653,18 +665,18 @@
      "via": "Startbase"
     },
     {
-     "title": "Wirtschaftsprognose: Ifo-Institut korrigiert Prognose - T-Online",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVm53c3JxVW1ILUV3dkNvSlk4UFFZdTN5QV80WW10Q3F5STkwTFQ2UDFXSHhCd0xvSkRWTXFkS3ZQVkFKNVlwUExxbHlYVUIwR3hfaFJNNjVkN1c0TW9hTGZwOWxSUDQ0QUhZUzRHZ0NHSllXMW4tNVU3azRrOVhLdVpTX3VBWDRub3lVWHRaQUp5VVpiOUcwbVNjMWp4bTA1aDRpZWJFZ0x5Q2tSOVRnUVJrQW9WUS1HLU90UzdjbUU4dkY0ZnBfQTFxVjZ3dw?oc=5",
-     "date": "2026-12-14T14:17:23.000Z",
-     "text": "Wirtschaftsprognose: Ifo-Institut korrigiert Prognose T-Online",
-     "via": "T-Online"
-    },
-    {
      "title": "Konjunktur: Ifo: Schlechtere Aussichten für Wirtschaft und Inflation - Tagesspiegel",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGlEWTVncDlCWENQZUNWSGV2OTRLOVNoRktJNXkyd2dpNXp3ZmRzS3RPcWJ6NnZ5cDZWc2pvYTNyNGhQRkRDdjN1VjJ3UlhhdjVPOS10Mzc1OXRJZHpJdDIxRWNPMGJhSW9HUHh2ei0xV1h1dlBZQzMzRHRtd1VLODl0b3NJa3pzNzM4R2tPemJqdkxsQ1ZQWFBjQWRsdzBJVF9SQ3k0Sy1NYkhYUmE3dTlCSzhTdWtFMFFPTkZZZFk?oc=5",
      "date": "2026-12-14T11:42:57.000Z",
      "text": "Konjunktur: Ifo: Schlechtere Aussichten für Wirtschaft und Inflation Tagesspiegel",
      "via": "Tagesspiegel"
+    },
+    {
+     "title": "Wirtschaftsprognose: Ifo-Institut korrigiert Prognose - T-Online",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVm53c3JxVW1ILUV3dkNvSlk4UFFZdTN5QV80WW10Q3F5STkwTFQ2UDFXSHhCd0xvSkRWTXFkS3ZQVkFKNVlwUExxbHlYVUIwR3hfaFJNNjVkN1c0TW9hTGZwOWxSUDQ0QUhZUzRHZ0NHSllXMW4tNVU3azRrOVhLdVpTX3VBWDRub3lVWHRaQUp5VVpiOUcwbVNjMWp4bTA1aDRpZWJFZ0x5Q2tSOVRnUVJrQW9WUS1HLU90UzdjbUU4dkY0ZnBfQTFxVjZ3dw?oc=5",
+     "date": "2026-12-14T14:17:23.000Z",
+     "text": "Wirtschaftsprognose: Ifo-Institut korrigiert Prognose T-Online",
+     "via": "T-Online"
     },
     {
      "title": "Ifo-Konjunkturprognose: Leichtes Wachstum trotz steigender Inflation - Produktion Online",
@@ -674,11 +686,11 @@
      "via": "Produktion Online"
     },
     {
-     "title": "ifo Konjunkturprognose: ifo senkt 2027 auf 1,1 % - AktienCheck.de",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUGZ0VkJRZWQwRUNzaDRLX09nX2dCQXVnM2lfU0NtY25XcU4xdkl1Ti1SVHhEQWhYemlpdUk3cEJRN2RUcTVjaXBQbllsMTFkYjRZTTRycHZjVDd2WjVHeDZvNFFYTGtlQnNLSHFLM3NmdG8?oc=5",
-     "date": "2026-12-14T04:37:30.000Z",
-     "text": "ifo Konjunkturprognose: ifo senkt 2027 auf 1,1 % AktienCheck.de",
-     "via": "AktienCheck.de"
+     "title": "News, Wirtschaft: Ifo-Institut senkt Konjunkturprognose leicht - tixio - Nachrichten",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGZVOWhKeTNMaFNkc2xacElRSGJhQ0FsSDFHWlVQUk5SYmJMbmtYZ2xDc2dISm9hM1g5OTBQZDBpUFFxaFV6SzBTNWRGMmt6clh2bi03aXU2ZTBFMUxHS2tLNlM0MU03N3hMdF9fQk4wczkteTl0bXVnenJ2LWFOVmhpanE?oc=5",
+     "date": "2026-12-14T12:52:54.000Z",
+     "text": "News, Wirtschaft: Ifo-Institut senkt Konjunkturprognose leicht tixio - Nachrichten",
+     "via": "tixio - Nachrichten"
     },
     {
      "title": "Ifo-Institut senkt Wachstumsprognose für Deutschland - DIE ZEIT",
@@ -695,11 +707,32 @@
      "via": "n-tv.de"
     },
     {
+     "title": "Explosion in Rüstungsfabrik: Inferno wie in Serbien wäre in Deutschland undenkbar - WirtschaftsWoche",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTUxLWDJxTFVwbW5xaW1DaE8xXzFncDdlQmhFM0hNc3htcVVWMWdDNlpSWDhsT1BCX2d0SXluV192bGF4SVpUb3kwMVk2MlNZand2Y2RRUElyaS1vU0w1dnlnaWNzTVpGWEMwTnZTWFZmRTFEaUprczgwd2pMaWNsdEZvcFFVblR1Nk51LXhoLVduN1ZPSWllZlVkNXlyZmJldUd2YlowYU9uZmZYQ1AzS1NRZ1F6VUloQWNGZmlybnJqY2hxblE0TFh0TUtXOGlBSHFZMVc5TmJMSS1PMDFCQ2VSYw?oc=5",
+     "date": "2026-12-15T05:47:00.000Z",
+     "text": "Explosion in Rüstungsfabrik: Inferno wie in Serbien wäre in Deutschland undenkbar WirtschaftsWoche",
+     "via": "WirtschaftsWoche"
+    },
+    {
+     "title": "ifo Konjunkturprognose: ifo senkt 2027 auf 1,1 % - AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUGZ0VkJRZWQwRUNzaDRLX09nX2dCQXVnM2lfU0NtY25XcU4xdkl1Ti1SVHhEQWhYemlpdUk3cEJRN2RUcTVjaXBQbllsMTFkYjRZTTRycHZjVDd2WjVHeDZvNFFYTGtlQnNLSHFLM3NmdG8?oc=5",
+     "date": "2026-12-14T04:37:30.000Z",
+     "text": "ifo Konjunkturprognose: ifo senkt 2027 auf 1,1 % AktienCheck.de",
+     "via": "AktienCheck.de"
+    },
+    {
      "title": "Lebensmittelabfälle in Deutschland: Rückgang um acht Prozent – doch ein Bereich fällt besonders auf - SZ.de",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeXk1bHJxcUpjQndqaTMzWVBYb3QxM0xCc2ZhYzlHZWQ3Ty1XT1k5SFNabjB3RjJud3BVTTlnQi1qYjBINEJ3UE5uQUNZMUM1ZjNfYnpwQnVyUjRKdXh5T3JHS1lacVM4M3V3emFLS2xoRlVwTVExYlJyTW1sNU0yblpoWWVTTk51QW9jX0ZJV2J3LVdHNGR5ZVNuejBRa2NoR1JkaWFKaHE2amxuOE9aMDU5M0F1b0tTWGww?oc=5",
      "date": "2026-12-14T14:48:22.000Z",
      "text": "Lebensmittelabfälle in Deutschland: Rückgang um acht Prozent – doch ein Bereich fällt besonders auf SZ.de",
      "via": "SZ.de"
+    },
+    {
+     "title": "Alle Saturn-Filialen schließen bundesweit – nur eine bleibt - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeldhb2x5dTRVMzNJdmZtQmR4dllJdmZTTEJjcFZ6SVlVMHM0VUpJSnZDMTRueDFtRUl0NWdjUzdVU2p6QUNwbmxMbWxKbTQ4YjBYUHZGNTNOQ3VzYjJveXFoUnJaSW9VaTBOTTRwaUJOaXMzX2FTVkhPVVQta19VZDRSRmp0MFd6UDFpaHRZbFYyY05xeHlVTlZEVUFQWTNCNWlfWjhfU0FsazMyVXh5blNIeXp2ek5BQWh6UUxwNnRycHpoOXdtSGlFMEhRSGc?oc=5",
+     "date": "2026-12-14T18:01:00.000Z",
+     "text": "Alle Saturn-Filialen schließen bundesweit – nur eine bleibt Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
     },
     {
      "title": "Mietwucher: Bußgeld soll bald leichter durchzusetzen sein - Allgemeine Zeitung",
@@ -716,20 +749,6 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Warum Zugewanderte Deutschland verlassen - DW.com",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmFtanU5QjBaaFFwXzdaSHl5SUlyUHRHQWNrYnRmeWFUREd1VVRwRjFFcDdBaUIwbGdKSkFZZWw5UHFxU3lYQU83d2dZelFzZGNfSnItRjg2cVNNXzRpWlZXaG5QUDREQ2kxSFdMS25NRG52S1B5UDBCTmFjZnVEY19kSjg2aVF3ckRoMg?oc=5",
-     "date": "2026-12-13T15:14:23.000Z",
-     "text": "Warum Zugewanderte Deutschland verlassen DW.com",
-     "via": "DW.com"
-    },
-    {
-     "title": "Alle Saturn-Filialen schließen bundesweit – nur eine bleibt - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeldhb2x5dTRVMzNJdmZtQmR4dllJdmZTTEJjcFZ6SVlVMHM0VUpJSnZDMTRueDFtRUl0NWdjUzdVU2p6QUNwbmxMbWxKbTQ4YjBYUHZGNTNOQ3VzYjJveXFoUnJaSW9VaTBOTTRwaUJOaXMzX2FTVkhPVVQta19VZDRSRmp0MFd6UDFpaHRZbFYyY05xeHlVTlZEVUFQWTNCNWlfWjhfU0FsazMyVXh5blNIeXp2ek5BQWh6UUxwNnRycHpoOXdtSGlFMEhRSGc?oc=5",
-     "date": "2026-12-14T18:01:00.000Z",
-     "text": "Alle Saturn-Filialen schließen bundesweit – nur eine bleibt Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
-    },
-    {
      "title": "EZB: Eisvogel statt Beethoven auf neuen Euro-Banknoten - Allgemeine Zeitung",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWm9rempGM0NjNTRidmxJM3VMNEVuR2dsNnN6N0dLQkdrRVg5ZHdDb0RoVEI5ajkyVkdDTExiRnhMdXNHdDlpLUdlRV9paF9sZGpVOVdDNXdFbTlkNkozOU51cTlfbWt4ejdTcTk0LS1tcHdRNVY1X29Zei1aSDU1RERrcUNNNWlqbkdqb2RITklfVndKWTFid0dscnJmT1RHOHk4WktLZG1GOGpRbng0WllhNlQ3Y01ZMHFnd29nT1JCYXBYdnlVTQ?oc=5",
      "date": "2026-12-14T17:27:00.000Z",
@@ -737,11 +756,25 @@
      "via": "Allgemeine Zeitung"
     },
     {
+     "title": "Warum Zugewanderte Deutschland verlassen - DW.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmFtanU5QjBaaFFwXzdaSHl5SUlyUHRHQWNrYnRmeWFUREd1VVRwRjFFcDdBaUIwbGdKSkFZZWw5UHFxU3lYQU83d2dZelFzZGNfSnItRjg2cVNNXzRpWlZXaG5QUDREQ2kxSFdMS25NRG52S1B5UDBCTmFjZnVEY19kSjg2aVF3ckRoMg?oc=5",
+     "date": "2026-12-13T15:14:23.000Z",
+     "text": "Warum Zugewanderte Deutschland verlassen DW.com",
+     "via": "DW.com"
+    },
+    {
      "title": "Beliebte Weihnachtsgeschenke erschwinglicher als 2016 - Allgemeine Zeitung",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckNxRnp3ajV2OXY5Ykx2NHZleERFU01HazZ4dHdYWURDdDE0bHlGX3JsaUV5TzhFOVNpQUNUWVZnQjZVRFlTd1I4VWRrWWdnUktvTm9DeWN3RTFwUEd6ZXcyN2NpYThXaWIyQ0w2d3Q2bXQwYm1QT29QbmVITEM0MGJXSlRmQUpySTVmaHNJSTFOSC12OThvTnNMUzhtUVl3aDlaRDZLTFVfWHhvcFBpVkhSQllBZ21SYVFLX1hqN3hkTWJoTXZCaQ?oc=5",
      "date": "2026-12-14T15:02:00.000Z",
      "text": "Beliebte Weihnachtsgeschenke erschwinglicher als 2016 Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Rente in Deutschland: So viel Geld haben Rentner monatlich zur Verfügung - Wirtschaft - SZ.de - SZ.de",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUxkamlFRXc1WlRBVFFMMmpDVHU5aGhJOW5kS282Q2VmU2FkUjNGQUc4OE9IMjhselVvY3l4QmdKcmFMNjdoYVhYcTJiYkktZjI2Ui1HRjZ1LTdLYUh4bW1PMFRGeFpVcl9uaUgySW45UU1wMEJmd3JOOEYzN3JQME9MSWF1WjJJdFJrS29ybTRaQTV2QU5QWkxPNnBtSS1rV2lQMg?oc=5",
+     "date": "2026-12-13T12:07:31.000Z",
+     "text": "Rente in Deutschland: So viel Geld haben Rentner monatlich zur Verfügung - Wirtschaft - SZ.de SZ.de",
+     "via": "SZ.de"
     },
     {
      "title": "Studie: Deutsche setzen auf Hähnchen statt Weihnachtsgans - Allgemeine Zeitung",
@@ -765,13 +798,6 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Rente in Deutschland: So viel Geld haben Rentner monatlich zur Verfügung - Wirtschaft - SZ.de - SZ.de",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUxkamlFRXc1WlRBVFFMMmpDVHU5aGhJOW5kS282Q2VmU2FkUjNGQUc4OE9IMjhselVvY3l4QmdKcmFMNjdoYVhYcTJiYkktZjI2Ui1HRjZ1LTdLYUh4bW1PMFRGeFpVcl9uaUgySW45UU1wMEJmd3JOOEYzN3JQME9MSWF1WjJJdFJrS29ybTRaQTV2QU5QWkxPNnBtSS1rV2lQMg?oc=5",
-     "date": "2026-12-13T12:07:31.000Z",
-     "text": "Rente in Deutschland: So viel Geld haben Rentner monatlich zur Verfügung - Wirtschaft - SZ.de SZ.de",
-     "via": "SZ.de"
-    },
-    {
      "title": "China streicht deutsche Firma von Exportkontrollliste - Allgemeine Zeitung",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHZVdGdpNXY0dzlhRjBIcldvLU1wSlNwUW8yVzdfYXZsQVlwSWhKT0JUSHRQTUNoREZTQ1g1ME01dk1RT2dGMXNBdTFzR2ZVU09FQ0dqUW9yVTU1QksySlhMYVdDTm1RZTFKbG5JeXBYSlRiMHZ0QTU3TnZSZldJLW4zWUtrWnBEWmhraVVaVmZHUWowZjVtU0tVTkg5RV9ScnBrUTRDSTZ5bkRJRVZNN1FNVlZYYW1YRk1WN09BTnRiV2NkYUlHZA?oc=5",
      "date": "2026-12-13T21:54:00.000Z",
@@ -784,13 +810,6 @@
      "date": "2026-12-13T18:01:00.000Z",
      "text": "60 Prozent kaufen seltener in Warenhäusern als früher Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
-    },
-    {
-     "title": "DLR-Studie: Regionalflughäfen können mehr - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUE5HZnFuRy1RN214SzRHWEpkMUlGc0dKS1puMXJXODBMcHRtQ2xLMFdYV0Mwbno5MWFGOTFXZElpMDN0V29MOW1OX0FkM19KU01HTEhLRWFweW5heEloYlpfcG55WkswZ3UwdTE3RGZBcjA0WklNTlBRdHZlT3NFeXgyWDNBLUtncVljc2QySVB0ZE5SWl90bU5vN1VNa0RucXduTE0wNUZCbEpkcVNKd2h6bVhZY0xfTXc?oc=5",
-     "date": "2026-12-13T20:00:00.000Z",
-     "text": "DLR-Studie: Regionalflughäfen können mehr Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
     }
    ]
   },
@@ -800,7 +819,7 @@
    "ok": true,
    "items": [
     {
-     "title": "Rigaer 94 wird geräumt: Polizei geht rein, Demonstranten am Start– NIUS vor Ort",
+     "title": "Polizei räumt Rigaer 94! Demonstranten am Start – NIUS vor Ort",
      "url": "https://nius.de/nachrichten/rigaer-94-geraeumt-nius-berichtet",
      "date": "2026-12-15T04:08:31.000Z",
      "text": "Großeinsatz in Berlin: Die Polizei bereitet die Räumung der Rigaer Straße 94 vor. Die linke Szene mobilisiert. NIUS berichtet live."
@@ -986,6 +1005,12 @@
    "ok": true,
    "items": [
     {
+     "title": "Sie will den Markt, sie bekommt den Kompromiss – das Dilemma der Katherina Reiche",
+     "url": "https://www.welt.de/wirtschaft/plus6b1d1e76c406446a2f003c0b/hoher-strompreis-sie-will-den-markt-sie-bekommt-den-kompromiss-das-dilemma-der-katherina-reiche.html",
+     "date": "2026-12-15T06:15:41.000Z",
+     "text": "Die Wirtschaftsministerin will den Strompreis in Deutschland drücken. Dafür hat sie binnen 18 Monaten fast die gesamte Energiegesetzgebung umgebaut. Doch den Exodus von Industrieunternehmen kann sie bisher nicht stoppen."
+    },
+    {
      "title": "„Schwierige Wirtschaftslage“ – Gaststätten rechnen mit schwachem Weihnachtsgeschäft",
      "url": "https://www.welt.de/wirtschaft/article6b2092b60a225cf940a81d0d/gastronomie-schwierige-wirtschaftslage-gaststaetten-rechnen-mit-schwachem-weihnachtsgeschaeft.html",
      "date": "2026-12-15T01:55:33.000Z",
@@ -1104,12 +1129,6 @@
      "url": "https://www.welt.de/politik/ausland/article6b1e6f91d86eb1fbaaa18b76/teurer-strom-jahrzehntelange-verfehlte-energiepolitik-schweden-kritisiert-akw-abriss-in-deutschland.html",
      "date": "2026-12-13T11:48:15.000Z",
      "text": "Auch Schweden diskutiert über steigende Strompreise. Der wiedergewählte Ministerpräsident Ulf Kristersson kritisiert die Abhängigkeit von wetterbedingten Energiequellen – und den Abriss funktionstüchtiger Atomkraftwerke. Auch in Deutschland."
-    },
-    {
-     "title": "„Das ist Ausdruck des Wählerwillens“ – dm-Chef Christoph Werner zu Gast bei Poschardt und Stelter",
-     "url": "https://www.welt.de/wirtschaft/video6b1c325bc7eb3296e00eaef7/mega-meets-mittelstand-das-ist-ausdruck-des-waehlerwillens-dm-chef-zu-gast-bei-poschardt-und-stelter.html",
-     "date": "2026-12-13T06:23:44.000Z",
-     "text": "Bei „Make Economy Great Again Meets Mittelstand“ sprechen Ulf Poschardt und Daniel Stelter mit dem dm-Chef Christoph Werner über die AfD, Bürokratie, Leistungsbereitschaft und die Zukunft der deutschen Wirtschaft. Sehen Sie hier die ganze Folge."
     }
    ]
   },
@@ -1117,6 +1136,96 @@
    "name": "Focus Finanzen",
    "ok": true,
    "items": [
+    {
+     "title": "Hohe Mieten werden zur Wachstumsbremse für Deutschland",
+     "url": "https://www.focus.de/finanzen/hohe-mieten-werden-zur-wachstumsbremse-fuer-deutschland_b5eac0b4-14c9-451b-ab3a-a376d8443569.html",
+     "date": "2026-12-15T06:20:00.000Z",
+     "text": "Hohe Mieten verhindern berufliche Mobilität und bremsen das Wachstum. Ein Gutachten kritisiert Deutschlands Baulandpolitik und fordert Reformen."
+    },
+    {
+     "title": "Die Fed hat die US-Zinsen erhöht und das hat Folgen für deutsche Bauzinsen und Immobilienbesitzer",
+     "url": "https://www.focus.de/finanzen/die-fed-hat-die-us-zinsen-erhoeht-und-das-hat-folgen-fuer-deutsche-bauzinsen-und-immobilienbesitzer_ba50a5ea-0941-4e38-aa65-1d9e10933877.html",
+     "date": "2026-12-15T06:11:00.000Z",
+     "text": "Die Fed erhöht die Zinsen. Warum das deutsche Baukredite verteuern kann und welche Folgen steigende Bauzinsen für Hauskäufer und Eigentümer haben."
+    },
+    {
+     "title": "Warum Arbeitslose über 60 schwer einen neuen Job finden und wie sich das ändern lässt",
+     "url": "https://www.focus.de/finanzen/warum-arbeitslose-ueber-60-schwer-einen-neuen-job-finden-und-wie-sich-das-aendern-laesst_403fa6f9-71b6-44cb-839f-9eb30b268d52.html",
+     "date": "2026-12-15T06:11:00.000Z",
+     "text": "Die Arbeitslosenquote der 60- bis 65-Jährigen liegt deutlich über dem Durchschnitt. Welche Regionen besonders betroffen sind und was Betroffene tun können."
+    },
+    {
+     "title": "Durch die Pflegereform zahlen Kinderlose und Gutverdiener künftig mehr, bei Pflegegrad 1, Verhinderungspflege und Mitversicherung ändern sich die Regeln",
+     "url": "https://www.focus.de/finanzen/durch-die-pflegereform-zahlen-kinderlose-und-gutverdiener-kuenftig-mehr-bei-pflegegrad-1-verhinderungspflege-und-mitversicherung-aendern-sich-die-regeln_67eabf1e-b7b7-4f99-9e1e-a629bc57f10b.html",
+     "date": "2026-12-15T06:07:00.000Z",
+     "text": "Die Pflegereform bringt höhere Beiträge für Kinderlose und Gutverdiener. Pflegegrad 1, Verhinderungspflege und Mitversicherung: Das ändert sich."
+    },
+    {
+     "title": "Trade Republic: Vermögensverwalter und Versicherer bei der Altersvorsorge im Check",
+     "url": "https://www.focus.de/finanzen/altersvorsorge-vermoegensverwalter-und-versicherer-im-check_e125a0c8-a9e0-421a-b247-dadf3a00b8f5.html",
+     "date": "2026-12-15T06:05:00.000Z",
+     "text": "Altersvorsorgedepot mit Vermögensverwaltung oder Beitragsgarantie: Anbieter, Kosten, Leistungen und Risiken im Vergleich."
+    },
+    {
+     "title": "Für AfD-Freund Theo Müller hört bei roten Zahlen die Nähe auf: Fabrik in Rogätz und damit 160 Jobs stehen vor dem Aus",
+     "url": "https://www.focus.de/finanzen/fuer-afd-freund-theo-mueller-hoert-bei-roten-zahlen-die-naehe-auf-fabrik-in-rogaetz-und-damit-160-jobs-stehen-vor-dem-aus_290b7ab5-4061-41c2-babe-be373e35abac.html",
+     "date": "2026-12-15T06:05:00.000Z",
+     "text": "Theo Müller schließt die Fabrik in Rogätz nach 122 Jahren. 160 Jobs sind bedroht, doch sein sein Lebensmittelkonzern wächst weiter."
+    },
+    {
+     "title": "Neue Pflicht für Gasheizung ging fast unter: Was sich jetzt in Verbraucher-Verträgen ändert",
+     "url": "https://www.focus.de/finanzen/neue-pflicht-fuer-gasheizung-ging-fast-unter-was-sich-jetzt-in-verbraucher-vertraegen-aendert_f88b9ab0-cf9f-435f-8656-1263838cea3e.html",
+     "date": "2026-12-15T05:59:00.000Z",
+     "text": "Der Bundestag hat die Kennzeichnungspflicht für Gas beschlossen. Das betrifft den Gasvertrag, in dem sich jetzt einige Details ändern."
+    },
+    {
+     "title": "Im Rentenstreit verändert SPD-Politiker Schweitzer die Spielregeln und setzt jetzt die Union unter Druck",
+     "url": "https://www.focus.de/finanzen/im-rentenstreit-veraendert-spd-politiker-schweitzer-die-spielregeln-und-setzt-jetzt-die-union-unter-druck_3b4d8a79-79e0-4e00-a622-2a5619bd0aaa.html",
+     "date": "2026-12-15T05:58:00.000Z",
+     "text": "Im Rentenstreit setzt SPD-Politiker Schweitzer einen neuen Verhandlungsanker. Ein psychologischer Effekt könnte die Union unter Druck setzen."
+    },
+    {
+     "title": "Norwegen verschiebt eine wichtige Eis-Grenze und beschränkt jetzt das Gebiet, in dem Gas gefördert werden darf",
+     "url": "https://www.focus.de/finanzen/news/norwegen-verschiebt-eine-wichtige-eis-grenze-und-beschraenkt-jetzt-das-gebiet-in-dem-gas-gefoerdert-werden-darf_b3992328-fcda-47a6-9eaf-90e54261162a.html",
+     "date": "2026-12-15T05:58:00.000Z",
+     "text": "Gas- und Ölkonzerne dürfen nur bis zu einer bestimmten Eisgrenze in der Barentssee tätig sein. Die Grenze verschiebt sich nach Süden."
+    },
+    {
+     "title": "Vögel statt Beethoven: Europa hat die neuen Euro-Scheine gewählt und so sehen sie aus",
+     "url": "https://www.focus.de/finanzen/voegel-statt-beethoven-europa-hat-die-neuen-euro-scheine-gewaehlt-und-so-sehen-sie-aus_26835cbb-8366-4755-94f1-b0b30f9f35ba.html",
+     "date": "2026-12-15T05:58:00.000Z",
+     "text": "Auf den neuen Euro-Banknoten werden künftig Vögel und Flüsse zu sehen sein."
+    },
+    {
+     "title": "Wann Kinder für Eltern ihre die Pflegeheim-Kosten zahlen müssen",
+     "url": "https://www.focus.de/finanzen/wann-kinder-fuer-eltern-ihre-die-pflegeheim-kosten-zahlen-muessen_df90e177-deac-46c2-8140-7add42640670.html",
+     "date": "2026-12-15T05:57:00.000Z",
+     "text": "Pflegeheim kostet Tausende Euro im Monat. Wann Kinder zahlen müssen, wie die 100.000-Euro-Grenze funktioniert und was bei Schenkungen gilt."
+    },
+    {
+     "title": "Elf Krankenkassen senken 2027 ihre Beiträge und Versicherte sparen bis zu 192 Euro im Jahr – außer Gutverdiener",
+     "url": "https://www.focus.de/finanzen/elf-krankenkassen-senken-2027-ihre-beitraege-und-versicherte-sparen-bis-zu-192-euro-im-jahr-ausser-gutverdiener_4475e686-a238-4c61-abd1-ca5faa570a35.html",
+     "date": "2026-12-15T05:56:00.000Z",
+     "text": "Elf Krankenkassen senken 2027 ihre Beiträge. Millionen Versicherte sparen Geld. Für Gutverdiener steigt die Belastung durch höhere Beitragsgrenzen."
+    },
+    {
+     "title": "Warren Buffett zahlte 1,3 Milliarden Dollar für seine Coca-Cola-Aktien, die heute Berkshire jährlich rund 848 Millionen Dollar an Dividenden einbringen",
+     "url": "https://www.focus.de/finanzen/warren-buffett-zahlte-1-3-milliarden-dollar-fuer-seine-coca-cola-aktien-die-heute-berkshire-jaehrlich-rund-848-millionen-dollar-an-dividenden-einbringen_8fc43fd2-7b15-4bc4-b3a0-c37d09702526.html",
+     "date": "2026-12-15T05:55:00.000Z",
+     "text": "Warren Buffett investierte 1,3 Milliarden Dollar in Coca-Cola. Heute kassiert Berkshire Hathaway damit jährlich rund 848 Millionen Dollar Rendite."
+    },
+    {
+     "title": "Mehr als eine Million Euro wert: 17-Jähriges Duo aus Bayern baut Startup mit 10 Mitarbeitern auf",
+     "url": "https://www.focus.de/finanzen/mehr-als-eine-million-euro-wert-17-jaehriges-duo-aus-bayern-baut-startup-mit-10-mitarbeitern-auf_714c6de8-06af-41c5-a04b-3805668f2f9d.html",
+     "date": "2026-12-15T05:40:00.000Z",
+     "text": "Morgens gehen zwei 17-Jährige aus Bayern in den Unterricht, nachmittags basteln sie an einem Millionen-Startup. Die Schüler entwickelten CashXChain zum internationalen Fintech."
+    },
+    {
+     "title": "Alle Saturn-Filialen schließen bundesweit – nur eine bleibt",
+     "url": "https://www.focus.de/finanzen/news/alle-saturn-filialen-schliessen-bundesweit-nur-eine-bleibt_fd686682-1ce6-4648-ad67-0e02be8bc6ed.html",
+     "date": "2026-12-15T05:26:00.000Z",
+     "text": "Vor Jahren gab es mal mehr als 150 Saturn-Filialen in Deutschland. Die Elektronikmarktkette verschwindet bald fast vollständig aus den deutschen Innenstädten."
+    },
     {
      "title": "Abfindung vor der Rente: Mit diesen Fehlern verspielen Sie viel Geld",
      "url": "https://www.focus.de/finanzen/abfindung-vor-der-rente-mit-diesen-fehlern-verspielen-sie-viel-geld_419d20ce-dad5-4621-b290-3f3e4f4e1a9b.html",
@@ -1134,54 +1243,6 @@
      "url": "https://www.focus.de/finanzen/spenden-mitarbeiter-familie-buffett-testament-enthuellt_3ba36a48-92f2-4aca-b659-9fa2abdc6019.html",
      "date": "2026-12-14T18:50:00.000Z",
      "text": "Der verstorbene US-Investor Warren Buffett hat in seinem Testament auch langjährige Angestellte mit Millionenbeträgen bedacht. Der Großteil seines Vermögens fließt hingegen in wohltätige Zwecke."
-    },
-    {
-     "title": "Mehr als eine Million Euro wert: Zwei 17-Jährige aus Bayern bauen Startup mit 10 Mitarbeitern auf",
-     "url": "https://www.focus.de/finanzen/mehr-als-eine-million-euro-wert-zwei-17-jaehrige-aus-bayern-bauen-startup-mit-10-mitarbeitern-auf_714c6de8-06af-41c5-a04b-3805668f2f9d.html",
-     "date": "2026-12-14T17:36:00.000Z",
-     "text": "Morgens gehen zwei 17-Jährige aus Bayern in den Unterricht, nachmittags basteln sie an einem Millionen-Startup. Die Schüler entwickelten CashXChain zum internationalen Fintech."
-    },
-    {
-     "title": "Warum Arbeitslose Ü-60 schwerer einen neuen Job finden und wie sich das ändern lässt.",
-     "url": "https://www.focus.de/finanzen/warum-arbeitslose-ue-60-schwerer-einen-neuen-job-finden-und-wie-sich-das-aendern-laesst_403fa6f9-71b6-44cb-839f-9eb30b268d52.html",
-     "date": "2026-12-14T17:18:00.000Z",
-     "text": "Die Arbeitslosenquote der 60- bis 65-Jährigen liegt deutlich über dem Durchschnitt. Welche Regionen besonders betroffen sind und was Betroffene tun können."
-    },
-    {
-     "title": "Norwegen verschiebt eine wichtige Eis-Grenze und beschränkt das Gebiet, in dem Gas gefördert werden darf",
-     "url": "https://www.focus.de/finanzen/news/niemand-wollte-die-bereiche-am-eisrand-jetzt-verschiebt-norwegen-eine-wichtige-gas-grenze_b3992328-fcda-47a6-9eaf-90e54261162a.html",
-     "date": "2026-12-14T17:14:00.000Z",
-     "text": "Gas- und Ölkonzerne dürfen nur bis zu einer bestimmten Eisgrenze in der Barentssee tätig sein. Die Grenze verschiebt sich nach Süden."
-    },
-    {
-     "title": "Warren Buffett zahlte 1,3 Milliarden Dollar für seine Coca-Cola-Aktien und heute bringen sie Berkshire jährlich rund 848 Millionen Dollar an Dividenden ein",
-     "url": "https://www.focus.de/finanzen/warren-buffett-zahlte-1-3-milliarden-dollar-fuer-seine-coca-cola-aktien-heute-bringen-sie-berkshire-jaehrlich-rund-848-millionen-dollar-an-dividenden-ein_8fc43fd2-7b15-4bc4-b3a0-c37d09702526.html",
-     "date": "2026-12-14T17:11:00.000Z",
-     "text": "Warren Buffett investierte 1,3 Milliarden Dollar in Coca-Cola. Heute kassiert Berkshire Hathaway damit jährlich rund 848 Millionen Dollar Rendite."
-    },
-    {
-     "title": "Wann Kinder für Eltern ihre Pflegeheim-Kosten zahlen müssen",
-     "url": "https://www.focus.de/finanzen/wann-kinder-fuer-eltern-die-pflegeheim-kosten-zahlen-muessen_df90e177-deac-46c2-8140-7add42640670.html",
-     "date": "2026-12-14T17:07:00.000Z",
-     "text": "Pflegeheim kostet Tausende Euro im Monat. Wann Kinder zahlen müssen, wie die 100.000-Euro-Grenze funktioniert und was bei Schenkungen gilt."
-    },
-    {
-     "title": "Im Rentenstreit verändert SPD-Politiker Schweitzer die Spielregeln und versucht jetzt die Union unter Druck zu setzen",
-     "url": "https://www.focus.de/finanzen/im-rentenstreit-veraendert-spd-politiker-schweitzer-die-spielregeln-und-versucht-jetzt-die-union-unter-druck-zu-setzen_3b4d8a79-79e0-4e00-a622-2a5619bd0aaa.html",
-     "date": "2026-12-14T17:05:00.000Z",
-     "text": "Im Rentenstreit setzt SPD-Politiker Schweitzer einen neuen Verhandlungsanker. Ein psychologischer Effekt könnte die Union unter Druck setzen."
-    },
-    {
-     "title": "Vögel statt Beethoven: Europa hat die neuen Euro-Scheine gewählt",
-     "url": "https://www.focus.de/finanzen/voegel-statt-beethoven-europa-hat-die-neuen-euro-scheine-gewaehlt_26835cbb-8366-4755-94f1-b0b30f9f35ba.html",
-     "date": "2026-12-14T17:02:00.000Z",
-     "text": "Auf den neuen Euro-Banknoten werden künftig Vögel und Flüsse zu sehen sein."
-    },
-    {
-     "title": "AfD-Freund Theo Müller schließt Fabrik in Rogätz: 160 Jobs vor dem Aus",
-     "url": "https://www.focus.de/finanzen/afd-freund-theo-mueller-schliesst-fabrik-in-rogaetz-160-jobs-vor-dem-aus_290b7ab5-4061-41c2-babe-be373e35abac.html",
-     "date": "2026-12-14T15:21:00.000Z",
-     "text": "Theo Müller schließt die Fabrik in Rogätz nach 122 Jahren. 160 Jobs sind bedroht. Dabei wächst sein Lebensmittelkonzern weiter."
     },
     {
      "title": "Eier kosten 13,5 Prozent mehr! Fast alle Plätzchen-Zutaten sind teurer geworden",
@@ -1238,34 +1299,10 @@
      "text": "Kinderkrankentage sinken 2027 von 15 auf 10. Welche Rechte Eltern haben, wenn die Tage aufgebraucht sind und ihr Kind erneut krank wird."
     },
     {
-     "title": "Elf Krankenkassen senken 2027 ihre Beiträge",
-     "url": "https://www.focus.de/finanzen/elf-krankenkassen-senken-2027-ihre-beitraege_4475e686-a238-4c61-abd1-ca5faa570a35.html",
-     "date": "2026-12-14T07:18:00.000Z",
-     "text": "Elf Krankenkassen senken 2027 ihre Beiträge. Millionen Versicherte sparen Geld. Für Gutverdiener steigt die Belastung durch höhere Beitragsgrenzen."
-    },
-    {
-     "title": "Fed erhöht die US-Zinsen mit Folgen für deutsche Bauzinsen",
-     "url": "https://www.focus.de/finanzen/fed-erhoeht-die-us-zinsen-mit-folgen-fuer-deutsche-bauzinsen_ba50a5ea-0941-4e38-aa65-1d9e10933877.html",
-     "date": "2026-12-14T06:37:00.000Z",
-     "text": "Die Fed erhöht die Zinsen. Warum das deutsche Baukredite verteuern kann und welche Folgen steigende Bauzinsen für Hauskäufer und Eigentümer haben."
-    },
-    {
-     "title": "Durch die Pflegereform zahlen Kinderlose und Gutverdiener künftig mehr, auch bei Pflegegrad 1, Verhinderungspflege und Mitversicherung ändern sich die Regeln",
-     "url": "https://www.focus.de/finanzen/durch-die-pflegereform-zahlen-kinderlose-und-gutverdiener-kuenftig-mehr-auch-bei-pflegegrad-1-verhinderungspflege-und-mitversicherung-aendern-sich-die-regeln_67eabf1e-b7b7-4f99-9e1e-a629bc57f10b.html",
-     "date": "2026-12-14T06:36:00.000Z",
-     "text": "Die Pflegereform bringt höhere Beiträge für Kinderlose und Gutverdiener. Pflegegrad 1, Verhinderungspflege und Mitversicherung: Das ändert sich."
-    },
-    {
      "title": "Wann sich eine Teilrente für Frührentner lohnt und was sich 2027 ändert",
      "url": "https://www.focus.de/finanzen/altersvorsorge/wann-sich-eine-teilrente-fuer-fruehrentner-lohnt-und-was-sich-2027-aendert_e6c1ada0-74b8-4b07-b197-fcc8449d38a7.html",
      "date": "2026-12-14T06:36:00.000Z",
      "text": "Wer im Ruhestand arbeitet, früher in Rente geht oder seine spätere Rente erhöhen will, kann von einer Teilrente profitieren. Was ab 2027 gilt."
-    },
-    {
-     "title": "Neue Pflicht für Gasheizung ging fast unter – das ändert sich in Verbraucher-Verträgen",
-     "url": "https://www.focus.de/finanzen/neue-pflicht-fuer-gasheizung-ging-fast-unter-das-aendert-sich-in-verbraucher-vertraegen_f88b9ab0-cf9f-435f-8656-1263838cea3e.html",
-     "date": "2026-12-14T06:35:00.000Z",
-     "text": "Der Bundestag hat die Kennzeichnungspflicht für Gas beschlossen. Das betrifft den Gasvertrag, in dem sich jetzt einige Details ändern."
     },
     {
      "title": "„Stehen gerade an einer Schwelle“: 31 Prozent der Arbeitnehmer fragen lieber KI als Kollegen",
@@ -1278,24 +1315,6 @@
      "url": "https://www.focus.de/finanzen/ab-januar-2027-gelten-neue-regeln-fuer-ueberweisungen-ins-eu-ausland_f108a0f6-6168-4006-af16-766f42ab0b62.html",
      "date": "2026-12-13T16:16:00.000Z",
      "text": "Ab 2027 gelten neue EU-Regeln für Überweisungen. Wann Banken Echtzeitzahlungen anbieten müssen und wie die Empfängerprüfung vor Betrug schützt."
-    },
-    {
-     "title": "Reform der „Rente mit 63“: Ein früherer Antrag schützt Sie nicht – was Versicherte jetzt wissen müssen",
-     "url": "https://www.focus.de/finanzen/reform-der-rente-mit-63-ein-frueherer-antrag-schuetzt-sie-nicht-was-versicherte-jetzt-wissen-muessen_ad767436-aada-4e3b-a649-b4eecea3cd96.html",
-     "date": "2026-12-13T16:16:00.000Z",
-     "text": "Die Rentenreform kommt erst 2027. Viele hoffen, sich noch die bisherigen Regeln für die Frührente sichern zu können. Doch ein früher Rentenantrag hilft dabei nicht. Was Versicherte jetzt wissen müssen."
-    },
-    {
-     "title": "Der Staat gibt Milliarden für Familien, aber aber viel Förderung läuft ins Leere",
-     "url": "https://www.focus.de/finanzen/der-staat-gibt-milliarden-fuer-familien-aber-aber-viel-foerderung-laeuft-ins-leere_ec74917a-da43-4d4c-a284-191d113fb93f.html",
-     "date": "2026-12-13T16:15:00.000Z",
-     "text": "Kindergeld, Wohngeld, Kinderzuschlag, Kitas: Der Staat gibt Milliarden für Familien aus. Doch die Förderung hat Lücken und setzt falsche Anreize."
-    },
-    {
-     "title": "Ein Rentner bezieht 3 Renten und kann das Pflegeheim trotzdem nicht bezahlen. Das Amt springt nicht ein",
-     "url": "https://www.focus.de/finanzen/ein-rentner-bezieht-3-renten-und-kann-das-pflegeheim-trotzdem-nicht-bezahlen-das-amt-springt-nicht-ein_b7232417-5722-47d3-87fe-6961b3ca16c4.html",
-     "date": "2026-12-13T16:14:00.000Z",
-     "text": "Drei Renten reichen nicht für das Pflegeheim – und das Sozialamt verweigert finanzielle Hilfe. Ein Urteil zeigt, wann ein Nießbrauch als Vermögen zählt."
     }
    ]
   },
@@ -1304,13 +1323,55 @@
    "ok": true,
    "items": [
     {
+     "title": "Künstliche Intelligenz: OpenAI lässt Computer mit KI steuern",
+     "url": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-openai-laesst-computer-mit-ki-steuern/100277828.html",
+     "date": "2026-12-15T06:18:26.000Z",
+     "text": "Der Konzern arbeitet an eigenen Geräten für die KI-Ära, die Smartphones und PCs Konkurrenz machen sollen. Dafür gibt es nun das Bedienkonzept Skydive."
+    },
+    {
+     "title": "Wohnungsbau: Dobrindt legt Eckpunkte für Gesetz gegen Vergesellschaftungen vor",
+     "url": "https://www.wiwo.de/politik/deutschland/vergesellschaftung-dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo/100277823.html",
+     "date": "2026-12-15T06:16:45.000Z",
+     "text": "Der Innenminister will ausschließen, dass Länderregierungen Wohneigentum enteignen können. Die Novelle richtet sich in erster Linie an ein Bundesland."
+    },
+    {
+     "title": "Konsumflaute: Was hält ausgerechnet die Wohlhabenderen vom Konsum ab?",
+     "url": "https://www.wiwo.de/politik/konjunktur/konsum-warum-ausgerechnet-reiche-die-konjunktur-in-deutschland-bremsen/100268474.html",
+     "date": "2026-12-15T06:06:00.000Z",
+     "text": "Der private Verbrauch könnte 2027 zum Bremsklotz der Konjunktur werden – auch weil vor allem Wohlhabende ihre Ausgaben reduzieren. Ein Gastbeitrag."
+    },
+    {
+     "title": "Altersvorsorgedepot: Trade Republic legt im Renten-Kampf nach",
+     "url": "https://www.wiwo.de/finanzen/geldanlage/altersvorsorgedepot-trade-republic-legt-im-renten-kampf-nach/100276676.html",
+     "date": "2026-12-15T06:00:36.000Z",
+     "text": "Im Wettbewerb ums Altersvorsorgedepot erweitert Trade Republic seine Produktpalette und attackiert Versicherer wie die Allianz. Lohnt das?"
+    },
+    {
+     "title": "Elektronikmarktkette: Alle Saturn-Filialen schließen bundesweit – nur eine bleibt",
+     "url": "https://www.wiwo.de/unternehmen/handel/elektronikmarktkette-alle-saturn-filialen-schliessen-bundesweit-nur-eine-bleibt/100277774.html",
+     "date": "2026-12-15T05:59:00.000Z",
+     "text": "Es gab mal mehr als 150 Saturn-Filialen in Deutschland. Ganz verschwinden soll die Marke aber nicht. Was sich nach der Übernahme von JD.com ändern soll."
+    },
+    {
+     "title": "Sachsen-Anhalt: Ministerpräsident Siegmund gibt erste Regierungserklärung ab",
+     "url": "https://www.wiwo.de/politik/deutschland/ulrich-siegmund-sachsen-anhalts-ministerpraesident-gibt-erste-regierungserklaerung-ab/100277820.html",
+     "date": "2026-12-15T05:54:34.000Z",
+     "text": "Wie will die AfD regieren? Was ist ihr wichtig? Eine Woche nach seiner Wahl skizziert Ulrich Siegmund im Landtag die Pläne."
+    },
+    {
      "title": "Wirtschaft von oben: Eine Explosion wie in Serbien wäre bei uns undenkbar",
-     "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/explosion-in-ruestungsfabrik-inferno-wie-in-serbien-waere-bei-uns-undenkbar/100277686.html",
-     "date": "2026-12-15T04:55:59.000Z",
+     "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/explosion-in-ruestungsfabrik-inferno-wie-in-serbien-waere-in-deutschland-undenkbar/100277686.html",
+     "date": "2026-12-15T05:47:00.000Z",
      "text": "Die Explosion einer Sprengstofffabrik bei Belgrad schockiert Rüstungsexperten. Satellitenbilder zeigen, warum so eine Katastrophe in Deutschland nicht passieren würde."
     },
     {
-     "title": "Neobroker: Sechs Prozent Zinsen – Scalable Capital heizt Wettkampf beim Tagesgeld weiter an",
+     "title": "Volkswagen-Tarifkonflikt: VW und IG Metall setzen Tarifverhandlungen in Zwickau fort",
+     "url": "https://www.wiwo.de/unternehmen/auto/vor-verhandlungen-in-zwickau-vw-tarifkonflikt-erklaert-das-sind-die-groessten-streitpunkte/100277447.html",
+     "date": "2026-12-15T05:46:00.000Z",
+     "text": "Nullrunden, Arbeitszeit, Zulagen: VW verlangt von seinen Beschäftigten Einschnitte. Die IG Metall wehrt sich. Die Verhandlungen gehen in die zweite Runde."
+    },
+    {
+     "title": "Neobroker: Scalable Capital heizt Wettkampf beim Tagesgeld weiter an",
      "url": "https://www.wiwo.de/finanzen/geldanlage/scalable-capital-neobroker-zahlt-6-prozent-zinsen-und-heizt-wettkampf-beim-tagesgeld-weiter-an/100277597.html",
      "date": "2026-12-15T04:01:00.000Z",
      "text": "Der Neobroker lockt Neukunden mit sechs Prozent Zinsen aufs Tagesgeld. Damit führt Scalable Capital im Wettbewerb um Neukunden. Doch das Angebot hat Haken."
@@ -1380,48 +1441,6 @@
      "url": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-stuft-ki-risiko-hoch-burnham-draengt-auf-regulierung/100245205.html",
      "date": "2026-12-14T14:49:00.000Z",
      "text": "Laut dem Friedensforschungsinstitut Sipri und der Geheimdienstchefin spielt Künstliche Intelligenz in der Kriegsführung eine immer größere Rolle."
-    },
-    {
-     "title": "Abschlussbericht der Experten: Kommission will Weg zum Bußgeld für sehr hohe Miete vereinfachen",
-     "url": "https://www.wiwo.de/finanzen/immobilien/abschlussbericht-der-experten-kommission-weg-zum-bussgeld-fuer-sehr-hohe-miete-vereinfachen/100277562.html",
-     "date": "2026-12-14T13:51:00.000Z",
-     "text": "Bislang muss ein Vermieter nachweislich die Notlage eines Mieters ausnutzen, damit ein Bußgeld droht. Die Mietrechtskommission will diese Hürde streichen."
-    },
-    {
-     "title": "WirmachenDruck: Die Aufsteiger-Geschichte zweier Brüder",
-     "url": "https://www.wiwo.de/unternehmen/industrie/wirmachendruck-wie-zwei-brueder-europas-groesstes-printunternehmen-aufbauten/100277030.html",
-     "date": "2026-12-14T13:34:00.000Z",
-     "text": "Die Brüder Samuel und Johannes Voetter haben mit Visitenkarten, Kaffee­bechern und Duschrückwänden Europas größtes Printunternehmen aufgebaut. Der Weg dahin: eine Achterbahnfahrt."
-    },
-    {
-     "title": "Altersvorsorge: Diese vier Fälle zeigen, wer vom Altersvorsorgedepot wirklich profitiert",
-     "url": "https://www.wiwo.de/finanzen/vorsorge/altersvorsorgedepot-2027-fuer-wen-sich-die-neue-zusatzrente-wirklich-lohnt/100267511.html",
-     "date": "2026-12-14T13:13:00.000Z",
-     "text": "Das Altersvorsorgedepot läutet eine neue Ära der geförderten Vorsorge ein. Deutschland verabschiedet sich von Garantien und setzt auf Aktien. Das müssen Sie beachten."
-    },
-    {
-     "title": "Gasnetz-Rückbau: Fällt die Gasheizung bald aus, weil es kein Netz mehr gibt?",
-     "url": "https://www.wiwo.de/finanzen/immobilien/gasnetz-rueckbau-faellt-die-gasheizung-bald-aus-weil-es-kein-netz-mehr-gibt/100277006.html",
-     "date": "2026-12-14T13:09:30.000Z",
-     "text": "Kommunen dürfen nach dem neuen Energiewirtschaftsgesetz zwar Gasnetze weiterbetreiben. Doch selbst wenn sie das tun, wird es für Gaskunden teurer."
-    },
-    {
-     "title": "Nachfolge in Familienunternehmen: So kann die eigene Firma doch überleben",
-     "url": "https://www.wiwo.de/erfolg/management/nachfolge-in-familienunternehmen-so-kann-die-eigene-firma-doch-ueberleben/29685086.html",
-     "date": "2026-12-14T12:50:00.000Z",
-     "text": "Wenn Betriebe wegen fehldender Nachfolger dicht machen, ist das bitter für Unternehmer wie Mitarbeiter. Viele müssen auch schließen, weil die Kinder die Nachfolge nicht antreten wollen. Was sind die Alternativen?"
-    },
-    {
-     "title": "Spritpreisdeckel: Was sich für Autofahrer im Januar ändert",
-     "url": "https://www.wiwo.de/politik/konjunktur/tanken-deckel-statt-12-uhr-regel-was-heisst-das-fuer-den-spritpreis/100276942.html",
-     "date": "2026-12-14T12:23:00.000Z",
-     "text": "Der Spritpreisdeckel kommt, die 12-Uhr-Regel und der Tankrabatt enden: Was die Pläne für Verbraucher bedeuten – und ob Autofahrer nochmal tanken sollten."
-    },
-    {
-     "title": "Automanager auf Jobsuche: Der harte Realitätscheck beim Gehalt",
-     "url": "https://www.wiwo.de/erfolg/jobsuche/automanager-auf-jobsuche-der-harte-realitaetscheck-beim-gehalt/100276074.html",
-     "date": "2026-12-14T11:20:00.000Z",
-     "text": "Die Autobranche streicht viele Stellen. Sehr gut bezahlte. Das stellt Personalberater und Unternehmen vor ein Problem: Bewerber mit überzogenen Gehaltsforderungen."
     }
    ]
   },
@@ -1430,6 +1449,12 @@
    "focus": "Nur Wirtschaft, Energie, Steuern, Bürokratie",
    "ok": true,
    "items": [
+    {
+     "title": "Grönemeyer stellt Verschwörungstheorie zu Siegmund-Wahl auf: Sie sei „inszeniert“ und Stimmen gekauft worden",
+     "url": "https://apollo-news.net/groenemeyer-stellt-verschwoerungstheorien-zu-siegmund-wahl-auf-sie-sei-inszeniert-und-stimmen-gekauft-worden/",
+     "date": "2026-12-15T06:30:29.000Z",
+     "text": "Der Musiker Herbert Grönemeyer hat sich in einem Videostatement auf seinem Instagram-Account an die neue AfD-geführte Landesregierung in Sachsen-Anhalt unter ... The post Grönemeyer stellt Verschwörungstheorie zu Siegmund-Wahl auf: Sie sei „inszeniert“ und Stimmen gekauft worden appeared first on Apollo News ."
+    },
     {
      "title": "Kündigung der Medienstaatsverträge: Wer nicht hören will, muss fühlen",
      "url": "https://apollo-news.net/kuendigung-der-medienstaatsvertraege-wer-nicht-hoeren-will-muss-fuehlen/",
@@ -1483,12 +1508,6 @@
      "url": "https://apollo-news.net/nach-siegmund-wahl-landtag-stimmt-am-dienstag-ber-verfassungsrichter-ab/",
      "date": "2026-12-14T18:08:49.000Z",
      "text": "Am Dienstag stimmt der Landtag in Sachsen-Anhalt über zwei Personalentscheidungen ab. Dr. Heidi Völker-Clausen soll neue Richterin am Landesverfassungsgericht werden, ... The post Nach Siegmund-Wahl: Landtag stimmt am Dienstag &uuml;ber Verfassungsrichter ab appeared first on Apollo News ."
-    },
-    {
-     "title": "Merz sagt Regierungserklärung im Bundestag wegen EU-Haushaltsstreits ab",
-     "url": "https://apollo-news.net/merz-sagt-regierungserklaerung-im-bundestag-wegen-eu-haushaltsstreits-ab/",
-     "date": "2026-12-14T17:21:35.000Z",
-     "text": "Bundeskanzler Friedrich Merz hatte für Mittwoch eine Regierungserklärung im Bundestag angekündigt. Diese wurde nun abgesagt. Er wird sich an diesem ... The post Merz sagt Regierungserklärung im Bundestag wegen EU-Haushaltsstreits ab appeared first on Apollo News ."
     }
    ]
   },
@@ -1497,6 +1516,18 @@
    "focus": "Nur Wirtschaft, Energie, Steuern; keine Meinungsstücke",
    "ok": true,
    "items": [
+    {
+     "title": "Explosionsdrama bei Belgrad: EU fordert Terror-Ermittlungen",
+     "url": "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/eu-fordert-terror-ermittlungen/",
+     "date": "2026-12-15T06:27:18.000Z",
+     "text": "Die Katastrophe in Barič könnte auch Folgen für die gesamte europäische Rüstungsindustrie haben: In dem zerstörten Werk wurden wesentliche Bestandteile der Munitionsproduktion hergestellt und Tonnen an Munition über Partnerfirmen in Westeuropa an die Ukraine geliefert. EU-Verteidigungskommissar Andrius Kubilius forderte Belgrad nun auf, auch die Möglichkeit eines gezielten Anschlags zu untersuchen. „Ich hoffe, dass die serbischen Der Beitrag Explosionsdrama bei Belgrad: EU fordert Terror-Ermittl"
+    },
+    {
+     "title": "Nicht einmal zu G20 darf Kanzler Merz ohne Klingbeil",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/g20-merz-klingbeil/",
+     "date": "2026-12-15T05:53:47.000Z",
+     "text": "Ob Kanzler Friedrich Merz mit Chinas Präsident Xi Jinping eine wichtige Frage lösen kann, darf bezweifelt werden, dass sie den Ukraine-Krieg beenden könnten, muss ausgeschlossen werden. Was Lars Klingbeil dort suchte, wird sich jeder fragen. Die Finance-Track-Treffen der Finanzminister und Notenbankgouverneure sind getrennt eigenständige Veranstaltungen und laufen nicht parallel oder als Teil der Leaders’-Gipfels ab. Der Beitrag Nicht einmal zu G20 darf Kanzler Merz ohne Klingbeil erschien zuers"
+    },
     {
      "title": "Liquidität, das Benzin der Börsen | Tichys Börsenwecker am 15. Dezember 2026",
      "url": "https://www.tichyseinblick.de/podcast/tichys-boersenwecker-am-15-dezember-2026/",
@@ -1544,18 +1575,6 @@
      "url": "https://www.tichyseinblick.de/wirtschaft/neues-eu-industriegesetz/",
      "date": "2026-12-14T17:47:56.000Z",
      "text": "Die europäische Industrie verliert international an Boden, Produktionsstätten werden geschlossen, Investitionen ins außereuropäische Ausland verlagert und Hunderttausende Arbeitsplätze stehen auf dem Spiel. Die EU-Kommission unter Ursula von der Leyen hat darauf eine Antwort gefunden: eine weitere Verordnung, mit der sie noch tiefer in die unternehmerische Entscheidungsfreiheit eingreifen will. „Industrial Accelerator Act“ (IAA) nennt sich das Der Beitrag Mitten in der Industriekrise: Brüssel le"
-    },
-    {
-     "title": "Nach Enthüllungen über Geheimdienstmitarbeiter in Ceuta: Marokko droht Spanien",
-     "url": "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/marokko-spanien-ceuta-geheimdienst-migration-druckmittel/",
-     "date": "2026-12-14T17:24:00.000Z",
-     "text": "Es gehört zu den grotesken Ergebnissen europäischer Migrationspolitik, dass sich europäische Staaten von jenen Ländern unter Druck setzen lassen, die sie für den Schutz ihrer eigenen Außengrenzen bezahlen. Marokko demonstriert gerade erneut, wie komfortabel diese Machtposition ist. Nachdem spanische Medien über neue Erkenntnisse zur möglichen Beteiligung marokkanischer Sicherheits- und Geheimdienste an den massenhaften Grenzübertritten nach Der Beitrag Nach Enthüllungen über Geheimdienstmitarbei"
-    },
-    {
-     "title": "Immobilienkrise erreicht Kreditwirtschaft: Einlagensicherungsfonds muss Merkur Privatbank stützen",
-     "url": "https://www.tichyseinblick.de/daili-es-sentials/immobilienkrise-erreicht-kreditwirtschaft/",
-     "date": "2026-12-14T16:51:21.000Z",
-     "text": "Die Zerstörung der wirtschaftlichen Substanz Deutschlands erreicht die nächste Etappe. Nachdem die Krise der Immobilienwirtschaft seit Jahren zahlreiche Bauträger und Projektentwickler in die Insolvenz getrieben hat, treten die Folgen immer deutlicher in den Bilanzen der finanzierenden Kreditinstitute zutage. Bei der Münchner Merkur Privatbank sind die Probleme mittlerweile so gravierend, dass der Einlagensicherungsfonds des Bundesverbandes deutscher Der Beitrag Immobilienkrise erreicht Kreditwi"
     }
    ]
   }
