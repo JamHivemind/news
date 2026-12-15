@@ -134,6 +134,11 @@
    "cs.AI": 117,
    "cs.LG": 110,
    "cs.CL": 66
+  },
+  "2026-12-15": {
+   "cs.AI": 206,
+   "cs.LG": 289,
+   "cs.CL": 134
   }
  },
  "stocks": {
@@ -393,6 +398,10 @@
    [
     "2026-12-14",
     123.62
+   ],
+   [
+    "2026-12-15",
+    120.16
    ]
   ],
   "MSFT": [
@@ -651,6 +660,10 @@
    [
     "2026-12-14",
     428.19
+   ],
+   [
+    "2026-12-15",
+    423.31
    ]
   ],
   "GOOGL": [
@@ -909,6 +922,10 @@
    [
     "2026-12-14",
     266.59
+   ],
+   [
+    "2026-12-15",
+    262.66
    ]
   ],
   "META": [
@@ -1167,6 +1184,10 @@
    [
     "2026-12-14",
     659.14
+   ],
+   [
+    "2026-12-15",
+    661.75
    ]
   ]
  },
@@ -1179,41 +1200,41 @@
  "hf": [
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 2303,
-   "downloads": 0,
+   "likes": 2775,
+   "downloads": 22018,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 9679,
-   "downloads": 313071,
+   "likes": 9883,
+   "downloads": 331870,
    "task": "image-text-to-text"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 3673,
-   "downloads": 11152849,
-   "task": "image-text-to-text"
-  },
-  {
-   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2190,
-   "downloads": 4500767,
-   "task": "image-text-to-text"
-  },
-  {
-   "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 3905,
-   "downloads": 30442817,
+   "likes": 3800,
+   "downloads": 12116254,
    "task": "image-text-to-text"
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev",
-   "likes": 1120,
-   "downloads": 7358,
+   "likes": 1182,
+   "downloads": 7989,
    "task": "image-to-image"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "likes": 2248,
+   "downloads": 4766974,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "likes": 3988,
+   "downloads": 31858394,
+   "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-15T06:40:28.345Z",
+ "updated": "2026-12-15T20:50:41.104Z",
  "updatedDay": "2026-11-06"
 }
