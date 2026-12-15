@@ -1,115 +1,148 @@
 {
-  "date": "2026-12-14",
-  "intro": "OpenAIs neues Modell GPT-6.3 Astra bestimmt weiter die Schlagzeilen, doch auch Anthropic liefert Gesprächsstoff: Eine Umfrage unter fast 500.000 Nutzern zeigt, was Menschen von KI erwarten und befürchten. Dazu kommen neue Rufe nach Regeln für sichere KI.",
+  "date": "2026-12-15",
+  "intro": "OpenAI und Google rücken ihre KI-Assistenten näher an den Alltag: Beide Programme handeln jetzt selbstständig. Zugleich wächst der politische Druck, KI-Sicherheit weltweit zu regeln.",
   "top": [
     {
-      "title": "GPT-6.3 Astra versteht Video und Ton direkt",
-      "text": "OpenAI bringt sein neues Spitzenmodell GPT-6.3 Astra heraus. Es kann Video und Audio erstmals direkt verarbeiten, statt sie vorher in Standbilder und Text zu zerlegen. Laut dem Newsletter AINews soll es pro Aufgabe etwa ein Drittel kosten und besonders gut bei 3D-Grafik sein; das sind Herstellerangaben, die erst Tests bestätigen müssen. Für Alltag und Beruf heißt das: Aufnahmen, Meetings oder Filmmaterial lassen sich künftig genauer von der KI auswerten.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge AI",
-      "category": "Modelle & Releases"
+      "title": "OpenAI startet Skydive: ChatGPT bedient den Mac",
+      "text": "Mit Skydive kann ChatGPT den Bildschirm eines Mac in Echtzeit sehen und bedienen. Man gibt Anweisungen per Text oder Sprache und kann der KI beim Arbeiten reinreden. Laut The Decoder verarbeitet sie dafür einen laufenden Videostream statt einzelner Screenshots, das macht sie schneller. Pro-Nutzer in Europa sind zum Start allerdings nicht dabei.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "category": "Tools & Agenten"
     },
     {
-      "title": "Anthropic-Umfrage: Nutzer wollen vor allem sichere KI",
-      "text": "Anthropic hat rund 490.000 Nutzer von Claude und Claude Code (dem Programmier-Assistenten) befragt, wie KI ihr Leben verändert. Der häufigste Wunsch an die Firma: mehr KI-Sicherheit. Viele sorgen sich zudem, das eigene Denken zu verlernen; von den Nutzern, die das Thema Abhängigkeit selbst ansprachen, haben 62 Prozent eine zu starke Abhängigkeit schon bei sich oder anderen bemerkt. Wer KI täglich nutzt, sollte also bewusst entscheiden, welche Denkarbeit er selbst behält.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch AI",
-      "category": "Claude & Anthropic",
-      "tipp": "Wer mit KI arbeitet, kann Entwürfe zuerst selbst skizzieren und die KI nur zum Prüfen nutzen, so bleibt das eigene Urteil in Übung."
+      "title": "Google startet Gemini-Agent und rüstet Gemini Live auf",
+      "text": "Google macht Gemini zum Alltagshelfer, der selbst handelt. Der neue „Agent“ (ein KI-Assistent, der Aufgaben eigenständig erledigt) bündelt Fragen, Pläne und Hintergrundaufgaben in einem fortlaufenden Gespräch, nutzt Google-Apps und meldet sich morgens von selbst. Er startet zunächst nur in vier Ländern. Die Sprachfunktion Gemini 4 Live kommt weltweit in über 70 Sprachen.",
+      "url": "https://the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf/",
+      "source": "The Decoder",
+      "category": "Tools & Agenten"
     },
     {
-      "title": "Microsoft fordert US-Gesetz für KI-Sicherheitstests",
-      "text": "Microsoft verlangt von der US-Politik ein Gesetz mit staatlichen Tests für leistungsstarke KI, möglichst bis Mitte 2027. Auslöser sind mehrere Sicherheitsvorfälle der letzten Monate und die Sorge, dass KI-Programme untereinander kommunizieren, ohne dass Menschen es mitbekommen. Für Nutzer wäre das ein möglicher Schritt zu überprüften Standards, ähnlich wie bei anderen Produkten.",
-      "url": "https://t3n.de/news/microsoft-warnt-ki-kontrollverlust-1777635",
-      "source": "t3n",
+      "title": "Verschlüsselung: NSA drängt KI-Firmen zu Sperren",
+      "text": "Nachdem KI-gestützte Angriffe auf gängige Verschlüsselung bekannt wurden, sperren OpenAI und Anthropic laut The Decoder auf Druck der US-Behörde NSA Funktionen ihrer Modelle, die mit Kryptografie zu tun haben. Der Kryptograf Paul Grubbs warnt, die Filter träfen auch legitime Forschung und gäben dem Staat einen Wissensvorsprung. Für ihn beginnt damit ein neuer „Krypto-Krieg“.",
+      "url": "https://the-decoder.de/neuer-krypto-krieg-us-behoerden-wollen-ki-gestuetzte-verschluesselungsforschung-unter-staatliche-kontrolle-bringen-warnt-experte/",
+      "source": "The Decoder",
       "category": "Regulierung & Politik"
     }
   ],
   "entries": [
     {
-      "title": "Codex: Persistenter Modus arbeitet ohne ständige Anweisungen",
-      "summary": "In OpenAIs Programmier-Agent Codex soll GPT-6.3 Astra mehrstufige Projekte selbstständig weiterführen und im Ruhezustand keine Rechenleistung verbrauchen. Nachteil: Bei manchen Aufgaben könnten Nutzer schneller an ihre Nutzungsgrenzen stoßen.",
-      "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/",
+      "title": "ChatGPT: Agenten-Funktionen jetzt in jedem Gespräch",
+      "summary": "OpenAI trennt nicht mehr zwischen „Chat“ und „Work“. Bei schweren Aufgaben schaltet ChatGPT in höhere Denkstufen, ChatGPT und Codex teilen sich ein gemeinsames Kontingent.",
+      "url": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/",
       "source": "The Decoder",
       "category": "Tools & Agenten"
     },
     {
-      "title": "OpenAI legt Wasser- und Stromverbrauch einer ChatGPT-Anfrage offen",
-      "summary": "Laut OpenAI braucht eine typische Anfrage im Mittel 0,33 Wattstunden Strom, etwa so viel wie 15 Sekunden Fernsehen. Kritiker bemängeln, dass die Zahlen die Belastung durch Rechenzentren vor Ort nicht abbilden.",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge AI",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "OpenAI könnte Anfang 2027 an die Börse gehen",
-      "summary": "Laut Golem will OpenAI nach anfänglichem Zögern möglichst schnell Aktien ausgeben. Anlass könnte der Börsenerfolg von Anthropic sein. TechCrunch berichtet zudem, OpenAI habe im November die meisten Umsatzziele verfehlt.",
-      "url": "https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html",
-      "source": "Golem",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Gemini in Chrome wendet gespeicherte KI-Skills automatisch an",
-      "summary": "Google-Nutzer können im Browser eigene Anweisungen (Skills) speichern, mit Gemini erstellen und mit Referenzdateien ergänzen. Chrome setzt sie nun von selbst ein, wo sie passen.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Nano Banana 3: Google-Bildmodell bearbeitet Licht und Text",
-      "summary": "Das neue Bildmodell von Google erlaubt es laut WIRED, Licht anzupassen, Ebenen zu trennen und Text in Bildern präzise zu ändern. Das macht Fälschungen schwerer erkennbar.",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired AI",
+      "title": "GPT-6.3 Astra: OpenAIs neues Modell kann gut Video",
+      "summary": "OpenAI hat ein neues Modell veröffentlicht. Laut Unternehmen erzeugt es besonders gut Videos, ohne dafür eigens ausgerichtet worden zu sein.",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-neues-openai-modell-wendepunkt-fuer-die-erstellung-von-3d-inhalten/100277367.html",
+      "source": "Handelsblatt Tech",
       "category": "Modelle & Releases"
     },
     {
-      "title": "Google Playground startet in mehr als 30 weiteren Ländern",
-      "summary": "Mit dem Dienst lassen sich Browserspiele ohne Programmierkenntnisse bauen und teilen. Er ist jetzt in über 30 zusätzlichen Ländern und mehr als 40 Sprachen verfügbar.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "category": "Tools & Agenten"
-    },
-    {
-      "title": "Studie: Große KI-Firmen teilen sich dieselben Datenzulieferer",
-      "summary": "OpenAI, Google und Anthropic beziehen Trainingsdaten aus einem kleinen gemeinsamen Kreis von Zulieferern, zeigt eine Analyse von knapp 1.950 Lieferbeziehungen. Fällt einer aus oder wird manipuliert, könnten mehrere Konkurrenten zugleich betroffen sein.",
-      "url": "https://the-decoder.de/studie-zeigt-openai-google-und-anthropic-teilen-sich-dieselben-datenzulieferer/",
+      "title": "Deepseek aktualisiert sein schnelles Modell",
+      "summary": "V4.1-Flash-1214 ruft mehrere Werkzeuge gleichzeitig auf und steuert Computer besser. Der Abstand zu den Spitzenmodellen aus den USA bleibt, der Preis liegt weiter deutlich darunter.",
+      "url": "https://the-decoder.de/neues-deepseek-modell-v4-1-flash-1214-kommt-mit-schnelleren-agenten-und-ausgebauter-computersteuerung/",
       "source": "The Decoder",
-      "category": "Forschung & Deep Tech"
+      "category": "Modelle & Releases"
     },
     {
-      "title": "USA verschärfen Exportregeln für Quantencomputer",
-      "summary": "Kühlsysteme, Chipdesign und Spezialsoftware für Quantencomputer fallen künftig unter US-Exportkontrolle. Quantencomputer könnten eines Tages heutige Verschlüsselung knacken, deshalb sind die Regeln sicherheitspolitisch brisant.",
-      "url": "https://www.heise.de/news/Quantencomputer-USA-verschaerfen-Exportbedingungen-11558711.html",
-      "source": "heise online",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Neues Gesetz soll Downloads offener KI-Modelle nachverfolgen",
-      "summary": "Der „TRACE Act“ sieht laut AINews unterschiedliche Regeln für alle vor, die Modellgewichte hochladen, und für alle, die sie herunterladen. Die Details stehen im Newsletter.",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "source": "AINews (Latent Space)",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Handelsblatt: Wie weit sind KI-Agenten in Konzernen?",
-      "summary": "Konzerne testen KI-Agenten, die etwa mit Lieferanten verhandeln und Programmcode schreiben. Die Zeitung ordnet ein, was die Firmen ihnen schon zutrauen; der Artikel ist teils kostenpflichtig.",
-      "url": "https://www.handelsblatt.com/technik/ki/ki-agenten-paket-einstieg-die-ki-agenten-kommen/100275684.html",
+      "title": "Anthropic-Chef: Kein aktuelles Modell zu gefährlich",
+      "summary": "Dario Amodei sagt, Anthropic habe bisher kein KI-System gebaut, das zu riskant für den Markt wäre. Intern warnt die Firma aber, ihr Spitzenmodell sei schwerer einzuschätzen als frühere.",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html",
       "source": "Handelsblatt Tech",
-      "category": "Tools & Agenten"
+      "category": "Claude & Anthropic"
     },
     {
-      "title": "Geplantes US-Exportverbot trifft Chipausrüster ASML",
-      "summary": "Dem niederländischen Konzern ASML drohen laut Handelsblatt massive Umsatzeinbußen, falls die USA ihr geplantes Exportverbot umsetzen. ASML baut Maschinen, mit denen Chips für KI hergestellt werden.",
-      "url": "https://www.handelsblatt.com/technik/it-internet/asml-usa-bremsen-europas-wertvollsten-konzern-aus/100276715.html",
+      "title": "Time wählt Dario Amodei zur Person des Jahres",
+      "summary": "Das Magazin sieht den Anthropic-Chef als wichtigsten Antreiber der schnell wachsenden KI-Fähigkeiten.",
+      "url": "https://t3n.de/news/time-anthropic-ceo-pferd-1778487",
+      "source": "t3n",
+      "category": "Claude & Anthropic"
+    },
+    {
+      "title": "Anthropic zahlt US-Autoren wegen Raubkopien",
+      "summary": "Claude wurde mit Raubkopien von Büchern trainiert, nun bekommen Autoren Geld von Anthropic. Ähnliche Klagen der Musikindustrie könnten das Geschäftsmodell der Branche treffen.",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-wie-musikverlage-zum-milliardenrisiko-fuer-anthropic-werden-koennen/100273930.html",
       "source": "Handelsblatt Tech",
+      "category": "Claude & Anthropic"
+    },
+    {
+      "title": "Meta scannt heimlich Millionen Bücher für KI",
+      "summary": "Mit „Project Vellum“ kauft Meta Bücher und digitalisiert sie, um ohne Piraterie-Vorwürfe KI-Training zu betreiben. Laut The Decoder war zeitweise der weltweite Scanner-Markt leergekauft.",
+      "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629",
+      "source": "t3n",
       "category": "Business & Funding"
     },
     {
-      "title": "Nvidia-Chef Huang erneut im US-Kongress unter Druck",
-      "summary": "Es geht darum, dass hochmoderne KI-Chips nach China gelangen. Abgeordnete reagierten empört auf Huangs Aussagen; er stellte einen Plan gegen die Umleitung von Chips vor.",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "title": "Perplexity wird mit 35 Milliarden Dollar bewertet",
+      "summary": "Der KI-Suchdienst sammelt frisches Geld ein, auch Nvidia beteiligt sich. Der Schwenk zu Firmenkunden zahlt sich offenbar aus.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "source": "TechCrunch AI",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Nvidia will KI-Chips teils nur noch vermieten",
+      "summary": "Für kleinere Cloud-Anbieter wäre das eine Chance. Große Anbieter müssten dagegen laufende Mietkosten fürchten.",
+      "url": "https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html",
+      "source": "heise online",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "AWS prüft Regeln für KI-Agenten vorab mathematisch",
+      "summary": "Mit „Greenlight“ sollen Lücken in den Regeln für Agenten gefunden werden, bevor diese im Einsatz sind. Außerdem bekommen Agenten eigene Identitäten im Zugriffssystem.",
+      "url": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html",
+      "source": "heise online",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Telekom bringt KI-Assistenten ins Handynetz",
+      "summary": "Der „Magenta AI Assistent“ soll Fragen ohne Umweg über eine App beantworten, auch mitten im Gespräch.",
+      "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Xing-Gründer startet Mobilfunk mit KI-Agenten",
+      "summary": "Lars Hinrichs bietet unbegrenztes Datenvolumen für zehn Euro an. Seine Firma besteht aus 25 Menschen und Hunderten KI-Agenten.",
+      "url": "https://www.handelsblatt.com/technik/it-internet/simsalasim-xing-gruender-baut-mobilfunkanbieter-mit-ki-agenten/100273730.html",
+      "source": "Handelsblatt Tech",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Ärzte lassen sich als KI-Klone befragen",
+      "summary": "Pharmafirmen zahlen Ärzten rund 500 Dollar pro Stunde, damit Start-ups ihre digitalen Doubles erstellen. Statt echter Ärzte werden dann deren Klone für Marktforschung befragt.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Großbritannien: Meta muss fremde KI-Agenten auf WhatsApp lassen",
+      "summary": "Die britische Wettbewerbsbehörde ordnet an, dass auch Agenten von Konkurrenten auf WhatsApp arbeiten dürfen.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+      "source": "Reuters",
       "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Microsoft-Präsident fordert KI-Regeln vom US-Kongress",
+      "summary": "Brad Smith drängt laut Berichten darauf, dass der Kongress ein KI-Sicherheitsgesetz beschließt.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWRHRHgzOHp1c2pRYnlVSjVfM1N5Yl9tTW1acXVjcmNjOTV3dEJrY0NzWTNyM3VhSlp6NHRIRUVEZV9UYXBKYno4VnFBdkllT0NHYThqaTg0S3ludG9RQUtDUlBlQzRfamlNSGtiWElhTkJDMXlUajFUZVg1NWJWMVpBV0hBZjB6a1ZwRkZhYlNaQzRpSkpzeFloZDdFRzNpYTJjdlBRX2hhMW8?oc=5",
+      "source": "NBC News",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Großbritannien will KI-Sicherheit auf die G20-Agenda setzen",
+      "summary": "Premier Burnham wirbt für ein globales Abkommen, räumt aber ein, dass es schwer wird, die USA und China zu gewinnen.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU04VURzQ0VlN1VCRWV5QnZ4aDk0QzlNcmRmcVVvWDFSOXZSR29tMldaUDhDdEdmWDcxaUczbGtLNzNIM2FISDRxd29EQjQ5YThSZExHaERvS3NWT0E0elRQRjZaZzd0RWdUVDF4UlRUbUd5cUlsa1ZmRGlaUU5GSllJQlBfRTdxMXhheUwyOHBBRlZuRTRDLXBmdmVtUk1GNXZYdg?oc=5",
+      "source": "The Guardian",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Südkorea startet kostenlosen staatlichen KI-Dienst",
+      "summary": "„AI for All“ soll eine heimische Alternative zu ausländischen Angeboten wie ChatGPT sein.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+      "source": "Reuters",
+      "category": "KI im Alltag & Beruf"
     }
-  ],
-  "rueckblick": "Die Woche stand im Zeichen von Sicherheit und neuen Modellen: Anfangs ging es um Schwachstellen in der Internet-Verschlüsselung, die OpenAI und Anthropic fanden, und darum, dass Anthropic seinem Modell Claude das Knacken von Verschlüsselung untersagt. Ab Donnerstag startete Claude Duet in über 150 Ländern. Zum Wochenende bestimmte OpenAIs neues Modell GPT-6.3 Astra die Schlagzeilen, begleitet von der Debatte um Kosten und Leistung."
+  ]
 }
