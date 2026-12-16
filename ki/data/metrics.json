@@ -403,6 +403,10 @@
    [
     "2026-12-15",
     119.22
+   ],
+   [
+    "2026-12-16",
+    120.28
    ]
   ],
   "MSFT": [
@@ -661,6 +665,10 @@
    [
     "2026-12-15",
     422.28
+   ],
+   [
+    "2026-12-16",
+    424.56
    ]
   ],
   "GOOGL": [
@@ -919,6 +927,10 @@
    [
     "2026-12-15",
     262.57
+   ],
+   [
+    "2026-12-16",
+    263.67
    ]
   ],
   "META": [
@@ -1177,6 +1189,10 @@
    [
     "2026-12-15",
     657.72
+   ],
+   [
+    "2026-12-16",
+    666.69
    ]
   ]
  },
@@ -1189,41 +1205,41 @@
  "hf": [
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 3097,
+   "likes": 3156,
    "downloads": 44508,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 10063,
+   "likes": 10100,
    "downloads": 355962,
    "task": "image-text-to-text"
   },
   {
-   "id": "ideogram-ai/Ideogram-4.6-dev",
-   "likes": 1255,
-   "downloads": 8624,
-   "task": "image-to-image"
-  },
-  {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 3940,
+   "likes": 3967,
    "downloads": 13017502,
    "task": "image-text-to-text"
   },
   {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "likes": 1271,
+   "downloads": 8624,
+   "task": "image-to-image"
+  },
+  {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2321,
+   "likes": 2328,
    "downloads": 5044120,
    "task": "image-text-to-text"
   },
   {
-   "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 4081,
-   "downloads": 33426285,
-   "task": "image-text-to-text"
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "likes": 940,
+   "downloads": 7849,
+   "task": "text-to-audio"
   }
  ],
- "updated": "2026-12-16T14:03:53.139Z",
+ "updated": "2026-12-16T18:14:29.681Z",
  "updatedDay": "2026-11-06"
 }
