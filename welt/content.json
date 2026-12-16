@@ -1,18 +1,50 @@
 {
-  "date": "2026-12-15",
-  "intro": "Beim G20-Gipfel in Florida steht der Ukraine-Krieg im Mittelpunkt, Kanzler Merz greift Russland scharf an. In Serbien läuft die Suche nach den Ursachen einer schweren Explosion, und Israel lässt das Versagen vor dem 7. Oktober untersuchen.",
+  "date": "2026-12-16",
+  "intro": "Nach dem G20-Gipfel in Miami bleibt der Ukraine-Krieg das beherrschende Thema: Selenskyj bietet seinen Rücktritt für ein Kriegsende an, Russland beschießt Kiew. Dazu wächst die Spannung zwischen Iran und den USA an der Straße von Hormus.",
   "regionen": {
-    "Europa": "Auf dem G20-Gipfel konfrontieren Merz und andere Europäer Russland, in Serbien erschüttert eine Explosion in einer Sprengstofffabrik das Land, und das EU-Parlament entscheidet über die Haltung zum Verbrenner-Aus.",
-    "Nahost": "Israel prüft in einer Untersuchungskommission das Versagen vor dem 7. Oktober 2023 und meldet zugleich einen Angriff auf eine Hisbollah-Anlage im Libanon. Iran soll einen US-Stützpunkt in Kuwait mit Drohnen angegriffen haben.",
-    "Asien": "Die USA schließen am Rande des G20-Gipfels Handelsabkommen mit Indien und Vietnam. Amnesty wirft China schwere Menschenrechtsverletzungen an Uiguren vor.",
-    "Amerika": "Venezuelas Übergangspräsidentin begnadigt mehr als 1.000 Menschen, die USA setzen Kuba laut einem Bericht unter Druck."
+    "Europa": "Russland greift Kiew weiter an, während Russland und die Ukraine den bislang größten Gefangenenaustausch des Krieges beginnen. In Brüssel streiten die EU-Staaten über Beitrittsgespräche, und das Europaparlament lockert das Verbrenner-Aus.",
+    "Nahost": "Iran befiehlt seinem Militär, die US-Blockade von Häfen an der Straße von Hormus zu durchbrechen. Zwischen EU und Israel sendet die neue Regierung versöhnliche Signale.",
+    "Asien": "Nordkorea droht Japan nach der Stationierung von Hyperschallraketen auf Hokkaido mit seinen Atomstreitkräften. Indien und die USA einigen sich nach dem Zollstreit auf ein Handelsabkommen.",
+    "Amerika": "Beim G20-Gipfel in Miami zeigen sich Risse zwischen Trump und seinen Verbündeten. Kolumbien bricht die Beziehungen zu Kuba und Nicaragua ab, Kuba will mehr als 700 Gefangene begnadigen.",
+    "Afrika": "In Nigeria macht Stammesgewalt das Land laut Telegraph zum zweittödlichsten der Welt."
   },
   "top": [
     {
-      "title": "G20 in Florida: Merz greift Lawrow an, Putin per Video",
-      "text": "Beim G20-Gipfel in Trumps Golfresort rückt der Ukraine-Krieg stärker in den Fokus, als die USA es geplant hatten. Kanzler Merz griff den russischen Außenminister Lawrow scharf an, Russlands Präsident Putin war nur per Video zugeschaltet. Der Gipfel zeigt, wie isoliert Moskau ist. Trump spricht davon, dass zum Frieden beide Seiten nötig seien.",
-      "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+      "title": "Selenskyj bietet Rücktritt an, wenn der Krieg endet",
+      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sein Amt abzugeben, falls Russland seinen Angriffskrieg beendet. Zuvor hatte US-Präsident Trump zum Ende des G20-Gipfels gesagt, er glaube, dass Putin eine Einigung wolle, Selenskyj aber nicht, und er hatte Neuwahlen in der Ukraine gefordert. Offen ist, ob Russland darauf eingeht. Bisher gibt es dafür keine Zeichen.",
+      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
       "source": "tagesschau",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Ukraine",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "hamburg": "Der Krieg bleibt auch für Hamburg spürbar: Geflüchtete aus der Ukraine leben in der Stadt, und Energie- und Sicherheitsfragen hängen am Kriegsverlauf.",
+      "stimmen": [
+        {
+          "source": "Süddeutsche Zeitung",
+          "richtung": "links",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-kaliningrad-litauen-li.3585810"
+        },
+        {
+          "source": "BBC",
+          "richtung": "mitte",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-glaube-nicht-dass-selenskyj-eine-einigung-will-trump-fordert-neuwahlen-in-ukraine-liveticker.html"
+        }
+      ]
+    },
+    {
+      "title": "G20 in Miami endet mit offenen Gegensätzen zwischen Trump und Europa",
+      "text": "Der zweitägige Gipfel in Trumps Golfresort in Miami ist zu Ende. Die Abschlusserklärung erwähnt die Ukraine laut WELT nicht, obwohl die Europäer das Thema in den Mittelpunkt rücken wollten. Auch bei den Regeln für Künstliche Intelligenz gibt es Streit zwischen Trump, Xi und den Europäern. Kanzler Merz nannte Putins Auftritt „ziemlich schwach“.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
@@ -20,251 +52,243 @@
         "lat": 25.76,
         "lon": -80.19
       },
+      "hamburg": "Für Deutschland heißt das: Die Europäer müssen ihre Ukraine-Politik stärker allein tragen, das betrifft auch Hamburg als Handels- und Hafenstadt.",
       "stimmen": [
         {
-          "source": "Spiegel",
+          "source": "Süddeutsche Zeitung",
           "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-donald-trump-nimmt-wladimir-putin-gegen-kritik-in-schutz-a-8dd37748-3da6-43ce-892e-46da7566a90d#ref=rss"
+          "url": "https://www.sueddeutsche.de/projekte/artikel/politik/g20-merz-trump-ukraine-lawrow-e980172/"
+        },
+        {
+          "source": "NZZ",
+          "richtung": "rechts",
+          "url": "https://www.nzz.ch/international/g-20-gipfel-trump-sucht-die-naehe-zu-den-autoritaeren-staatschefs-ld.10093501"
         },
         {
           "source": "WELT",
           "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/plus6b1ee045f3313e1952ccaf05/g-20-gipfel-in-miami-auf-grosser-buehne-gehen-die-europaeer-in-konfrontation-mit-putin.html"
-        },
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.welt.de/politik/ausland/plus6b220091f68742fe093f11d8/g-20-treffen-trumps-frontalangriff-auf-selenskyj-am-ende-des-gipfels-zeigt-sich-das-scheitern-der-europaeer.html"
         }
       ]
     },
     {
-      "title": "Serbien: Explosion in Sprengstofffabrik, Fragen nach Versäumnissen",
-      "text": "Nach der Explosion in der Sprengstofffabrik Baric wächst die Hilfsbereitschaft: Lager sind voll, viele spenden Blut. Ermittler kommen laut NZZ noch nicht zum Explosionsort. Belgrad hat den EU-Katastrophenschutz aktiviert. Die Fabrik war ein Kern der serbischen Waffenproduktion, über Umwege gingen Granaten auch an die Ukraine.",
-      "url": "https://www.nzz.ch/international/nach-der-verheerenden-explosion-in-einer-sprengstofffabrik-in-serbien-ruecken-moegliche-versaeumnisse-in-den-fokus-ld.10091874",
-      "source": "NZZ",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Serbien",
-        "lat": 44.79,
-        "lon": 20.45
-      },
-      "stimmen": [
-        {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/serbische-fabrik-gab-es-probleme-bei-sprengstofflagerung-201774172.html"
-        },
-        {
-          "source": "Cicero",
-          "richtung": "mitte",
-          "url": "https://www.cicero.de/aussenpolitik/explosionen-in-serbischer-sprengstofffabrik-sabotage-wird-immer-wahrscheinlicher"
-        }
-      ]
-    },
-    {
-      "title": "Israel setzt Untersuchung zum 7. Oktober 2023 ein",
-      "text": "Israels neue Regierung hat erstmals eine Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschlossen. Sie soll prüfen, welche Fehler der Behörden ihn möglich machten. Laut WELT wird auch die politische Verantwortung von Ex-Premier Netanyahu geprüft. Opfer begrüßen den Schritt laut FAZ als überfällig.",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "title": "Iran will US-Blockade an der Straße von Hormus brechen",
+      "text": "Iran hat seinem Militär laut Fox News den Befehl gegeben, die US-Blockade von Häfen an der Straße von Hormus zu durchbrechen. Ein iranischer Vertreter droht zudem, US-Kampfflugzeuge zu beschlagnahmen. Die Meerenge ist einer der wichtigsten Seewege für Öl. Die Lage ist angespannt, belegt ist bisher vor allem die Drohung.",
+      "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
+      "source": "Fox News",
       "category": "Krieg & Konflikte",
-      "art": "politik",
+      "art": "konflikt",
       "ort": {
-        "name": "Israel",
-        "lat": 31.77,
-        "lon": 35.22
+        "name": "Straße von Hormus",
+        "lat": 26.57,
+        "lon": 56.25
       },
-      "stimmen": [
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/videos/video6b2037f3f2ae1d5916e09a3d/untersuchungen-zum-hamas-massaker-es-gab-ein-alarmzeichen-welches-offenbar-nicht-ernst-genommen-wurde.html"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/israel-opfer-des-7-oktober-begruessen-untersuchungskommission-201774184.html"
-        },
-        {
-          "source": "Bild",
-          "richtung": "rechts",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQmVOVENxSVYyeGN2dmllc0M0Uzc3VFJFSGlMODB4WGZaTnQxOXNSZUtkSEVjM19mejNlZkZEYTdGZVhNZkZFOWowdlJ3ZG1Wd0RvNUljelBlTFhyNXJlOHM3V2E5Vm4zM19jZDFfUEFrREtMU21GSzdkbVJ3MG9pUFVpRThnRVplb3FNMXItdnlEcnVvQlphY2pHdlFfaE1Rc2JhM1pSUnZLS2dKMlZhWXdfY281aVIwRm91SjdmT1BGU1lqUk9UU1NXQTYzVzVKdDhrb0RoVW1jUnprcGgzVGdNREZRZUJXbkRnUEZZb0ZzSFNzRFgxejJ6dWJIZw?oc=5"
-        }
-      ]
+      "hamburg": "Eine Zuspitzung an der Meerenge kann Öl- und Spritpreise treiben und Lieferketten stören, was auch den Hamburger Hafen und Autofahrer treffen würde."
     }
   ],
   "entries": [
     {
-      "title": "USA schließen Handelsabkommen mit Vietnam und Indien",
-      "summary": "Laut Trump sollen die Abkommen Zölle auf US-Exporte senken und Landwirtschaft, Rüstung und Luftfahrt stärken.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Vietnam",
-        "lat": 21.03,
-        "lon": 105.85
-      },
-      "hamburg": "Verschieben sich Handelsströme, kann das auch den Hamburger Hafen als Drehscheibe für den Außenhandel betreffen."
-    },
-    {
-      "title": "Venezuela begnadigt über 1.000 Menschen",
-      "summary": "Übergangspräsidentin Rodríguez spricht von der größten Amnestie der Geschichte, darunter sind politische Gefangene. Sie führt das Land seit der Gefangennahme Maduros durch die USA.",
-      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Venezuela",
-        "lat": 10.48,
-        "lon": -66.9
-      }
-    },
-    {
-      "title": "USA drohen Kuba mit Intervention",
-      "summary": "Laut einem Bericht bieten die USA der kubanischen Führung Exil in der Türkei an. Havanna zeigt sich angeblich unbeeindruckt.",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Kuba",
-        "lat": 23.11,
-        "lon": -82.37
-      }
-    },
-    {
-      "title": "Iran-Drohnenangriff auf US-Stützpunkt in Kuwait abgewehrt",
-      "summary": "Laut Fox News fing das US-Militär den Angriff auf die Basis Ali Al Salem ab. Kuwait verurteilt ihn, Saudi-Arabien und die Emirate stehen an seiner Seite.",
-      "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
-      "source": "Fox News",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Kuwait",
-        "lat": 29.38,
-        "lon": 47.99
-      },
-      "hamburg": "Spannungen am Golf können Ölpreis und Schifffahrt beeinflussen und damit auch Spritpreise und Lieferketten in Deutschland."
-    },
-    {
-      "title": "Israel greift Hisbollah-Waffenanlage im Libanon an",
-      "summary": "Die Armee meldet einen Angriff auf einen Stützpunkt im Osten des Landes, wo die Miliz Waffen lagern soll.",
-      "url": "https://www.welt.de/politik/ausland/article6b20b565f68742fe093ef71e/nahost-israel-meldet-angriff-auf-hisbollah-waffenanlage-im-libanon.html",
+      "title": "Russland beschießt Kiew: mindestens sieben Tote",
+      "summary": "Bei neuen Raketenangriffen auf die ukrainische Hauptstadt sind nach ukrainischen Angaben mindestens sieben Menschen gestorben. Augenzeugen berichten von Explosionen in der ganzen Stadt.",
+      "url": "https://www.welt.de/politik/ausland/article6b21c324f68742fe093f105d/ukraine-krieg-in-der-ganzen-stadt-sind-explosionen-zu-hoeren-sieben-tote-bei-raketenangriffen-auf-kiew.html",
       "source": "WELT",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Libanon",
-        "lat": 33.89,
-        "lon": 35.5
+        "name": "Kiew",
+        "lat": 50.45,
+        "lon": 30.52
       }
     },
     {
-      "title": "Marokko ernennt erstmals Botschafterin in Israel",
-      "summary": "Zineb Bentahila wird Vertreterin des Königreichs. Israels neuer Regierungschef nennt das eine historische Entscheidung.",
-      "url": "https://www.spiegel.de/ausland/marokko-zineb-bentahila-wird-erste-botschafterin-des-landes-in-israel-a-0042fc32-9b18-4795-b2ec-70d296321098#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Marokko",
-        "lat": 34.02,
-        "lon": -6.84
-      }
-    },
-    {
-      "title": "Regenwaldschützer Raoni Metuktire gestorben",
-      "summary": "Der Indigenenanführer starb mit 94 Jahren. Er kämpfte für den Schutz des Regenwalds und die Rechte indigener Völker.",
-      "url": "https://www.spiegel.de/ausland/brasilien-indigenenanfuehrer-raoni-metuktire-mit-94-jahren-gestorben-a-2bd338be-828a-48ff-bcda-2f1c04747cb2#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Brasilien",
-        "lat": -15.79,
-        "lon": -47.88
-      }
-    },
-    {
-      "title": "UN-Chef Guterres verabschiedet sich mit düsterem Blick",
-      "summary": "Er beklagt wachsende Konflikte und Spaltung. Einen Nachfolger gibt es noch nicht, er scheidet Ende des Monats aus.",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "title": "Russland und Ukraine beginnen größten Gefangenenaustausch des Krieges",
+      "summary": "Der erste Teil des Austauschs fand am Dienstag in Belarus statt. Vereinbart wurde er bei Gesprächen in Abu Dhabi.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "New York, USA",
-        "lat": 40.71,
-        "lon": -74.01
-      }
-    },
-    {
-      "title": "Großbritannien wirft Russland Cyberangriff auf Energiesektor vor",
-      "summary": "Premier Burnham macht den russischen Geheimdienst FSB verantwortlich und kündigt eine robuste Antwort an. Es ist laut Bericht der erste bekannte staatlich gesteuerte Cyberangriff dieser Art auf das britische Energiesystem.",
-      "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
-      "source": "Fox News",
-      "category": "Weltpolitik",
+      "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Großbritannien",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "hamburg": "Auch in Deutschland gelten Energieversorger als mögliche Ziele solcher Angriffe."
+        "name": "Belarus",
+        "lat": 53.9,
+        "lon": 27.57
+      }
     },
     {
-      "title": "EU-Parlament legt Haltung zum Verbrenner-Aus fest",
-      "summary": "Die Abgeordneten entscheiden heute, ob es mehr Zeit für den Abschied vom Verbrenner geben soll. Die EU-Staaten suchen noch eine gemeinsame Position.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
-      "source": "tagesschau",
+      "title": "Merz nennt Putins Auftritt beim G20 „ziemlich schwach“",
+      "summary": "Nach zwei Gipfeltagen sieht der Kanzler Russland weiter isoliert. Er reagiert damit auf Kritik aus Moskau.",
+      "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-friedrich-merz-nennt-wladimir-putins-auftritt-schwach-a-146f0716-6034-4ad0-800a-d0c5b00a41b1#ref=rss",
+      "source": "Spiegel",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Miami, USA",
+        "lat": 25.76,
+        "lon": -80.19
+      }
+    },
+    {
+      "title": "Trumps Wort vom „Desaster“: Wen meint er?",
+      "summary": "Eine Äußerung auf der G20-Pressekonferenz sorgt für Streit: Bezog Trump das Wort auf Kanzler Merz oder auf die deutsche Windkraft? Die Medien deuten die Szene unterschiedlich.",
+      "url": "https://www.welt.de/politik/ausland/article6b21c085f68742fe093f1042/g-20-treffen-in-miami-hat-trump-merz-als-desaster-bezeichnet-szene-sorgte-fuer-diskussionen.html",
+      "source": "WELT",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Miami, USA",
+        "lat": 25.76,
+        "lon": -80.19
+      },
+      "hamburg": "Windkraft ist für Norddeutschland wirtschaftlich wichtig, ein Streit darüber mit den USA wäre hier spürbar."
+    },
+    {
+      "title": "Trump empfängt Xi Jinping zum Abendessen",
+      "summary": "Nach dem G20-Gipfel trifft der US-Präsident den chinesischen Staatschef erneut. Trump betont immer wieder das enge Verhältnis zu Xi.",
+      "url": "https://www.focus.de/politik/ausland/nach-g20-gipfel-trump-empfaengt-xi-jinping-zu-abendessen_dc0926fc-7f7c-430b-89ad-9cc7bae13a8d.html",
+      "source": "Focus",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Palm Beach, USA",
+        "lat": 26.71,
+        "lon": -80.05
+      }
+    },
+    {
+      "title": "Indien und USA einigen sich auf Handelsabkommen",
+      "summary": "Erst setzte Trump Indien mit Zöllen unter Druck, nun haben beide Länder am Rand des G20-Gipfels ein Handelsabkommen vereinbart.",
+      "url": "https://taz.de/Indien/!6238722/",
+      "source": "taz",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "Indien",
+        "lat": 28.61,
+        "lon": 77.21
+      }
+    },
+    {
+      "title": "Lawrow: US-russischer Diesel-Deal ist gescheitert",
+      "summary": "Der russische Außenminister sagt, trotz eines laut beworbenen Abkommens sei kein Tropfen russischen Diesels in den USA angekommen. Danach traf er in Mar-a-Lago US-Vertreter.",
+      "url": "https://www.spiegel.de/ausland/sergej-lawrow-erklaert-us-russischen-diesel-deal-fuer-gescheitert-a-09208c85-1c97-4de7-b82b-e7d690cbc94c#ref=rss",
+      "source": "Spiegel",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "Moskau",
+        "lat": 55.76,
+        "lon": 37.62
+      }
+    },
+    {
+      "title": "Nordkorea droht Japan mit seinen Atomstreitkräften",
+      "summary": "Auslöser ist die Stationierung neuer Hyperschallraketen auf der japanischen Insel Hokkaido. Hyperschallraketen sind sehr schnelle Raketen, die schwer abzufangen sind.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/wegen-neuen-raketen-nordkorea-droht-japan-mit-seinen-nuklearstreitkraeften-201776982.html",
+      "source": "FAZ",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Nordkorea",
+        "lat": 39.04,
+        "lon": 125.76
+      }
+    },
+    {
+      "title": "Ungarn und Slowakei bremsen EU-Beitritt von Ukraine und Moldau",
+      "summary": "Beide Länder blockierten laut Fox News die letzten Verhandlungsbündel. Der EU-Beitritt bleibt damit zunächst in der Schwebe.",
+      "url": "https://www.foxnews.com/world/hungary-slovakia-block-ukraine-moldova-eu-membership-bids-last-minute-standoff",
+      "source": "Fox News",
       "category": "Europa",
       "art": "politik",
       "ort": {
         "name": "Brüssel",
         "lat": 50.85,
         "lon": 4.35
-      },
-      "hamburg": "Die Entscheidung betrifft deutsche Autohersteller und Zulieferer."
-    },
-    {
-      "title": "Türkei: Fondsskandal kostet Zehntausende ihre Ersparnisse",
-      "summary": "Anleger verloren ihr Geld wenige Tage nach der Anlage. Die Krise untergräbt das Vertrauen in Staat und Finanzsystem, es gibt Proteste in Istanbul.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkischer-fondsskandal-450-000-anleger-betroffen-akp-unter-druck-201773524.html",
-      "source": "FAZ",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Istanbul",
-        "lat": 41.01,
-        "lon": 28.98
       }
     },
     {
-      "title": "Amnesty: Schwere Menschenrechtsverletzungen an Uiguren in China",
-      "summary": "Der Bericht beschreibt laut FAZ Repressionen gegen Uiguren und andere muslimische Minderheiten.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/amnesty-bericht-china-unterdrueckt-uiguren-mit-veraenderten-mitteln-accg-201772541.html",
-      "source": "FAZ",
+      "title": "EU-Parlament will Sanktionsverfahren gegen Ungarn beenden",
+      "summary": "Nach dem Machtwechsel in Budapest sieht das Parlament keine eindeutige Gefahr mehr für die Grundwerte der EU.",
+      "url": "https://www.nzz.ch/international/eu-parlament-fuer-ende-von-sanktionsverfahren-gegen-ungarn-ld.10093255",
+      "source": "NZZ",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Budapest",
+        "lat": 47.5,
+        "lon": 19.04
+      }
+    },
+    {
+      "title": "EU kippt das Verbrenner-Aus",
+      "summary": "Das Europaparlament stimmt für den Kurswechsel. Kritiker bezweifeln, dass das Aus tatsächlich vom Tisch ist.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlBuZldlWHV1bTIwLVQtZFdXbnk1VC00M0FtdXlmYVlhWXI0b1ZNaHJCOURQdGdfNVVpV18wZWJXU0NTN3hnT0F5NUd3SGE2UEtGaFRYazNmS0lsbzNXZ2lKa0V1Tm1Gb2g5aDRnNFNoMHo5aG1lY2VrYTBkZ2UtOXZ1TkJkcFFtUko2VEF0LXg?oc=5",
+      "source": "Bild",
+      "category": "Europa",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "Brüssel",
+        "lat": 50.85,
+        "lon": 4.35
+      },
+      "hamburg": "Für Autokäufer in Deutschland würde ein Neuwagen mit Verbrennungsmotor länger möglich bleiben."
+    },
+    {
+      "title": "Neue EU-Israel-Annäherung nach Jahren der Funkstille",
+      "summary": "EU-Chefdiplomatin Kallas und Israels neuer Außenminister Lapid geben sich in Jerusalem versöhnlich.",
+      "url": "https://www.nzz.ch/international/die-funkstille-zwischen-bruessel-und-jerusalem-ist-beendet-ld.10092902",
+      "source": "NZZ",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
-        "name": "China",
-        "lat": 39.91,
-        "lon": 116.4
+        "name": "Jerusalem",
+        "lat": 31.77,
+        "lon": 35.21
       }
     },
     {
-      "title": "Hamburg: Neuer Passagierrekord bei Kreuzfahrten",
-      "summary": "Der Kreuzfahrtstandort Hamburg wächst weiter und meldet für 2026 einen Rekord.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTdubklsUENQbWViTExMUDhpTVlNbFh6TERqcjZ0YlhaWXlhZWd0VG1wZk4wVC0tVFJBc3R2T3Q5M3F0WFJFMzdIaFViWFhCOV9kenF3MldnV3d3ekh4NzhMdld4YnhZbm16cHNfNG8tbkVaWDB3RTY0bWc2WHU1VGJuZGhURVQzYTZJYXUwSjRfMTY1Z05ZaDBQUWFPMHpMVEZrRWRaN2Q3VVpTeUw4?oc=5",
-      "source": "Hamburger Allgemeine Rundschau",
+      "title": "Kolumbien bricht mit Kuba und Nicaragua",
+      "summary": "Präsident de la Espriella gab den Diplomaten beider Länder 24 Stunden zum Ausreisen. Trump warnt vor einem „gescheiterten Staat“.",
+      "url": "https://www.foxnews.com/world/colombia-expels-cuban-nicaraguan-diplomats-deadline-trump-warns-failed-nation",
+      "source": "Fox News",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Bogotá, Kolumbien",
+        "lat": 4.71,
+        "lon": -74.07
+      }
+    },
+    {
+      "title": "Kuba will mehr als 700 Gefangene begnadigen",
+      "summary": "Anlass ist das Weihnachtsfest. Laut FAZ geschieht das im Rahmen einer Vereinbarung mit dem Vatikan. Offen bleibt, ob auch politische Häftlinge freikommen.",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+      "source": "tagesschau",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Havanna, Kuba",
+        "lat": 23.11,
+        "lon": -82.37
+      }
+    },
+    {
+      "title": "Nigeria: Stammesgewalt macht Land zum zweittödlichsten der Welt",
+      "summary": "Laut Telegraph gehört Nigeria wegen der Gewalt zwischen Volksgruppen zu den gefährlichsten Ländern weltweit.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGxQMnM1SENGaWlnc0F5MG1XVWxPdXJJbUw5bFI3S21NdUJiYlVyN05mZ3YyN0gyWjNRTDBCNTVnTVlqelVENkxVMDBjUkE4UGZ5dFlHY19nMllRWlk4djFzdEJhNXlJdGRlbkcyZE5USl9DTm9Yc1FmTFFBYlZUY3k0MkRrbXVMYlFMUHFRd09vV3RlV1NQSy11RnpmRlNrc011T3ZYbGdqQQ?oc=5",
+      "source": "The Telegraph",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Nigeria",
+        "lat": 9.06,
+        "lon": 7.49
+      }
+    },
+    {
+      "title": "Hamburger Energiepark Hafen wird noch teurer",
+      "summary": "Das Gaskraftwerk im Energiepark Hafen kostet erneut 74 Millionen Euro mehr. Das Projekt kommt laut WELT aber voran.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGc0NTRWTlJLWnN4NTRSV1dGZjR0U2YzNlNlZldNSHFOVzhlNEc3T3h4RTFSZDVJeERfSFBQQy1xWEk1bDlJSkhZZHA4Uy1ETnhYQmQ0OGVsNmRKUHBRdURlTzFZaFpIVi1LMVVsSlV6MFVySjBEdW5kU1ViR3JHa2ZocUpIY3d2SEJ4bkZweWJEbXBVUUlic2xwRUlPUGR6b1pOejRPN3VnQ01oOHZ3VGotaXBfelhFd05z?oc=5",
+      "source": "NDR",
       "category": "Hafen & Schifffahrt",
       "art": "wirtschaft",
       "ort": {
@@ -272,7 +296,7 @@
         "lat": 53.55,
         "lon": 9.99
       },
-      "hamburg": "Mehr Kreuzfahrtgäste bedeuten mehr Betrieb im Hafen und in der Stadt."
+      "hamburg": "Das Projekt steht direkt im Hamburger Hafen und soll Teil der Energieversorgung der Stadt werden."
     }
   ]
 }
