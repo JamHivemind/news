@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T18:13:11.052Z",
+ "fetched": "2026-12-16T19:27:45.522Z",
  "hours": 48,
  "sources": [
   {
@@ -60,21 +60,225 @@
      "date": "2026-12-15T22:00:00.000Z",
      "text": "Sportnachrichten | Alle Fußball & Sport News | Live-Ticker & Ergebnisse - kicker Kicker",
      "via": "Kicker"
-    },
-    {
-     "title": "EA SPORTS FC | Alle News | Tipps und Tricks | Videos | Release | Hintergründe - Kicker",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GN2NKaTJuSjFJN1pMWklMZFJwcF9SZTlmeEszVUlsdXByMWpqYW1yVWNXRUt2T0ctVl9lMEdIQWlVbXFqTElBem53aHJrZXhSb3dzMDZ1QzE?oc=5",
-     "date": "2026-12-15T10:31:00.000Z",
-     "text": "EA SPORTS FC | Alle News | Tipps und Tricks | Videos | Release | Hintergründe Kicker",
-     "via": "Kicker"
     }
    ]
   },
   {
    "name": "Hamburger Abendblatt (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur HSV-Meldungen, keine Liveticker.",
+   "ok": true,
+   "items": [
+    {
+     "title": "HSV: Wie Elversberg zur Zwölf-Millionen-Euro-Überraschung der Hinrunde wurde - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHh6c3ZEN1lidDQwdVZyNko4WVM1VE1UMkxrZ1g5ZHI1SGwxTTdUd2UzaXMwSno0NGYwbHV0WmNvU3dRXzlKNU4zYUkxWnpqUDloeElndThNVTB0aklxUGZxeXZLNGo0bTBKaXdhNjBCZ1hiUHVpLTE0eWcxQnNLekJSWkdJVVhzT0NEMlZRWnBIbW5LZE1iWG9KQy1lTDZGTUYtU2x2by0yTTFjeENTbXFYek5BSUN2WVRZWjQtaVRwd0ZLY1M0NE5ySDVoNDYyZFNKX2VVWWtqQQ?oc=5",
+     "date": "2026-12-16T17:00:00.000Z",
+     "text": "HSV: Wie Elversberg zur Zwölf-Millionen-Euro-Überraschung der Hinrunde wurde Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "HSV: Elversberg setzt auf Titz-Taktik, Polzin auf Capaldo, Konter und Köln? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPemdQSlJobjdDd1hhbU43ZkRySnd5MDctaXNjbnpuXzgwTjM2elBWd2d2NnNyWDZzRkRnOFJ3STBRSDgzeGFjRnJ6WEgxRGMxVHFOUVkyU2p4MDRReHpvU0ZKNFZTRFZ6Rm5xTGg5RFpQWTRNT2tLbDlRdW9WNDNpSks5SkFVM3NqOGNjRERYdXRVWHNPQjlVRGlPVFBpYlNxVTB5YWNIbDllZXg1MGxyaGU1cy1lY0ZJeGpaR2tScUY0bnJEUHlkVXVB?oc=5",
+     "date": "2026-12-16T18:00:00.000Z",
+     "text": "HSV: Elversberg setzt auf Titz-Taktik, Polzin auf Capaldo, Konter und Köln? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "HSV-Stars im Kreis Pinneberg: 400 Fans stürmen Edeka-Markt für Autogramme - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQi1URThIemxDUEVoenItUmFvclZfSkNjUGtTQ3BYRTJkZXJDNXotcXhMSDNIX3RvU0tVSllPZTlxOGx6eTN2QXZzelFkZDN6SjQ2LVluS1I5WHBtMlZ0TEhyVl9GY0UyNmtYR3JLanlEanhnVHhFdVAxMjJuRHc5TzBpQnFYOEw3Z0xadEZaTGFOUHV2SjRMVGNjS0JTUFdkMk12eHNpUjNDMjlSQjNZX01scC1JOTcwN3VDdXMzdXVsNDRubWFzWWFGOFJoZER2ekJWYk95MkpYYjlp?oc=5",
+     "date": "2026-12-16T12:53:52.000Z",
+     "text": "HSV-Stars im Kreis Pinneberg: 400 Fans stürmen Edeka-Markt für Autogramme Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "HSV setzt gegen Elversberg auf Abwehrüberraschung – was ist mit Sambi Lokonga? - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORnZVWjlrdzRlMUYzSHNRcTljLWYxTzRaNFBCbUlWR0l1cW02dUVDTG9Ha0hqY0lRZU9jUVgwRlJNaDU5NUtjd09taWdiMzVRX0FIMzFwSTlncTM3NzFRTTF0ZGJkQ19SZHdtelcxUElfVEJRd3J3cGctU0RpNmcxeEFWUXRBb1pyRWdtUlhhTjdvZG85T3lSMzdYMTBQc2pHSnBVbHBhWVI1OTVPMU9CMlhZRHo3TFlFWjVDT2lNS3ZaM2JrT09TMDFtYTE?oc=5",
+     "date": "2026-12-16T09:28:08.000Z",
+     "text": "HSV setzt gegen Elversberg auf Abwehrüberraschung – was ist mit Sambi Lokonga? Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Zugänge im Winter? Der HSV verfolgt zunächst einen anderen Plan - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2oxVkdoYkxDdVRfM0hFc3EtN0wyQmdQaXgwZWw1dWVZa3VqeXJQTTVhcmJTVC1UQkdXRkFkcnZsaEVXWDM4Yy1PYnMzdTJEWnItUko5dVZwb2k5OG5tLW5DaG5oTWxyQmJsRWRieTAySDR1TjVtX0ZZVDN3QS1BWHhoblVwaGdJaWdpWHd6WnBsbkpvMVNGZGw3ZVBBSW8wQm8wVnZwU2JfYUo1S0N4ODJZN0FrdFBnQURLSmVTVQ?oc=5",
+     "date": "2026-12-16T04:30:00.000Z",
+     "text": "Zugänge im Winter? Der HSV verfolgt zunächst einen anderen Plan Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Erstaunliche Entwicklung: HSV-Talent Jannes von Diczelski feiert Profidebüt - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUV6R1NER2poMVBJUzRRQ2xyajh6VVM5bW5Rc0U3TUg1NS1vLVhJckNPRGVOaGZRdEZpYmFBMkFYNVhIMFExZzFqMS1iZnZNMWNQa0hsZ3lmalFQc21IYkI2UDR3MUxXcjVwVWc5UUFXTmZ5bjRkRlVPZUw1WVdnZktONVl2ZDBXSl8zMDRrbEE2RUFpWWlJaV9ERlppZjNFN3Rld0VfRjlIX2laLUx5bXh2SS1ZaU9GdVdQM3hoTmtCLXozMS10ZGVnR2FqUQ?oc=5",
+     "date": "2026-12-15T17:00:00.000Z",
+     "text": "Erstaunliche Entwicklung: HSV-Talent Jannes von Diczelski feiert Profidebüt Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "HSV-Frauen: Nun steht Trainer Rodolfo Cardoso im Fokus - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUWVLdk1KTGNqaHhya082RGx3TjNLclBZRzV1ajdCWnplTWtJa2V5NEppeHg1bnZMNjMwZUV5Ty1Uc1RpakxVNUNjUXdOLWFwMG1LQXF1QzFVdlI2Wi11VnQ1eUVZWWFYWjYzRkowNDNMdzljVjk4Zy1tR2M1TXRGd180Sk1ZdVZxM0owVFFHcFpFSlMyZlFZbU96eXBGRDN1QndIVUFjMG5Qb2drYWM0ejJSbnJCNVpsb2c?oc=5",
+     "date": "2026-12-15T10:50:00.000Z",
+     "text": "HSV-Frauen: Nun steht Trainer Rodolfo Cardoso im Fokus Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Der HSV-Plan im Sturm und wie es mit Otto Stange weitergeht - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeThKSUcwN2Z5aXBFejMyLXQtbnRBcnpmZzVrTXplTllhWkJGc2FTbUd3c3A5MS1UVENJOW1STk9QQ0MtTWpobnliM25XZC1OenZ0clZNSmh3WHdNSmlPbU5KNWRSZzRibFNlWjVyUDdJcmMxeTJvNkFfQXJxMjVVMmFyQ3lvUkFfN212MWo2eW1CRmU2RGhHWG43T3ZTMzR6clpZRTBRV056S2ZESS0yWXFZTGh1LTFM?oc=5",
+     "date": "2026-12-15T04:05:00.000Z",
+     "text": "Der HSV-Plan im Sturm und wie es mit Otto Stange weitergeht Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Transferplan: HSV-Chefs haben entschieden, welche Spieler im Januar gehen sollen - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTm5vMlJYX0pLeXdMOFAxY3ZucHlFdEwzUzVHcENVM09zN1NRcTNGQ091dlhLTUkxUVh6OFFmMHR0SE54QmZJT1VKUGNRXzBzTDlwN1kwYUhmVVVpcnlMMThNTjZ4YW1ETS1aNG95aF91cEFtS0NZOTJGeHltcEZHZmtuRF9IcWlsRU9jN0IyNXNkVVBPM24zMDRnaFBZMXY4Vi1iTXRob2o5a0x2eURDNzZVRGxUWGJhZXd6T0puUXNDcHk5TVZ0NEZSNHlkVkU?oc=5",
+     "date": "2026-12-15T10:32:00.000Z",
+     "text": "Transferplan: HSV-Chefs haben entschieden, welche Spieler im Januar gehen sollen Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Prange“-Star Bjarne Mädel verrät: „Hier habe ich große Schwächen“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2E4dXFKVHN0YkF0YTlPMTVQNkQySVpPOXo2SEVMZXR2OTVjcWVvUV9TRDN2QmpIRTQtMzhGdFYxT1k3ZlE0RmhROEFpZDM2a3QyOFdZcnZwaDVqVEhTdTNSYTBNeTN2LTZRME5XVDQ3QTE1NG1VZ2xXSVp6Qnd4c05mRUtYSHlJeU1Vc3Jxa0lfRHdETXF0dUxzck8?oc=5",
+     "date": "2026-12-15T16:00:00.000Z",
+     "text": "„Prange“-Star Bjarne Mädel verrät: „Hier habe ich große Schwächen“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Chef der Hamburger Barclays Arena: „Die Verkehrssituation raubt mir den Schlaf“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaHdhV1o2RmpPcnZNcHRxbnlYMVpJUzgyZ2MwSVlRQW9CSmpzWDZaRXEzdm1nbVdyUVk5WmhIX1E1dFFkeGJYUl9TZE5DLWxZSlZwVmVGY2thd2JjWmRXdzhVTEU4R0hHVjUzSE85dTFBMW85VDdrZFlmWXhWcDYyX2M2c1RMTEx4cy0xMHpVTndMdlJDeWxjRVA5MTJFUTFFMG52cFgtWHVWcWl1VG0zZ05yZTl6SnpXRGN2RkkzZkhYZERhYUJ4b0tteXdMcHFFZnptakd3?oc=5",
+     "date": "2026-12-16T17:10:00.000Z",
+     "text": "Chef der Hamburger Barclays Arena: „Die Verkehrssituation raubt mir den Schlaf“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Prange 2“ – Bjarne Mädel in der ARD: „Wir sind zwar Barmbek, aber nicht doof“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ1NRRWphWG9ua19SbXN1S3FFZWF6TmtoSk9yZXN1V0ZrbVhuMjFBUnI1X1owYk9WNTd4WFRJWHBTOHJiVTNsNjRUNmlhTGwyb1N0MWhhaUVJb2lZVFVzdHMwQzNENndHQUFuY2xNajQ3YVpwUVctOGRLTUpOY3ByQjkxSXhoSzE1T0dGUjYxQmFUQVpPeGprTVFvTFY0Ty1BVmdrbEZLQ09xMFA4WF82bHF1ZV9fV3liWDVkdlBodTFrVFpqQ2xHNXlyN3BhdE95ZjZB?oc=5",
+     "date": "2026-12-15T19:10:00.000Z",
+     "text": "„Prange 2“ – Bjarne Mädel in der ARD: „Wir sind zwar Barmbek, aber nicht doof“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Weihnachts-Leckereien und ihre Zutaten unter der Lupe - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaEdXX2l1TV9PS1JoYmJST0VRRV9BR0NheVhZd3VkalA3RVJ2eWNqR0lLbEpXU2sxOUMtSEh1WWxmQU00MTNHY0tLRFpZa0hKOHY4enFub0lwUE5hZmVaWDAzVWJ1WHpOVDZXYzRhR1ZULTdfWmU5TjRXbGtUSW1IMFRqTXFobmNJVzYxUW9ldkF3cEVlWC1GZTVSd3dXR1M1bnA4d1pGUVM1Rzg?oc=5",
+     "date": "2026-12-16T11:27:31.000Z",
+     "text": "Weihnachts-Leckereien und ihre Zutaten unter der Lupe Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Prothesen-Wechsel und robotische Chirurgie: UK Boberg baut Expertise aus - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNkstcTM4MjhTSE5CcmZIYUQwc3YwTHUxYjBMbVlBUGhXNmY0WTFjTVNOQklETFZGOF92dy1mMzZDNmxqWmVsV3dmQWlaUEYxZHNzV3luNHZmdDBoVnllc1FQdGlyUkRGd2xYY1FLTmFMU2JLY0lyRGJOeWJkTGJEWEs4dXY0TnhBTGhUdjdNQWwwUkZ4UFVoTGVTdnNaaEJtcktTNW56b19WdFpfM0gwWTFFQkVod3UwNi1UcThnOGpmV0NzSVhPT0xNM3k1dDJWclVF?oc=5",
+     "date": "2026-12-16T12:52:00.000Z",
+     "text": "Prothesen-Wechsel und robotische Chirurgie: UK Boberg baut Expertise aus Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Grüner Balkon“: Sogar die Position der Sitzbänke wird zum Politikum - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVnlEZnRPZXJ1WHZRcFlDWjJrX012c3FuTVNhVUhLSjNYZUxMdDVMenBDcE1qdkxfUjlha0RqSW9NSHAySkl5Z2RKSHZ4UlIyTmRxbW43ak53ZDYwZFVHSktJeHRzUDBSRDQ1amFZXzU2aEdyU2hfV2VTbXhCZld4aU85RDFaZHFPcjR6LXlmM2xiMnZ1LU9aZlRLVkpGVjJpWUIzWjJQQ3pPRGFxTjhERHVwVFJfNEUwM2s1a2ExR1RLRnBIVGtfN2RsNEg3LXFXQVU5dTQ3QlBTXzVfS3h4dUJoejQ?oc=5",
+     "date": "2026-12-16T17:00:00.000Z",
+     "text": "„Grüner Balkon“: Sogar die Position der Sitzbänke wird zum Politikum Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Hamburgerin soll Elternhaus im Kleingarten verlassen – Entscheidung vor Gericht - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdDRGMGttdU1ybkN0SDZlSVVsbExET2JTaFdCeGVtbkliWHY4aHVRdE9UbGlDMlhXU3V4N0c3dUZ6SzZKcHlkeHhRZl9ta29GczJXVktFZlRuN2hwVkY5c2RwX0d5QUNnNlFqcG5DSjN2SUlzQk5xcTFXYlp0V0hfZXBUbUVFT3J4Um80US1VVEJjWHVfN1pxOEhiQ3haTHJ6MHh5ckhfb29rdXh3OXQ2b2FuS2VyQ3dVejU3bng4UDlHdFREUVNpOWg4elktOF9iWE9hSUFXcmJmLVNpa3ZRSFNrZw?oc=5",
+     "date": "2026-12-16T09:27:00.000Z",
+     "text": "Hamburgerin soll Elternhaus im Kleingarten verlassen – Entscheidung vor Gericht Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Bergedorfs Ärger mit der Taubenplage: Taubenkot beim Verkaufsgespräch - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYXVCOS1FQlQ1N0VhVU50WmtHOFFqdlFBMFZ1OU92QlNISDNuTjJLMnl3eWJGNERHNlZsX1h6Y3BlTHBEeEQ1azRiNmlnLUE1RXN2LXlFZjNQbW9Ub3B5ZzRQLVR6cDNxc2d6OU5NR3Q2Y19Zb3Bkbzg5cWR5ZDhCYnVwLWRJSE9ORFFSeHVLZC1RVjdkRHJsSlExNkMtc3daUzNpZEs2QldSYW1qM0FWZmVqb1ZuRmRNd0hqOVd4aHo2QmJnLVJvWFRMenBMX2l2OFE?oc=5",
+     "date": "2026-12-16T04:15:00.000Z",
+     "text": "Bergedorfs Ärger mit der Taubenplage: Taubenkot beim Verkaufsgespräch Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Wie aus einem Bild eine warme Nacht wird: Diese Aktionen helfen Obdachlosen - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTY5eS1JX0wxNjgtbXROWkJsV0JxUlltWUtCZjRmajRCRFBjVXlMMHVMWjU1N3hleDFnZl9tUmlORzU2ekZhald6YS1WRkVkTGhpT09Oa1ptWmFZcWl1enVLMmF4c01QTGQteTN4NGtzTTNwdGdvQUxOcnl3NXFKN0k0REVXdEtzNmcyYTI4RG5GbTRWcTRVSy00Skh1bC0tY0QwVFQyQ3MyZ3pFeHU3UWY3MWliOVVwYzViOUwxY2s?oc=5",
+     "date": "2026-12-16T17:12:00.000Z",
+     "text": "Wie aus einem Bild eine warme Nacht wird: Diese Aktionen helfen Obdachlosen Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Flixbus-Unfall bei Hagenow: Zwei Tote – Fahrer in U-Haft - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzVWREhzNmxyaHhUOHZEbWxPWnRvaFd2Tm9ON0FIMWt2eEZTQXpPaC1JekRsdVk0eVB4UFdPODE1cENZN2pvLVg3ci1zXzVDT0tXOWszMXNrRkNXVGRHRTR4dnNNcnlDbTA0U1ZRcTEtX0ZoN2M5UmJCbTQ2WXN1V0pFZ2swbW1IemdFTkkxTDdFZS03OTJjRWFoTk5EYnVMQlgySkJmYnVSRnl2dHc?oc=5",
+     "date": "2026-12-15T09:32:16.000Z",
+     "text": "Flixbus-Unfall bei Hagenow: Zwei Tote – Fahrer in U-Haft Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Fast eine Milliarde Euro für Boostedt: Pistorius holt Bundeswehr zurück - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbk5ZMlpsMVJTT0h4SHpoM3FSSk9jTVBUN0JmQ3BpVWhscjRfY1VYM0ltSzZqM3R5LW1YZjAwUGd3MXdVQzlxWVlrUmJQVXZlNEJiQVQtZW5BalRtZDlhVEhabmZmeUpuNVhfcDNzXzRRNFF5RVNTbEhCa3BuRkxSMXdBNi05NEZJRmZnWkVmNEF6a0Z3X0pkTXhZdHE2bjZVOFRxWWJrb3R3dGxBano1SGV4QU9tRUxsV1pUd2pBREJObXlHa1NqenVmZ25vZ1NmNC1sWndJMU1qVGtlaENlck96NllCTEh0?oc=5",
+     "date": "2026-12-15T10:01:21.000Z",
+     "text": "Fast eine Milliarde Euro für Boostedt: Pistorius holt Bundeswehr zurück Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Wie schwitzende Gäste aus dem Knust künftig zum Heizen eines Quartiers beitragen - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNGFlbjhMdEFlX1B2RWNtNDU5UXlhdC16WWdDZ0U5M1ptUW1xT1ItV2F2dl9keDVPZnBEMUJlaHNqcnl2dkU4Z3lkaEhDbU5uUUMwVUpHY2x5cUZUZzBKVVR2Wi1TeU1jQnh5UHhnY2s2SjB6YXoyV0ctODhmd3NaSU9aNlFZdjJaRzJTaXlUMHFSdERXd1RUQW5YOFJYRU9NU1FFUVJPVmtUY2RnTVJlVWU3cDhMNTlOd284ZEU1a2IzeGlRRTE3aTBMQjZ3NWhQeUx4bHp1dDdvcUh2cGR1UmtPVzVaMVdjMXdR?oc=5",
+     "date": "2026-12-15T11:40:00.000Z",
+     "text": "Wie schwitzende Gäste aus dem Knust künftig zum Heizen eines Quartiers beitragen Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Kein Gerüttel mehr: Neues Verfahren soll Hamburgs Kopfsteinpflaster retten - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUlBoUlhYMXNBM3F0SXVlWFdISGxKS0l5T3BmTzVLWGtfdkN5bUlKSjBvZVJBU0tFR3RIT0YtMzRtRnNoZF96RnQxSFFvcVpGQ3RwMUpZcU9pUFhxVGJvVmFTUzlmZnlYTEJmaDkxcXBnOFF2LUJmX3RrcFN0Znp2ZHY2LTFkM0psQWh6akpwT2FKdFkxQjd5VkZmQmFicm1rUGJzLWQwNG8xbmx3SmJYRkhhVVhtcVkzYnpVcUlVREJ6bkd1MWZtVHFObjZRV2REVDdNUw?oc=5",
+     "date": "2026-12-16T05:00:00.000Z",
+     "text": "Kein Gerüttel mehr: Neues Verfahren soll Hamburgs Kopfsteinpflaster retten Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Anwohner beklagen fehlende Parkplätze in der HafenCity: „Sind richtig wütend“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQkNQYWhJR1JyNFNuOEVBRlpfMFVwSzNHX2djeC1RaGN3TUlQLUJNXzAzYXRTcmlyUWlNTEFIeGx1MnpnX0s1dW9DUFRGczlieC03cm5Db2djNHRVb0xpQldlVlF3eFd1Q1FScUVTeHVPQ1FpMzg0WmUwLVdXbVB0U2RJblVnZ1hZd3R4cmRFZjJvOHI4SHZJTlo1Mlh0eUotbDc5MmV6ZVJFX2dBdld2S3UzUkcySGo1cDVWTjRET3JfSl90aFp6dkozSllyREdHUngwR2JqeVIzeF9vQ25B?oc=5",
+     "date": "2026-12-15T05:12:00.000Z",
+     "text": "Anwohner beklagen fehlende Parkplätze in der HafenCity: „Sind richtig wütend“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "G20: Lawrow-Fotos sorgen für Empörung – sie lassen tief blicken - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSGdjbEJxenZfcVFhTlNnWjJReXh6eWpnS0IxMmZwdEhGYWw3cTNSakJfazlPSGptaFhmUzdLTmFLVVVjMmJ4UF9aQ1FyRU1iUTRtN0EtanBrWk5FN09MS1RTdnU1SE9YTFZqRnJRaExpWWFBbnNEYmF4d1BFd3FRWEJ0TTZTRXFWdkkyQ0xxd3FnZWE3TFhkbXBlQnpaU2JmNVZuWEltSWkzWTViQ184MEdGYVNQMlp0ZXZQVEU4ZllkcHlrVjFfbVg2anBfcXBDbVJB?oc=5",
+     "date": "2026-12-16T12:58:52.000Z",
+     "text": "G20: Lawrow-Fotos sorgen für Empörung – sie lassen tief blicken Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Deine Cousine erfüllt sich in der Elbphilharmonie einen ganz speziellen Wunsch - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2Z5aUwyQV9RUk9XbjY3WFhjNUI0ckdybFdHaDRiTHF1dF9SODkteC05SThQbXpoNFc3RGNzY3MzVzVmX0hvQjVpYnc3UWZZeGExcTlrNHpISk9CYlBObXlWcUpTMWZKRmY2aGZXU2V6enl6bE5NOVhqamZUTXZpaUc2ZVhYTkoyQmpIcUpwQ2xyQnQ4cWd1THFiSVJuN2pJZXNfTmctc1ljUDhwRmlZMkpURGhmQTFOa2FpeWZ2Ykx3TkxJdzdTQzZkOUpjS256dlk5V1NmNkpLUQ?oc=5",
+     "date": "2026-12-15T11:45:00.000Z",
+     "text": "Deine Cousine erfüllt sich in der Elbphilharmonie einen ganz speziellen Wunsch Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "„Nicht zukunftsfähig“? Was sich in Oberstufe und beim Abitur in Hamburg ändert - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVkp2UHRLRDFFenBPeEY5UW52SFJXT0ZCSDJ1ZWt0djctT2hVT3dJNzlCcGc5TnhDZG5aTzN1ZmJKQnNyMTlZLTNCN1dWZFBBZm1IMFhzM3VGRGZEMXdHMzJUdnhDdl9URHpmM01tOE9iSWp6SU9CS3U2OV9PS3pFZ0J2YjVTYmhQc1FqZkxjQUpnUW1LYVlEeER6cXFqbm81d252REZxXzhpNkdqRHBBZjNReWtoTmxXLUNWNEFheWNROVdhMDF3ejNXbzNTZnhaV3JVamJWMEE?oc=5",
+     "date": "2026-12-16T05:05:00.000Z",
+     "text": "„Nicht zukunftsfähig“? Was sich in Oberstufe und beim Abitur in Hamburg ändert Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Tödlicher Unfall in Billstedt: Großvater überfährt Enkel (2) mit Transporter - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXNIRkNjZk1TTUJtNUFPMTV0ckswZkhVa29hUkMweENfTENyaDFld2JKazVjdFprcy1xNnVTWWF5RVcwbWZFRjdsMno4UjN3M1dhZXJWZnJ5YlF1REoxRmpQaV9JdlBsWlp2MVJmWUNJeDNNcXhVYWVlZXhDMEdoSWlzU2RzT3hOV21JcXR1bTZyaGJGV05NOEhzNlctUjlIYndRclRkYWxLNUNFSlBRZ2VXaFkzNm0zZlRxMUZKdUhReXMzZ3dSOE5hcw?oc=5",
+     "date": "2026-12-15T17:55:00.000Z",
+     "text": "Tödlicher Unfall in Billstedt: Großvater überfährt Enkel (2) mit Transporter Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Cornelia Poletto - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1lvQW1xNnZmUWhOUm02ZlhfZU8zbGNuS2lKdksxcnFiWUJlYW8zZ0JJUlMwdGgydktCSHdMbjJxRTFScXNMNDg0aGhvdlNDWWZoSWwwSncxSzBwa1hiN2c2Q2g1ZmJHVklrdGZjdEh2S2thSldMdHgzc01KWUtwekJZOA?oc=5",
+     "date": "2026-12-16T13:03:37.000Z",
+     "text": "Cornelia Poletto Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Bundesweit einmaliger Pflegedienst kämpft ums Überleben: „Für uns tickt die Uhr“ - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNE1YQzhHQ2xuZGFIRE5lNG42eG5SWDIzSVpXWTE2cFpTS1J2R2Z6ZW1iUXlVd2NJdVM1Q3QyS0p5dUFmUWNyYXZvZkw4ZDdsLU0tdUx6TW1iUGduN2ozb2VYRmFBaDhDbHRFcjg3enNFdzJveEFSMTZOaVYxbzlKNEJfUE9xM0MweTdDYlhnWHh1SG42OTltLXA0cmRZXzFIMkdKdXI3QUhwRHo1NmR4N016azVMX1lnSEdnNE1qd29SSmtad1lxWjNLdjJkTEs5UW83YUUxVDZtM3BjY1YyYmlRVHRsOXM?oc=5",
+     "date": "2026-12-16T09:30:00.000Z",
+     "text": "Bundesweit einmaliger Pflegedienst kämpft ums Überleben: „Für uns tickt die Uhr“ Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Experte verkostet Glühwein auf fünf Weihnachtsmärkten in der Hamburger City - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPak1oLXlpUUFwTkZjc1RDTU5sZGhSUFoycC1tRGZmZ04xVFBhUlZNUDlDQmt4WnZ2cGxma0ZuNm92TEl4SXFyYno1X2xFRmRBbWZxeWNrTkVLMnBWb09BM1pXazZ4TXVSaDRWREJmejZVLVRhbUdvY3IyZFhqMUdibXhTRGRuYWZfaEoyaTJjempWR1FYVGZ5aXlwRjdQRUZQdnduRFVwQjV0R0RuR3NzWDBjRTF1OXByejRLMGt4VHAxOUFBZ3FIeUFUMkVSRmNBRUR3eDJIcEZydkdWcmw5MTEzZ1Rxc192WDFj?oc=5",
+     "date": "2026-12-16T10:17:00.000Z",
+     "text": "Experte verkostet Glühwein auf fünf Weihnachtsmärkten in der Hamburger City Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    }
+   ]
   },
   {
    "name": "Hamburger Morgenpost (Google News)",
@@ -89,10 +293,10 @@
      "via": "MOPO"
     },
     {
-     "title": "Fast ein Jahr nach dem Aus: Ex-Boss Kuntz plant Wiedersehen mit dem HSV - MOPO",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2UwQ2hxUGZVdWVwTDdURHdibFRKQWRiODg0YXI2VzhVa0Nwd1FnSGp2OHNDVkNYbl9mUWl3aWs0U2ljYU82azdaaHZRaVFISzlTRnk4Ty0zbk5uOTFvMFNELWNDUlJQSG5rOWdLVEp1VDZhbS1NUlZ0Q3pzWmpSc3ZSNmZ6Y2VxYTFYTDZZWWRfUlZ6YnFyc0RZblRjS1dLUUw2UDZ5SGR3NjNS?oc=5",
-     "date": "2026-12-15T15:20:53.000Z",
-     "text": "Fast ein Jahr nach dem Aus: Ex-Boss Kuntz plant Wiedersehen mit dem HSV MOPO",
+     "title": "„Für einen Traum ist es nie zu spät“: HSV-Ikone Barbarez blickt zurück und nach vorn - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVV80UlZEQUJ4M1RWWkVoQ1RwdVJMbkk4UTBRWEtHalZJOFJPc1dIVVlnVHlLLVNRSFhNemJ0cWQ0cU9BQ1JRUU1jOHctUHd2S0xpQkhjR3ZnOEROQUV6TXBzVTZpVkdQLXoxNnBqNVNfaFdxRmJMN1FMdF9kNnd6VUU5SEZ2bWs4alNKYXA3c0xQQUQ0Rl9pcHllR0dxakFENS1abFRCeWdDc2tmRk9RWFZuS1NseHptNi1VM0F3RQ?oc=5",
+     "date": "2026-12-16T18:58:35.000Z",
+     "text": "„Für einen Traum ist es nie zu spät“: HSV-Ikone Barbarez blickt zurück und nach vorn MOPO",
      "via": "MOPO"
     },
     {
@@ -100,6 +304,13 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQU0xM0VldWhQSXRpdXc4YWswR0VTdWlveGE0eUtDUG9PVTdBNnVKRTk5SmpIdVFueG93YS1HRWN4WEdzNzBfRXdyUjU4TDdkMW1EelY0T0pGRFhEeXJRMDlUT0ptM1ZvdThHc2laZ1ZBZFFWYjJnczRNVTl0X2RQUWhoM3lPSWVOTjJ6YXBhYUpyRExYLU9DR25MaTBqRzBzRWpDb0d6WENadVdqQXhRbw?oc=5",
      "date": "2026-12-15T15:20:53.000Z",
      "text": "„Der Junge will unbedingt!“ Dieser HSV-Profi muss über Weihnachten schuften MOPO",
+     "via": "MOPO"
+    },
+    {
+     "title": "Fast ein Jahr nach dem Aus: Ex-Boss Kuntz plant Wiedersehen mit dem HSV - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2UwQ2hxUGZVdWVwTDdURHdibFRKQWRiODg0YXI2VzhVa0Nwd1FnSGp2OHNDVkNYbl9mUWl3aWs0U2ljYU82azdaaHZRaVFISzlTRnk4Ty0zbk5uOTFvMFNELWNDUlJQSG5rOWdLVEp1VDZhbS1NUlZ0Q3pzWmpSc3ZSNmZ6Y2VxYTFYTDZZWWRfUlZ6YnFyc0RZblRjS1dLUUw2UDZ5SGR3NjNS?oc=5",
+     "date": "2026-12-15T15:20:53.000Z",
+     "text": "Fast ein Jahr nach dem Aus: Ex-Boss Kuntz plant Wiedersehen mit dem HSV MOPO",
      "via": "MOPO"
     },
     {
@@ -166,18 +377,18 @@
      "via": "MOPO"
     },
     {
-     "title": "Ex-HSV-Coach war Trainer: Aufsteiger schockt Premier League! - MOPO",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTW1jdEV2RzE3eGU5VWNZQU5jV3hCUy01VTBsLXhVNVZCYjlDYmVxNnVaYWJfZENxdzdUNTFNVGFiM3VRRkp4WTFxRXRFaVI4dGEzRUxadkhqdHNtSWV1Vjg3RUdQZlRqVTVQektnNDVaRjhQd3REdnVjMG80RFVScGhhNVl5MDhWVUdZZkYxWk9SWkFXWlluWjBMeXU0NERMaHR0MjkzdlBmN3R2b1RMalkta1lha21UUjhuTTdtck9aU1BCQk1r?oc=5",
-     "date": "2026-12-15T09:41:56.000Z",
-     "text": "Ex-HSV-Coach war Trainer: Aufsteiger schockt Premier League! MOPO",
-     "via": "MOPO"
-    },
-    {
      "title": "Überraschung! Mit diesem Profi will der HSV verlängern - HSV24",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelNLLS1BRUZaQTl6NzEtQlQ0U1lESVlHUDlCWnM0bEdrT01MV1lrWnp1X3FKcEVHUG91VkFyQy1jU0NuNFUyd044MnAxTFF0WGtsNGF3N1ZlS2hqdmVsUDlYSVo1bUt1c1l1YnlET0dFRlhuZjM4Wk1EX1Y2WVpUZER4U3I3TU44R3Q1WVo0RjE4RUpBazNrQw?oc=5",
      "date": "2026-12-16T09:49:35.000Z",
      "text": "Überraschung! Mit diesem Profi will der HSV verlängern HSV24",
      "via": "HSV24"
+    },
+    {
+     "title": "Ex-HSV-Coach war Trainer: Aufsteiger schockt Premier League! - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTW1jdEV2RzE3eGU5VWNZQU5jV3hCUy01VTBsLXhVNVZCYjlDYmVxNnVaYWJfZENxdzdUNTFNVGFiM3VRRkp4WTFxRXRFaVI4dGEzRUxadkhqdHNtSWV1Vjg3RUdQZlRqVTVQektnNDVaRjhQd3REdnVjMG80RFVScGhhNVl5MDhWVUdZZkYxWk9SWkFXWlluWjBMeXU0NERMaHR0MjkzdlBmN3R2b1RMalkta1lha21UUjhuTTdtck9aU1BCQk1r?oc=5",
+     "date": "2026-12-15T09:41:56.000Z",
+     "text": "Ex-HSV-Coach war Trainer: Aufsteiger schockt Premier League! MOPO",
+     "via": "MOPO"
     },
     {
      "title": "Damit er endlich fit wird: Harter Winter-Plan für HSV-Profi - HSV24",
@@ -198,6 +409,20 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbVFSTDRJVHZHNTE3MzYtcmo4WUJYZVN5QTZTZzk0UFRENWRiY3psdWlkVXA0azhWRng0V2xKMjNaUGs0cU1PaGRRZ3hVbllpQW1zTVBoSW1jMlZ1TnJTck9McnlJQzVHdXd4bEVSM3Z3al9UWVBpS3Q4ZU9MNXFlV09peE9hamJOaDY1NFdrQS1MZzNtaTZqUw?oc=5",
      "date": "2026-12-16T12:00:18.000Z",
      "text": "Vor Elversberg-Duell: Überraschung um Ex-HSV-Boss Kuntz HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Überraschend! Weltstar outet sich als HSV-Sympathisant - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTU5idlR2VDF0TEU2WnhUYzQ3c05mR3h2OUxSSUV3WTUzdjRBOUk2aXhwcmdCSWw1dzYzay1YbTJ5SU0wTWptNWxZVWpZb2c2WnJaaHQzQXVqYjBuSnZFc192cHhFZUtuWERMX1F6aHZldnFaaU1zMHpRdE5KVEhmUUpWSGNMbDl1ckdYNV9hWHMzQll3Rm15UGxlZWI4VG9P?oc=5",
+     "date": "2026-12-16T15:23:54.000Z",
+     "text": "Überraschend! Weltstar outet sich als HSV-Sympathisant HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Gegen die Bayern: Zuschauer-Bestwert für die HSV-Frauen - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjFxV3pTYUkxRTVYV0t2Y3dKZENqQWlMMWc1YTEzUS02dmppT0o4MzZ6aUJ4bjhpODRNdFFsd3B5YmhYcTE0ZUxEVjBDUlNEb2JLLUpRRmNoSDhPeGZlS3JzeWZDdHB6NHhqbDdDMzRtSklGbWhKQVJoOFg2S2F0NTNzb2w2cXVBaDB4SXFhT0VmeF9LMlJRbQ?oc=5",
+     "date": "2026-12-16T17:37:27.000Z",
+     "text": "Gegen die Bayern: Zuschauer-Bestwert für die HSV-Frauen HSV24",
      "via": "HSV24"
     },
     {
@@ -222,17 +447,10 @@
      "via": "HSV24"
     },
     {
-     "title": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHpNc2hLYm9wZFg4clF1YmRsdjdPN3d4SXVCMGRWdnN0MV9wNDBoZ2tEcWlMM1RqeW1FeHRtRGhlSE9yeGRkWkJFNVBVWG11T3VfOUZLRElHN3VvVmo3TDlJTk1nUHBJX19fbkR1eVdzSnVtMDY1c1VuN1duVzVEWFpWM2pFeFczZk5GOHd2Nk9va3ZZc1BwSUtMX0wyUQ?oc=5",
-     "date": "2026-12-16T14:17:01.000Z",
-     "text": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Mitten in seiner besten Phase: Bittere Kunde für Ex-HSV-Talent - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUVp4a0hnd3FnaWgwMHFJY19nUjZad3lOcjlEZFlxUFBLcXIwOHNKNnNmbW05NFp3alNnT2NhcDFUVjJXMTFYeFpwZlZyMjF5aF93OUZaZElIRTJ6c1Z2U0N2dl9vUDl6NHlka1JLWlczVkdkb29GM09wU2tFdnU4dFVzeHo2eFpYN2wzdDEydWdScFczYUdxaG9iTU0tZExkbUE?oc=5",
-     "date": "2026-12-16T06:33:30.000Z",
-     "text": "Mitten in seiner besten Phase: Bittere Kunde für Ex-HSV-Talent HSV24",
+     "title": "Auf diese Teams treffen U17 und U19 des HSV in der Meisterrunde - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnk4ckJDcy01Tjh6WHpFN09CekJpeUxNd2FiYk9LQTRmb1VfbFphbThRVlczOWdsRmd5eUJCM1gwcl9BSFFWa2p0UkVLRW1jQXVjbkpNOXUwUWRQYkRkcGtfYXJhTFRNMUw2U2FrZmptOTQxY29aeXhxUWRlcm9iMDk0alF5Q0Q3dkdlNmc3UTRHRV9oTVBIWU9BdnBDM3JtQkRr?oc=5",
+     "date": "2026-12-16T18:42:39.000Z",
+     "text": "Auf diese Teams treffen U17 und U19 des HSV in der Meisterrunde HSV24",
      "via": "HSV24"
     },
     {
@@ -240,6 +458,13 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSUhBWWxhX05oUThiN0xCbWhoTUVKNldKTDRlZm9UZ01KSnpMbkxnVS1fRUJMeDFZd1R6ZFpIcVVWRUVZYVRkTS1NdkZwR2xRUFVfZWR0U0twemRsWjc1UXRxeFRiVjlSWVcwN01xOTd2THpNVmNxMEtDX0JlNHBvWFJKMlozUmdNWncwRlRUdW5BNXlJdVVDQkctVzNvaFpz?oc=5",
      "date": "2026-12-15T17:11:12.000Z",
      "text": "Braucht der HSV neue Spieler? So denkt Trainer Polzin darüber HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHpNc2hLYm9wZFg4clF1YmRsdjdPN3d4SXVCMGRWdnN0MV9wNDBoZ2tEcWlMM1RqeW1FeHRtRGhlSE9yeGRkWkJFNVBVWG11T3VfOUZLRElHN3VvVmo3TDlJTk1nUHBJX19fbkR1eVdzSnVtMDY1c1VuN1duVzVEWFpWM2pFeFczZk5GOHd2Nk9va3ZZc1BwSUtMX0wyUQ?oc=5",
+     "date": "2026-12-16T14:17:01.000Z",
+     "text": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent HSV24",
      "via": "HSV24"
     },
     {
@@ -257,13 +482,6 @@
      "via": "HSV24"
     },
     {
-     "title": "Bericht: HSV wirft Auge auf norwegisches Super-Talent - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGdVdGpGeTVUS1NpeW12c0sweXdMZ3BEUUd6aHpacEE1b2RBa2FJSTNsWk9PSWZ6UUxUZXRINE5jWHlQNjcySDlEcHZoNHhsaDJGOGhpczhmYU1yX1RXTlRHbFJNRk56UWxhNHZaT2hKbzg4YXctVDJWeXhoZUlUdlUxbk9nZFFGSTdxYTRiWTdvb3lU?oc=5",
-     "date": "2026-12-15T09:16:02.000Z",
-     "text": "Bericht: HSV wirft Auge auf norwegisches Super-Talent HSV24",
-     "via": "HSV24"
-    },
-    {
      "title": "Es geht um Stange: Olic mit Rat an HSV-Trainer Polzin - HSV24",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUQ3RUtzLWsxazR0bG11TE9seTZqb3pwTjlzYzU1cWZpVzBIQlJROUVRVkRiYld0a1E5Sm1hZEVLcjB0LXlRQllDdlNfX21jaThvVndVcEIzNFJ5LVRKTFhxS0xqZElBdHd0T3FVbWV6VmxPVG5icURhWlUxcXF2Z2Z6WTVwcHhDaE82UG1DNVFmR2Vp?oc=5",
      "date": "2026-12-15T15:58:39.000Z",
@@ -275,20 +493,6 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX21iMHk3ajRRb3k5b0lLa0EzZERKTEVVSnhjRjFZTWhuRFBYbGRyMnprTGhHZ0JIM1JtVGtpN3o3eHRPV18xSzJvQWpjWnZFOHA0RTIyZVc1ZGxsRF9MRDlYcHUtbUt4cmNwLW9semJxRWZaeDFYSU1DbDZRUXpGWUtvdVVnNWlRTmo4eWFibnJIM3FRUkZwbF8za19oY19KeWc?oc=5",
      "date": "2026-12-15T13:44:33.000Z",
      "text": "Ein U21-Kicker glänzt: HSV siegt erstmals in der „Talent Series“ HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "Schlager-Star attackiert Ex-HSV-Profi – darum geht es - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWU1bThwbE5wVDg5T2tRdkFYanlvbEd0STNoMUFCMlVHUllpemVGZGpBXzdtR2cwVW9CR0hKWVgzektTYVhRLU5BM3hDWHFMbk1FMUtWTU0xdXBweVNTbGdiRG1aRk5QSzdldVpjREUxQ1J2ZFZWc3hncVFRTG9QVGpwRFQxX0gwUFo5NzF3dlpZZkE?oc=5",
-     "date": "2026-12-15T19:30:44.000Z",
-     "text": "Schlager-Star attackiert Ex-HSV-Profi – darum geht es HSV24",
-     "via": "HSV24"
-    },
-    {
-     "title": "„Ich mag Hamburg!“: Star-Stürmer outet sich als HSV-Sympathisant - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTU5idlR2VDF0TEU2WnhUYzQ3c05mR3h2OUxSSUV3WTUzdjRBOUk2aXhwcmdCSWw1dzYzay1YbTJ5SU0wTWptNWxZVWpZb2c2WnJaaHQzQXVqYjBuSnZFc192cHhFZUtuWERMX1F6aHZldnFaaU1zMHpRdE5KVEhmUUpWSGNMbDl1ckdYNV9hWHMzQll3Rm15UGxlZWI4VG9P?oc=5",
-     "date": "2026-12-16T15:23:54.000Z",
-     "text": "„Ich mag Hamburg!“: Star-Stürmer outet sich als HSV-Sympathisant HSV24",
      "via": "HSV24"
     }
    ]
@@ -321,7 +525,7 @@
     {
      "title": "Holstein Kiel peilt bei Energie Cottbus vierten Sieg in Folge an",
      "url": "https://www.ndr.de/sport/fussball/holstein-kiel-in-cottbus-alle-energie-fuer-naechsten-sieg,kiel-1050.html",
-     "date": "2026-12-16T16:04:55.000Z",
+     "date": "2026-12-16T18:19:45.000Z",
      "text": "Die Schleswig-Holsteiner wollen am Freitagabend beim Aufsteiger den vierten Zweitliga-Erfolg in Serie feiern und sich weiter von der Abstiegszone absetzen."
     },
     {
@@ -329,6 +533,12 @@
      "url": "https://www.ndr.de/sport/fussball/regionalliga/gehaelter-halbiert-manager-weg-sv-todesfelde-in-finanznot,svtodesfelde-102.html",
      "date": "2026-12-16T08:42:50.000Z",
      "text": "Nachdem Sponsoren ihre Zusagen zurückgezogen haben, steht der Fußball-Regionalligist vor wirtschaftlichen Herausforderungen."
+    },
+    {
+     "title": "Nach Pyro-Vorfall im Holsteinstadion: erste Konsequenzen",
+     "url": "https://www.ndr.de/sport/fussball/nach-pyro-vorfall-im-holsteinstadion-erste-konsequenzen,pyroholsteinkiel-100.html",
+     "date": "2026-12-16T17:13:57.000Z",
+     "text": "Eine Person wurde von einer Feuerwerksrakete getroffen und verletzt. Der Fan-Dachverband macht die Gruppierung \"Rangers\" verantwortlich."
     },
     {
      "title": "Amputierten-Fußball-WM in Mexiko: Mehr als ein sportlicher Wettkampf",
@@ -343,22 +553,10 @@
      "text": "Auf Trainer Christian Titz folgte Sandro Wagner an der Seitenlinie der Niedersachsen - eine Analyse."
     },
     {
-     "title": "FC St. Pauli erkämpft in Unterzahl ein 0:0 in Osnabrück",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/fc-st-pauli-erkaempft-in-unterzahl-ein-remis-in-osnabrueck,hamj-17454.html",
-     "date": "2026-12-14T18:57:25.000Z",
-     "text": "Seit Februar gelang den Kiezkickern kein Auswärtssieg mehr. Gegen Osnabrück spielte das Team 60 Minuten mit einem Mann weniger."
-    },
-    {
      "title": "Platzmangel und lange Wartelisten - Breitensport in Hamburg in Not",
      "url": "https://www.ndr.de/sport/fussball/sportplatz-und-kabinenmangel-hamburger-breitensport-funkt-sos,sportplatzmangel-100.html",
      "date": "2026-12-15T08:28:02.000Z",
      "text": "In Hamburg beklagen viele Vereine zu wenig Trainingszeiten und veraltete Sportinfrastruktur. Darunter leiden besonders Kinder und Jugendliche. Die Stadt weist Kritik zurück."
-    },
-    {
-     "title": "Nach Pyro-Vorfall im Holsteinstadion: erste Konsequenzen",
-     "url": "https://www.ndr.de/sport/fussball/nach-pyro-vorfall-im-holsteinstadion-erste-konsequenzen,pyroholsteinkiel-100.html",
-     "date": "2026-12-16T17:13:57.000Z",
-     "text": "Eine Person wurde von einer Feuerwerksrakete getroffen und verletzt. Der Fan-Dachverband macht die Gruppierung \"Rangers\" verantwortlich."
     },
     {
      "title": "Nach Torwart-Fehlgriff: Hansa Rostock gibt Sieg aus der Hand",
@@ -421,10 +619,10 @@
      "via": "t-online – Hamburg"
     },
     {
-     "title": "HSV-Star im Formtief: Polzin zieht wohl Konsequenzen - 90min.de",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ieFgwLWhVZnBsaVhuZHFQUldXeTJHQXJiN3piVmZNQlkxZUZQSm10YzVXcTNBeXRxSzAyVGlxMUZlMVl1VHZ4VERXQVZITnd0YTJPTGtWZ0F6akFPSUdGU19fUGVIci1yNC1DYUE1QXNzdkpuU1lzN29TcWs?oc=5",
-     "date": "2026-12-15T17:07:12.000Z",
-     "text": "HSV-Star im Formtief: Polzin zieht wohl Konsequenzen 90min.de",
+     "title": "Nach Schalke-Pleite: Polzin-Klartext zu Vuskovic & HSV-Transfers - 90min.de",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLWZlMWMwdm9zZEFiNG5BWFZQQWFVX1FHOVdpR044M2V5OGNQalhrN2lfSXNwcmFGU3BnQ0pTUHBhQ2JtQWpEdzY0NU5IRUlWeE16WGp1T2Y2Rkc3ZUt4MDFvUGJEZkpKYVRobEk3ZmNVanFZSldsTnA3RFZqeG5RSTBwX25QS3U5ekE?oc=5",
+     "date": "2026-12-15T11:37:42.000Z",
+     "text": "Nach Schalke-Pleite: Polzin-Klartext zu Vuskovic & HSV-Transfers 90min.de",
      "via": "90min.de"
     },
     {
@@ -472,7 +670,7 @@
     {
      "title": "Neuer Vertrag trotz Kreuzbandriss: HSV will verletzten Kapitän langfristig halten - t-online – Hamburg",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzAza05wMmZJd2dnZFdIamlOV3I2enJIdTY3UHI3UWVCLW8zeXBrSUV2Q1lDbDJWT0FNOU94eXhtcTdFRVVVenBYMjhkZ1hwWU16Q3UySzVxOWpuNUpFc3hiaC1ZQkZiOTZYdlVtNTNVS1RBRXdnYVdERlZFVW1lY3VYZEdxLW8wS3FTakJONjFUS3NXVXQ1dkR4d1BwbnlXSjZmbkFwRkhGb29OVU1zWEdLRUx4ZlZqVXBhdmI5VjNUZFUyZlYwYlpPOA?oc=5",
-     "date": "2026-12-16T17:57:50.000Z",
+     "date": "2026-12-16T19:26:08.000Z",
      "text": "Neuer Vertrag trotz Kreuzbandriss: HSV will verletzten Kapitän langfristig halten t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
@@ -484,11 +682,11 @@
      "via": "fussballdaten.de"
     },
     {
-     "title": "Überraschung! Mit diesem Profi will der HSV verlängern - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelNLLS1BRUZaQTl6NzEtQlQ0U1lESVlHUDlCWnM0bEdrT01MV1lrWnp1X3FKcEVHUG91VkFyQy1jU0NuNFUyd044MnAxTFF0WGtsNGF3N1ZlS2hqdmVsUDlYSVo1bUt1c1l1YnlET0dFRlhuZjM4Wk1EX1Y2WVpUZER4U3I3TU44R3Q1WVo0RjE4RUpBazNrQw?oc=5",
-     "date": "2026-12-16T09:49:35.000Z",
-     "text": "Überraschung! Mit diesem Profi will der HSV verlängern HSV24",
-     "via": "HSV24"
+     "title": "„Für einen Traum ist es nie zu spät“: HSV-Ikone Barbarez mit besonderem Besuch im Volkspark - MOPO",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXh3dWhrVzVfdWNXUGh3QjNXTE5xVHlsNHpBNjVqWERWdEZjVUZLNjJrejNHVmVncmU1dUVwSnljb3VaaXJoVFBxcXFMdFFOZWRKY1hCa3IxUkxHZzJ5WUFCcE5UV1VVb3ljdVh3TW5ES2M4Rjg1XzY2dVhZb3F4LWdINUhKZmVRakhKdzc0UEdrV1JLRG9EV2ZkM0MxcVhSTE5WeXRDaTdjVXpCeDFJRWhKTUxZWWZRMkpj?oc=5",
+     "date": "2026-12-16T18:58:35.000Z",
+     "text": "„Für einen Traum ist es nie zu spät“: HSV-Ikone Barbarez mit besonderem Besuch im Volkspark MOPO",
+     "via": "MOPO"
     },
     {
      "title": "HSV-Stars im Kreis Pinneberg: 400 Fans stürmen Edeka-Markt für Autogramme - Hamburger Abendblatt",
@@ -503,6 +701,13 @@
      "date": "2026-12-16T14:11:13.000Z",
      "text": "HSV: Orientierungslos durch Hamburg – und Uwe Seeler lassen sie einfach links liegen WELT",
      "via": "WELT"
+    },
+    {
+     "title": "Überraschung! Mit diesem Profi will der HSV verlängern - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelNLLS1BRUZaQTl6NzEtQlQ0U1lESVlHUDlCWnM0bEdrT01MV1lrWnp1X3FKcEVHUG91VkFyQy1jU0NuNFUyd044MnAxTFF0WGtsNGF3N1ZlS2hqdmVsUDlYSVo1bUt1c1l1YnlET0dFRlhuZjM4Wk1EX1Y2WVpUZER4U3I3TU44R3Q1WVo0RjE4RUpBazNrQw?oc=5",
+     "date": "2026-12-16T09:49:35.000Z",
+     "text": "Überraschung! Mit diesem Profi will der HSV verlängern HSV24",
+     "via": "HSV24"
     },
     {
      "title": "HSV: Wie Elversberg zur Zwölf-Millionen-Euro-Überraschung der Hinrunde wurde - Hamburger Abendblatt",
@@ -533,10 +738,10 @@
      "via": "MOPO"
     },
     {
-     "title": "Zugänge im Winter? Der HSV verfolgt zunächst einen anderen Plan - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2oxVkdoYkxDdVRfM0hFc3EtN0wyQmdQaXgwZWw1dWVZa3VqeXJQTTVhcmJTVC1UQkdXRkFkcnZsaEVXWDM4Yy1PYnMzdTJEWnItUko5dVZwb2k5OG5tLW5DaG5oTWxyQmJsRWRieTAySDR1TjVtX0ZZVDN3QS1BWHhoblVwaGdJaWdpWHd6WnBsbkpvMVNGZGw3ZVBBSW8wQm8wVnZwU2JfYUo1S0N4ODJZN0FrdFBnQURLSmVTVQ?oc=5",
-     "date": "2026-12-16T04:30:00.000Z",
-     "text": "Zugänge im Winter? Der HSV verfolgt zunächst einen anderen Plan Hamburger Abendblatt",
+     "title": "Der HSV-Plan im Sturm und wie es mit Otto Stange weitergeht - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeThKSUcwN2Z5aXBFejMyLXQtbnRBcnpmZzVrTXplTllhWkJGc2FTbUd3c3A5MS1UVENJOW1STk9QQ0MtTWpobnliM25XZC1OenZ0clZNSmh3WHdNSmlPbU5KNWRSZzRibFNlWjVyUDdJcmMxeTJvNkFfQXJxMjVVMmFyQ3lvUkFfN212MWo2eW1CRmU2RGhHWG43T3ZTMzR6clpZRTBRV056S2ZESS0yWXFZTGh1LTFM?oc=5",
+     "date": "2026-12-15T04:05:00.000Z",
+     "text": "Der HSV-Plan im Sturm und wie es mit Otto Stange weitergeht Hamburger Abendblatt",
      "via": "Hamburger Abendblatt"
     },
     {
@@ -547,24 +752,24 @@
      "via": "MOPO"
     },
     {
-     "title": "Der HSV-Plan im Sturm und wie es mit Otto Stange weitergeht - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeThKSUcwN2Z5aXBFejMyLXQtbnRBcnpmZzVrTXplTllhWkJGc2FTbUd3c3A5MS1UVENJOW1STk9QQ0MtTWpobnliM25XZC1OenZ0clZNSmh3WHdNSmlPbU5KNWRSZzRibFNlWjVyUDdJcmMxeTJvNkFfQXJxMjVVMmFyQ3lvUkFfN212MWo2eW1CRmU2RGhHWG43T3ZTMzR6clpZRTBRV056S2ZESS0yWXFZTGh1LTFM?oc=5",
-     "date": "2026-12-15T04:05:00.000Z",
-     "text": "Der HSV-Plan im Sturm und wie es mit Otto Stange weitergeht Hamburger Abendblatt",
+     "title": "Überraschend! Weltstar outet sich als HSV-Sympathisant - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTU5idlR2VDF0TEU2WnhUYzQ3c05mR3h2OUxSSUV3WTUzdjRBOUk2aXhwcmdCSWw1dzYzay1YbTJ5SU0wTWptNWxZVWpZb2c2WnJaaHQzQXVqYjBuSnZFc192cHhFZUtuWERMX1F6aHZldnFaaU1zMHpRdE5KVEhmUUpWSGNMbDl1ckdYNV9hWHMzQll3Rm15UGxlZWI4VG9P?oc=5",
+     "date": "2026-12-16T15:23:54.000Z",
+     "text": "Überraschend! Weltstar outet sich als HSV-Sympathisant HSV24",
+     "via": "HSV24"
+    },
+    {
+     "title": "Zugänge im Winter? Der HSV verfolgt zunächst einen anderen Plan - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2oxVkdoYkxDdVRfM0hFc3EtN0wyQmdQaXgwZWw1dWVZa3VqeXJQTTVhcmJTVC1UQkdXRkFkcnZsaEVXWDM4Yy1PYnMzdTJEWnItUko5dVZwb2k5OG5tLW5DaG5oTWxyQmJsRWRieTAySDR1TjVtX0ZZVDN3QS1BWHhoblVwaGdJaWdpWHd6WnBsbkpvMVNGZGw3ZVBBSW8wQm8wVnZwU2JfYUo1S0N4ODJZN0FrdFBnQURLSmVTVQ?oc=5",
+     "date": "2026-12-16T04:30:00.000Z",
+     "text": "Zugänge im Winter? Der HSV verfolgt zunächst einen anderen Plan Hamburger Abendblatt",
      "via": "Hamburger Abendblatt"
     },
     {
-     "title": "Nach Schalke-Pleite: Polzin-Klartext zu Vuskovic & HSV-Transfers - 90min.de",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLWZlMWMwdm9zZEFiNG5BWFZQQWFVX1FHOVdpR044M2V5OGNQalhrN2lfSXNwcmFGU3BnQ0pTUHBhQ2JtQWpEdzY0NU5IRUlWeE16WGp1T2Y2Rkc3ZUt4MDFvUGJEZkpKYVRobEk3ZmNVanFZSldsTnA3RFZqeG5RSTBwX25QS3U5ekE?oc=5",
-     "date": "2026-12-15T11:37:42.000Z",
-     "text": "Nach Schalke-Pleite: Polzin-Klartext zu Vuskovic & HSV-Transfers 90min.de",
-     "via": "90min.de"
-    },
-    {
-     "title": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHpNc2hLYm9wZFg4clF1YmRsdjdPN3d4SXVCMGRWdnN0MV9wNDBoZ2tEcWlMM1RqeW1FeHRtRGhlSE9yeGRkWkJFNVBVWG11T3VfOUZLRElHN3VvVmo3TDlJTk1nUHBJX19fbkR1eVdzSnVtMDY1c1VuN1duVzVEWFpWM2pFeFczZk5GOHd2Nk9va3ZZc1BwSUtMX0wyUQ?oc=5",
-     "date": "2026-12-16T14:17:01.000Z",
-     "text": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent HSV24",
+     "title": "Gegen die Bayern: Zuschauer-Bestwert für die HSV-Frauen - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjFxV3pTYUkxRTVYV0t2Y3dKZENqQWlMMWc1YTEzUS02dmppT0o4MzZ6aUJ4bjhpODRNdFFsd3B5YmhYcTE0ZUxEVjBDUlNEb2JLLUpRRmNoSDhPeGZlS3JzeWZDdHB6NHhqbDdDMzRtSklGbWhKQVJoOFg2S2F0NTNzb2w2cXVBaDB4SXFhT0VmeF9LMlJRbQ?oc=5",
+     "date": "2026-12-16T17:37:27.000Z",
+     "text": "Gegen die Bayern: Zuschauer-Bestwert für die HSV-Frauen HSV24",
      "via": "HSV24"
     },
     {
@@ -575,25 +780,18 @@
      "via": "HSV24"
     },
     {
+     "title": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHpNc2hLYm9wZFg4clF1YmRsdjdPN3d4SXVCMGRWdnN0MV9wNDBoZ2tEcWlMM1RqeW1FeHRtRGhlSE9yeGRkWkJFNVBVWG11T3VfOUZLRElHN3VvVmo3TDlJTk1nUHBJX19fbkR1eVdzSnVtMDY1c1VuN1duVzVEWFpWM2pFeFczZk5GOHd2Nk9va3ZZc1BwSUtMX0wyUQ?oc=5",
+     "date": "2026-12-16T14:17:01.000Z",
+     "text": "HSV-Schreck macht Zukunfts-Ansage bei Bundesliga-Konkurrent HSV24",
+     "via": "HSV24"
+    },
+    {
      "title": "Ex-Hamburger sicher: Diesen Spieler braucht der HSV „definitiv“ - HSV24",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWQ5blRqNkZzNHJ4QXpLRFgwaXJ3a2Uxb0RRS0RFRkE4eWtLSnhYWG53aElDU0RGTGtUSHROSFdDQWJBM0l1cExiSUV2Mlp6cWpUTDhQcWlETkJpbDFKM0YxS3U0VlEzUEc1bzFuUGl3aDZzdS1SOEJCVDJ0eTZ3SENYajhFU2pkeVA2ODhwbklQTmJUakFBYWZYRjBQLTQ?oc=5",
      "date": "2026-12-16T13:03:21.000Z",
      "text": "Ex-Hamburger sicher: Diesen Spieler braucht der HSV „definitiv“ HSV24",
      "via": "HSV24"
-    },
-    {
-     "title": "HSV plant trotz Kreuzbandriss mit Nicolai Remberg - Fussball Europa",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGpaWElOeXVXemlRNk5qa2ZyOUxrLW9BVW5qbnpMMDZsY3VHdGlhZG9aQjM3ZUwtMmxkZUswZnpBTUllN3p6bG4weV9LMHBhOWJVLXhSbE8xYlRRcWRHY3N2UlgxVmtTMmhjb3V6N2FkYWRZUjdReVNDWmYyR2tHM1M1ZWJQemoxX21NNWRHb3BHRkFOdk9sWg?oc=5",
-     "date": "2026-12-16T15:42:01.000Z",
-     "text": "HSV plant trotz Kreuzbandriss mit Nicolai Remberg Fussball Europa",
-     "via": "Fussball Europa"
-    },
-    {
-     "title": "Trotz Kreuzbandriss: Besonderes HSV-Zeichen für seinen Kapitän - 90min.de",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmZDd29JNGtNbXFUaXdZWjkxMTlsSTM0MXlZbnY4eHZfN1dBX3QyLUJYMjM1V2VFdU5uRDdUVVFZdWJadHRBLTNzOTN3TWxmZFFHQUtmSVhEOE1waVp1RHhWYVhIR05OcTNqY2ZoUUNjVEJFZWZuUHozbEZmSVdFeDBMUDR6a09JWmJMOEhub05RaU1LZ1dDWHlHbjVVSm8?oc=5",
-     "date": "2026-12-16T08:48:38.000Z",
-     "text": "Trotz Kreuzbandriss: Besonderes HSV-Zeichen für seinen Kapitän 90min.de",
-     "via": "90min.de"
     }
    ]
   },
@@ -638,13 +836,6 @@
      "via": "NDR.de"
     },
     {
-     "title": "Holstein Kiel: Feuerwerksrakete verletzt Zuschauer, Fangruppierung wird ausgeschlossen - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZF81XzFzai1QblNEV2x5aU5yaGpLRnBMX09nMHJqajlDMVE5UDZMeVp2TFUtSHZHSndKdGNrMUhVYWFQRWJidkVVWXZKd0VFdlhMdmlSUVRuUThYWGJhOG93c3hXZjhCejJ3c0ZpeDVrV1V3aWlZRnFWYXZ4cHJ2bm1rbms0SmxlWHFDMC1pMXJ4WnczVUQ0c3BHSklkMTlYdmtKbi0zeUNtajd4TkhfR01RWEM?oc=5",
-     "date": "2026-12-16T17:13:00.000Z",
-     "text": "Holstein Kiel: Feuerwerksrakete verletzt Zuschauer, Fangruppierung wird ausgeschlossen NDR.de",
-     "via": "NDR.de"
-    },
-    {
      "title": "Amputierten-Fußball-WM in Mexiko: Mehr als ein Kampf um den Titel - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzZfcTJZTkg2bzZRbk5Dbk9kNTJiU1dNM2Rsb2g4WGcyM3YwZkg1UC14VnVXTXp4cnRWQlBOUUtBSlpnVHo3d0ZRdUNyeHppMWRBVWNKT2xxSUVBNVJYMkJDbmQwaWNCcEF1eXcxaGhDWldxTXdCWmpIbXROQUZ1azlOazRzcENsVndsS0pqdlVfN0pPNWZTTHBSZ3VjWDZXNXRManZDUnN5MUpVc2dOVU9weDZ3ZjBybDlDNXpWUndrX0k?oc=5",
      "date": "2026-12-15T14:42:00.000Z",
@@ -656,20 +847,6 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOFNOVmNOeFE5MG1IYlVYbFhCRGczU1ZrU3JmWElfMW1ITjNXbmdONHRySFZub05NcS12c2czRlFmbl90MF9YbzNBRm5UdldBZTBSZUtKQnBGaGZ6ZlNNaUUxbVBqQjM0RjBxZ09aT1RBTm1qdTdWVjZKTU9VSzdsVnZIYkJFcmNVVzh1NWF0X21nR1YxZjhIY2J5SktuV0hQQmRGLTFXWXJjSnFCZTVKYVFPTG9FYnB1M05aOWZVYUpZZXZQ?oc=5",
      "date": "2026-12-15T20:22:19.000Z",
      "text": "Gehälter halbiert, Manager weg - SV Todesfelde in Finanznot NDR.de",
-     "via": "NDR.de"
-    },
-    {
-     "title": "Holstein Kiel peilt bei Energie Cottbus vierten Sieg in Folge an - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmdZUXlXcDIzYmpfSzhPZ05FajNZOW1GVVN0cUUzUnl5YVpybnlBd3AtVl9EcDJrTmdwMGhkNkx1LVluOFU2clNfREVIVHpTcDd5ODlhOWU2VEcwY2oxdURyYjZUcDVvR0VVd3JsSm5McHhIOHU3UU5KUHVENXZiTHhqZlMyRzVsYTZKOUtmdGtKOV9lODZfZ2s0WjJoVUlLbVlTVlBLcXNhUQ?oc=5",
-     "date": "2026-12-16T16:04:45.000Z",
-     "text": "Holstein Kiel peilt bei Energie Cottbus vierten Sieg in Folge an NDR.de",
-     "via": "NDR.de"
-    },
-    {
-     "title": "Selbst gegen die Kellerkinder der 3. Liga fehlt die Konstanz: Warum Hansa Rostock nicht vorankommt - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFNiVkdESnNqM05EUTlYTElsQTROaXZFTHVTT3dTOEFvOTVMekx2XzFZRTVteU5jZG5SVjFKTzBjc21OUVJUb3VLQXBKZXNRVkhfMXlZVzliTWJTREJnNFRvQnRubkIxVXB0UW9JWkoxTHo3T0xVUWN5MmdJSmdhdmRaRUFSOEZGY0ZPdUU3MVpWQQ?oc=5",
-     "date": "2026-12-16T14:54:03.000Z",
-     "text": "Selbst gegen die Kellerkinder der 3. Liga fehlt die Konstanz: Warum Hansa Rostock nicht vorankommt NDR.de",
      "via": "NDR.de"
     },
     {
@@ -703,7 +880,7 @@
     {
      "title": "\"Ganz Kiel will nach Köln\" - THW vor hoher Pokal-Hürde Melsungen - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX200SlAzR0NIU1Rxbl8tSVhoRmk0NWdoTTB0N09ib2FMcFd6T2tqYnlJTDA5bVdhNUdZdlJ4ODRaSW1XdUxiSjFvdFA5eTRyWVNaanhlb1NnOTlyMGVFQWIteWhNS3E5TmpnX0hlZWlkMTVOT0k1RW9vVU92cXlXUjJXc1JJUWVVZFFERkVOekZHM3F0YjRVYzJrZ09SMVROeDQ0eHhoQ0pqdHZnYTl3?oc=5",
-     "date": "2026-12-16T11:39:16.000Z",
+     "date": "2026-12-16T18:15:20.000Z",
      "text": "\"Ganz Kiel will nach Köln\" - THW vor hoher Pokal-Hürde Melsungen NDR.de",
      "via": "NDR.de"
     },
@@ -754,13 +931,6 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWktcDBITUVNcUpxU3djaUtRM0FOTEg1d2FhRktQcFZNbVRQeDdkdk5XTXBaaEpmRzNQblJ1VG5iTWtEWXdEdEFEamM1ZVpCU1JJanhyT2MwMnoycTFMbTdNUGRJMkVOUnBlY1lQc0JmSU90SE1RWWdIdWd2N182djZFanFmY0JjTklHTy1jRWlEclV1enpEUHNxRkEyMWU0TmJaZHo0bHU4OTdxeTZrNjAyZHV0V0tESHc?oc=5",
      "date": "2026-12-15T20:20:16.000Z",
      "text": "Fußball-Regionalliga Nord: Gehälter halbiert, Manager weg - SV Todesfelde in Finanznot sportschau.de",
-     "via": "sportschau.de"
-    },
-    {
-     "title": "Aus für Cupverteidiger - SVG Lüneburg unterliegt Berlin Volleys - sportschau.de",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmxsLW5CU295Rko1cU8yZk55dGgyRUtZYzFEcWJsenoyZ1h4alBtYmJMUW1ReG5rMWNTRlFnNlBVTjQyS1Y3WTJjdTRLc1FnbnNsR1BrRkV5ZXVtVmdGaWsySGZBYkh0UXJjN29ab05ONW5IMDkzaHZtelJqX3p6cEZtZWkzRWFGWlNya05UZkt6SXRjVlJYTzA2RHVBNXQ5N2szM1FLWURkTF9RSUhGenlzVjhYblIzU1pxR3l5WQ?oc=5",
-     "date": "2026-12-15T20:22:04.000Z",
-     "text": "Aus für Cupverteidiger - SVG Lüneburg unterliegt Berlin Volleys sportschau.de",
      "via": "sportschau.de"
     },
     {
@@ -827,17 +997,17 @@
      "via": "SPORT1"
     },
     {
-     "title": "Drei Trainingsrückkehrer bei Schalke vor Kellerduell - SPORT1",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanZBTHFIaEl4SG1CMnE0Q2c1Rlh4ZUlRbFplNnlRd1ZDSVJtUGtCUEh4alEwLTV5ZkRrcXNxWDBIc3VKRm0xQm9UVXhkTGcxYXpaVFIzeHFUd1Ztc2hiYmU2TnBjSzBCMnlGamJEcU1rOEQtSFkxVXg4dGFYZGVBV25tVHcxNG41bGtsd01pZlNLWXczUFlGR09VZlJYMzhHZGlDMVB3?oc=5",
-     "date": "2026-12-15T12:45:00.000Z",
-     "text": "Drei Trainingsrückkehrer bei Schalke vor Kellerduell SPORT1",
-     "via": "SPORT1"
-    },
-    {
      "title": "Kreuzer wird Sportdirektor in Basel - SPORT1",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0wyNDNpTm9zUThSZk02cFVTTlhTWnZqV1JjaTRFR0JtdmlUQmFFNXZqNDh1aWl0QVpTOGVVaHp1RU85a20wcHhPU1FKd2Q4QjhDb0RyQzBqSGUtSmFHUVNCYlhsLVlYYTFKYnZiSEUwR09jS1U4anNkbmJWbXN6enJUaVJ5b0MzUHNpR2phSzQ2TXVu?oc=5",
      "date": "2026-12-15T14:16:00.000Z",
      "text": "Kreuzer wird Sportdirektor in Basel SPORT1",
+     "via": "SPORT1"
+    },
+    {
+     "title": "Drei Trainingsrückkehrer bei Schalke vor Kellerduell - SPORT1",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanZBTHFIaEl4SG1CMnE0Q2c1Rlh4ZUlRbFplNnlRd1ZDSVJtUGtCUEh4alEwLTV5ZkRrcXNxWDBIc3VKRm0xQm9UVXhkTGcxYXpaVFIzeHFUd1Ztc2hiYmU2TnBjSzBCMnlGamJEcU1rOEQtSFkxVXg4dGFYZGVBV25tVHcxNG41bGtsd01pZlNLWXczUFlGR09VZlJYMzhHZGlDMVB3?oc=5",
+     "date": "2026-12-15T12:45:00.000Z",
+     "text": "Drei Trainingsrückkehrer bei Schalke vor Kellerduell SPORT1",
      "via": "SPORT1"
     },
     {
@@ -915,18 +1085,18 @@
      "via": "Hamburger Abendblatt"
     },
     {
-     "title": "Grimm nutzt Abwehrfehler: Hoffenheim demontiert die HSV-Frauen | Highlights Frauen-Bundesliga | Video - Kicker",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmhBQy1PbWxMSXhMbWN6ZHpCVnpfcnBOOWpPWm9ZSG5ha2swekRLdnYyMUVORkFJUkNUWjBqWkE4VUVtMll5UUxBUDFHTjIzSGxMQ0pCMnVoQlA2aHdMODRwUWp6aDExaWk3MkRuQS1SbWU1SzVRV2lORVVDdzA2UmtUQU96NDFxem8zbEl0d1FhZHdrR0RpY0dDRGNsdw?oc=5",
-     "date": "2026-12-12T15:44:11.000Z",
-     "text": "Grimm nutzt Abwehrfehler: Hoffenheim demontiert die HSV-Frauen | Highlights Frauen-Bundesliga | Video Kicker",
-     "via": "Kicker"
-    },
-    {
      "title": "In der Fremde geht nix - HSV-Frauen verlieren bei TSG Hoffenheim - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEFRSWJKVlVBMHJMT2FldzNDOXJrUFlYWXF3cWxwekRsaS0wZGlqdVV3T3FwWDR6LWdrX3ppZ2QtTEpiLUFZQTVjVXhNRFhSYlJnX1c3OHRFdzB0V0c1RGJwTm1RZ01ZSk04Rzd3V3JmaERvZFBiY1lPT0FkVEhCdUVreHV3WGUzQmhfcUhwejdlelZUQlRqZXc0d0VfbXV4a3JVS25ZUTBnMzZ4UlNFcVpZWTNYZ1U?oc=5",
      "date": "2026-12-12T16:47:00.000Z",
      "text": "In der Fremde geht nix - HSV-Frauen verlieren bei TSG Hoffenheim NDR.de",
      "via": "NDR.de"
+    },
+    {
+     "title": "Grimm nutzt Abwehrfehler: Hoffenheim demontiert die HSV-Frauen | Highlights Frauen-Bundesliga | Video - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmhBQy1PbWxMSXhMbWN6ZHpCVnpfcnBOOWpPWm9ZSG5ha2swekRLdnYyMUVORkFJUkNUWjBqWkE4VUVtMll5UUxBUDFHTjIzSGxMQ0pCMnVoQlA2aHdMODRwUWp6aDExaWk3MkRuQS1SbWU1SzVRV2lORVVDdzA2UmtUQU96NDFxem8zbEl0d1FhZHdrR0RpY0dDRGNsdw?oc=5",
+     "date": "2026-12-12T15:44:11.000Z",
+     "text": "Grimm nutzt Abwehrfehler: Hoffenheim demontiert die HSV-Frauen | Highlights Frauen-Bundesliga | Video Kicker",
+     "via": "Kicker"
     },
     {
      "title": "HSV-Frauen atmen auf: Zwei Hilfen, zwei Geburtstagskinder, zwei Punkte - Rhein-Zeitung",
@@ -964,18 +1134,18 @@
      "via": "NDR.de"
     },
     {
-     "title": "Üble Klatsche! HSV-Frauen gehen in Hoffenheim unter - HSV24",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREoxa25JSVFNMV9FbkVEeWZOZXlENGp6Zk1XTFpiLS1jNmgwWFNQTHl5cExYM0RzUF9DeWxWRTNGazlXSVNvZ2ZpRnluY2toQkJxRDFhQVBvOEdkYklPUUp2RnZSM1RZbC1RbFJ6WmdmYVJfX2dUQ19lendEVDFDYTdCY1o3WkJfT1hqeTYxOS1MM0k?oc=5",
-     "date": "2026-12-12T15:53:50.000Z",
-     "text": "Üble Klatsche! HSV-Frauen gehen in Hoffenheim unter HSV24",
-     "via": "HSV24"
-    },
-    {
      "title": "HSV-Frauen im Transfer-Check: Wer ist ein Volltreffer, wer hat noch nicht überzeugt? - MOPO",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnB6YVk5VzF5Zm1tQzNTUTRBRG1QX3c4ZjVHODlXeUJFdktmNXlYVTdxbzJ0Yk05QkR0alJ5S3IxLWZoZlRXbVU4QjBhZFZEUUNZajVWaXBrdEhrZHBhTDA3cHdiVmhmQW1oSEFqVGlIcjlXWlkyS0x4Z092M1piUzhHOHo3ejQ5bnd0NmYtWG9VLS1NQTNKZ2V0TmlkV0ZSTjFzNWd3RmtSbDktWjc4eFBWZmJiVTFsM2RqUw?oc=5",
      "date": "2026-12-12T08:46:51.000Z",
      "text": "HSV-Frauen im Transfer-Check: Wer ist ein Volltreffer, wer hat noch nicht überzeugt? MOPO",
      "via": "MOPO"
+    },
+    {
+     "title": "Üble Klatsche! HSV-Frauen gehen in Hoffenheim unter - HSV24",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREoxa25JSVFNMV9FbkVEeWZOZXlENGp6Zk1XTFpiLS1jNmgwWFNQTHl5cExYM0RzUF9DeWxWRTNGazlXSVNvZ2ZpRnluY2toQkJxRDFhQVBvOEdkYklPUUp2RnZSM1RZbC1RbFJ6WmdmYVJfX2dUQ19lendEVDFDYTdCY1o3WkJfT1hqeTYxOS1MM0k?oc=5",
+     "date": "2026-12-12T15:53:50.000Z",
+     "text": "Üble Klatsche! HSV-Frauen gehen in Hoffenheim unter HSV24",
+     "via": "HSV24"
     },
     {
      "title": "Gegen HSV II: SVDA verschenkt die Winter-Tabellenführung - kicker",
