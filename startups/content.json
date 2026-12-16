@@ -1,64 +1,79 @@
 {
-  "date": "2026-12-15",
-  "intro": "Zwei große Finanzierungsrunden bestimmen den Tag: ClickHouse und Monzo holen je 500 Millionen. In Deutschland meldet die Szene eine Übernahme und eine 150-Millionen-Runde.",
+  "date": "2026-12-16",
+  "intro": "Ruhiger Tag in der Startup-Szene: Goodfire holt viel Geld für KI-Sicherheit, ein Bootstrapper aus Schwäbisch Hall überspringt die 100-Millionen-Marke, und Gründer können noch bis Jahresende Fördergeld beantragen.",
   "top": [
     {
-      "title": "ClickHouse sammelt 500 Millionen Dollar ein",
-      "text": "Das Datenbank-Startup ClickHouse wird nach einer neuen Runde mit 25 Milliarden Dollar bewertet. Goldman Sachs ist als Geldgeber dabei. Vor etwa einem Jahr lag die Bewertung noch bei 15 Milliarden. ClickHouse baut Datenbanken für KI-Agenten, also für Programme, die selbstständig Aufgaben erledigen.",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "title": "Goodfire sammelt 200 Millionen Dollar für KI-Verständnis ein",
+      "text": "Das US-Startup Goodfire, 2024 gegründet, erforscht, wie KI-Modelle intern funktionieren, und kann sie dadurch besser kontrollieren. Es gehört zu den Prüfern, die OpenAI gerade beauftragt hat. Die neue Runde über 200 Millionen Dollar bewertet die Firma mit 2,1 Milliarden Dollar. Das zeigt: Investoren zahlen viel für Sicherheit und Prüfung von KI.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "source": "TechCrunch Startups",
       "category": "Finanzierungen"
     },
     {
-      "title": "Monzo holt 500 Millionen Dollar bei 9,4 Milliarden Bewertung",
-      "text": "Die britische Digitalbank Monzo hat eine Finanzierungsrunde über 500 Millionen Dollar abgeschlossen. Die Bewertung liegt damit bei 9,4 Milliarden Dollar. Das zeigt, dass für etablierte Fintechs weiter viel Kapital zur Verfügung steht.",
-      "url": "https://sifted.eu/articles/monzo-funding-round-500/",
-      "source": "Sifted",
-      "category": "Finanzierungen"
+      "title": "Solakon wächst ohne Investoren auf über 100 Millionen Umsatz",
+      "text": "Das Startup aus Schwäbisch Hall ist in vier Jahren von 400.000 Euro auf mehr als 100 Millionen Umsatz gewachsen, ganz ohne externes Kapital. Im Interview erklärt die Firma ihren Weg. Ein Beispiel dafür, dass schnelles Wachstum auch ohne Risikokapital möglich ist.",
+      "url": "https://www.deutsche-startups.de/2026/12/15/ohne-investoren-auf-100-millionen-umsatz/",
+      "source": "deutsche-startups.de",
+      "category": "Gründungen & Produkte"
     },
     {
-      "title": "Österreichische Post übernimmt Seven Senders",
-      "text": "Laut dem Startup-Ticker von deutsche-startups.de kauft die Österreichische Post den Logistik-Anbieter Seven Senders. Ebenfalls im Ticker: Auterion sammelt 150 Millionen ein, und Black Forest Labs wandelt sich vom KI-Bildgenerator zum Roboterbauer. Details zu Preisen nennt der Teaser nicht.",
-      "url": "https://www.deutsche-startups.de/2026/12/14/pitch-it-zabr-black-forest-labs-hv-capital-earlybird-amnis-seven-senders/",
-      "source": "deutsche-startups.de",
-      "category": "Exits & Übernahmen"
+      "title": "Fördergeld für Startups: Was jetzt noch 2026 zu beantragen ist",
+      "text": "Gründerszene erklärt, welche Förderungen sich vor Jahresende lohnen. Bei der Forschungszulage, einer staatlichen Zulage für Forschung und Entwicklung, sind für das Jahr 2022 bis zu eine Million Euro möglich. Wer sich jetzt kümmert, kann noch Geld mitnehmen.",
+      "url": "https://www.businessinsider.de/gruenderszene/foerdergeld-fuer-startups-was-ihr-2026-noch-beantragen-und-angehen-koennt/fb7j31t/",
+      "source": "Gründerszene",
+      "category": "Förderung & Politik",
+      "tipp": "Gründer sollten prüfen, ob für ihr Unternehmen die Forschungszulage infrage kommt, und Anträge frühzeitig vorbereiten."
     }
   ],
   "entries": [
     {
-      "title": "Ledger-Veteranen gründen Cybersecurity-Startup mit 8 Millionen Dollar",
-      "summary": "Ehemalige Ledger-Mitarbeiter haben für ihr neues Sicherheits-Startup eine Runde von 8 Millionen Dollar eingesammelt.",
-      "url": "https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/",
-      "source": "Sifted",
+      "title": "Freebuff sammelt 15 Millionen Dollar ein",
+      "summary": "Das von Y Combinator unterstützte Startup setzt darauf, kostenlose KI-Werkzeuge über Werbung zu bezahlen. Es hat nach eigenen Angaben eine Million Nutzer und 7,5 Millionen Dollar Jahresumsatz.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch Startups",
       "category": "Finanzierungen"
     },
     {
-      "title": "Kara kühlt KI-Chips mit im Labor gezüchteten Diamanten",
-      "summary": "Das Startup erhält 8,2 Millionen Dollar. Die Kühlung von KI-Chips gilt als teurer Engpass der Branche.",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "source": "TechCrunch Startups",
-      "category": "Deep Tech & Forschung"
-    },
-    {
-      "title": "Fünf neue Startups: Healura, Caltrix, fintavo, AEDIL, CoSwap",
-      "summary": "Deutsche-startups.de stellt frisch gegründete Unternehmen vor.",
-      "url": "https://www.deutsche-startups.de/2026/12/14/5-neue-startups-healura-caltrix-fintavo-aedil-coswap/",
+      "title": "Fünf neue Startups: Elevatry, findar, Pakera, Minerva Carbon, ORGAZEE",
+      "summary": "deutsche-startups.de stellt fünf frische Neugründungen vor.",
+      "url": "https://www.deutsche-startups.de/2026/12/15/5-neue-startups-elevatry-findar-pakera-minerva-carbon-orgazee/",
       "source": "deutsche-startups.de",
       "category": "Gründungen & Produkte"
     },
     {
-      "title": "„Die Höhle der Löwen“: Weihnachts-Special mit fünf Startups",
-      "summary": "BRATmet, esavea, Fellbox, Krimi Games und Baetter treten heute vor die Löwen.",
-      "url": "https://www.deutsche-startups.de/2026/12/14/bratmet-esavea-fellbox-krimi-games-baetter-treten-beim-weihnachts-special-vor-die-loewen/",
+      "title": "Lukas Podolski startet Venture Studio Kagami Studios",
+      "summary": "Im Startup-Ticker geht es außerdem um Dash0 und eine Einschätzung zum Risikokapital: Software müsse liefern, Deep Tech dürfe träumen.",
+      "url": "https://www.deutsche-startups.de/2026/12/15/dash0-venture-capital-lukas-podolski-kagami-studios-inovexus/",
       "source": "deutsche-startups.de",
       "category": "Gründungen & Produkte"
     },
     {
-      "title": "KI-Investor: Wenn jeder Software bauen kann, zählen Beziehungen",
-      "summary": "Fabian Westerheide erklärt, dass bei billiger, schneller Produktentwicklung Vertrauen und Kundenzugang wichtiger werden.",
-      "url": "https://www.deutsche-startups.de/2026/12/14/wenn-jeder-mit-ki-software-bauen-kann-zaehlt-wen-du-kennst/",
-      "source": "deutsche-startups.de",
+      "title": "Start-up klagt gegen Gaskraftwerke von Ministerin Reiche",
+      "summary": "Laut WELT geht ein Startup rechtlich gegen die Gaskraftwerkspläne der Wirtschaftsministerin vor. Weitere Details waren im Teaser nicht zu sehen.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXFTQnFBbWRKYmVWeGgxMkk1d21jY2NETXNqanZ4X2w2cFR0dFRXVFlyRzBRRk9lWkMzZW9TUUZ1Q2NXMzFXV29Eank4N1o5cHBuZmZtODNTSjBkVmJWaHpBcXBKNlZ4SWdJVmI5UWZSU3dkaXV6WFFXbnFHMTlfVzgzaFlDUlB0NkVSUXc5dThDRk1EUDdDY080WEx5eGRocjUtbGxDS2hEZzl6TlVyeHNma1ZCVUJfeHBtY1BVejBiVXdKd1FRZXc0Z3FrQQ?oc=5",
+      "source": "WELT",
+      "category": "Förderung & Politik"
+    },
+    {
+      "title": "Wie europäische KI-Startups über Souveränität denken",
+      "summary": "Sifted beschreibt, wie sich Europas KI-Gründer auf Effizienz statt Größe verlegen und was digitale Souveränität für sie heißt.",
+      "url": "https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/",
+      "source": "Sifted",
       "category": "Europa & Welt"
+    },
+    {
+      "title": "Was bedeutet der digitale Euro für Fintechs?",
+      "summary": "Sifted ordnet ein, welche Folgen der digitale Euro für Finanz-Startups haben könnte.",
+      "url": "https://sifted.eu/articles/what-does-the-digital-euro-mean-for-fintech/",
+      "source": "Sifted",
+      "category": "Europa & Welt"
+    },
+    {
+      "title": "Berliner Gründer von Ontora kommen zu Y Combinator",
+      "summary": "Das Team bekam trotz 40 Grad Fieber und kurzer Vorbereitung einen Platz im Batch 2026 des Förderprogramms Y Combinator.",
+      "url": "https://www.businessinsider.de/gruenderszene/40-grad-fieber-im-yc-interview-trotzdem-bekam-ontora-den-platz-im-batch-2026/767xeb5/",
+      "source": "Gründerszene",
+      "category": "Gründungen & Produkte"
     }
   ]
 }
