@@ -1,10 +1,11 @@
 {
- "fetched": "2026-12-17T05:22:51.610Z",
+ "fetched": "2026-12-17T05:25:08.179Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
@@ -34,18 +35,18 @@
      "via": "Hamburger Abendblatt"
     },
     {
-     "title": "Grundsteuer in Sundern: Wer mehr zahlen würde – und wer weniger - Westfalenpost",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlBnRWJaNmJMeGg4MFQ4YnhWekc1N3JyNjBoNnJmdWdoUy1uU3M5TUhyV2w2SXVuSkp2QnJROUNxUlNnb3RiV09MMXo0Y3JQQnRhdWttQy1rOUVnMVJDUkljOGhKcDZtbGwxaXM2dW5Jdlh0Q2NETm5FcVVXRU5mV2ZnaWVkUlFGTXE4LWl2b052aTdxMXczUEtoUk9sY1B6Wm0wbFAtNzl4bjJ2OGgtYzZJRXMwN1FIYlE?oc=5",
-     "date": "2026-12-16T14:40:43.000Z",
-     "text": "Grundsteuer in Sundern: Wer mehr zahlen würde – und wer weniger Westfalenpost",
-     "via": "Westfalenpost"
-    },
-    {
      "title": "Aachener Haushaltsentwurf für 2027 steht – aber nur mit Steuererhöhungen - Aachener Zeitung",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMnJ2WmhBQ1lJVnc5MkZ0TTVJSkJucGhlNUFtQnFMWWNEVnlHNzRtek5QOTZNU2l2U29KUlZtMWRXdmEzLVF3OS1ib1NtcFhZcUVHbWJlTlR0cEFqUGd4eFpNdll5WHV2YkFVUnBzUnVwVXRXNkE5NnpzZ0ZDQmo0NjdhQ1ozMWotUjFMTEdCLXhnZWZtbGVHNXg5Q0l5LVNqcm1hWUxERHNKaUJReFo3Qy1oZGZIXzNqdjh5RWViN1JxWUkzejNacTlyMEZUYW9CTUt2T29RdlhUMUlSd0ZFWVV3?oc=5",
      "date": "2026-12-17T00:30:00.000Z",
      "text": "Aachener Haushaltsentwurf für 2027 steht – aber nur mit Steuererhöhungen Aachener Zeitung",
      "via": "Aachener Zeitung"
+    },
+    {
+     "title": "Grundsteuer in Sundern: Wer mehr zahlen würde – und wer weniger - Westfalenpost",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlBnRWJaNmJMeGg4MFQ4YnhWekc1N3JyNjBoNnJmdWdoUy1uU3M5TUhyV2w2SXVuSkp2QnJROUNxUlNnb3RiV09MMXo0Y3JQQnRhdWttQy1rOUVnMVJDUkljOGhKcDZtbGwxaXM2dW5Jdlh0Q2NETm5FcVVXRU5mV2ZnaWVkUlFGTXE4LWl2b052aTdxMXczUEtoUk9sY1B6Wm0wbFAtNzl4bjJ2OGgtYzZJRXMwN1FIYlE?oc=5",
+     "date": "2026-12-16T14:40:43.000Z",
+     "text": "Grundsteuer in Sundern: Wer mehr zahlen würde – und wer weniger Westfalenpost",
+     "via": "Westfalenpost"
     },
     {
      "title": "Auf Antrag der Bürger: Gemeinde Irschenberg senkt die Grundsteuer - Merkur.de",
@@ -55,18 +56,18 @@
      "via": "Merkur.de"
     },
     {
-     "title": "Kommunale Finanzen: So stark soll die Grundsteuer B in Bornheim steigen - General-Anzeiger Bonn",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzVROWRReVVmNEpXSXZxNWNoT05Gb0Y1OUV3cl9HOE4tM0pLV09HdVRnS0haVHFRTnVMSEpmUE1CWVJUQnNyakRCOGljR21FTUpPY256cnRLbjB0MWI0eklWQ3I3a29XdzVFUUluVDh3NEJncDRTc3lJc0dDNmZhZnNtWlVEdGdOVENZTUlJaldCUVI5cldLc1dHUXJqV0dDTGJFR09HOGk0RzN3RG1yM0NNcWtPejRZemlQcnh3bVZMTWRqal9R?oc=5",
-     "date": "2026-12-16T06:00:00.000Z",
-     "text": "Kommunale Finanzen: So stark soll die Grundsteuer B in Bornheim steigen General-Anzeiger Bonn",
-     "via": "General-Anzeiger Bonn"
-    },
-    {
      "title": "Lüdenscheid: OVG vertagt Grundsteuer-Frage – Wohnen bleibt teuer - come-on.de",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05HdEZrRUVOQWhlUnlEZzZKWmR2MXdYVUo1RHBuODdKeE1oQ0haOWQ5S2RPamZFWlNLa3B1ckxKSEItR3BncGVtR1FNcS1yMThhUmd2dGN1UnpKNTV0RThIYXFYSERlZTI2Rmw0RFRQMTJqcTNKeXBTRXdnQ2NMNzl3LWtGa01JUl9EampnN19KQjlOVEg2bW0wWWljc2lidjVIaF9IaHNtYTR1Z1N5SDhn?oc=5",
      "date": "2026-12-16T14:00:00.000Z",
      "text": "Lüdenscheid: OVG vertagt Grundsteuer-Frage – Wohnen bleibt teuer come-on.de",
      "via": "come-on.de"
+    },
+    {
+     "title": "Kommunale Finanzen: So stark soll die Grundsteuer B in Bornheim steigen - General-Anzeiger Bonn",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzVROWRReVVmNEpXSXZxNWNoT05Gb0Y1OUV3cl9HOE4tM0pLV09HdVRnS0haVHFRTnVMSEpmUE1CWVJUQnNyakRCOGljR21FTUpPY256cnRLbjB0MWI0eklWQ3I3a29XdzVFUUluVDh3NEJncDRTc3lJc0dDNmZhZnNtWlVEdGdOVENZTUlJaldCUVI5cldLc1dHUXJqV0dDTGJFR09HOGk0RzN3RG1yM0NNcWtPejRZemlQcnh3bVZMTWRqal9R?oc=5",
+     "date": "2026-12-16T06:00:00.000Z",
+     "text": "Kommunale Finanzen: So stark soll die Grundsteuer B in Bornheim steigen General-Anzeiger Bonn",
+     "via": "General-Anzeiger Bonn"
     },
     {
      "title": "Einführung der Grundsteuer C: Die Steuer mit erhobenem Zeigefinger - swp.de",
