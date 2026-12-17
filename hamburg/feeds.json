@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-17T05:19:37.851Z",
+ "fetched": "2026-12-17T05:22:14.123Z",
  "hours": 48,
  "sources": [
   {
    "name": "NDR Hamburg",
    "ok": true,
    "items": [
+    {
+     "title": "Hamburgische Bürgerschaft beschließt Rekordhaushalt",
+     "url": "https://www.ndr.de/nachrichten/hamburg/hamburgische-buergerschaft-beschliesst-rekordhaushalt,buergerschaft-226.html",
+     "date": "2026-12-17T05:18:42.000Z",
+     "text": "Der größte Doppelhaushalt in Hamburgs Geschichte ist verabschiedet. Die Stadt kann in den kommenden beiden Jahren knapp 50 Milliarden Euro ausgeben."
+    },
     {
      "title": "Abitur in Hamburg: Schulleiter wehren sich gegen Reformpläne",
      "url": "https://www.ndr.de/nachrichten/hamburg/abitur-in-hamburg-schulleiter-wehren-sich-gegen-reformplaene,abitur-196.html",
@@ -17,12 +23,6 @@
      "url": "https://www.ndr.de/nachrichten/hamburg/untersuchungsausschuss-zu-grossprojekten-vertagt-sich-aufs-naechste-jahr,pua-112.html",
      "date": "2026-12-16T18:13:00.000Z",
      "text": "Der Parlamentarische Untersuchungsausschuss zur Aufklärung der Kostenexplosion auf zwei Hamburger Baustellen ist am Mittwoch erstmals zusammengekommen."
-    },
-    {
-     "title": "Mehr Geld für Hamburgs Kulturetat - Opposition dennoch unzufrieden",
-     "url": "https://www.ndr.de/nachrichten/hamburg/mehr-geld-fuer-hamburgs-kulturetat-opposition-dennoch-unzufrieden,buergerschaft-222.html",
-     "date": "2026-12-16T19:44:00.000Z",
-     "text": "Am letzten Tag der Haushaltsberatungen in der Hamburgischen Bürgerschaft stand neben dem Kultur- auch der Wissenschaftsetat auf der Tagesordnung."
     },
     {
      "title": "Kinder sexuell missbraucht: Fußballtrainer muss elf Jahre ins Gefängnis",
@@ -199,6 +199,12 @@
      "text": "Die 55-Jährige aus Hoheluft wollte Spielzeug auf einer Kleinanzeigen-Plattform verkaufen und erlebte eine nervenaufreibende Odyssee."
     },
     {
+     "title": "Familie in Hamburg sucht nach Hausbrand verzweifelt eine dauerhafte Unterkunft",
+     "url": "https://www.abendblatt.de/hamburg/von-mensch-zu-mensch/article413856583/familie-in-hamburg-sucht-nach-hausbrand-verzweifelt-eine-dauerhafte-unterkunft.html",
+     "date": "2026-12-17T05:15:00.000Z",
+     "text": "Die Mutter und ihre vier Kinder verloren fast ihren gesamten Besitz. Nun sollen sie auch ihre zweite Notunterkunft wieder verlassen."
+    },
+    {
      "title": "Nach 15 Jahren Ungewissheit: Ein „Hoffnungsort“ kann seine Zukunft planen",
      "url": "https://www.abendblatt.de/hamburg/harburg/article413947447/nach-15-jahren-ungewissheit-ein-hoffnungsort-kann-seine-zukunft-planen.html",
      "date": "2026-12-17T05:10:00.000Z",
@@ -365,12 +371,6 @@
      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413908684/airbus-otto-haspa-edeka-und-co-wer-in-hamburg-das-hoechste-gehalt-zahlt-1.html",
      "date": "2026-12-16T14:25:00.000Z",
      "text": "Ein neues Firmenranking zeigt: In der Hansestadt verdient man gut, aber nicht überall. Die Unterschiede sind riesig."
-    },
-    {
-     "title": "Kinder im Wohnwagen missbraucht: Hamburger Fußballtrainer muss lange in Haft",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413964887/kinder-im-wohnwagen-missbraucht-hamburger-fussballtrainer-muss-lange-in-haft.html",
-     "date": "2026-12-16T14:13:00.000Z",
-     "text": "Sie sei „nicht zufrieden“ mit dem Urteil, sagt eine Mutter. Der Pädophile schlug ihren Sohn 187-mal mit einer Bürste, bevor er sich an ihm verging."
     }
    ]
   },
@@ -622,13 +622,6 @@
      "via": "Hamburger Abendblatt"
     },
     {
-     "title": "Zinnwerke in Hamburg bleiben: Die Zukunft hat Zinn! - taz.de",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R08wclJlTkY2NWxhLW5zQzNPaDlwLWhqSzJjejA3SzRDdlVSckJyLUkzNURRZE1VUmMyUzFjRlV1ZUNVZThIRUltR1V5OGt5MFNlQXZ6aXJZazVHOHpTbGI4OA?oc=5",
-     "date": "2026-12-16T16:55:06.000Z",
-     "text": "Zinnwerke in Hamburg bleiben: Die Zukunft hat Zinn! taz.de",
-     "via": "taz.de"
-    },
-    {
      "title": "Senat stellt Elternbeiträge in der Kindertagesbetreuung sozial gerechter auf - Hamburg.de",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQU9wV29JYmJraU8wOER6R2M4YVdhZDMxOW9MbXcyTWpjdlBDTnhfd2w2bVg2ZEdNT053OGhaUlBZUlpmSDliY0pqT0JjbllkZVJFT3pXNzhUWGwweWFuUjJjb0Y1Q3pjTElwVVJHRWJ6a3piS3hGSmFGbmctNTZwck5fVVdtNlRHS1NwcXUxaXg4ekpRczd6SzNoUUF1LXJVbTBGcWYya19IUGtlbS00Q0xkQ1ktbVVRVWRKZnBBZ1RndHZJSHl3WGVuZUFRaHMyNmNWcExtYUNWbEhNNFNoRGJFVDM0eU1CQUFyRHhpOHkyTTVDRV9DMEVqelYzZUdFTGlWakptOTNOWjdfZGVr?oc=5",
      "date": "2026-12-16T08:04:49.000Z",
@@ -640,13 +633,6 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSmxiTXQwcEswS2EwRHMwLXItVmIyQmlTdGJuSTM0Q0Z3RFJHcTljX1lWanpWeV9zdTd1Vm5od2R2WHlDVXQ0ejNvZUNYTUY2dDYxb2hJUk85RmJGV1lBSmh1aTY2d1RoZzU3aVQtR3ZqbGY4eVNoNE1YNGtPWm5zenVScllWdVpDQ3ZUdVRwUjlSQ3JEenpDcmdvQ1ZkVlNULTVkcmw1Vk0xeWVxUlI3b21ScGRYYWxBRm40bjZ0Z0lUQ29TbWc?oc=5",
      "date": "2026-12-16T16:35:37.000Z",
      "text": "Mehr Geld für Hamburgs Kulturetat - Opposition dennoch unzufrieden NDR.de",
-     "via": "NDR.de"
-    },
-    {
-     "title": "Kostenexplosion bei ZRE und Vera II: Bürgerschaft setzt Ausschuss ein - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTnBweGpfYnRoRmpINkk2UlA3TTQ3c3podUhaQVZmaENWNVRmNS1aN0ZobXctTVczWG1wVTZEckdubHRBTEtqa2htcFhDdzRrZWVIYnZBMC1HXzFYeVNEWHVERGNrOU9kd1FQWHBTdTBHcVZxbEFQbHZaaU53UXdrTmtyUFlRU2t6eFFBSmpzZ2N5OGZyYWM2ZjNSQ2xRSEhaNFRnNllWWjg5WjRhaWFSWE5BS2ZpQQ?oc=5",
-     "date": "2026-12-15T05:22:00.000Z",
-     "text": "Kostenexplosion bei ZRE und Vera II: Bürgerschaft setzt Ausschuss ein NDR.de",
      "via": "NDR.de"
     },
     {
@@ -669,6 +655,13 @@
      "date": "2026-12-16T12:11:10.000Z",
      "text": "Erste Grundstücke auf dem Grasbrook werden vermarktet NDR.de",
      "via": "NDR.de"
+    },
+    {
+     "title": "Zinnwerke in Hamburg bleiben: Die Zukunft hat Zinn! - taz.de",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R08wclJlTkY2NWxhLW5zQzNPaDlwLWhqSzJjejA3SzRDdlVSckJyLUkzNURRZE1VUmMyUzFjRlV1ZUNVZThIRUltR1V5OGt5MFNlQXZ6aXJZazVHOHpTbGI4OA?oc=5",
+     "date": "2026-12-16T16:55:06.000Z",
+     "text": "Zinnwerke in Hamburg bleiben: Die Zukunft hat Zinn! taz.de",
+     "via": "taz.de"
     },
     {
      "title": "Hamburg Journal - Bürgerschaft diskutiert Bildungsgerechtigkeit - hier anschauen - ARD Mediathek",
@@ -734,13 +727,6 @@
      "via": "WELT"
     },
     {
-     "title": "Tanker mit 56-Millionen-Euro-Ladung in Hamburg – Recherche wirft Fragen zu Russland-Sanktionen auf - Frankfurter Rundschau",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORElITHJ3dTVOYkk3N1dTTTNEa2xOQ0Y1NF9JdThuakxsdGJMMDA4RUxYX3lBUUpXekVPODh5UG5wdWdEWEhUaVhNcDJVN3VYWmZJZUY0eF96QV9ibkZ2d2pheFZBdmNPSjk3Znk2WFdxbEpuNDQxdzBsczJ5blZ3UlFqaVNsMk9MN0R5TFFrN0otY0xtSG5leDBKOGdvNzhEN0E?oc=5",
-     "date": "2026-12-15T14:25:32.000Z",
-     "text": "Tanker mit 56-Millionen-Euro-Ladung in Hamburg – Recherche wirft Fragen zu Russland-Sanktionen auf Frankfurter Rundschau",
-     "via": "Frankfurter Rundschau"
-    },
-    {
      "title": "„Mein Schiff Flow“ von TUI Cruises ändert erneut das Routing ab Hamburg - Hamburger Abendblatt",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTVVYWW1mQTJvV2MtVzhFTjlfSjJrZmtBcEVaZ3FFekVoVW9BRUM5NV96djByY2Fsd2JpNnEtbjhSWkJFeHZMeXJBR1ByWE5EeVpxYUkwYklJeV9zRnZmTzg3VnVvT3l2S05IUVJmN3hlQ3BYUDlfWlZyRmJKa1l4OGk5WktrTFRGaHcyMEN2Yi1iSkNiUFNjbFQ2NlRmbmd0SEtSaVMzbXAzdnFKSTNhQTZJX1hXNVhLNDlSTENTYks0VFE2YjNta1AtRFg4eW01ckM2M1d4Xzd2NmVKSVFPYg?oc=5",
      "date": "2026-12-16T12:32:00.000Z",
@@ -762,11 +748,18 @@
      "via": "Hamburger Abendblatt"
     },
     {
-     "title": "Hamburg, News, Regional: Senat beschließt Neuerlass der Verordnung zum angespannten Wohnungsmarkt - tixio - Nachrichten",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDZkSGRjUGc4NzdpbjZmVlRnVEg4WXcyN2RPTndTS0JiUDVPbFFRMHpvRDMyeDJZWFF6dXAwdGR4cUVvX2FWd2JVdnkzZzVMSkRqTzJEaHloZ3lsdERSXzd3U2JlNHdhQjZxVm9ZRjFROXBJSWhyd1dCUzIxZG1LcTdFaFNkeXFVNFhhell1eXFGOFdXNlNHeE45eUdkeFF5dGxmVUFHSXE5Qlk?oc=5",
-     "date": "2026-12-15T14:39:25.000Z",
-     "text": "Hamburg, News, Regional: Senat beschließt Neuerlass der Verordnung zum angespannten Wohnungsmarkt tixio - Nachrichten",
-     "via": "tixio - Nachrichten"
+     "title": "Tanker mit 56-Millionen-Euro-Ladung in Hamburg – Recherche wirft Fragen zu Russland-Sanktionen auf - Frankfurter Rundschau",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORElITHJ3dTVOYkk3N1dTTTNEa2xOQ0Y1NF9JdThuakxsdGJMMDA4RUxYX3lBUUpXekVPODh5UG5wdWdEWEhUaVhNcDJVN3VYWmZJZUY0eF96QV9ibkZ2d2pheFZBdmNPSjk3Znk2WFdxbEpuNDQxdzBsczJ5blZ3UlFqaVNsMk9MN0R5TFFrN0otY0xtSG5leDBKOGdvNzhEN0E?oc=5",
+     "date": "2026-12-15T14:25:32.000Z",
+     "text": "Tanker mit 56-Millionen-Euro-Ladung in Hamburg – Recherche wirft Fragen zu Russland-Sanktionen auf Frankfurter Rundschau",
+     "via": "Frankfurter Rundschau"
+    },
+    {
+     "title": "Kreuzfahrt: Hamburg immer beliebter – sechs Erstanläufe im Rekordjahr 2027 - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOXFoSkVia1dCdGFMM3RLWWNiVjBwM1NidHR0QnBQYS1hZ09tOGRmZVZONDlNeG5KN3FzS1ZhSGx3TTRJQ01keENZOEo0UGZjSXJybHZESWJhVHhQQ0NWTERSSHZvTlZmcGNpM2UtZVplWGo3eFBkSHVoYk9iSjl1NHBLVndKN3d5VmpaR1ExZG9KekNKNzlvMHRTSVk2ek1YdGF1cWRTN1hwQmFsN0RqUV9OaWZIcjVVZm1DSFk1OEhuZzQtQlREcXNrUUI4ci1lTFNoSg?oc=5",
+     "date": "2026-12-16T07:28:00.000Z",
+     "text": "Kreuzfahrt: Hamburg immer beliebter – sechs Erstanläufe im Rekordjahr 2027 Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
     },
     {
      "title": "Kurz vor Start: TUI ändert Kreuzfahrt ab Hamburg - MOPO",
@@ -774,6 +767,13 @@
      "date": "2026-12-16T16:51:52.000Z",
      "text": "Kurz vor Start: TUI ändert Kreuzfahrt ab Hamburg MOPO",
      "via": "MOPO"
+    },
+    {
+     "title": "Hamburg bleibt Gebiet mit angespanntem Wohnungsmarkt - SAT.1 Regional",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbVFpSndyVDFCSERJenNuVjdnYm5ZRjFXZnBZWUtVT2JlZHZ2a3l2RHFPdkQ0cEQ4WjRGVWppbFp4OXltRFUwbE5nVzZlWUdkdXotaGRUb0VndW4tZEtBX2JBaUVSeE1nUE1keVc1SVEybmRIeWs4RDNPZTBYU2pnUVRQZkdOQld3aUtrdlB1bDR3Zw?oc=5",
+     "date": "2026-12-15T14:18:43.000Z",
+     "text": "Hamburg bleibt Gebiet mit angespanntem Wohnungsmarkt SAT.1 Regional",
+     "via": "SAT.1 Regional"
     }
    ]
   },
@@ -942,27 +942,6 @@
      "via": "BILD"
     },
     {
-     "title": "Aus Sorge um Ansehen Deutschlands: Ausreiseverbot für Pro-Palästina-Chaotin - BILD",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV2loMlVLWEEwMXZzNWVBUWt1Y1NSaHdDZ3VlREYtSnVrWUpnVDFKRjFmN0l5M1AtS0pzanZyaWJqM0N5MWUtcEFCMXJ6cVFIYW9PaHhiT2xnNExrUTA4dDBqVk8tSlJMX2taZ29PRG5KMnpPbzhuT1pIQkM1c1hZRjJVbTRVSzJZUW1WMm8xcDBqRlBKcmVhREFNT2syNm9HUno0VzNpSFVTR0haRlNULUNGVE9ORVhJWWZoanZUNWFCUXhZeW5IN2d3ay02MHNKa3NFZA?oc=5",
-     "date": "2026-12-15T20:13:31.000Z",
-     "text": "Aus Sorge um Ansehen Deutschlands: Ausreiseverbot für Pro-Palästina-Chaotin BILD",
-     "via": "BILD"
-    },
-    {
-     "title": "Unfall in Hamburg! Beim Einparken: Junge (2) stirbt unter Transporter - BILD",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXplSHc2d0NuNDNXX3ZycnM4T1VmTHhPb0tIeXYyVndaUFU1WWU2eGZfSWZMU2FXT05uYkU4cDRGMTJVZ2JCRm9KMDc5a0QyXzNUanlKazNRTVFyZVNfMlBKUnFLWDFib2RpTnhob1NNcmJKTXlhWnBGVnpuS3Flc1hCSmlzaTlwTGh1LWNGYjNvUGw3UVh1cFpuV1pGVkdVcm1nYVFqRS1DUTMyVWdGOTFjRWhTd1BrMXNCWHJqUG9IbVJEOEE?oc=5",
-     "date": "2026-12-15T15:01:53.000Z",
-     "text": "Unfall in Hamburg! Beim Einparken: Junge (2) stirbt unter Transporter BILD",
-     "via": "BILD"
-    },
-    {
-     "title": "Hamburg: Gratis-Parken für E-Autos endet zum 1. Januar 2027 - BILD",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRk4xYk9vWWd3MEFzTGhyWUI1SDBkN3N3WURaNHg0ME04bW8zVFNsTkpfYkFWSHBKSUhvcHZkODhFLWR5LUlDc2ZPYlNaazRXaW5qbVlhZW1xUE9qU0lwSlBQZjg3M21wMkgydXM2ZGlIaDhaYXR5cU50NjZTNGRScDB3TzhWbU1wdGNEaFJ6a1hFa28wZGQ4cFJDeVVGVTM0OHliY3dvQUVQRWF0T18wX2tCWDIzZkE?oc=5",
-     "date": "2026-12-15T15:50:53.000Z",
-     "text": "Hamburg: Gratis-Parken für E-Autos endet zum 1. Januar 2027 BILD",
-     "via": "BILD"
-    },
-    {
      "title": "Elektroniker | Servicetechniker (w/m/d) in Hamburg – WISAG Job & Karriere GmbH & Co. KG - BILD",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lVG1XUkowTmlsWDJYS2FzQ2l1ejUwRVpXa3F4ZW9HYVpoM1k5NUloeEk0WUNiNktXNkJNbTVGZUpLSE9od1BfVTE0bE45d2p4aG1fZV84X2FWSTRxXzBXS004alpfTE0tSjJWYXBGZmg4Uzg?oc=5",
      "date": "2026-12-16T16:10:30.000Z",
@@ -974,6 +953,27 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yTjBWaS1HTmRSN29SNEVHMmYySlQwbTdxdC1JdVNPSmdrWjRUejRqRjVHeVVxMWlPMmdvdGFqdlF2QVBsZlZCa2hHMThCemZEUWRmTVkzeUNhQXFvdW9GQTNNa0hWaFZtazRfdWtGT0JMRm5s?oc=5",
      "date": "2026-12-16T00:45:29.000Z",
      "text": "Kfz-Mechatroniker Fahrzeugglas (w/m/d) in Hamburg – Carglass GmbH BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Aus Sorge um Ansehen Deutschlands: Ausreiseverbot für Pro-Palästina-Chaotin - BILD",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV2loMlVLWEEwMXZzNWVBUWt1Y1NSaHdDZ3VlREYtSnVrWUpnVDFKRjFmN0l5M1AtS0pzanZyaWJqM0N5MWUtcEFCMXJ6cVFIYW9PaHhiT2xnNExrUTA4dDBqVk8tSlJMX2taZ29PRG5KMnpPbzhuT1pIQkM1c1hZRjJVbTRVSzJZUW1WMm8xcDBqRlBKcmVhREFNT2syNm9HUno0VzNpSFVTR0haRlNULUNGVE9ORVhJWWZoanZUNWFCUXhZeW5IN2d3ay02MHNKa3NFZA?oc=5",
+     "date": "2026-12-15T20:13:31.000Z",
+     "text": "Aus Sorge um Ansehen Deutschlands: Ausreiseverbot für Pro-Palästina-Chaotin BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Hamburg: Gratis-Parken für E-Autos endet zum 1. Januar 2027 - BILD",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRk4xYk9vWWd3MEFzTGhyWUI1SDBkN3N3WURaNHg0ME04bW8zVFNsTkpfYkFWSHBKSUhvcHZkODhFLWR5LUlDc2ZPYlNaazRXaW5qbVlhZW1xUE9qU0lwSlBQZjg3M21wMkgydXM2ZGlIaDhaYXR5cU50NjZTNGRScDB3TzhWbU1wdGNEaFJ6a1hFa28wZGQ4cFJDeVVGVTM0OHliY3dvQUVQRWF0T18wX2tCWDIzZkE?oc=5",
+     "date": "2026-12-15T15:50:53.000Z",
+     "text": "Hamburg: Gratis-Parken für E-Autos endet zum 1. Januar 2027 BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Unfall in Hamburg! Beim Einparken: Junge (2) stirbt unter Transporter - BILD",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXplSHc2d0NuNDNXX3ZycnM4T1VmTHhPb0tIeXYyVndaUFU1WWU2eGZfSWZMU2FXT05uYkU4cDRGMTJVZ2JCRm9KMDc5a0QyXzNUanlKazNRTVFyZVNfMlBKUnFLWDFib2RpTnhob1NNcmJKTXlhWnBGVnpuS3Flc1hCSmlzaTlwTGh1LWNGYjNvUGw3UVh1cFpuV1pGVkdVcm1nYVFqRS1DUTMyVWdGOTFjRWhTd1BrMXNCWHJqUG9IbVJEOEE?oc=5",
+     "date": "2026-12-15T15:01:53.000Z",
+     "text": "Unfall in Hamburg! Beim Einparken: Junge (2) stirbt unter Transporter BILD",
      "via": "BILD"
     },
     {
@@ -1047,6 +1047,13 @@
      "via": "BILD"
     },
     {
+     "title": "CNC-Dreher / Fräser (w/m/d) in Norderstedt – Nagel Maschinenbau Timo Nagel - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qNzB5V3kyc0wwdVVmXzc0RTAyUFFlRjB2Z2NLVzNya2ZDMzFMVjN4MktFaW5SN3dsd1c2d0ZIWVZlVXYyYjJKc3l3aHQwVWF6eUN2Sm9lUGxYX2dUN1NGSWRVX3E?oc=5",
+     "date": "2026-12-16T03:05:15.000Z",
+     "text": "CNC-Dreher / Fräser (w/m/d) in Norderstedt – Nagel Maschinenbau Timo Nagel BILD",
+     "via": "BILD"
+    },
+    {
      "title": "Rentner bietet Haus zum Spottpreis – aber keiner will es haben - BILD",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDgwWWs0anljNFhqLUlmeTVkaUFoTEd6bGFRc2o1SkZtRFNjbkwtVGtxc0pDY2JVNUlSTlQ1TVpvNEhwekdqUnFNYkJRMGNVSW5URm4wTUowY3ZDVmYxYk9mMTYyMTlPcE1uZlJibzllNzA5LWhOdmlpbkswYmFIcUZWTmI3WEpMQ2F3UHpPWG1uMmtVMGhkQ2hRZ29GWmIyVmRnT0plUE13Rm5RUVY4?oc=5",
      "date": "2026-12-15T05:56:47.000Z",
@@ -1065,6 +1072,20 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGt2T0xTUTMwUlFkQmpEUG5HLVlDUENsYWtTQzdVOFJuT2Z4LWJ1OHNpa0E0TVhZRDJVLUJvcDNKSkQ3dDJMdks2YlFsOENkdjVxc04xS2hpb0hrY09heHdETWZ6LUZMaTJHdEJaQmw1ejQ5dGFPTEE2di1ITDJpYl9xSmhONjE3YzRTSUhOLU9LQURPeVV5bERwTXFMdVAtU0dwbnRWZzI5YmxINFNBcVFYdDFHU0VIalJz?oc=5",
      "date": "2026-12-16T11:21:18.000Z",
      "text": "Irre Geschichte: In Elversberg hatte ER eine Welt-Star-Quote BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Anlagenmechaniker SHK (w/m/d) in Munster – WISAG Job & Karriere GmbH & Co. KG - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PSG9OS1drUzFUSXNXUUw4VENndk56ck15ZlBQQWNYQUlwMVVLeTRXOW5qZUJqaTNTczB1X21ncXRvbnA3TmZGQjRkck1pN29OS1A5bGVnbXQ4M3RtcDEzeEZseGRMZG9B?oc=5",
+     "date": "2026-12-16T16:10:30.000Z",
+     "text": "Anlagenmechaniker SHK (w/m/d) in Munster – WISAG Job & Karriere GmbH & Co. KG BILD",
+     "via": "BILD"
+    },
+    {
+     "title": "Elektroniker | Elektriker (w/m/d) in Munster – WISAG Job & Karriere GmbH & Co. KG - BILD",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLS1JMXzFwQUJGa0ZLdkpVcnUxZWRUYy1wSFQ1Zl9Cc1BUUFFFa2VJMXpXOGdjMW1fa0FmOHlWcFA4WTVwX2ZSZm1nMFdCa1dCMDJVcENILXJnUEU0TjZ3RTA0cEN0cEtHUjJV?oc=5",
+     "date": "2026-12-16T16:10:30.000Z",
+     "text": "Elektroniker | Elektriker (w/m/d) in Munster – WISAG Job & Karriere GmbH & Co. KG BILD",
      "via": "BILD"
     },
     {
@@ -1089,10 +1110,10 @@
      "via": "BILD"
     },
     {
-     "title": "CNC-Dreher / Fräser (w/m/d) in Norderstedt – Nagel Maschinenbau Timo Nagel - BILD",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qNzB5V3kyc0wwdVVmXzc0RTAyUFFlRjB2Z2NLVzNya2ZDMzFMVjN4MktFaW5SN3dsd1c2d0ZIWVZlVXYyYjJKc3l3aHQwVWF6eUN2Sm9lUGxYX2dUN1NGSWRVX3E?oc=5",
-     "date": "2026-12-16T03:05:15.000Z",
-     "text": "CNC-Dreher / Fräser (w/m/d) in Norderstedt – Nagel Maschinenbau Timo Nagel BILD",
+     "title": "Projektleiter SHK (w/m/d) in Ziesendorf – WISAG Job & Karriere GmbH & Co. KG - BILD",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNzVhZTFUbjk2djUtWnNmYmc1dkc3b1g1bW9FdXZzdk80LW1uN01iN3JEZXNSNzVSRVlxSFhXdHJ4REZtTWhYeWpjUzhWQTllUTJOa0hReGU2bURXU0FtVU41NA?oc=5",
+     "date": "2026-12-16T16:10:30.000Z",
+     "text": "Projektleiter SHK (w/m/d) in Ziesendorf – WISAG Job & Karriere GmbH & Co. KG BILD",
      "via": "BILD"
     },
     {
@@ -1107,27 +1128,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONU1TUlNROU05SjZDYUVSdVZ0V0NIMmRLT3k5ckFRT0N0STE3ZVNINk1vZnBNQUVxWlV2R2NRQWJPOVlPWmZKUUt6OE9VVWtad09FbG4yUXlibFVmUjdESlZGSzJsZ3RBRm5GeFpLM01jcUYxZkktSUtDSXljdWFGYkY4ZnNmckVwVjVZdVNGdklUMllIRHZTaC1jV2xDR2xZcFIyQm1kYW5TUDB2QVI5bWdvQnEzYTl1QUFYTkh1RVY3WnNUWDdjYjdSNG9vOGRqR0N2dlNmaWM2Vk0tZk9VMFZB?oc=5",
      "date": "2026-12-15T12:21:39.000Z",
      "text": "FC Bayern: Diese Stars müssen Kompany aus der Krise helfen – Spannende Sätze des Trainers! BILD",
-     "via": "BILD"
-    },
-    {
-     "title": "Bares für Rares heute: Wertvolles Familienerbstück sorgt für eine emotionale Trennung - BILD",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZHFoMGxFNmNlWVR1aU1OS2s1N0U4YTlnQlJhbTdpc0pWYmhjRjVLVXlZdThNM1ltU1E3dld1eXVuQ2tMWEhlN09uNHgzOEdYQWFsNV9sTHJFemdNeVZuM2t1aVd0aW5fQndKS0w3R2Y2bFhnVzJHcUlYNDFJclczU1hINzJfdmp4dVpCWXNLbHJwckZFWUdyeFo0eHo4MU5zdHRfMG52b284T01Fc195V2RndFlVMWZpWjhEeDEtNl9oUDJEV01ROG1tQVNvSjlQcWx2a2NDTXNnQmhhbVV1RmwydVpVaTJkODFMeFR2S2lMeGdQQ1E?oc=5",
-     "date": "2026-12-15T20:05:26.000Z",
-     "text": "Bares für Rares heute: Wertvolles Familienerbstück sorgt für eine emotionale Trennung BILD",
-     "via": "BILD"
-    },
-    {
-     "title": "Pastor in Handball-Krise: TSV Hannover-Burgdorf hilft nur noch Beten - Sport Bild",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQU5pNkVZTGc5QXRlajIxQkJzR3R0dnFuNURiTUhneXF1Snl6WThJNGRPLVRyckRFMlFwS0s1MVpldVR5Q0N6U1hER2dsLW9BM1ZMeWJscklBbEVvMk4yendGWkJ2V19DSWxDNFdhcTg3Vi1IREtOMUZ2MGJJVGNnVlFXTjR6OF9YeUItZm5FRHJYLUhlZV9sUElBUFBFcmVRbUhVMENpTko5RjJTaG9ydUdMZGt6MGotM3JQSG1EZE5yVWlWYUw5THFaTXZiSlRUWHc?oc=5",
-     "date": "2026-12-15T12:02:17.000Z",
-     "text": "Pastor in Handball-Krise: TSV Hannover-Burgdorf hilft nur noch Beten Sport Bild",
-     "via": "Sport Bild"
-    },
-    {
-     "title": "„Meine Aufgabe war es, den Stolz zurückzubringen“ - BILD",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmUtdmdfZVUwYmpUakZBTDN5clFCVkZGVENDNU1zWVZrMnIxcTh0U2pxMzBaV21tZmJ0ekFfemxmWUNDeUF2VlhrX000TnEyUXFyUWh1RWw3ZmpMVERPTEx0eXRtbURXVUtoX1RRXzhqblZnUS1ybHBQaGpNeE5tRUtHRnZSNHdsU2l3bHZ0UXhGd01nakNaV0RFRDFZZldBZDBJdlg0anRwSTZROHNXbGkwRFNYMk4tWTRma3NyOXhNVE0?oc=5",
-     "date": "2026-12-16T22:30:01.000Z",
-     "text": "„Meine Aufgabe war es, den Stolz zurückzubringen“ BILD",
      "via": "BILD"
     }
    ]
@@ -1367,6 +1367,13 @@
      "via": "t-online – Hamburg"
     },
     {
+     "title": "\"Inkarnation der Unfähigkeit\": Aufzug am Hamburger Hauptbahnhof fällt monatelang aus - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXNJNEw0eTFXZ0FGZjViWGtVbWw1U21EOG9WVWpuTWJReXFWNm45aGtHamxRTXp3TnNsd0hRbm9ZLXFGbmxjYWVqUWZjVGJUcl95cFZvV3F4eFhTdDJaQ0dlX2JxZTczY3h6MTBDZVliMng1cHhIaWdKc1Q2THUzcVdBbmE2NWNKZlg0ajYzdHc2OVRVbm9mRUZLM1dRa0ZaOXdzakU2MnJYUWgzbGRrNW96c0Zkdw?oc=5",
+     "date": "2026-12-17T04:25:02.000Z",
+     "text": "\"Inkarnation der Unfähigkeit\": Aufzug am Hamburger Hauptbahnhof fällt monatelang aus t-online – Hamburg",
+     "via": "t-online – Hamburg"
+    },
+    {
      "title": "\"Das ist sein Problem\": Hamburger „Discounter“-Star spricht über Sohn - t-online – Hamburg",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR29NLTE0c3QzVUljcGxHRDlpQ3NOOTJXamtTZ3VFWkU2MmlRNWNvbl90UmRIU1cwRTgzVWpVakViMGQ5WnAzTFUwUmVsbHBCN3lmSkhfZFRVNHVrYVNxSUVPVW92M1UwS1NvRkhCRnlKSlVWYUtORHpTWnhKNk9rQjdLby04bnlvMjFtbF9sSnYwZWs0QUQ2ZGRaWW0xUF9CZGh6Y0x1YjduUF9IeXRBZk5EczJiMHB3ZFJ2MDc3MnVULXh3MlE?oc=5",
      "date": "2026-12-17T03:13:00.000Z",
@@ -1381,10 +1388,10 @@
      "via": "t-online – Hamburg"
     },
     {
-     "title": "\"Inkarnation der Unfähigkeit\": Aufzug am Hamburger Hauptbahnhof fällt monatelang aus - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXNJNEw0eTFXZ0FGZjViWGtVbWw1U21EOG9WVWpuTWJReXFWNm45aGtHamxRTXp3TnNsd0hRbm9ZLXFGbmxjYWVqUWZjVGJUcl95cFZvV3F4eFhTdDJaQ0dlX2JxZTczY3h6MTBDZVliMng1cHhIaWdKc1Q2THUzcVdBbmE2NWNKZlg0ajYzdHc2OVRVbm9mRUZLM1dRa0ZaOXdzakU2MnJYUWgzbGRrNW96c0Zkdw?oc=5",
-     "date": "2026-12-17T04:25:02.000Z",
-     "text": "\"Inkarnation der Unfähigkeit\": Aufzug am Hamburger Hauptbahnhof fällt monatelang aus t-online – Hamburg",
+     "title": "Nach nur einem Winter: Weihnachtsmarkt in Hamburg wird es nie wieder geben - t-online – Hamburg",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUVVnQ3NxblJaX2dKQWc4ZnNzOVFoZ3lJMmg3aHNmRWotVnVMcl9oZEp3bVp0SFJ3ejMtR25TV1paLTA5WFdVakJtMExMS08wWDlNLXJlaFVHbGMzRlRmenJLRUU2YWdzb2NmazQ4UjBwanRpVXdYWFh5NW5EUkJucVZ5cFNFT0JDSm5MNUNCVFF4eS1tNW9xYmw2aVNTWWtBS05tbFdyXzJxLU5oYzVyTGJjRDBZem5fbVlac0dWbGRLMlRqZ1JN?oc=5",
+     "date": "2026-12-17T05:18:00.000Z",
+     "text": "Nach nur einem Winter: Weihnachtsmarkt in Hamburg wird es nie wieder geben t-online – Hamburg",
      "via": "t-online – Hamburg"
     },
     {
@@ -1553,13 +1560,6 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQXdYQm40eGg4OVFxV2Z2NEJjc2VoZ2hNYmNkaWN4M3hFeURsb1p1cTlzNDlYMmNHNmNXMFZabFJuNlFOVHFJUEpGQU9XOElrY1lpRl9ObzRKdFc2N0UzeG9QY1o1WXNEWFpkQWVZMnp4TE9sa1dZVzVKNU5uUEpCcGV2WUJpdG5Zd2RzOTBvUFVoNHhUN1d0dUx0OUlKSl9RMGk1ejFwMEkwb1BxLXFtZEZHX3RBUUZQZ3ZCdVl4LVowLUFIdUJBbnh5enR6UQ?oc=5",
      "date": "2026-12-15T15:18:59.000Z",
      "text": "Tödlicher Unfall in Hamburg: Transporter überrollt zwei Jahre altes Kind t-online – Hamburg",
-     "via": "t-online – Hamburg"
-    },
-    {
-     "title": "Neuer Vertrag trotz Kreuzbandriss: HSV will verletzten Kapitän langfristig halten - t-online – Hamburg",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzAza05wMmZJd2dnZFdIamlOV3I2enJIdTY3UHI3UWVCLW8zeXBrSUV2Q1lDbDJWT0FNOU94eXhtcTdFRVVVenBYMjhkZ1hwWU16Q3UySzVxOWpuNUpFc3hiaC1ZQkZiOTZYdlVtNTNVS1RBRXdnYVdERlZFVW1lY3VYZEdxLW8wS3FTakJONjFUS3NXVXQ1dkR4d1BwbnlXSjZmbkFwRkhGb29OVU1zWEdLRUx4ZlZqVXBhdmI5VjNUZFUyZlYwYlpPOA?oc=5",
-     "date": "2026-12-17T05:11:45.000Z",
-     "text": "Neuer Vertrag trotz Kreuzbandriss: HSV will verletzten Kapitän langfristig halten t-online – Hamburg",
      "via": "t-online – Hamburg"
     }
    ]
