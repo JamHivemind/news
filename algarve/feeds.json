@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T05:16:48.934Z",
+ "fetched": "2026-12-17T05:19:24.375Z",
  "hours": 48,
  "sources": [
   {
@@ -478,14 +478,35 @@
   },
   {
    "name": "Google News: Ferienvermietung und Mieten Algarve",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "“Portugal precisa urgentemente de aumentar a oferta de habitação” - Idealista",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkJIUktYaHZpWXMwTThwZ0RQQmFBT25oZjBZV253eXdCSko3dDlDbE13MFpxU3pDUXB0RTdxWFcyYW5scGJrUDN1M0hLYVBJcGEzMjJlX1ZUNXo4RzRMUjNfd2hnOWJjdkpna1puNE1ISXZKTkQyMUg2dnZhTkl5Rml2WXlvNkhVSHhDbmVGOHpXeGVOY0FNSVF1bXVvcm1RS2FIRTdhU0UyZkh0T3pNellaREFTMU1oSGYxekFaYm83WV9qUE9hTWJMYzE?oc=5",
+     "date": "2026-12-14T07:25:00.000Z",
+     "text": "“Portugal precisa urgentemente de aumentar a oferta de habitação” Idealista",
+     "via": "Idealista"
+    },
+    {
+     "title": "A oferta de T1 para arrendamento cresce 20,7% em Portugal e a renda média mantém-se estável - Mais Algarve",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMjZBeHluVDJpOWNWVDZfZUVvMURsVlFpVmV3RnpKMXF1Z29vSmNkeDI1cUxfTmpEVW1ZZDBiUGJNNWN0Vmlma3Y1Y0VGbjZFTmVyTHI3WTE4QVUwQ0hjN0h2M085VEx6Z0hHemZ2MzlYa3ltZzNYMnBsX0I5QmVZU2dTUjNMOHpraUN6cXY5TVo5RFVpc1hQOFFIZTBEMW1QODJfeEpuR1E0d2RVNlhROG0zQ2poNzVtR256d2poeDFZdw?oc=5",
+     "date": "2026-12-14T17:14:08.000Z",
+     "text": "A oferta de T1 para arrendamento cresce 20,7% em Portugal e a renda média mantém-se estável Mais Algarve",
+     "via": "Mais Algarve"
+    },
+    {
+     "title": "Menos jovens donos da própria casa e mais arrendamento: o retrato preocupante da habitação em Portugal - SAPO",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1JVRXJidS1jYmFpYUo3OEpOS0plcFdybU9PWTVOM3VXeTJlalRIbE8wN29OREw0Rnc1X0JfM29ZSUZZUHQtXzkxQjFTbnBOYWZSTm85bzRpbTNtQ3V1akRvM1NDd3ZfWTlCTmhDTjlCRGllUllVMmhlX2JUdjdFdk9RQk94UTZuWU9sdktFbXlHalZhekp4bU1rbEhEVk1fOE9SRTZ2UGptZzRFTkZpR1R1YlBTYVZzRG5RWE1HemR5SkRzdk1RSEZ4aUk5R1hvODNHdEd5aVdzTWk4cDVrZlRpZw?oc=5",
+     "date": "2026-12-15T09:15:00.000Z",
+     "text": "Menos jovens donos da própria casa e mais arrendamento: o retrato preocupante da habitação em Portugal SAPO",
+     "via": "SAPO"
+    }
+   ]
   },
   {
    "name": "Google News: Alojamento Local Portugal",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Nur Gesetze, Regeln, Steuern und Zahlen zur Ferienvermietung in Portugal.",
+   "ok": true,
    "items": []
   },
   {
@@ -527,13 +548,6 @@
      "date": "2026-12-16T16:43:41.000Z",
      "text": "O Grande Prêmio de Portugal de Fórmula 1 esgotou o segundo lote de ingressos. Portugal Resident",
      "via": "Portugal Resident"
-    },
-    {
-     "title": "Autarca de Portimão garante que concelho já se prepara para acolher GP de Fórmula 1 - Algarve Primeiro",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGI1ZVZ1by00NkZ1Q2kzbkJkRFdja05tVVJSNUNKMWpLemluQkNOeUl3UF91UWlTWFNNei1xczJWX1hPNlVOSmV1YXV0bjFjUVF6T1l0Y1VHd0JlamlETFBRUV9LRmg5aVBuWUZsWGlNRGRQU0QtUHowZmJ5Q2hReUdZU3dubU9KZHZYcnVydHdVRXdCd0M2Q2d6dUh5RVp3bWlhTE55dTh2MHFHZzFsSVhlczBrUlRyaDBUOUJ3?oc=5",
-     "date": "2026-12-15T15:00:00.000Z",
-     "text": "Autarca de Portimão garante que concelho já se prepara para acolher GP de Fórmula 1 Algarve Primeiro",
-     "via": "Algarve Primeiro"
     },
     {
      "title": "De férias da F1, Verstappen aproveita folga para testar Mercedes em Portimão - tmc.com.br",
@@ -623,9 +637,87 @@
   },
   {
    "name": "Google News: Feste und Veranstaltungen Algarve",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur Veranstaltungen mit Datum und Ort, Wanderwege, Ausflugsziele. Keine Werbung.",
+   "ok": true,
+   "items": [
+    {
+     "title": "São Brás de Alportel | Praça 1914 recebe 1.º Mercado de Vinhos e Sabores do Algarve - Mais Algarve",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSUVuVl9PWjM1cEh4NXoyakVuZUNJVmpORi1TTkhMZVhZaW14NF9tbTU4ekxpSHNkY3BaZDlZaHRObnJtc0puS3JuYUtlS3I0dF9wMV9hOWZhaF9kMTJQeURzS3BuMEZsV2tzYTZrRDY0dkxPVVZHTVc3VzBCSU1PX2EydVVrWHBFY3BsUDdKUDVxLWVGRlIyQlphZVNRcElpdkxXUGpDcTdwVmVickNZRjdXZ0ljSjA?oc=5",
+     "date": "2026-12-16T20:25:43.000Z",
+     "text": "São Brás de Alportel | Praça 1914 recebe 1.º Mercado de Vinhos e Sabores do Algarve Mais Algarve",
+     "via": "Mais Algarve"
+    },
+    {
+     "title": "1.º Mercado de Vinhos e Sabores do Algarve acontece este sábado em São Brás de Alportel - Algarve Primeiro",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQanBKVEt4aEtLM3h6RXVmRmJoOEExTDhRTjBqcXMwblNTaVhxUVZLM1dPTkJMUWxicnVzcUJPSzBsMHhrWmRNRi02ZnY3RzNQLWdTcTNCWnpxU3JOd2U3M21BR1huM2tlSWNNQlNrbmE5VFFvX2xqWTYzaGZ0LUJyTDV1STVEUklVOUQxTHI4bU9iUDVTOUF4eWl3b1lBTzlsQm1QbXM3Zm5MN0ZrWVlMUzFoLWdtZkxyMHJHc3V5Nm5PaE5GSVF3?oc=5",
+     "date": "2026-12-16T16:46:00.000Z",
+     "text": "1.º Mercado de Vinhos e Sabores do Algarve acontece este sábado em São Brás de Alportel Algarve Primeiro",
+     "via": "Algarve Primeiro"
+    },
+    {
+     "title": "O tempo que vamos ter no Algarve esta quinta-feira (17 de dezembro) - Algarve Marafado",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVIwZTJZSXByd0oyZVpycFdPNGtHVTN3V2xBclFvLWdSYUJqbmFlYlZBalp1cnQ3US1RY1kzZjVFM0NHVXJJaGZGanpIZFZVRGlKV3Y1Y1FYVGdhN2dXLXBIS0VRNVpKN3hzWVM1SjNIWnFNWmcxY1p2enZJRE9nOVU2YUtRN0s1ZU9YYXZaZXUxSmU1YkUtdmRvTzh4YmNKQ0tRZVpmR3QzUDh1S2c?oc=5",
+     "date": "2026-12-16T16:46:48.000Z",
+     "text": "O tempo que vamos ter no Algarve esta quinta-feira (17 de dezembro) Algarve Marafado",
+     "via": "Algarve Marafado"
+    },
+    {
+     "title": "Festa de Natal para crianças causa revolta em Portugal após animadores usarem aventais com desenhos de pênis; vídeo - O GLOBO",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeU5Nb21sd2NFTFFsaUJPUkc5Y2FCU0FiYzNHRmlFYS1IbDlYZS1GWDhDeExzSW9QaTkzZXh4cFdCZjI2cElxWm1OLXNoZ2laN0gxZkhCZTN2TGR2blJ1SVhMR2hseEt0Y0JJQ0Q5WE9JSUJ1SEpqd0d2RTRkenJiX3BLTDVyNWZjMmFyOFNkdGJwT3VnSWpmdUxaeTl0RmNDX3FxQWh5RkpTTm56eS13X09pWlN0M3FJa0NJcWRtZ3JPN2FkaWxEVlJSS1NMOHBRMmg1Q2lIY0dPaHZmRy14TFU3eXNaU1hNSmIyX3AxcXl0X3ZjS3RrU3NQRk05Sk1wNjFaTHB5SdIBlgJBVV95cUxPbGFOMU56NU5ER2V3TmlrM3B0cVVRb05PSEo4ektpNV9rUC1oUWNDOVJTYTg5TFpIUUlTcFI1YkdEdGRVT1JfbWR0M0ltZjZRU3FmMnB6TFRrNlh5Tmp3bzRYbkxkUHI0VXFLVGQyMV9rNmgzckNsb1BqQnM2UERza0tNNEp6Y2FCVEZCenZyRnFiVnp2T0lZMW00R3dKdlNCRVVRYjNBOERhbElrSUJ5NWNQeW5DdzFwVHNQMkVBZlNzdXhlSENHUVgzd1lFLXJ1UlZkVlhKNzQtVnFqUmZHTmZZdFoyYVEtY3RMakdadV9xOXBaRklnMWZzbEpiY2MzZzZCSVF1TmtQZ2trMjZaS1I3QXliQQ?oc=5",
+     "date": "2026-12-16T10:31:56.000Z",
+     "text": "Festa de Natal para crianças causa revolta em Portugal após animadores usarem aventais com desenhos de pênis; vídeo O GLOBO",
+     "via": "O GLOBO"
+    },
+    {
+     "title": "Chuva e trovoada. Sete distritos de Portugal continental com aviso amarelo na quarta-feira - RTP",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb0hBWlZ2dDZDdDlIY3ktOFJIQTZ5OGY3MS0zdGVDLTBoRWl4SWNCbE9rOW1CRV9mNEV4SGZwdDAxNXdEZjg4MDhlYW9PbkRTWS1JNlFDZGp2YnpSQUY4OE9OZUpUS0ZRYUhfTVFxWGs4UTNyRUEycktjOUFaT0J5eE5BbVdiYVR4SGJVdUt0SThJWng4TzU5Y0R3QlluNWpRRkF0Z0lRZlB4cUpTd0N6X2t2aEQtQUtDdnFvSDFKc1ByQXkxdTNudHhrSQ?oc=5",
+     "date": "2026-12-15T13:42:24.000Z",
+     "text": "Chuva e trovoada. Sete distritos de Portugal continental com aviso amarelo na quarta-feira RTP",
+     "via": "RTP"
+    },
+    {
+     "title": "Portos de Sines e do Algarve procuram aproximar estudantes do mercado de trabalho em Setúbal - SAPO",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakNGVzFqdElWWnhMZmVHTU9IaDEzQ3IwVEpSbUx1dzk2Q3h0dkdyZ3NGanhqNlJkR2ZSbzVvRXkwc3h3SC0xYnEtQml1aUFDTXM2bnd6T1FmWmtlM0Vuekh2Q1JtSG9VTmdMalQ5bU5vUjBzM1hPVFl6clc3ZFFyNzZ1WGFkVm5TT2p5QkMyQ3dad0FPQ2FtQWNkU0toR21pcTluTEdmekNqeVlNVEx4QVZoOVgwRThhTlJheGtKRmNrOHBRdnhXVVIwQjlPcU52NXk3S18tNA?oc=5",
+     "date": "2026-12-14T10:57:00.000Z",
+     "text": "Portos de Sines e do Algarve procuram aproximar estudantes do mercado de trabalho em Setúbal SAPO",
+     "via": "SAPO"
+    },
+    {
+     "title": "Chuva regressa ao Algarve e Alentejo (e resto do país) a partir de quarta-feira - Sul Informação",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUXkyZmpCVDBSOUpFR0JGUGl4LURKTm9menNsTXVzUXNoQm9ScmVLSnV3Y2JaTWV4UkJIYTltSFV3U3pFV0UtM0FvWTFBYW9aWkhMNi1qdHdxNjREb3JIZndvczNxMFc3Q1hnaWpOSUVsYlFrampRa0NYZHdOSndyVW9lUlE5OEtrWC1MczlMdk10ZjdfTXplZGdyOFROdlBLTjh2YktIOFNjTGs1X1VsZWNILTNTQQ?oc=5",
+     "date": "2026-12-14T16:00:00.000Z",
+     "text": "Chuva regressa ao Algarve e Alentejo (e resto do país) a partir de quarta-feira Sul Informação",
+     "via": "Sul Informação"
+    },
+    {
+     "title": "Alfredo Graça confirma a mudança radical do tempo em Portugal: o jato polar “dispara” a partir de quarta-feira 16 - Meteored Portugal",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQmRTWUZLZkRiNVJhWUdaSkdQN3FndUY1MmpnVFZ3ODdtNFV1dEYwOGlOT2lma0Y3X3RPVkRpSEhlSDM0NlZ5YkVHN0FjYm1lSjQtMG9PR2V5d21Md011TUVGQXpJbnFWZjVFVkVnSk52Y1RwdlpiSEtZMkpCaXpWUkhxMnd2RWJVZFdnVkszTUtPV21Pckd5VW0tVUNyMjRiNjl3ZnppSzg3MEFBZlVpVm5uUmp5c2tCTTNMLXpCeEVNLXdjZ0tKc3ZjUnB6UjdDeHcwcjJjUWhFV0g3WV9KT2NaODk4UQ?oc=5",
+     "date": "2026-12-13T12:49:52.000Z",
+     "text": "Alfredo Graça confirma a mudança radical do tempo em Portugal: o jato polar “dispara” a partir de quarta-feira 16 Meteored Portugal",
+     "via": "Meteored Portugal"
+    },
+    {
+     "title": "‘Emersivo’ nomeado para os Iberian Festival Awards 2027 - Mais Algarve",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1c2LWRJRkRidTZPM1pvNmU4ZXotZW92ZHB5cFVOUDNGQmdPUUNneC1kWEFyaERPdTVSUGtfYW1WcW1UWEZVQXhSSDVXd2NVZklLRGFBMWVyTkNndkg3WTIxbW0xcGY2MFZaU19XM25lVHJyMkxWcjNka0dKV2lTdTR2RzFKLUVDRWFrN2hxWnExUQ?oc=5",
+     "date": "2026-12-14T20:33:22.000Z",
+     "text": "‘Emersivo’ nomeado para os Iberian Festival Awards 2027 Mais Algarve",
+     "via": "Mais Algarve"
+    },
+    {
+     "title": "Chuva de volta (e com aviso). O tempo no Algarve esta quarta-feira (16 de dezembro) - Algarve Marafado",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzZJWlltM0ROb2FQR3RiOHBEZHZEbDFkQ1BWamRQT0Z1QlBMMTRzMmJOYm9qOVk0cEJVTDdjX0wzdXNDd2pQWFdwLTZhV3h1MmdrcEJMSTNQbmJTWGVLdktfVmVVTjNzZFdwQ3ZYT0U0RUplMEM5cUs5ZUxmOHV5LUdJbW9lOUNHVnAxeFRCVU9Vb1l4Q2JFVjZMX1ItZmE1Z2d5VkNQZkZfWTZ2MDV4V3NTSnhrM0ktOVUxc29SZw?oc=5",
+     "date": "2026-12-15T15:55:10.000Z",
+     "text": "Chuva de volta (e com aviso). O tempo no Algarve esta quarta-feira (16 de dezembro) Algarve Marafado",
+     "via": "Algarve Marafado"
+    },
+    {
+     "title": "Nova escola de milhões e detenção de suspeito de furtos. Vai ser assim o dia no Algarve (quarta-feira, 16 de dezembro) - Algarve Marafado",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTTJJY1hfUGpJamdZWG5tbTBVRWJ0OFUwOHhRX1VNV0R4a1M4TWlhQmN5UEY4Vk5MR1BheDhJNnFlcDV2aEpQd2JfSTdSRWdVQ1FKNlQ2TERhbmVnOGUyN1VxUWpNblQ0WUQ4X29PTEZteTY3MkMyNlJLOVg5SHdrUm5odDVzNi1MNTctVjBFYVZzNExlTWpiX1dzcVBRU2pVLWRvdlE2Qkg2SDlRMEVJRUpmbk1FWkFjb25CcGZaQVhYVmtNemttel9ZMzZaeldQV0dXSW1kVmI2emQxMDZtVDUwdDIwNnBma3F1cl8wQQ?oc=5",
+     "date": "2026-12-16T01:06:00.000Z",
+     "text": "Nova escola de milhões e detenção de suspeito de furtos. Vai ser assim o dia no Algarve (quarta-feira, 16 de dezembro) Algarve Marafado",
+     "via": "Algarve Marafado"
+    }
+   ]
   },
   {
    "name": "Google News: Unwetter und Brände Algarve",
