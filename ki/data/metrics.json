@@ -408,6 +408,10 @@
    [
     "2026-12-16",
     123.28
+   ],
+   [
+    "2026-12-17",
+    132.05
    ]
   ],
   "MSFT": [
@@ -666,6 +670,10 @@
    [
     "2026-12-16",
     422.29
+   ],
+   [
+    "2026-12-17",
+    434.44
    ]
   ],
   "GOOGL": [
@@ -924,6 +932,10 @@
    [
     "2026-12-16",
     266
+   ],
+   [
+    "2026-12-17",
+    272.08
    ]
   ],
   "META": [
@@ -1182,6 +1194,10 @@
    [
     "2026-12-16",
     677.91
+   ],
+   [
+    "2026-12-17",
+    690.16
    ]
   ]
  },
@@ -1194,41 +1210,41 @@
  "hf": [
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 3389,
-   "downloads": 44508,
+   "likes": 3459,
+   "downloads": 66827,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 10252,
-   "downloads": 355962,
+   "likes": 10301,
+   "downloads": 378565,
    "task": "image-text-to-text"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 4092,
-   "downloads": 13017502,
+   "likes": 4133,
+   "downloads": 13846172,
    "task": "image-text-to-text"
   },
   {
    "id": "ACE-Music/ACE-Music-V1-Flash",
-   "likes": 1020,
-   "downloads": 7849,
+   "likes": 1037,
+   "downloads": 9008,
    "task": "text-to-audio"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2396,
-   "downloads": 5044120,
+   "likes": 2408,
+   "downloads": 5480647,
    "task": "image-text-to-text"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 4169,
-   "downloads": 33426285,
+   "likes": 4192,
+   "downloads": 34959868,
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-17T09:25:26.259Z",
+ "updated": "2026-12-17T14:34:07.269Z",
  "updatedDay": "2026-11-06"
 }
