@@ -1,18 +1,18 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-17T07:42:37.028Z",
+   "stand": "2026-12-17T09:25:16.103Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-17T07:30",
-     "temp": 10.9,
-     "gefuehlt": 10.3,
-     "wind": 3.7,
-     "boeen": 7.9,
-     "code": 1,
+     "zeit": "2026-12-17T09:15",
+     "temp": 11.5,
+     "gefuehlt": 11.1,
+     "wind": 3.6,
+     "boeen": 6.8,
+     "code": 2,
      "meer": 16.9,
-     "wellen": 1.02,
+     "wellen": 0.98,
      "tage": [
       {
        "d": "2026-12-17",
@@ -74,14 +74,14 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-17T07:30",
-     "temp": 13.8,
-     "gefuehlt": 11.8,
+     "zeit": "2026-12-17T09:15",
+     "temp": 14,
+     "gefuehlt": 12.2,
      "wind": 15.8,
-     "boeen": 31,
-     "code": 3,
+     "boeen": 31.3,
+     "code": 80,
      "meer": 17.3,
-     "wellen": 2.6,
+     "wellen": 2.56,
      "tage": [
       {
        "d": "2026-12-17",
@@ -144,19 +144,26 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-17T07:42:37.902Z",
+   "stand": "2026-12-17T09:25:17.015Z",
    "liste": [
+    {
+     "typ": "Hoher Seegang",
+     "level": "red",
+     "von": "2026-12-19T18:00:00",
+     "bis": "2026-12-20T07:00:00",
+     "text": "Na costa Ocidental: Ondas de noroeste com 6 a 7 metros e período de pico entre 11 e 12 segundos, que poderão atingir até 18 metros de altura máxima."
+    },
     {
      "typ": "Hoher Seegang",
      "level": "yellow",
      "von": "2026-12-18T18:00:00",
-     "bis": "2026-12-20T02:00:00",
-     "text": "Na costa oeste: ondas de noroeste com 4 a 5 metros."
+     "bis": "2026-12-19T18:00:00",
+     "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
     }
    ]
   },
   "risiko": {
-   "stand": "2026-12-17T07:42:38.239Z",
+   "stand": "2026-12-17T09:25:17.316Z",
    "d0": {
     "datum": "2026-12-17",
     "kreise": {
@@ -201,9 +208,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-17T07:42:39.257Z",
+   "stand": "2026-12-17T09:25:18.401Z",
    "liste": []
   }
  },
- "updated": "2026-12-17T07:42:39.257Z"
+ "updated": "2026-12-17T09:25:18.401Z"
 }
