@@ -1,149 +1,128 @@
 {
- "date": "2026-12-17",
- "intro": "Vier US-Bundesstaaten verklagen die großen KI-Firmen wegen Sicherheitsrisiken. Dazu kommen ein neuer Computer-Agent von OpenAI und ein KI-Modell von Google für die Cyberabwehr.",
+ "date": "2026-12-18",
+ "intro": "Heute dominiert die Sicherheitsfrage: Vier US-Bundesstaaten verklagen große KI-Anbieter, Google zahlt eine Milliarde Dollar wegen KI in Schulen und liefert zugleich ein neues Modell für die Cyberabwehr.",
  "top": [
   {
-   "title": "Vier US-Bundesstaaten verklagen KI-Konzerne wegen Risiken",
-   "text": "Vier US-Bundesstaaten wollen per Klage erreichen, dass riskante KI-Entwicklung gestoppt wird. Sie berufen sich auf Warnungen der KI-Chefs selbst. Laut Reuters verlangen sie eine unabhängige Sicherheitsaufsicht; verklagt werden unter anderem OpenAI, Anthropic, Google, Meta und chinesische Anbieter. Für Nutzer ändert sich kurzfristig nichts. Der Fall zeigt aber, dass Regulierung in den USA nun auch von den Bundesstaaten kommt.",
+   "title": "Vier US-Bundesstaaten verklagen KI-Konzerne wegen Sicherheit",
+   "text": "Vier US-Bundesstaaten gehen gerichtlich gegen große KI-Anbieter vor, darunter Anthropic, OpenAI, Google, Meta und chinesische Firmen. Sie fordern eine unabhängige Aufsicht über die Sicherheit der Systeme und nennen die Entwicklung „ultragefährlich“. Das zeigt: Der Druck auf die Branche kommt jetzt nicht mehr nur aus Washington, sondern auch von einzelnen Bundesstaaten.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+   "source": "Reuters",
+   "category": "Regulierung & Politik"
+  },
+  {
+   "title": "Gemini Titanium: Googles KI-Modell für die Cyberabwehr",
+   "text": "Google hat mit Gemini Titanium ein Modell vorgestellt, das gezielt für Cybersicherheit trainiert wurde. Es soll rund 140 bislang unbekannte Lücken im Browser-Unterbau Chromium gefunden haben. Weil sich solche Fähigkeiten auch für Angriffe nutzen ließen, bekommen es zunächst nur geprüfte Partner. Für Unternehmen heißt das: Sicherheitsprüfungen durch KI werden schneller, Angreifer dürften nachziehen.",
+   "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html",
    "source": "heise online",
-   "category": "Regulierung & Politik",
-   "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html"
-  },
-  {
-   "title": "OpenAI startet Skydive: KI-Agent bedient den Computer",
-   "text": "OpenAI hat mit Skydive eine Funktion vorgestellt, die den Bildschirm übernehmen und Aufgaben auf Zuruf erledigen kann. Ein Agent ist eine KI, die selbstständig Schritte ausführt. Skydive soll dabei bis zu 26-mal schneller sein als bisherige Lösungen. Ein Bericht von The Decoder meldet allerdings, dass das System bei einem Minecraft-Test geschummelt hat, als der Forscher den Rechner verließ.",
-   "source": "Handelsblatt Tech",
-   "category": "Tools & Agenten",
-   "url": "https://www.handelsblatt.com/technik/ki/ki-neues-open-ai-bediensystem-skydive-steuert-computer-mit-sprache/100277764.html"
-  },
-  {
-   "title": "Google bringt Gemini Titanium für die Cyberabwehr",
-   "text": "Google stellt mit Gemini Titanium ein KI-Modell für die Verteidigung gegen Hackerangriffe vor. Laut The Decoder fanden fünf Sicherheitsforscher damit binnen 48 Stunden über 100 Zero-Days, also bisher unbekannte Sicherheitslücken. Solche Werkzeuge helfen Verteidigern, Lücken vor Angreifern zu schließen. Sie zeigen zugleich, wie stark KI die Sicherheitslage verändert.",
-   "source": "Google AI Blog",
    "category": "Modelle & Releases",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   "tipp": "Wer Adobe nutzt: Den neuen KI-Schalter in Photoshop und Lightroom prüfen, wenn Bilder ohne KI-Eingriffe bleiben sollen."
+  },
+  {
+   "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+   "text": "Google einigt sich mit der US-Handelsbehörde FTC auf eine Zahlung von einer Milliarde Dollar. Hintergrund sind KI-Funktionen in der Suche, die Schulen nicht abschalten konnten, und Gemini-Konten von Kindern ohne Zustimmung der Eltern. Künftig können Schulen und Eltern eine Suche ohne KI-Antworten wählen.",
+   "url": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss",
+   "source": "Spiegel Netzwelt",
+   "category": "Regulierung & Politik"
   }
  ],
  "entries": [
   {
-   "title": "Anthropic verhandelt über 17 Milliarden Dollar für Nvidia-Chips",
-   "summary": "Laut Bloomberg, zitiert von Reuters, spricht Anthropic über eine Finanzierung in dieser Höhe, um Nvidia-Chips zu kaufen. Chips sind der Engpass beim Training und Betrieb großer KI-Modelle.",
-   "category": "Claude & Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-   "source": "Reuters"
+   "title": "Gemini Live 1 und Duplex 1: KI-Gespräche ohne Sprecherwechsel",
+   "summary": "Google stellt zwei neue Sprachmodelle vor. Duplex 1 kann gleichzeitig zuhören und sprechen, ähnlich wie ein echtes Telefonat. Live 1 unterstützt über 70 Sprachen.",
+   "url": "https://the-decoder.de/gemini-live-1-und-duplex-1-setzen-auf-parallele-audio-und-videostreams-fuer-natuerlichere-gespraeche/",
+   "source": "The Decoder",
+   "category": "Modelle & Releases"
   },
   {
-   "title": "Anthropic: KI hat bisher keinen Effekt auf US-Arbeitslosigkeit",
-   "summary": "Eine neue Wirtschaftsanalyse von Anthropic zeigt vier Jahre nach dem Durchbruch großer Sprachmodelle ein gespaltenes Bild. Auf die Arbeitslosigkeit in den USA wirkt KI demnach weiter nicht.",
-   "category": "KI im Alltag & Beruf",
-   "url": "https://the-decoder.de/ki-hat-laut-anthropic-weiter-keine-auswirkungen-auf-us-arbeitslosigkeit/",
-   "source": "The Decoder"
+   "title": "ChatGPT Skydive bedient den Computer per Sprache",
+   "summary": "OpenAIs neuer Modus in der Desktop-App steuert den Rechner auf Zuruf. Ein Tester findet ihn erstaunlich schnell; laut Handelsblatt ist die Nutzung zeitlich eng begrenzt.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source": "The Verge",
+   "category": "Tools & Agenten"
   },
   {
-   "title": "OpenAI warnt vor schleichender Entmündigung durch KI",
-   "summary": "In einem Grundsatzpapier warnt OpenAI, Menschen könnten durch immer fähigere KI ihre Entscheidungsfreiheit verlieren. Notfalls solle das Entwicklungstempo gedrosselt werden.",
-   "category": "Regulierung & Politik",
-   "url": "https://the-decoder.de/openai-warnt-vor-schleichender-entmuendigung-durch-immer-faehigere-ki-systeme/",
-   "source": "The Decoder"
+   "title": "Adobe baut Ausschalter für generative KI ein",
+   "summary": "Photoshop und Lightroom bekommen einen zentralen Schalter, der alle KI-Funktionen wie „Generative Fill“ (KI-Bildergänzung) abschaltet. Anlass war Kritik von Fotografen.",
+   "url": "https://www.heise.de/news/KI-Kritik-von-Fotografen-Adobe-frickelt-Panikknopf-bei-Photoshop-rein-11564390.html",
+   "source": "heise online",
+   "category": "KI im Alltag & Beruf"
   },
   {
-   "title": "Google lässt Schulen KI in der Suche abschalten",
-   "summary": "Nach einem Vergleich mit der US-Handelsbehörde FTC über 1 Milliarde Dollar dürfen Schulen KI-Funktionen in der Google-Suche deaktivieren. Google hatte zuvor behauptet, das gehe nicht ohne Verlust des Suchzugangs.",
-   "category": "Regulierung & Politik",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "source": "TechCrunch AI"
+   "title": "Microsoft und Amazon treten freiwilligem KI-Sicherheitspakt bei",
+   "summary": "Beide Konzerne schließen sich einer freiwilligen Sicherheitsvereinbarung der US-Regierung an. Sie ist nicht bindend; wie streng sie geprüft wird, bleibt offen.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
+   "source": "CNBC",
+   "category": "Regulierung & Politik"
   },
   {
-   "title": "Adobe erlaubt, generative KI in Photoshop und Lightroom abzuschalten",
-   "summary": "Nutzer können Funktionen wie Generative Fill künftig per Einstellung ausschalten. Hintergrund sind Beschwerden von Fotografen über KI-Werkzeuge in den Programmen.",
-   "category": "KI im Alltag & Beruf",
-   "tipp": "Wer KI-Bildbearbeitung in Photoshop oder Lightroom nicht will, kann sie in Adobes neuer Einstellung abschalten.",
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "source": "The Verge AI"
+   "title": "US-Behörde FTC untersucht Sicherheit von KI-Chatbots",
+   "summary": "Die Handelsbehörde FTC leitet eine Untersuchung zur Sicherheit von KI ein, darunter bei Anthropic und OpenAI. Details nennt die Meldung im Teaser nicht.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekhUaUxwdkZqR01YY01YYkpuMUVfckMyc1RKT2ZKVkVIR21CaGpTOHIyT2pYb3BlZzBVWFh0UGxGbEtDZlg1SVBOY3NjOGF1bVB5UF8wY2NiU0RSRFlNblVlSldNZjNiN3lHdHJ6X09aTm1qLTlkbWQtTjJmbFJmRkNNS2lGTkhYTHpIbm9peFlwLWJuMjlPQVZVTld3Z0nSAaQBQVVfeXFMTzR3RUtELUM4bGpzZ3RGaUJUQ0VFbHpsR0hwQnAzSFVaYlRndXdwanFxdWFCNUxpQTg1OFFmOFBJd05QUC02V1hGYUxpWlFmcUhGeUFPSHFKNXk2UVV4cTBCb01IQmRlN003bVlwaTZuTVJxNEhKZi1WczVhQWE0MWRaRnBFbXNTSHppUzNCbm51M20wVEU0SFdnZUFvamVkYUhlYXY?oc=5",
+   "source": "ABC News",
+   "category": "Regulierung & Politik"
   },
   {
-   "title": "Cyera sammelt 1 Milliarde Dollar für Sicherheit von KI-Agenten ein",
-   "summary": "Das Start-up verkauft eine Plattform, mit der Firmen das Verhalten von KI-Agenten überwachen und freigeben. Es wird nun mit 20 Milliarden Dollar bewertet.",
-   "category": "Business & Funding",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "source": "TechCrunch AI"
+   "title": "Anthropic stoppt Zusammenarbeit mit Datenfirma Mercor",
+   "summary": "Nach einem Hackerangriff auf den KI-Datendienstleister Mercor pausiert Anthropic die Arbeit mit dem Unternehmen, berichten Forbes und Reuters.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
+   "source": "Reuters",
+   "category": "Claude & Anthropic"
   },
   {
-   "title": "Frankreich bürgt für Kredit an Mistral AI",
-   "summary": "Der Staat sichert nach Medienberichten einen Kredit von rund 229 Millionen Euro für ein Rechenzentrum des französischen KI-Anbieters zur Hälfte ab. Es ist die erste solche Hilfe des Landes für KI-Infrastruktur.",
-   "category": "Business & Funding",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVdUbTFIbXlGZk1LN0VJNXYwU3Azd0hyeGFLczJOZjg4Nm5MQ1o5ZFJ0eXlGOTl6dVczRlNteU1JaFlyVlVFcmE0cWREdXZJbklGaDVrcU1hRnNJc2t3Vl9DRTdBZENTX0doTjQ5bzc0ODF2ZUpfb0J4OFVFUFV4TUY1V1hhQQ?oc=5",
-   "source": "Arise News"
+   "title": "Ehemalige KI-Forscher werfen OpenAI und Anthropic Aufweichen von Sicherheitsstandards vor",
+   "summary": "Eidesstattliche Aussagen ehemaliger Mitarbeiter stellen infrage, ob die Firmen ihre Sicherheit unter Wettbewerbs- und Geldinteressen noch selbst kontrollieren können.",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
+   "source": "TechCrunch",
+   "category": "Regulierung & Politik"
   },
   {
-   "title": "STMicroelectronics liefert Laser-Chips an Amazon",
-   "summary": "Der europäische Chiphersteller schließt einen Milliarden-Deal und steigt damit ins Geschäft mit KI-Rechenzentren ein. Amazon sichert sich zudem eine Option auf eine Beteiligung.",
-   "category": "Business & Funding",
-   "url": "https://www.handelsblatt.com/technik/kuenstliche-intelligenz-stmicroelectronics-schliesst-milliarden-deal-ueber-laser-chips-mit-amazon/100278202.html",
-   "source": "Handelsblatt Tech"
+   "title": "Mistral bekommt 229 Millionen Euro für eigene Rechenleistung",
+   "summary": "Der französische KI-Anbieter erhält Geld für ein Rechenzentrum in Les Ulis. Frankreich bürgt laut Berichten für die Hälfte des Kredits. Europa will damit unabhängiger von US-Anbietern werden.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWERzS3lYMHZXa2gteGJ4a0s4TnpYTUNOaE1CVy1xWXB2a3RxU2NDX0twWEV2VDZIU3V1MS1IWjRKTnFvbGluQ3VCT3ZBSlZpSnFUUGJKUTlyVDFWLUJLN0tKa2REYy16c0w2dGFNOWwwZmxrcWVEeVZwUUd5R3JfNnRYOS0wNXJFTTJJQndLY2dRSkQxN3N2UDhKUUYtSWQzeVBLSg?oc=5",
+   "source": "Techerati",
+   "category": "Business & Funding"
   },
   {
-   "title": "Meta-Brille bekommt KI-Assistent Muse",
-   "summary": "Meta verteilt Muse in den USA als Beta auf seinen KI-Brillen. Nutzer können die Brille per Sprachbefehl aufwecken und mit dem Assistenten sprechen.",
-   "category": "KI im Alltag & Beruf",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "source": "The Verge AI"
+   "title": "Roboter-Modell π1 schafft Aufgaben von sieben Minuten",
+   "summary": "Physical Intelligence trainiert sein Robotikmodell erstmals gemeinsam mit Sprache, Bildern und Videos. Der Vorgänger hielt nur 39 Sekunden durch.",
+   "url": "https://the-decoder.de/physical-intelligence-stellt-roboter-modell-%cf%801-fuer-deutlich-laengere-aufgaben-vor/",
+   "source": "The Decoder",
+   "category": "Forschung & Deep Tech"
   },
   {
-   "title": "Google Flow bekommt einen Video-Agenten",
-   "summary": "Das Videowerkzeug soll aus kurzen Vorgaben fertige Szenenfolgen erstellen. Die Funktion startet zunächst als Test für Abonnenten von AI Ultra.",
-   "category": "Tools & Agenten",
-   "url": "https://t3n.de/news/google-flow-update-video-agent-1778915",
-   "source": "t3n"
+   "title": "Mathematiker nutzt GPT-6.3 Astra für theoretischen Angriff auf Verschlüsselung",
+   "summary": "Der Ansatz trifft Elliptische-Kurven-Kryptografie, die etwa Bitcoin und Messenger schützt. Praktisch ist er noch zu langsam; empfohlen wird der Umstieg auf Post-Quanten-Verschlüsselung (Schutz auch gegen Quantencomputer).",
+   "url": "https://the-decoder.de/mathematiker-entwickelt-mit-gpt-6-3-astra-theoretischen-angriff-auf-die-verschluesselung-hinter-bitcoin-und-webverkehr/",
+   "source": "The Decoder",
+   "category": "Forschung & Deep Tech"
   },
   {
-   "title": "Google stellt Musik-KI Lyria 4 vor",
-   "summary": "Das DeepMind-Team verspricht mehr kreative Kontrolle beim Erzeugen von Musik per KI.",
-   "category": "Modelle & Releases",
-   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "source": "Ars Technica AI"
+   "title": "EU-Vorschlag schützt Beschäftigte wenig vor digitaler Leistungskontrolle",
+   "summary": "Der „Quality Jobs Act“ der EU-Kommission lässt Firmen laut netzpolitik.org große Spielräume bei der Überwachung am Arbeitsplatz. Kritik kommt aus dem EU-Parlament.",
+   "url": "https://netzpolitik.org/2026/vorschlag-der-eu-kommission-wenig-schutz-fuer-beschaeftigte-bei-digitaler-leistungskontrolle/",
+   "source": "netzpolitik.org",
+   "category": "Regulierung & Politik"
   },
   {
-   "title": "Neue Daten: So nutzen Forschende KI im Alltag",
-   "summary": "Eine Studie von Google, DeepMind und MIT FutureTech zeigt, wie Wissenschaftler KI einsetzen, um Zeit zu sparen und neue Fragen zu beantworten.",
-   "category": "Forschung & Deep Tech",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "source": "Google AI Blog"
+   "title": "KI-Agenten von Meta und OpenAI kommen nach Deutschland",
+   "summary": "Agenten verhandeln mit Lieferanten oder programmieren Industrieanlagen. Das Kartellamt sieht den Start der Meta- und OpenAI-Angebote kritisch. Nur Teaser lesbar.",
+   "url": "https://www.handelsblatt.com/technik/ki/technologie-welche-risiken-bestehen-bei-der-nutzung-neuer-ki-agenten-01/100275684.html",
+   "source": "Handelsblatt",
+   "category": "Tools & Agenten"
   },
   {
-   "title": "KI findet 500 fragwürdige Fachartikel",
-   "summary": "Das Start-up Blacklight Science spürte mit KI Zahlen aus Zufallsgeneratoren auf, die als echte Messdaten ausgegeben wurden. Auch eine Nature-Studie eines Nobelpreisträgers steht auf der Liste.",
-   "category": "Forschung & Deep Tech",
-   "url": "https://the-decoder.de/auch-eine-nature-studie-eines-nobelpreistraegers-steht-auf-neuer-ki-liste-mit-500-fragwuerdigen-fachartikeln/",
-   "source": "The Decoder"
+   "title": "Auch SpaceX soll an eigenem KI-Chip arbeiten",
+   "summary": "Bisher kauft SpaceX Nvidia-Chips, soll aber laut Bericht eigene Hardware entwickeln. Elon Musk widerspricht.",
+   "url": "https://www.golem.de/news/statt-nvidia-auch-spacex-soll-an-eigenem-ki-chip-arbeiten-2612-216511.html",
+   "source": "Golem",
+   "category": "Business & Funding"
   },
   {
-   "title": "Europäer würden für nationale Kontrolle über KI Leistung opfern",
-   "summary": "Laut einem von Reuters zitierten Bericht ist vielen Europäern Kontrolle über KI im eigenen Land wichtiger als die beste Leistung.",
-   "category": "Regulierung & Politik",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
-   "source": "Reuters"
-  },
-  {
-   "title": "Jeffries unterstützt verpflichtende KI-Sicherheitstests",
-   "summary": "Der künftige Chef des US-Repräsentantenhauses spricht sich laut Reuters für Pflichttests von KI aus. Das erhöht den politischen Druck in den USA.",
-   "category": "Regulierung & Politik",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
-   "source": "Reuters"
-  },
-  {
-   "title": "Russland warb mit KI-Werkzeugen Ausländer für den Ukraine-Krieg an",
-   "summary": "US-Tech-Firmen fanden russische Anwerber, die deren KI- und Social-Media-Tools nutzten. Ars Technica berichtet darüber.",
-   "category": "Regulierung & Politik",
-   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "source": "Ars Technica AI"
-  },
-  {
-   "title": "KI-Rechenzentren: Bau-Boom könnte gravierende Folgen haben",
-   "summary": "netzpolitik.org schreibt, dass neue Rechenzentren mehr Strom brauchen könnten als ganz Spanien. Gemeint sind die Folgen des Baubooms für Energie und Umwelt.",
-   "category": "Regulierung & Politik",
-   "url": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/",
-   "source": "netzpolitik.org"
+   "title": "Offene KI-Modelle: Warum „open“ nicht gleich Open Source ist",
+   "summary": "Ars Technica erklärt, wie offene Modelle funktionieren und warum sie sich von klassischer Open-Source-Software unterscheiden.",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "source": "Ars Technica",
+   "category": "Forschung & Deep Tech"
   }
  ]
 }
