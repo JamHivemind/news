@@ -1,42 +1,43 @@
 {
- "date": "2026-12-17",
- "intro": "Die Lage am Persischen Golf bleibt angespannt: Die USA blockieren Häfen an der Straße von Hormus, Iran droht mit Gegenwehr. Zugleich will die EU die Beitrittsgespräche mit der Ukraine beschleunigen, und im Golan-Gebiet sind UN-Soldaten durch israelischen Beschuss gestorben.",
- "regionen": {
-  "Europa": "Die EU-Staaten wollen die Beitrittsgespräche mit der Ukraine vorantreiben. Russland hat nach dem G20-Gipfel ukrainische Städte mit Luftschlägen angegriffen, zugleich gab es den größten Gefangenenaustausch seit Kriegsbeginn.",
-  "Nahost": "Beim Beschuss durch Israel starben vier UN-Soldaten in Syrien, Israel spricht von einem Versehen. Die USA halten ihre Blockade iranischer Häfen aufrecht, Iran droht, sie zu brechen.",
-  "Asien": "China hebt das Exportverbot gegen einen deutschen Halbleiterlieferanten auf.",
-  "Amerika": "Präsident Trump legt sein Veto gegen das Epstein-Gesetz ein. Venezuela begnadigt Hunderte politische Gefangene, Kanada macht Iran für Anschläge auf jüdische Einrichtungen verantwortlich."
- },
+ "date": "2026-12-18",
+ "intro": "Heute geht es um Trumps Veto im Epstein-Fall, den EU-Kurs auf die Ukraine und tödliche Schüsse auf UN-Soldaten in Syrien. Zusätzlich hebt die EZB die Zinsen an.",
  "top": [
   {
-   "title": "USA-Blockade vor Hormus: Iran droht mit Gegenwehr",
-   "text": "Die USA blockieren Häfen an der Straße von Hormus, einer wichtigen Ölroute. Iran hat laut Fox News seine Armee angewiesen, die Blockade zu brechen. Experten sagen, die Öleinnahmen Irans gingen im Dezember aus, im Ausland liegende Milliarden könnten das Land aber bis zum Frühjahr stützen. Die NZZ meldet zudem einen im Golf von Aden versenkten Tanker, Urheber unbekannt.",
-   "category": "Krieg & Konflikte",
-   "art": "konflikt",
+   "title": "Trump stoppt Gesetz zur Freigabe weiterer Epstein-Akten",
+   "text": "US-Präsident Trump hat kurz vor Fristende sein Veto gegen ein Gesetz eingelegt, das mehr Akten im Fall des verurteilten Sexualstraftäters Jeffrey Epstein öffentlich gemacht hätte. Das Gesetz hatte im Kongress breite Zustimmung, auch bei Republikanern. Der Kongress kann das Veto mit Zweidrittelmehrheit in beiden Kammern überstimmen; das könnte noch heute passieren.",
+   "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+   "source": "tagesschau",
+   "category": "Weltpolitik",
+   "art": "politik",
    "ort": {
-    "name": "Straße von Hormus",
-    "lat": 26.57,
-    "lon": 56.25
+    "name": "USA",
+    "lat": 38.9,
+    "lon": -77.04
    },
-   "hamburg": "Der Persische Golf ist eine zentrale Ölroute, Störungen können Energie- und Spritpreise in Deutschland beeinflussen.",
+   "hamburg": "Für Hamburg gibt es keinen direkten Bezug; die Akten könnten aber auch deutsche Ermittler interessieren.",
    "stimmen": [
+    {
+     "source": "Spiegel",
+     "richtung": "links",
+     "url": "https://www.spiegel.de/ausland/jeffrey-epstein-donald-trump-verhindert-gesetz-zur-veroeffentlichung-weiterer-akten-a-a72964e1-1c66-40a4-89ce-d84c0f76fe53#ref=rss"
+    },
+    {
+     "source": "WELT",
+     "richtung": "rechts",
+     "url": "https://www.welt.de/politik/ausland/article6b236d032f70ce7336a30c9e/usa-trump-legt-in-letzter-minute-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein.html"
+    },
     {
      "source": "NZZ",
      "richtung": "rechts",
-     "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246"
-    },
-    {
-     "source": "Focus",
-     "richtung": "mitte",
-     "url": "https://www.focus.de/politik/ausland/us-marineminister-drohnenboote-koennten-bemannte-schiffe-bei-einer-blockade-des-iran-ersetzen_5f34676a-4171-4196-a952-3d621bc4f87d.html"
+     "url": "https://www.nzz.ch/international/veroeffentlichung-weiterer-epstein-files-trump-legt-veto-ein-und-riskiert-eine-neuerliche-ohrfeige-ld.10095267"
     }
-   ],
-   "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
-   "source": "Fox News"
+   ]
   },
   {
-   "title": "EU-Gipfel will Beitrittsgespräche mit der Ukraine voranbringen",
-   "text": "Die 27 Regierungschefs sprechen sich trotz Kritik an schleppenden Reformen dafür aus, die Gespräche zu beschleunigen. Über einige Themenbereiche soll noch vor Jahresende verhandelt werden. Ein Beitritt vor Kriegsende gilt laut tagesschau als politisch kaum vorstellbar.",
+   "title": "EU-Gipfel: Beitrittsverhandlungen mit der Ukraine sollen Fahrt aufnehmen",
+   "text": "Die EU-Staaten wollen die Gespräche über einen Beitritt der Ukraine deutlich beschleunigen, trotz Kritik an schleppenden Reformen. Die letzten Verhandlungsabschnitte (Cluster) sollen noch in diesem Jahr eröffnet werden. Die Ukraine peilt einen Abschluss bis Ende 2028 an. Beim EU-Haushalt gibt es dagegen noch keine Einigung.",
+   "url": "https://www.spiegel.de/ausland/ukraine-eu-will-beitrittsverhandlungen-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss",
+   "source": "Spiegel",
    "category": "Europa",
    "art": "politik",
    "ort": {
@@ -44,174 +45,52 @@
     "lat": 50.85,
     "lon": 4.35
    },
+   "hamburg": "Ein EU-Beitritt der Ukraine würde langfristig Handel, Agrarmärkte und EU-Gelder auch für Deutschland verändern.",
    "stimmen": [
     {
-     "source": "tagesschau",
-     "richtung": "mitte",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+     "source": "taz",
+     "richtung": "links",
+     "url": "https://taz.de/Abgespeckter-EU-Gipfel/!6239407/"
     },
     {
-     "source": "WELT",
+     "source": "FAZ",
      "richtung": "rechts",
-     "url": "https://www.welt.de/politik/ausland/article6b233c3813d9c2a4b2c3ebaa/europaeische-union-sie-reformiert-sich-eu-macht-weg-frei-fuer-volle-beitrittsverhandlungen-mit-der-ukraine.html"
+     "url": "https://www.faz.net/aktuell/politik/ausland/eu-gipfel-beschleunigt-ukraine-beitrittsverhandlungen-trotz-reformkritik-accg-201783146.html"
     }
-   ],
-   "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-eu-selenskij-beitritt-li.3597521",
-   "source": "Süddeutsche Zeitung"
+   ]
   },
   {
-   "title": "Vier UN-Soldaten durch israelischen Beschuss in Syrien getötet",
-   "text": "Israelische Artillerie hat in Südsyrien einen UN-Posten auf den Golanhöhen getroffen. Vier nepalesische Blauhelmsoldaten starben. Die israelische Armee spricht von einem unbeabsichtigten Treffer und kündigt eine Untersuchung an. Syrien wirft Israel einen Bruch des Völkerrechts vor.",
+   "title": "Israel tötet versehentlich vier UN-Soldaten in Syrien",
+   "text": "Bei israelischem Beschuss einer UN-Einrichtung in Syrien starben vier UN-Soldaten. Israels Armee spricht von einem unbeabsichtigten Treffer und lässt den Vorfall untersuchen. Syrien wirft Israel einen Bruch des Völkerrechts vor. Die UN-Mission überwacht eine Pufferzone zwischen Israel und Syrien.",
+   "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+   "source": "tagesschau",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
-    "name": "Golanhöhen",
-    "lat": 33,
+    "name": "Golanhöhen, Syrien",
+    "lat": 33.0,
     "lon": 35.8
    },
    "stimmen": [
     {
      "source": "Süddeutsche Zeitung",
      "richtung": "links",
-     "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-syrien-un-blauhelme-li.3591188"
+     "url": "https://www.sueddeutsche.de/politik/israel-syrien-un-blauhelme-gadi-eisenkot-golan-li.3597608"
     },
     {
-     "source": "Fox News",
+     "source": "NZZ",
      "richtung": "rechts",
-     "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
-    },
-    {
-     "source": "tagesschau",
-     "richtung": "mitte",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+     "url": "https://www.nzz.ch/international/israel-versehentlich-uno-einrichtung-in-syrien-getroffen-ld.10094511"
     }
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC"
+   ]
   }
  ],
  "entries": [
   {
-   "title": "Trump legt Veto gegen Epstein-Gesetz ein",
-   "summary": "Das Gesetz hätte mehr bislang gesperrte Akten im Fall Epstein zugänglich gemacht. Es hatte im Kongress eine überparteiliche Mehrheit, der Kongress könnte das Veto noch überstimmen.",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Washington",
-    "lat": 38.9,
-    "lon": -77.04
-   },
-   "url": "https://www.welt.de/politik/ausland/article6b236d032f70ce7336a30c9e/jeffrey-epstein-trump-blockiert-gesetz-zur-aufarbeitung-mit-veto-trotz-ueberparteilicher-mehrheit.html",
-   "source": "WELT"
-  },
-  {
-   "title": "Größter Gefangenenaustausch zwischen Russland und der Ukraine",
-   "summary": "Über 2.000 Kriegsgefangene wurden in Belarus ausgetauscht, so viele wie nie seit Kriegsbeginn. Die US-Gesandten Kushner und Witkoff waren dabei.",
-   "category": "Krieg & Konflikte",
-   "art": "konflikt",
-   "ort": {
-    "name": "Belarus",
-    "lat": 53.9,
-    "lon": 27.57
-   },
-   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC"
-  },
-  {
-   "title": "Russland greift nach dem G20-Gipfel zahlreiche ukrainische Städte an",
-   "summary": "Beim Gipfel kam ein Kriegsende kaum zur Sprache, nur der Gefangenenaustausch wurde verhandelt. Russland schuf danach mit massiven Luftschlägen neue Fakten.",
-   "category": "Krieg & Konflikte",
-   "art": "konflikt",
-   "ort": {
-    "name": "Kyiv",
-    "lat": 50.45,
-    "lon": 30.52
-   },
-   "url": "https://www.spiegel.de/ausland/russland-ueberzieht-ukraine-nach-ende-des-g20-gipfels-mit-massiven-luftschlaegen-a-a97b63d9-fa71-40dc-9750-b4887e0f99b3#ref=rss",
-   "source": "Spiegel"
-  },
-  {
-   "title": "Guterres verabschiedet sich mit Kritik an den Großmächten",
-   "summary": "Der scheidende UN-Generalsekretär macht die Großmächte für die vielen Kriege verantwortlich. Der Sicherheitsrat ist laut tagesschau uneinig über seinen Nachfolger.",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "New York",
-    "lat": 40.71,
-    "lon": -74.01
-   },
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5",
-   "source": "Reuters"
-  },
-  {
-   "title": "Kanada macht Iran für Angriffe auf jüdische Einrichtungen verantwortlich",
-   "summary": "Schüsse auf Synagogen, jüdische Geschäfte und das US-Konsulat in Toronto trügen die „Handschrift“ des Iran, so Kanadas Geheimdienst.",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Toronto",
-    "lat": 43.65,
-    "lon": -79.38
-   },
-   "url": "https://www.spiegel.de/ausland/kanada-geheimdienst-macht-iran-fuer-angriffe-auf-juedische-einrichtungen-verantwortlich-a-45cfc654-045f-470b-9b01-0ee21bfb22e7#ref=rss",
-   "source": "Spiegel"
-  },
-  {
-   "title": "Israel billigt über 3.000 neue Wohnungen im Westjordanland",
-   "summary": "Der Oberste Planungsrat gab die Pläne frei. Der politische Neuanfang in Israel stoppt den Siedlungsbau damit nicht.",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Westjordanland",
-    "lat": 31.95,
-    "lon": 35.3
-   },
-   "url": "https://www.welt.de/politik/ausland/article6b23368913d9c2a4b2c3eb93/nahost-konflikt-israel-treibt-siedlungsbau-im-westjordanland-voran-auch-unter-neuer-regierung.html",
-   "source": "WELT"
-  },
-  {
-   "title": "Israels Parlament kippt Netanjahus Mediengesetz",
-   "summary": "Die neue Koalition unter Gadi Eisenkot hebt das umstrittene Gesetz auf, mit dem Netanjahu den Regierungseinfluss auf die Medien ausweiten wollte.",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Jerusalem",
-    "lat": 31.77,
-    "lon": 35.21
-   },
-   "url": "https://www.focus.de/politik/ausland/israels-parlament-kippt-netanjahus-umstrittenes-mediengesetz_db97159e-9607-454d-b116-6b1a1c1519c4.html",
-   "source": "Focus"
-  },
-  {
-   "title": "Venezuela begnadigt Hunderte politische Gefangene",
-   "summary": "Die Regierung erkennt die Verantwortung für die Repression aber nicht an. Laut Fox News ist von über 1.000 Freigelassenen die Rede.",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Caracas",
-    "lat": 10.48,
-    "lon": -66.9
-   },
-   "url": "https://www.faz.net/aktuell/politik/ausland/grosse-amnestie-in-venezuela-rodriguez-begnadigt-1200-menschen-accg-201776500.html",
-   "source": "FAZ"
-  },
-  {
-   "title": "China hebt Exportverbot gegen Allgäuer Halbleiterlieferanten auf",
-   "summary": "Peking nimmt das Ausfuhrverbot für Dual-Use-Güter, also Waren mit ziviler und militärischer Nutzung, gegen die Firma Sindlhauser zurück. Es war als Vergeltung für EU-Sanktionen verhängt worden.",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Peking",
-    "lat": 39.9,
-    "lon": 116.41
-   },
-   "hamburg": "Deutsche Industriefirmen mit China-Geschäft sind auf freie Lieferwege für solche Güter angewiesen.",
-   "url": "https://www.epochtimes.de/wirtschaft/peking-hebt-exportverbot-fuer-dual-use-gueter-gegen-deutschen-halbleiterlieferanten-auf-a5691795.html",
-   "source": "Epoch Times"
-  },
-  {
-   "title": "Pablo Hernández de Cos wird EZB-Chef",
-   "summary": "Der Spanier wird laut BILD der erste Spanier an der Spitze der Europäischen Zentralbank.",
+   "title": "EZB erhöht die Zinsen zum dritten Mal in diesem Jahr",
+   "summary": "Die Inflation im Euroraum liegt mit 3,7 Prozent weiter deutlich über dem Ziel der Notenbank. Deshalb hebt die EZB den Leitzins erneut an, Bild nennt 2,75 Prozent.",
+   "url": "https://www.welt.de/wirtschaft/article6b23e0a413d9c2a4b2c3fb35/ezb-erhoeht-leitzinsen-zum-dritten-mal-in-diesem-jahr.html",
+   "source": "WELT",
    "category": "Wirtschaft & Handel",
    "art": "wirtschaft",
    "ort": {
@@ -219,44 +98,173 @@
     "lat": 50.11,
     "lon": 8.68
    },
-   "hamburg": "Die EZB steuert die Zinsen, die auch für Kredite von Hamburger Haushalten und Firmen gelten.",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTAwV2JHSkFSNTJMLXR3Qkl0R3hLdHU2STZURFdEbEZ6QXFSTWlyQURMcWJSQThBM3dtbkIzSnZEMWVuSEJNc2wxWUduMUtNc0JJR2ZwY1NFa3JtRFFTaFc4Zy1qX0gxRGZsMENkWXdWODdHMU9YTVJaZVlKWExNQWt6NEljOXBJdVZxNk1kOEVLakpxUndaZEdWUFlyYjhGRks0Ul8xTkhiR2N5a1ZIOXI1WENNX3QtODVEVUNn?oc=5",
-   "source": "BILD"
+   "hamburg": "Höhere Zinsen machen Kredite teurer, etwa für Käufer von Immobilien."
   },
   {
-   "title": "Peruaner verklagen RWE wegen Klimafolgen",
-   "summary": "Vier Peruaner ziehen an diesem Donnerstag gegen den Konzern vor Gericht. Weltweit stehen weitere Energiekonzerne vor Gericht, es geht um Milliarden.",
-   "category": "Katastrophen & Klima",
+   "title": "Burnham will das Oberhaus abschaffen",
+   "summary": "Großbritanniens Premier Andy Burnham will das House of Lords, dessen Mitglieder meist ernannt sind, durch einen gewählten Senat ersetzen. Es ist Teil seines Zehnjahresplans für das Land.",
+   "url": "https://www.sueddeutsche.de/politik/grossbritannien-andy-burnham-house-of-lords-england-li.3597879",
+   "source": "Süddeutsche Zeitung",
+   "category": "Europa",
    "art": "politik",
-   "hamburg": "RWE ist ein deutscher Energiekonzern, ein Urteil hätte Signalwirkung für die Branche.",
-   "url": "https://www.sueddeutsche.de/politik/klimaklagen-rwe-shell-peru-klimawandel-li.3597171",
-   "source": "Süddeutsche Zeitung"
+   "ort": {
+    "name": "London",
+    "lat": 51.51,
+    "lon": -0.13
+   }
   },
   {
-   "title": "HHLA bekommt neue Finanzvorständin",
-   "summary": "Jelena Veljic übernimmt das Finanzressort des Hamburger Hafenkonzerns. Das Abendblatt vermerkt: schon wieder ein Wechsel auf dieser Position.",
-   "category": "Hafen & Schifffahrt",
-   "art": "wirtschaft",
+   "title": "Philippinen: Vizepräsidentin Duterte abgesetzt",
+   "summary": "Der Senat hat Sara Duterte wegen unerklärten Vermögens verurteilt und ihr politische Ämter verboten. Damit kann sie 2028 nicht für das Präsidentenamt antreten.",
+   "url": "https://www.nzz.ch/international/philippinen-vizepraesidentin-duterte-des-amtes-enthoben-ld.10095388",
+   "source": "NZZ",
+   "category": "Weltpolitik",
+   "art": "politik",
    "ort": {
-    "name": "Hamburg",
-    "lat": 53.55,
-    "lon": 9.99
-   },
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ19iLUQyQTBhbERvX0RDcW5hMmZFdEI2ZHhqTGZrYXVHTDhHc3FhVWxIcUhhVjBPU2RxMm11Q192UXQ4eHlKTkZQbGlyMHdkR2p6bWJsYlREdFNSYm1vb0RQZG1qNkE0dE9Mbi1wMjdkclBjN2Q2TzY0WlJkOHpWSHUyWEJEb0J5bWRWbXFPQlJGSk1FTmMtLWNrbzgwU1czZGp5dDRpTThJTVgxYnN0MmlqbWNfZzFRS2ZWazQzaXJSTmJaMEE?oc=5",
-   "source": "PresseBox"
+    "name": "Manila",
+    "lat": 14.6,
+    "lon": 120.98
+   }
   },
   {
-   "title": "Tanker mit 56-Millionen-Euro-Ladung in Hamburg wirft Fragen zu Russland-Sanktionen auf",
-   "summary": "Eine Recherche, über die die Frankfurter Rundschau berichtet, stellt Fragen zur Einhaltung der Sanktionen gegen Russland.",
-   "category": "Hafen & Schifffahrt",
+   "title": "Deutschland kauft Raketen aus Israel für 4,2 Milliarden Euro",
+   "summary": "Die Bundeswehr erhält Präzisionsraketen mit bis zu 150 Kilometern Reichweite. Die Firmen Elbit und Diehl wollen zudem gemeinsame Produktion in Deutschland aufbauen.",
+   "url": "https://www.welt.de/politik/ausland/article6b23f35a551c32674851f85f/bundeswehr-israel-und-deutschland-unterzeichnen-raketendeal-ueber-4-2-milliarden-euro.html",
+   "source": "WELT",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Jerusalem",
+    "lat": 31.77,
+    "lon": 35.22
+   },
+   "hamburg": "Die Bundeswehr rüstet damit ihre Reichweite bei Präzisionswaffen auf."
+  },
+  {
+   "title": "Ostsee-Staaten wollen gegen Russlands Schattenflotte härter vorgehen",
+   "summary": "Schattenflotte heißt: alte Tanker, mit denen Russland Sanktionen umgeht. Innenminister Dobrindt schließt nicht aus, Schiffe notfalls zu entern. Bisher drehten laut ihm alle zurückgewiesenen Schiffe ab.",
+   "url": "https://www.welt.de/politik/deutschland/article6b23d76f13d9c2a4b2c3f9b6/schattenflotte-innenminister-dobrindt-will-schiffe-in-der-ostsee-notfalls-entern-lassen.html",
+   "source": "WELT",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Tallinn",
+    "lat": 59.44,
+    "lon": 24.75
+   },
+   "hamburg": "Die Ostsee grenzt an Deutschlands Küste; Sicherheit und Schiffsverkehr dort betreffen auch norddeutsche Häfen."
+  },
+  {
+   "title": "Nvidia-Affäre: US-Handelsminister Lutnick muss aussagen",
+   "summary": "Er wird im US-Kongress unter Eid dazu befragt, wie Nvidia-Chips trotz Exportverbot nach China gelangen konnten. Kritiker werfen ihm vor, den Schmuggel begünstigt zu haben.",
+   "url": "https://www.spiegel.de/ausland/nvidia-affaere-handelsminister-howard-lutnick-muss-im-us-senat-antworten-liefern-a-b03f86de-b433-4aa3-a381-f53a64808a14#ref=rss",
+   "source": "Spiegel",
+   "category": "Wirtschaft & Handel",
    "art": "wirtschaft",
    "ort": {
-    "name": "Hamburg",
-    "lat": 53.55,
-    "lon": 9.99
+    "name": "Washington",
+    "lat": 38.9,
+    "lon": -77.04
+   }
+  },
+  {
+   "title": "TikTok muss 1,9 Milliarden Euro Strafe zahlen",
+   "summary": "Die EU-Kommission verhängt die bisher höchste EU-Strafe gegen einen Digitalkonzern und verlangt, süchtig machende Funktionen abzustellen. TikTok widerspricht und will Berufung einlegen.",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Europa",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35
    },
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORElITHJ3dTVOYkk3N1dTTTNEa2xOQ0Y1NF9JdThuakxsdGJMMDA4RUxYX3lBUUpXekVPODh5UG5wdWdEWEhUaVhNcDJVN3VYWmZJZUY0eF96QV9ibkZ2d2pheFZBdmNPSjk3Znk2WFdxbEpuNDQxdzBsczJ5blZ3UlFqaVNsMk9MN0R5TFFrN0otY0xtSG5leDBKOGdvNzhEN0E?oc=5",
-   "source": "Frankfurter Rundschau"
+   "hamburg": "Die Auflagen gelten in der EU, also auch für Nutzer in Deutschland."
+  },
+  {
+   "title": "Indien und EU unterzeichnen großes Handelsabkommen",
+   "summary": "Beide Seiten öffnen ihre Märkte. Das Abkommen kommt, während Trumps Zölle den Welthandel durcheinanderbringen.",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Neu-Delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
+   "title": "Serbien: Explosion in Sprengstofffabrik",
+   "summary": "Das Werk wurde fast ganz zerstört, laut Focus starben 14 Menschen. Die Explosion kam kurz vor einer Lieferung an einen Ukraine-Zulieferer und könnte Europas Aufrüstung bremsen.",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
+   "source": "NZZ",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Belgrad",
+    "lat": 44.79,
+    "lon": 20.45
+   }
+  },
+  {
+   "title": "UN-Sicherheitsrat findet keinen Nachfolger für Guterres",
+   "summary": "Auch die elfte Probeabstimmung brachte kein Ergebnis. Nun wird eine Übergangslösung für den UN-Spitzenposten erwogen.",
+   "url": "https://www.faz.net/aktuell/politik/ausland/un-generalsekretaer-ein-amtsverweser-als-notloesung-accg-201783090.html",
+   "source": "FAZ",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "New York",
+    "lat": 40.71,
+    "lon": -74.01
+   }
+  },
+  {
+   "title": "Nigeria: Stromnetz bricht landesweit zusammen",
+   "summary": "Ein landesweiter Blackout legt das Land lahm. Der Ausfall zeigt die lange bekannten Schwächen der Stromversorgung.",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Abuja",
+    "lat": 9.06,
+    "lon": 7.49
+   }
+  },
+  {
+   "title": "Tankerbrand vor Dschibuti: sieben Vermisste",
+   "summary": "Die Ursache ist unklar, Indien spricht von einem Angriff. Unter den Vermissten sind zwei indische Seeleute.",
+   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Hafen & Schifffahrt",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Dschibuti",
+    "lat": 11.59,
+    "lon": 43.15
+   }
+  },
+  {
+   "title": "Selenskyj: Rücktritt, wenn Russland dafür den Krieg beendet",
+   "summary": "Der ukrainische Präsident sagte Reuters, er würde zurücktreten, falls das ein Kriegsende bringt. Trump hatte beim G20-Gipfel behauptet, die Ukraine wolle keinen Frieden; Selenskyj nennt das Unsinn.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+   "source": "Reuters",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Kiew",
+    "lat": 50.45,
+    "lon": 30.52
+   }
   }
- ]
+ ],
+ "regionen": {
+  "Europa": "Die EU will die Ukraine-Beitrittsgespräche beschleunigen; Großbritannien plant den Umbau des Parlaments, in Serbien erschüttert eine Explosion das Land.",
+  "Nahost": "Israel tötete versehentlich vier UN-Soldaten in Syrien und schloss einen Raketendeal mit Deutschland.",
+  "Asien": "Auf den Philippinen verliert Vizepräsidentin Duterte ihr Amt; Indien und die EU besiegeln ein Handelsabkommen.",
+  "Amerika": "Trump blockiert mit einem Veto die Epstein-Akten, der Kongress könnte ihn überstimmen; Handelsminister Lutnick wird zu Nvidia-Chips befragt.",
+  "Afrika": "Nigeria erlebt einen landesweiten Stromausfall; vor Dschibuti brennt ein Tanker."
+ }
 }
