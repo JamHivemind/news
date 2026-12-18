@@ -149,6 +149,11 @@
    "cs.AI": 74,
    "cs.LG": 124,
    "cs.CL": 54
+  },
+  "2026-12-18": {
+   "cs.AI": 129,
+   "cs.LG": 157,
+   "cs.CL": 89
   }
  },
  "stocks": {
@@ -1178,6 +1183,10 @@
    [
     "2026-12-16",
     677.91
+   ],
+   [
+    "2026-12-17",
+    703.8
    ]
   ]
  },
@@ -1190,41 +1199,41 @@
  "hf": [
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 3654,
+   "likes": 3674,
    "downloads": 66827,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 10478,
+   "likes": 10492,
    "downloads": 378565,
    "task": "image-text-to-text"
   },
   {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "likes": 947,
+   "likes": 1010,
    "downloads": 0,
    "task": ""
   },
   {
    "id": "ACE-Music/ACE-Music-V1-Flash",
-   "likes": 1101,
+   "likes": 1105,
    "downloads": 9008,
    "task": "text-to-audio"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2473,
+   "likes": 2474,
    "downloads": 5480647,
    "task": "image-text-to-text"
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 4232,
+   "likes": 4240,
    "downloads": 13846172,
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-18T05:21:20.641Z",
+ "updated": "2026-12-18T07:04:15.291Z",
  "updatedDay": "2026-11-06"
 }
