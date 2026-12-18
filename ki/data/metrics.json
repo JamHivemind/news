@@ -154,10 +154,6 @@
  "stocks": {
   "NVDA": [
    [
-    "2026-09-17",
-    219.34
-   ],
-   [
     "2026-09-18",
     222.27
    ],
@@ -411,14 +407,10 @@
    ],
    [
     "2026-12-17",
-    134.34
+    137.77
    ]
   ],
   "MSFT": [
-   [
-    "2026-09-17",
-    497.75
-   ],
    [
     "2026-09-18",
     493.78
@@ -673,14 +665,10 @@
    ],
    [
     "2026-12-17",
-    439.11
+    439.2
    ]
   ],
   "GOOGL": [
-   [
-    "2026-09-17",
-    347.33
-   ],
    [
     "2026-09-18",
     349.54
@@ -935,14 +923,10 @@
    ],
    [
     "2026-12-17",
-    277.52
+    279.92
    ]
   ],
   "META": [
-   [
-    "2026-09-17",
-    682.31
-   ],
    [
     "2026-09-18",
     665.75
@@ -1194,10 +1178,6 @@
    [
     "2026-12-16",
     677.91
-   ],
-   [
-    "2026-12-17",
-    700.42
    ]
   ]
  },
@@ -1210,41 +1190,41 @@
  "hf": [
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 3472,
+   "likes": 3654,
    "downloads": 66827,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 10309,
+   "likes": 10478,
    "downloads": 378565,
    "task": "image-text-to-text"
   },
   {
-   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 4144,
-   "downloads": 13846172,
-   "task": "image-text-to-text"
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "likes": 946,
+   "downloads": 0,
+   "task": ""
   },
   {
    "id": "ACE-Music/ACE-Music-V1-Flash",
-   "likes": 1039,
+   "likes": 1101,
    "downloads": 9008,
    "task": "text-to-audio"
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2410,
+   "likes": 2473,
    "downloads": 5480647,
    "task": "image-text-to-text"
   },
   {
-   "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 4193,
-   "downloads": 34959868,
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "likes": 4231,
+   "downloads": 13846172,
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-17T15:50:40.504Z",
+ "updated": "2026-12-18T05:18:17.293Z",
  "updatedDay": "2026-11-06"
 }

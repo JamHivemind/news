@@ -43,10 +43,14 @@
     {
      "datum": "2026-12-12",
      "anzahl": 0
+    },
+    {
+     "datum": "2026-12-18",
+     "anzahl": 0
     }
    ],
    "hamburg": {
-    "datum": "2026-12-12",
+    "datum": "2026-12-18",
     "angebote": [
      {
       "haendler": "DAVID Finest Sports Cars",
@@ -59,16 +63,6 @@
       "quelle": "Elferspot"
      },
      {
-      "haendler": "BRALO Automobile GmbH",
-      "ort": "Hamburg",
-      "titel": "Porsche 911 Turbo Coupe",
-      "jahr": "1995",
-      "km": 19011,
-      "preis": 254993,
-      "url": "https://www.autoscout24.de/angebote/porsche-911-turbo-coupe-wls-2-unfallfrei-scheckheft-benzin-rot-cat_ma57gr100070ge284va284tr480682-18c95a8a-a952-43f2-891b-cd06f9b08b07",
-      "quelle": "AutoScout24"
-     },
-     {
       "haendler": "DAVID Finest Sports Cars DFSC GmbH",
       "ort": "Hamburg",
       "titel": "Porsche 911 Turbo Coupe",
@@ -79,14 +73,14 @@
       "quelle": "AutoScout24"
      },
      {
-      "haendler": "DAVID Finest Sports Cars DFSC GmbH",
-      "ort": "Hamburg",
-      "titel": "Porsche 911 Turbo Coupe",
+      "haendler": "DAVID Finest Sports Cars",
+      "ort": "Hamburg-Wandsbek",
+      "titel": "Porsche 993 Turbo WLS 2",
       "jahr": "1998",
       "km": 72734,
-      "preis": 319993,
-      "url": "https://www.autoscout24.de/angebote/porsche-911-turbo-wls2-deutsch-historie-scheckheft-benzin-silber-cat_ma57gr100070ge284va284mt15310tr480682-9624e4df-6f29-4092-a561-4bb2121ebf6e",
-      "quelle": "AutoScout24"
+      "preis": 309993,
+      "url": "https://www.elferspot.com/de/fahrzeug/porsche-993-turbo-wls-2-1998-5852150/",
+      "quelle": "Elferspot"
      },
      {
       "haendler": "Jungblut Sportwagen GmbH",
@@ -172,10 +166,20 @@
      "min": 56500,
      "max": 195000,
      "kmMedian": 125986
+    },
+    {
+     "datum": "2026-12-18",
+     "anzahl": 61,
+     "median": 84993,
+     "p25": 77880,
+     "p75": 97933,
+     "min": 56500,
+     "max": 195000,
+     "kmMedian": 126200
     }
    ],
    "hamburg": {
-    "datum": "2026-12-12",
+    "datum": "2026-12-18",
     "angebote": [
      {
       "haendler": "Fineeleven",
@@ -291,10 +295,20 @@
      "min": 47800,
      "max": 125000,
      "kmMedian": 89700
+    },
+    {
+     "datum": "2026-12-18",
+     "anzahl": 31,
+     "median": 64990,
+     "p25": 59450,
+     "p75": 76935,
+     "min": 47800,
+     "max": 125000,
+     "kmMedian": 107000
     }
    ],
    "hamburg": {
-    "datum": "2026-12-12",
+    "datum": "2026-12-18",
     "angebote": [
      {
       "haendler": "SN Heritage Automobile GmbH",
@@ -380,10 +394,20 @@
      "min": 64700,
      "max": 120000,
      "kmMedian": 43800
+    },
+    {
+     "datum": "2026-12-18",
+     "anzahl": 31,
+     "median": 83999,
+     "p25": 77850,
+     "p75": 91450,
+     "min": 63500,
+     "max": 120000,
+     "kmMedian": 43800
     }
    ],
    "hamburg": {
-    "datum": "2026-12-12",
+    "datum": "2026-12-18",
     "angebote": [
      {
       "haendler": "Blue Carline GmbH",
@@ -479,10 +503,20 @@
      "min": 5999,
      "max": 118500,
      "kmMedian": 137600
+    },
+    {
+     "datum": "2026-12-18",
+     "anzahl": 257,
+     "median": 33990,
+     "p25": 25500,
+     "p75": 43880,
+     "min": 5999,
+     "max": 118500,
+     "kmMedian": 135236
     }
    ],
    "hamburg": {
-    "datum": "2026-12-12",
+    "datum": "2026-12-18",
     "angebote": [
      {
       "haendler": "Classic Youngtimer",
@@ -501,7 +535,7 @@
       "jahr": "1989",
       "km": 111900,
       "preis": 26990,
-      "url": "https://www.autoscout24.de/angebote/mercedes-benz-sl-klasse-roadster-benzin-gruen-cat_ma47gr100067ge10820mt1053tr480527-e9defb4c-ed5c-4b0d-9ed5-b6dfa95f5517",
+      "url": "https://www.autoscout24.de/angebote/mercedes-benz-sl-klasse-roadster-benzin-gruen-cat_ma47gr100067ge10824mt1053tr480527-e9defb4c-ed5c-4b0d-9ed5-b6dfa95f5517",
       "quelle": "AutoScout24"
      },
      {
@@ -578,5 +612,5 @@
    }
   }
  },
- "abgerufen": "2026-12-12"
+ "abgerufen": "2026-12-18"
 }
