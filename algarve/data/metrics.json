@@ -1,18 +1,18 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-18T07:04:06.369Z",
+   "stand": "2026-12-18T09:17:30.547Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-18T07:00",
-     "temp": 16.4,
-     "gefuehlt": 14.7,
-     "wind": 16.7,
-     "boeen": 31.3,
+     "zeit": "2026-12-18T09:15",
+     "temp": 16.2,
+     "gefuehlt": 14.9,
+     "wind": 17.3,
+     "boeen": 36,
      "code": 61,
      "meer": 17,
-     "wellen": 1.24,
+     "wellen": 1.32,
      "tage": [
       {
        "d": "2026-12-18",
@@ -74,14 +74,14 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-18T07:00",
-     "temp": 16.7,
-     "gefuehlt": 14.3,
-     "wind": 25.6,
-     "boeen": 43.9,
+     "zeit": "2026-12-18T09:15",
+     "temp": 17,
+     "gefuehlt": 15,
+     "wind": 24.8,
+     "boeen": 38.9,
      "code": 80,
      "meer": 17.4,
-     "wellen": 2.58,
+     "wellen": 2.66,
      "tage": [
       {
        "d": "2026-12-18",
@@ -144,14 +144,28 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-18T07:04:06.947Z",
+   "stand": "2026-12-18T09:17:31.380Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
      "level": "red",
-     "von": "2026-12-19T18:00:00",
-     "bis": "2026-12-20T07:00:00",
+     "von": "2026-12-19T21:00:00",
+     "bis": "2026-12-20T15:00:00",
      "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima."
+    },
+    {
+     "typ": "Hoher Seegang",
+     "level": "orange",
+     "von": "2026-12-19T18:00:00",
+     "bis": "2026-12-19T21:00:00",
+     "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+    },
+    {
+     "typ": "Hoher Seegang",
+     "level": "orange",
+     "von": "2026-12-20T15:00:00",
+     "bis": "2026-12-21T00:00:00",
+     "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
     },
     {
      "typ": "Hoher Seegang",
@@ -159,11 +173,18 @@
      "von": "2026-12-18T18:00:00",
      "bis": "2026-12-19T18:00:00",
      "text": "Na costa Ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+    },
+    {
+     "typ": "Hoher Seegang",
+     "level": "yellow",
+     "von": "2026-12-21T00:00:00",
+     "bis": "2026-12-21T06:00:00",
+     "text": "Na costa ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
     }
    ]
   },
   "risiko": {
-   "stand": "2026-12-18T07:04:07.151Z",
+   "stand": "2026-12-18T09:17:31.686Z",
    "d0": {
     "datum": "2026-12-18",
     "kreise": {
@@ -212,5 +233,5 @@
    "liste": []
   }
  },
- "updated": "2026-12-18T07:04:07.267Z"
+ "updated": "2026-12-18T09:17:31.910Z"
 }
