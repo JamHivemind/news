@@ -193,9 +193,9 @@
     "away": "Hamburger SV",
     "awayShort": "HSV",
     "awayId": 100,
-    "g1": null,
-    "g2": null,
-    "stadium": null
+    "g1": 0,
+    "g2": 0,
+    "stadium": "Ursapharm-Arena an der Kaiserlinde"
    },
    {
     "day": 15,
@@ -481,6 +481,20 @@
   "table": [
    {
     "pos": 1,
+    "id": 6,
+    "team": "Bayer 04 Leverkusen",
+    "short": "Leverkusen",
+    "pts": 31,
+    "sp": 14,
+    "w": 10,
+    "d": 1,
+    "l": 3,
+    "g": 33,
+    "o": 19,
+    "diff": 14
+   },
+   {
+    "pos": 2,
     "id": 7,
     "team": "Borussia Dortmund",
     "short": "Dortmund",
@@ -494,7 +508,7 @@
     "diff": 12
    },
    {
-    "pos": 2,
+    "pos": 3,
     "id": 40,
     "team": "FC Bayern München",
     "short": "Bayern",
@@ -506,20 +520,6 @@
     "g": 34,
     "o": 13,
     "diff": 21
-   },
-   {
-    "pos": 3,
-    "id": 6,
-    "team": "Bayer 04 Leverkusen",
-    "short": "Leverkusen",
-    "pts": 28,
-    "sp": 13,
-    "w": 9,
-    "d": 1,
-    "l": 3,
-    "g": 32,
-    "o": 19,
-    "diff": 13
    },
    {
     "pos": 4,
@@ -551,20 +551,34 @@
    },
    {
     "pos": 6,
+    "id": 198,
+    "team": "SV 07 Elversberg",
+    "short": "Elversberg",
+    "pts": 20,
+    "sp": 14,
+    "w": 6,
+    "d": 2,
+    "l": 6,
+    "g": 26,
+    "o": 27,
+    "diff": -1
+   },
+   {
+    "pos": 7,
     "id": 91,
     "team": "Eintracht Frankfurt",
     "short": "Frankfurt",
     "pts": 20,
-    "sp": 13,
+    "sp": 14,
     "w": 5,
     "d": 5,
-    "l": 3,
+    "l": 4,
     "g": 22,
-    "o": 25,
-    "diff": -3
+    "o": 26,
+    "diff": -4
    },
    {
-    "pos": 7,
+    "pos": 8,
     "id": 134,
     "team": "SV Werder Bremen",
     "short": "Bremen",
@@ -578,35 +592,35 @@
     "diff": 0
    },
    {
-    "pos": 8,
-    "id": 198,
-    "team": "SV 07 Elversberg",
-    "short": "Elversberg",
+    "pos": 9,
+    "id": 81,
+    "team": "1. FSV Mainz 05",
+    "short": "Mainz",
     "pts": 19,
-    "sp": 13,
+    "sp": 14,
     "w": 6,
     "d": 1,
-    "l": 6,
-    "g": 26,
-    "o": 27,
-    "diff": -1
+    "l": 7,
+    "g": 27,
+    "o": 29,
+    "diff": -2
    },
    {
-    "pos": 9,
+    "pos": 10,
     "id": 95,
     "team": "FC Augsburg",
     "short": "Augsburg",
     "pts": 18,
-    "sp": 13,
+    "sp": 14,
     "w": 5,
     "d": 3,
-    "l": 5,
+    "l": 6,
     "g": 31,
-    "o": 25,
-    "diff": 6
+    "o": 26,
+    "diff": 5
    },
    {
-    "pos": 10,
+    "pos": 11,
     "id": 16,
     "team": "VfB Stuttgart",
     "short": "Stuttgart",
@@ -620,35 +634,49 @@
     "diff": -2
    },
    {
-    "pos": 11,
+    "pos": 12,
+    "id": 100,
+    "team": "Hamburger SV",
+    "short": "HSV",
+    "pts": 17,
+    "sp": 14,
+    "w": 5,
+    "d": 2,
+    "l": 7,
+    "g": 13,
+    "o": 28,
+    "diff": -15
+   },
+   {
+    "pos": 13,
     "id": 65,
     "team": "1. FC Köln",
     "short": "Köln",
     "pts": 16,
-    "sp": 13,
+    "sp": 14,
     "w": 4,
     "d": 4,
-    "l": 5,
-    "g": 20,
-    "o": 18,
-    "diff": 2
+    "l": 6,
+    "g": 21,
+    "o": 20,
+    "diff": 1
    },
    {
-    "pos": 12,
-    "id": 81,
-    "team": "1. FSV Mainz 05",
-    "short": "Mainz",
+    "pos": 14,
+    "id": 31,
+    "team": "SC Paderborn 07",
+    "short": "Paderborn",
     "pts": 16,
-    "sp": 13,
-    "w": 5,
-    "d": 1,
-    "l": 7,
-    "g": 25,
-    "o": 28,
+    "sp": 14,
+    "w": 4,
+    "d": 4,
+    "l": 6,
+    "g": 18,
+    "o": 21,
     "diff": -3
    },
    {
-    "pos": 13,
+    "pos": 15,
     "id": 175,
     "team": "TSG Hoffenheim",
     "short": "Hoffenheim",
@@ -659,34 +687,6 @@
     "l": 7,
     "g": 20,
     "o": 24,
-    "diff": -4
-   },
-   {
-    "pos": 14,
-    "id": 100,
-    "team": "Hamburger SV",
-    "short": "HSV",
-    "pts": 16,
-    "sp": 13,
-    "w": 5,
-    "d": 1,
-    "l": 7,
-    "g": 13,
-    "o": 28,
-    "diff": -15
-   },
-   {
-    "pos": 15,
-    "id": 31,
-    "team": "SC Paderborn 07",
-    "short": "Paderborn",
-    "pts": 13,
-    "sp": 13,
-    "w": 3,
-    "d": 4,
-    "l": 6,
-    "g": 17,
-    "o": 21,
     "diff": -4
    },
    {
@@ -1714,7 +1714,7 @@
     ]
    ]
   },
-  "fetched": "2026-12-19T13:30:36.085Z"
+  "fetched": "2026-12-19T15:00:41.937Z"
  },
- "updated": "2026-12-19T13:30:36.085Z"
+ "updated": "2026-12-19T15:00:41.937Z"
 }

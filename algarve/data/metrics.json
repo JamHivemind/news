@@ -1,18 +1,18 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-19T13:30:32.439Z",
+   "stand": "2026-12-19T15:00:37.830Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-19T13:30",
-     "temp": 17.9,
-     "gefuehlt": 15.1,
-     "wind": 28.5,
-     "boeen": 61.2,
+     "zeit": "2026-12-19T15:00",
+     "temp": 17.8,
+     "gefuehlt": 15.2,
+     "wind": 26,
+     "boeen": 52.9,
      "code": 3,
      "meer": 17.1,
-     "wellen": 1.52,
+     "wellen": 1.64,
      "tage": [
       {
        "d": "2026-12-19",
@@ -74,14 +74,14 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-19T13:30",
-     "temp": 17.2,
-     "gefuehlt": 14.1,
-     "wind": 33,
-     "boeen": 55.1,
+     "zeit": "2026-12-19T15:00",
+     "temp": 17.7,
+     "gefuehlt": 11.9,
+     "wind": 42.7,
+     "boeen": 69.8,
      "code": 3,
      "meer": 17.5,
-     "wellen": 3.32,
+     "wellen": 3.48,
      "tage": [
       {
        "d": "2026-12-19",
@@ -144,7 +144,7 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-19T13:30:33.310Z",
+   "stand": "2026-12-19T15:00:38.714Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
@@ -170,7 +170,7 @@
     {
      "typ": "Hoher Seegang",
      "level": "yellow",
-     "von": "2026-12-19T03:55:00",
+     "von": "2026-12-19T12:28:00",
      "bis": "2026-12-19T18:00:00",
      "text": "Na costa Ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -184,7 +184,7 @@
    ]
   },
   "risiko": {
-   "stand": "2026-12-19T13:30:33.657Z",
+   "stand": "2026-12-19T15:00:38.957Z",
    "d0": {
     "datum": "2026-12-19",
     "kreise": {
@@ -229,9 +229,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-19T13:30:34.437Z",
+   "stand": "2026-12-19T15:00:39.846Z",
    "liste": []
   }
  },
- "updated": "2026-12-19T13:30:34.437Z"
+ "updated": "2026-12-19T15:00:39.847Z"
 }
