@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T05:22:55.599Z",
+ "fetched": "2026-12-19T05:26:02.190Z",
  "hours": 48,
  "sources": [
   {
@@ -191,9 +191,24 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Trotz Budni-Kooperation: Bei Hamburger Start-up gehen die Lichter aus - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelJJblpzbDJyMUE4eFdhM1ByREo5bzktRWM0QTh0X0R4WU91ZUoyYlV3STZtcWkxUWdIaHpvbGNVbzltMkFheVdFZy1vaU8wcG94MGs3MTVLbEtyUHdDb19ac1NGVlhORnVCcjVFaFROcEhfOGt1VlpqT04zRFo5RXV3NHF5b2tGMnBSYUl4cXBfUHpMVlVaYW01S2p0MTFYY2VjelZuYmd0dkxmbE9ISXBhcDBWbEM0N3Q1M1dneGVQazVIak5wWmM0MmM2QmFuTVVZemNOVk1FQQ?oc=5",
+     "date": "2026-12-16T13:00:00.000Z",
+     "text": "Trotz Budni-Kooperation: Bei Hamburger Start-up gehen die Lichter aus Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
+    {
+     "title": "Wir verlosen 2x1 Gutschein für je einen digitalen Jahres-Zugang bei \"Dear Noah\" - Hamburg Magazin",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUo2MFVuUUx0VVZ1dFVkZWszaDlfV1JXd21Gb240VUR2Y2tkeWpSYUdTRzNwNjdDb094SUlQcmlIRDBwcGdDelNDZTl5eUFoUHcyR3RIaWcya1FnSGJZZkVoZnd4T2tacGdVRE92QmZZdUFpNVBwcHF5T1IxT1hYYjRyc0FjbFdxWk9sWnhjbmxRcks2X3c?oc=5",
+     "date": "2026-12-15T06:56:00.000Z",
+     "text": "Wir verlosen 2x1 Gutschein für je einen digitalen Jahres-Zugang bei \"Dear Noah\" Hamburg Magazin",
+     "via": "Hamburg Magazin"
+    }
+   ]
   },
   {
    "name": "Google News: Finanzierungsrunden DE",

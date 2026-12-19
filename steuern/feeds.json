@@ -1,33 +1,12 @@
 {
- "fetched": "2026-12-19T05:22:58.977Z",
+ "fetched": "2026-12-19T05:26:04.487Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Ecovis Tax Talk: Erbschaftsteuer abschaffen? - ECOVIS Deutschland - Ecovis",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3NfOXZoQkJGSWlZUW9IS3IxeDJfMDBXdWp3NE5RaEl2Ylh3ZktMTEpSM3doNmozZ05DYXRrQ05VVmlrT2ljT3k1SjhIdDJheGN3UlFmSE1fMWVNYlkwQTZEX0VubVZHbFJITTI0aEppZXBMZVBkaGZrcVBDYzZ1ZEFJYUFiTzRGa2x2Y0xhRTNDRjFIWEdXaVRFTThDZWxrTTFoZGgzWWM4dzBTcmJOMWppWWh6N2hVNkU2X0JNaUVibTZfY1dZ?oc=5",
-     "date": "2026-12-17T18:45:10.000Z",
-     "text": "Ecovis Tax Talk: Erbschaftsteuer abschaffen? - ECOVIS Deutschland Ecovis",
-     "via": "Ecovis"
-    },
-    {
-     "title": "KGaA-Einlagen: Wann Schenkungsteuer entstehen kann - Anwalt.de",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjJHbnQ2alJCUGxfYWtyLXFMZW5zeGdyc1JmckhWZUlyNm1Vam1hZHRuQVJWQXgyWDJHY1A2WWpyN1lZc0RSb1BZclozdmJnRURBdkJFZ2hlLXdTTU1sWlcyY1Ywa3hyVWNEWWNRcHcyX3RfcTF2QUNlRnZnTGEyQ0xFYW5oNVNDVUZWM1YxUndLZVBDbkFNSHNaaw?oc=5",
-     "date": "2026-12-17T15:14:09.000Z",
-     "text": "KGaA-Einlagen: Wann Schenkungsteuer entstehen kann Anwalt.de",
-     "via": "Anwalt.de"
-    },
-    {
-     "title": "Schenkungsteuer bei KGaA-Einlagen neu bewertet - Anwalt.de",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWIwN3d3QTNNRHRRSktlMWkxeTZXUTFYU3NXaFJlcjl0TWcxRVJFNUU3LXppb2hTVU1zRkIydW9zR0VLdWJVTU16OEt4eVhaZURTNVAxYV9MSURpMUNUMHlfbXRLTnk2WjllUEpLeVZZLVM2ektYUENxRXpnRkhOX3c2Q19IVEVMcWJYaVB1bE4zbXNYN0sw?oc=5",
-     "date": "2026-12-17T14:02:30.000Z",
-     "text": "Schenkungsteuer bei KGaA-Einlagen neu bewertet Anwalt.de",
-     "via": "Anwalt.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -242,8 +221,7 @@
   },
   {
    "name": "Google News: Steuergesetze",
-   "ok": false,
-   "error": "HTTP 429",
+   "ok": true,
    "items": []
   },
   {
