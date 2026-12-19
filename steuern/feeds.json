@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T05:19:54.070Z",
+ "fetched": "2026-12-19T05:22:58.977Z",
  "hours": 48,
  "sources": [
   {
@@ -61,6 +61,13 @@
      "date": "2026-12-18T06:23:29.000Z",
      "text": "Grundsteuer in OWL: Warum der Hebesatz allein die Mehrkosten nicht verrät Neue Westfälische",
      "via": "Neue Westfälische"
+    },
+    {
+     "title": "Grundsteuer in Zierenberg steigt um rund 40 Prozent – Stadtparlament stimmt zu - HNA",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUzF5eVdFMjJjOExsejdIdW82YWI2T1Q1alhmZWdCRkstWS0yOEdrVUlRYTFDZWR3Rl9EU3NwckxrNXFna0ZMTEtYVkpoaTlCS3hJeWoyZlVFRldHLTU1OVNOTklQMWI5bEdPdzhCblBPZS1IMGdpRDFBdEZLV1ROLTV5ekx2YzZLVEVzTTczNVk2clEweGRYMFhMdUNxUV82UHlQUkJVSjJLeGFFSmlLLU9yWjJiWW8ycGRPMFRKanlqbTVoWmNYTjkwaDNDaXZHSE1yVlVOQkFBUQ?oc=5",
+     "date": "2026-12-19T05:20:00.000Z",
+     "text": "Grundsteuer in Zierenberg steigt um rund 40 Prozent – Stadtparlament stimmt zu HNA",
+     "via": "HNA"
     },
     {
      "title": "Radebeul senkt die Grundsteuer auf den wohl niedrigsten Satz - Die Sachsen News",
@@ -235,7 +242,8 @@
   },
   {
    "name": "Google News: Steuergesetze",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
