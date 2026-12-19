@@ -1,99 +1,92 @@
 {
-  "date": "2026-12-18",
-  "intro": "Ein Jahresend-Tag mit gemischten Nachrichten: Der Logistik-Einhorn Forto rutscht in die Insolvenz, während europäische Branchenmedien auf ein Jahr mit KI-Schwerpunkt zurückblicken.",
+  "date": "2026-12-19",
+  "intro": "Der Münchner Energiehandels-Marktplatz enmacc sammelt 75 Millionen Euro ein, und das Defence-Start-up ATS wird nach nur zwei Jahren verkauft. Außerdem geht es um Comebacks, Förderung und die Frage, wo KI-Gründer sitzen können.",
   "top": [
     {
-      "title": "Logistik-Einhorn Forto meldet Insolvenz an",
-      "text": "Forto, ein Unicorn (Startup mit über 1 Mrd. Dollar Bewertung), schlittert laut deutsche-startups.de in die Insolvenz. Im selben Ticker: Vaeridion startet nach dem Aus des früheren Flugtaxi-Projekts neu, und Human Impact Capital legt einen neuen Fonds über 30 Mio. Euro auf. Für Gründer ist das ein Signal, dass selbst hoch bewertete Firmen ohne tragfähiges Geschäft nicht sicher sind.",
-      "url": "https://www.deutsche-startups.de/2026/12/17/vaeridion-aviation-human-impact-capital-sennder-bjoern-jopen-the-quality-group/",
-      "source": "deutsche-startups.de",
+      "title": "enmacc holt 75 Millionen Euro für den Energiehandel",
+      "text": "Das Münchner Unternehmen enmacc betreibt einen digitalen Marktplatz, auf dem Firmen Energie wie Strom und Gas direkt untereinander handeln (OTC, also ohne Börse). Die Series-C-Runde über 75 Millionen Euro führt der Investor Sixth Street an, Illuminate Financial investiert erneut. Das Geld soll die Expansion in Europa bezahlen und neue KI-Funktionen für den Handel voranbringen.",
+      "url": "https://www.eu-startups.com/2026/12/munich-based-enmacc-secures-e75-million-to-accelerate-the-digitalisation-of-europes-energy-trading-markets/",
+      "source": "EU-Startups",
+      "category": "Finanzierungen"
+    },
+    {
+      "title": "Defence-Start-up ATS aus München wird für 50 Millionen Euro verkauft",
+      "text": "Der australische Konzern Electro Optic Systems übernimmt 100 Prozent von Autonomous Teaming Solutions. Das Start-up entwickelt KI-Software für Verteidigungsanwendungen und wurde erst vor zwei Jahren gegründet. Ein schneller Exit zeigt, wie gefragt Technik für die Verteidigung derzeit ist.",
+      "url": "https://www.eu-startups.com/2026/12/munich-based-defencetech-startup-ats-to-be-acquired-by-australias-eos-in-e50-million-deal/",
+      "source": "EU-Startups",
       "category": "Exits & Übernahmen"
     },
     {
-      "title": "KI-Startup Viktor: Vom Beinahe-Aus zum Unicorn",
-      "text": "Sifted erzählt, wie der europäische KI-Agenten-Anbieter Viktor fast scheiterte und nun mit rund 2 Mrd. Dollar bewertet wird. Ein KI-Agent ist eine Software, die Aufgaben selbstständig erledigt. Die Geschichte zeigt, wie schnell sich Lage und Bewertung bei KI-Firmen drehen können. Der Artikel liegt hinter einer Bezahlschranke, hier steht nur, was der Teaser verrät.",
-      "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
-      "source": "Sifted",
-      "category": "Europa & Welt"
-    },
-    {
-      "title": "Köln wird zur KI-Stadt – nicht nur wegen DeepL",
-      "text": "In Köln wächst eine neue Gründergeneration heran, die KI für ganz bestimmte Branchen baut, etwa für Anwaltskanzleien, Lebensmittelhändler und Versicherungsvermittler. Das Thema der Serie #StartupsToWatch: Spezialisierte Anwendungen statt großer Allzweck-Modelle.",
-      "url": "https://www.deutsche-startups.de/2026/12/17/koelns-ki-szene-ist-laengst-mehr-als-deepl/",
-      "source": "deutsche-startups.de",
-      "category": "Gründungen & Produkte"
+      "title": "simpleclub bekommt 10 Millionen Euro für den US-Markt",
+      "text": "Die deutsche Weiterbildungsplattform mit KI-Funktionen erhält frisches Wachstumskapital vom britischen Investor Mayfair Equity Partners, der damit Mehrheitsgesellschafter wird. Das Geld soll die Produktentwicklung und die Expansion vor allem in die USA beschleunigen. simpleclub nennt mehr als 1.000 Firmenkunden.",
+      "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+      "source": "EU-Startups",
+      "category": "Finanzierungen"
     }
   ],
   "entries": [
     {
-      "title": "Neuer 30-Millionen-Fonds von Human Impact Capital",
-      "summary": "Der Investor Human Impact Capital bringt einen neuen Fonds mit 30 Mio. Euro an den Start. Mehr Details nennt der Ticker nicht.",
-      "url": "https://www.deutsche-startups.de/2026/12/17/vaeridion-aviation-human-impact-capital-sennder-bjoern-jopen-the-quality-group/",
-      "source": "deutsche-startups.de",
-      "category": "Finanzierungen"
-    },
-    {
-      "title": "Krimi Games: Debatte um schwaches Jahr bei DHDL",
-      "summary": "Das Startup macht 6,3 Mio. Euro Umsatz und ist profitabel, doch eine gescheiterte Expansion drückte die Bewertung. Die Frage: Reicht ein schwaches Jahr, um den Firmenwert zu halbieren?",
-      "url": "https://www.deutsche-startups.de/2026/12/16/krimi-games-wie-viel-zaehlt-ein-schwaches-jahr/",
-      "source": "deutsche-startups.de",
-      "category": "Gründungen & Produkte"
-    },
-    {
-      "title": "Gastbeitrag: Wann sich ein Pivot lohnt",
-      "summary": "YGO-Gründer Julian Kögel erklärt, warum sein Startup trotz knapp 5 Mio. Euro Umsatz im ersten Jahr die Strategie wechselte. Pivot heißt: das Geschäftsmodell neu ausrichten.",
-      "url": "https://www.deutsche-startups.de/2026/12/16/wann-ein-pivot-die-bessere-wachstumsstrategie-ist/",
-      "source": "deutsche-startups.de",
-      "category": "Gründungen & Produkte"
-    },
-    {
-      "title": "Sifted: Diese Städte gewannen 2026 in Europa",
-      "summary": "Sifted wertet Daten aus und zeigt, welche europäischen Tech-Standorte 2026 besonders stark waren. Details stehen im Beitrag.",
-      "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
-      "source": "Sifted",
+      "title": "Candela sammelt 25 Millionen Euro für E-Tragflügelboote",
+      "summary": "Das schwedische Unternehmen will damit die Produktion seines elektrischen Tragflügelboots P-12 hochfahren. Zwei neue Investoren steigen ein, darunter der Ozean-Fonds ReOcean.",
+      "url": "https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/",
+      "source": "EU-Startups",
       "category": "Europa & Welt"
     },
     {
-      "title": "Konzerne setzen 2026 erstmals auf europäische Tech-Startups",
-      "summary": "Sifted stellt Unternehmen vor, die dieses Jahr zum ersten Mal in europäische Technologiefirmen investiert haben.",
-      "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
-      "source": "Sifted",
+      "title": "KI-Start-up Vertical erhält 15 Millionen Dollar Seed-Kapital",
+      "summary": "Das KI-Engineering-Start-up sichert sich eine Seed-Runde von 15 Millionen Dollar.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWxqQmg4NHR4V3ZkUTJ5UDZiRDBzVUJJcjVoakdweHBmNF8ycXU5VWFxSFktcmpYUHJxSHAwWk8wOXV2eS0teFBoa2YzXzlfaTVqQ0NuLWpCNG14U0dOZjRYOE9yWlhrM3hqNEF4RlV5WllnclM0bnRobENWN1BQc2I3aUV4UFY1cmp5Ug?oc=5",
+      "source": "Unite.AI",
       "category": "Finanzierungen"
     },
     {
-      "title": "British Business Bank wird Großbritanniens wichtigster Wachstumsinvestor",
-      "summary": "Die staatliche Förderbank investiert laut Sifted rund 2,5 Mrd. Pfund pro Jahr und ist damit größter Geldgeber für britische Tech-Wachstumsfirmen.",
-      "url": "https://sifted.eu/articles/british-business-bank-2026-investments/",
-      "source": "Sifted",
+      "title": "Startup-Ticker: Cloover, Solar Materials und better ventures",
+      "summary": "Cloover peilt laut deutsche-startups.de die Umsatzmilliarde an, Solar Materials sammelt weitere 10 Millionen ein, und better ventures holt eine frühere Salesforce-Managerin an Bord.",
+      "url": "https://www.deutsche-startups.de/2026/12/18/bergfuerst-crowdinvesting-cloover-better-ventures-nina-kani-solar-materials/",
+      "source": "deutsche-startups.de",
+      "category": "Finanzierungen"
+    },
+    {
+      "title": "Fittaste: Comeback mit einer Million Euro Monatsumsatz",
+      "summary": "Das Food-Start-up war bei „Die Höhle der Löwen“, ging dann insolvent und setzt heute mehr als eine Million Euro im Monat um. Gründer Konstantin Ladwein setzt vor allem auf Kunden über 65.",
+      "url": "https://www.deutsche-startups.de/2026/12/18/fittaste-zwei-koepfe-eine-million-euro-monatsumsatz/",
+      "source": "deutsche-startups.de",
+      "category": "Gründungen & Produkte"
+    },
+    {
+      "title": "Allgäu als Standort für KI-Start-ups",
+      "summary": "Ein Gastbeitrag zeigt, dass KI-Start-ups nicht in Berlin oder München sitzen müssen. Ein 22-jähriger Gründer baut im Allgäu KI-Lösungen für den Mittelstand.",
+      "url": "https://www.deutsche-startups.de/2026/12/17/warum-das-allgaeu-ein-guter-ort-fuer-ki-ist/",
+      "source": "deutsche-startups.de",
+      "category": "Gründungen & Produkte"
+    },
+    {
+      "title": "Zehn-Millionen-Fonds für junge Gründer: Was wurde daraus?",
+      "summary": "Gründerszene fragt nach dem Young Founders Fund von Darius Göttert. Angekündigt waren 100 Investments in drei Jahren, jetzt gibt es Erklärungen zu missverständlichen Aussagen.",
+      "url": "https://www.businessinsider.de/gruenderszene/was-aus-dem-zehn-millionen-fonds-von-darius-goettert-wurde/2q8h964/",
+      "source": "Gründerszene",
       "category": "Förderung & Politik"
     },
     {
-      "title": "Revolut startet Kreditkarten in Großbritannien",
-      "summary": "Die Fintech-Bank Revolut bietet in Großbritannien nun eigene Kreditkarten an und greift damit etablierte Banken an.",
-      "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+      "title": "Die aktivsten Deeptech-Investoren Europas 2026",
+      "summary": "Sifted veröffentlicht eine Rangliste der Investoren, die 2026 in Europa am häufigsten in Deep-Tech-Start-ups investiert haben.",
+      "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+      "source": "Sifted",
+      "category": "Deep Tech & Forschung"
+    },
+    {
+      "title": "Europäische Start-ups, die 2026 zu Einhörnern wurden",
+      "summary": "Sifted listet die europäischen Start-ups, die 2026 eine Bewertung von über einer Milliarde Dollar erreicht haben.",
+      "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
       "source": "Sifted",
       "category": "Europa & Welt"
     },
     {
-      "title": "Higgsfield: Wie ein KI-Video-Startup schnell wächst",
-      "summary": "Der Mitgründer erklärt, was das Wachstum des KI-Video-Anbieters antreibt und wie die Firma der Konkurrenz voraus bleiben will.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "title": "Indiens Deep-Tech-Gründer finden kaum Geld",
+      "summary": "Die Zahl der indischen Deep-Tech-Start-ups, die ihre erste Finanzierung bekamen, ist 2026 um 53 Prozent gefallen. Viele Geldgeber scheuen das Risiko.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "source": "TechCrunch Startups",
-      "category": "Gründungen & Produkte"
-    },
-    {
-      "title": "Plattform soll Forschende vor KI-Auswertung ihrer Arbeit schützen",
-      "summary": "Ein Astronomie-Professor der UC Berkeley hat eine Plattform gebaut, auf der Wissenschaftler schneller veröffentlichen können, ohne dass KI-Firmen ihre Texte mitlesen.",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "source": "TechCrunch Startups",
-      "category": "Deep Tech & Forschung"
-    },
-    {
-      "title": "Motorenbauer Deutz entdeckt die Startup-Welt",
-      "summary": "Der Ticker meldet, dass Deutz die Zusammenarbeit mit Startups sucht. Außerdem: TU München legt Musterverträge für Ausgründungen offen, und Yoummday übernimmt Limitless.",
-      "url": "https://www.deutsche-startups.de/2026/12/16/deutz-defensetech-helsing-tu-muenchen-spin-offs-adx-dynamics-yoummday/",
-      "source": "deutsche-startups.de",
-      "category": "Exits & Übernahmen"
+      "category": "Europa & Welt"
     }
   ]
 }
