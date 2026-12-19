@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T05:25:11.837Z",
+ "fetched": "2026-12-19T06:50:51.063Z",
  "hours": 48,
  "sources": [
   {
@@ -80,6 +80,12 @@
    "focus": "Portugiesische Algarve-Zeitung. Nur Algarve, keine Sport-Ergebnisse aus dem Amateurfußball.",
    "ok": true,
    "items": [
+    {
+     "title": "Depressão Diane traz até 70 litros de chuva por metro quadrado e vento a 95 km/h: Algarve entra hoje em aviso vermelho",
+     "url": "https://postal.pt/nacional/tempo/depressao-diane-traz-ate-70-litros-de-chuva-por-metro-quadrado-e-vento-a-95-km-h-algarve-entra-hoje-em-aviso-vermelho/",
+     "date": "2026-12-19T06:00:00.000Z",
+     "text": "Último fim de semana antes do Natal traz chuva persistente, rajadas até 95 km/h e ondas até 18 metros. Algarve entra em aviso vermelho este sábado"
+    },
     {
      "title": "WhatsApp vai mudar a partir de 1 de janeiro: milhões de utilizadores podem perder acesso à aplicação",
      "url": "https://postal.pt/mundo/whatsapp-vai-mudar-a-partir-de-1-de-janeiro-milhoes-de-utilizadores-podem-perder-acesso-a-aplicacao/",
@@ -253,12 +259,6 @@
      "url": "https://postal.pt/algarve/por-que-e-que-tantos-doentes-sao-transportados-de-helicoptero-do-algarve-para-lisboa-heliporto-de-santa-maria-atinge-as-500-aterragens/",
      "date": "2026-12-18T12:40:00.000Z",
      "text": "O Algarve está entre as principais regiões de origem dos helicópteros que aterram no Hospital de Santa Maria, em Lisboa"
-    },
-    {
-     "title": "Loulé aprova Orçamento de 222,6 milhões de euros com habitação como prioridade",
-     "url": "https://postal.pt/algarve/loule-aprova-orcamento-de-2226-milhoes-de-euros-com-habitacao-como-prioridade/",
-     "date": "2026-12-18T12:20:00.000Z",
-     "text": "Município prevê que o Orçamento possa atingir 302,6 milhões de euros e mantém benefícios fiscais de cerca de 25 milhões para famílias e empresas"
     }
    ]
   },
@@ -451,17 +451,9 @@
   },
   {
    "name": "Sul Informação (Google News)",
-   "focus": "Portugiesische Algarve-Zeitung, gut für Feste, Natur und Serra.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Família de Bonnie Tyler oferece 100 cabazes de Natal aos profissionais do Hospital de Faro - Sul Informação",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWp3WWIxQ09ybFFISkVXWlk5azB5aGFkbE5STm9ORTJmYVFfWDMwZm5sYW5JbVJielJKdnVncjNXYUpZUVF6UmF2TERpOEg5VWEtRTBKVERWTk15eWVCV2YtTWZpZzJIZmt4eDdEYUJ6TXlreHBXbkNtbE02NVdwVFo1dlJZYmNYS0xYdXpEV3FNQ1ZqUHlkeGRnd0xwSElhTkVVZm5va3V1NDROUUsxR0JxaUhEZ0tIY1ZUbHBaV3ZDTlRxYzkw?oc=5",
-     "date": "2026-12-17T17:33:00.000Z",
-     "text": "Família de Bonnie Tyler oferece 100 cabazes de Natal aos profissionais do Hospital de Faro Sul Informação",
-     "via": "Sul Informação"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Ferienvermietung und Mieten Algarve",
