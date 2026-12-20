@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T06:57:47.034Z",
+ "fetched": "2026-12-20T09:06:07.866Z",
  "hours": 48,
  "sources": [
   {
@@ -80,6 +80,18 @@
    "focus": "Portugiesische Algarve-Zeitung. Nur Algarve, keine Sport-Ergebnisse aus dem Amateurfußball.",
    "ok": true,
    "items": [
+    {
+     "title": "O pai levava notícias de Santo Estêvão ao jornal e Maria do Rosário pôs a aldeia em livro: “Faço de coração”",
+     "url": "https://postal.pt/edicaopapel/o-pai-levava-noticias-de-santo-estevao-ao-jornal-e-maria-do-rosario-pos-a-aldeia-em-livro-faco-de-coracao/",
+     "date": "2026-12-20T08:10:00.000Z",
+     "text": "Na primeira peça da rubrica “Histórias de Vida”, falámos com Maria do Rosário Cavaco Afonso. Escreveu ao POSTAL para dar a conhecer as histórias dos outros e acabou por nos contar a sua"
+    },
+    {
+     "title": "A “dessalinização” do PDM de Albufeira | Por António Nóbrega",
+     "url": "https://postal.pt/edicaopapel/a-dessalinizacao-do-pdm-de-albufeira-por-antonio-nobrega/",
+     "date": "2026-12-20T07:30:00.000Z",
+     "text": "\"Há que repensar todo o sistema de planeamento e gestão do território, utilizando ferramentas que a tecnologia hoje coloca à nossa disposição\""
+    },
     {
      "title": "Padeiros ‘avisam’: preço do pão pode subir em 2027",
      "url": "https://postal.pt/economia/padeiros-avisam-preco-do-pao-pode-subir-em-2027/",
@@ -247,18 +259,6 @@
      "url": "https://postal.pt/edicaopapel/entrevista-a-nuno-campos-inacio-o-passo-concreto-que-espero-ver-e-o-arranque-das-obras-de-recuperacao/",
      "date": "2026-12-19T09:00:00.000Z",
      "text": "Investigação de Nuno Campos Inácio recupera a história da Senhora do Verde e sustenta um apelo à recuperação da igreja em ruínas, em Portimão"
-    },
-    {
-     "title": "No cruzamento do Chão das Donas, em Portimão, vai nascer uma rotunda de 4.000.000€",
-     "url": "https://postal.pt/algarve/no-cruzamento-do-chao-das-donas-em-portimao-vai-nascer-uma-rotunda-de-4-000-000e/",
-     "date": "2026-12-19T08:20:00.000Z",
-     "text": "Construção de uma rotunda sobre a linha ferroviária está entre os investimentos previstos pelo município de Portimão para 2027"
-    },
-    {
-     "title": "Falta de professores atinge cerca de 500 alunos em Albufeira",
-     "url": "https://postal.pt/algarve/falta-de-professores-atinge-cerca-de-500-alunos-em-albufeira/",
-     "date": "2026-12-19T08:00:00.000Z",
-     "text": "Dados oficiais colocam Albufeira em segundo lugar. Confap saúda a informação disponível e movimento de professores contesta o alcance da contagem"
     }
    ]
   },
@@ -451,8 +451,8 @@
   },
   {
    "name": "Sul Informação (Google News)",
-   "focus": "Portugiesische Algarve-Zeitung, gut für Feste, Natur und Serra.",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
@@ -491,8 +491,8 @@
   },
   {
    "name": "Google News: Alojamento Local Portugal",
-   "focus": "Nur Gesetze, Regeln, Steuern und Zahlen zur Ferienvermietung in Portugal.",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
