@@ -495,6 +495,20 @@
    },
    {
     "pos": 2,
+    "id": 112,
+    "team": "SC Freiburg",
+    "short": "Freiburg",
+    "pts": 30,
+    "sp": 14,
+    "w": 9,
+    "d": 3,
+    "l": 2,
+    "g": 29,
+    "o": 14,
+    "diff": 15
+   },
+   {
+    "pos": 3,
     "id": 7,
     "team": "Borussia Dortmund",
     "short": "Dortmund",
@@ -508,7 +522,7 @@
     "diff": 10
    },
    {
-    "pos": 3,
+    "pos": 4,
     "id": 40,
     "team": "FC Bayern München",
     "short": "Bayern",
@@ -520,20 +534,6 @@
     "g": 34,
     "o": 13,
     "diff": 21
-   },
-   {
-    "pos": 4,
-    "id": 112,
-    "team": "SC Freiburg",
-    "short": "Freiburg",
-    "pts": 27,
-    "sp": 13,
-    "w": 8,
-    "d": 3,
-    "l": 2,
-    "g": 28,
-    "o": 14,
-    "diff": 14
    },
    {
     "pos": 5,
@@ -621,20 +621,6 @@
    },
    {
     "pos": 11,
-    "id": 16,
-    "team": "VfB Stuttgart",
-    "short": "Stuttgart",
-    "pts": 17,
-    "sp": 13,
-    "w": 5,
-    "d": 2,
-    "l": 6,
-    "g": 21,
-    "o": 23,
-    "diff": -2
-   },
-   {
-    "pos": 12,
     "id": 81,
     "team": "1. FSV Mainz 05",
     "short": "Mainz",
@@ -645,6 +631,20 @@
     "l": 7,
     "g": 27,
     "o": 30,
+    "diff": -3
+   },
+   {
+    "pos": 12,
+    "id": 16,
+    "team": "VfB Stuttgart",
+    "short": "Stuttgart",
+    "pts": 17,
+    "sp": 14,
+    "w": 5,
+    "d": 2,
+    "l": 7,
+    "g": 21,
+    "o": 24,
     "diff": -3
    },
    {
@@ -1754,7 +1754,7 @@
     ]
    ]
   },
-  "fetched": "2026-12-20T13:40:07.251Z"
+  "fetched": "2026-12-20T15:16:40.679Z"
  },
- "updated": "2026-12-20T13:40:07.251Z"
+ "updated": "2026-12-20T15:16:40.679Z"
 }
