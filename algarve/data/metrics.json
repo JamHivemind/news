@@ -1,164 +1,157 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-19T15:00:37.830Z",
+   "stand": "2026-12-20T05:18:55.946Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-19T15:00",
-     "temp": 17.8,
-     "gefuehlt": 15.2,
-     "wind": 26,
-     "boeen": 52.9,
-     "code": 3,
-     "meer": 17.1,
-     "wellen": 1.64,
+     "zeit": "2026-12-20T05:15",
+     "temp": 12.2,
+     "gefuehlt": 9.9,
+     "wind": 15.6,
+     "boeen": 29.9,
+     "code": 1,
+     "meer": 17,
+     "wellen": 1.46,
      "tage": [
-      {
-       "d": "2026-12-19",
-       "code": 3,
-       "max": 18.5,
-       "min": 12.1,
-       "regen": 0,
-       "boeen": 61.2
-      },
       {
        "d": "2026-12-20",
        "code": 3,
-       "max": 15.7,
-       "min": 10.5,
+       "max": 16,
+       "min": 10.7,
        "regen": 0,
-       "boeen": 43.2
+       "boeen": 46.4
       },
       {
        "d": "2026-12-21",
        "code": 3,
-       "max": 16.1,
-       "min": 8.4,
+       "max": 15.8,
+       "min": 8.1,
        "regen": 0,
-       "boeen": 25.9
+       "boeen": 26.6
       },
       {
        "d": "2026-12-22",
        "code": 3,
-       "max": 18.8,
-       "min": 10.5,
+       "max": 18.5,
+       "min": 11.7,
        "regen": 0,
-       "boeen": 44.3
+       "boeen": 46.8
       },
       {
        "d": "2026-12-23",
-       "code": 1,
-       "max": 19.1,
-       "min": 11.7,
+       "code": 3,
+       "max": 17.6,
+       "min": 11.1,
        "regen": 0,
-       "boeen": 39.6
+       "boeen": 27
       },
       {
        "d": "2026-12-24",
-       "code": 2,
-       "max": 19.2,
-       "min": 10.2,
+       "code": 3,
+       "max": 17.3,
+       "min": 10.4,
        "regen": 0,
-       "boeen": 13.2
+       "boeen": 34.9
       },
       {
        "d": "2026-12-25",
-       "code": 2,
-       "max": 17.2,
-       "min": 11.1,
+       "code": 0,
+       "max": 16.2,
+       "min": 9.8,
        "regen": 0,
-       "boeen": 38.9
+       "boeen": 36.4
+      },
+      {
+       "d": "2026-12-26",
+       "code": 0,
+       "max": 17.3,
+       "min": 6.6,
+       "regen": 0,
+       "boeen": 24.5
       }
      ]
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-19T15:00",
-     "temp": 17.7,
-     "gefuehlt": 11.9,
-     "wind": 42.7,
-     "boeen": 69.8,
-     "code": 3,
-     "meer": 17.5,
-     "wellen": 3.48,
+     "zeit": "2026-12-20T05:15",
+     "temp": 15.3,
+     "gefuehlt": 9.6,
+     "wind": 37.9,
+     "boeen": 61.9,
+     "code": 1,
+     "meer": 16.9,
+     "wellen": 7.06,
      "tage": [
-      {
-       "d": "2026-12-19",
-       "code": 80,
-       "max": 18.1,
-       "min": 14.4,
-       "regen": 1.4,
-       "boeen": 70.6
-      },
       {
        "d": "2026-12-20",
        "code": 3,
-       "max": 16,
-       "min": 14.1,
-       "regen": 0.5,
-       "boeen": 70.2
+       "max": 16.3,
+       "min": 14.9,
+       "regen": 0,
+       "boeen": 63
       },
       {
        "d": "2026-12-21",
        "code": 3,
-       "max": 16.9,
-       "min": 15.4,
+       "max": 16.3,
+       "min": 15,
        "regen": 0.2,
-       "boeen": 39.2
+       "boeen": 41.8
       },
       {
        "d": "2026-12-22",
        "code": 3,
-       "max": 18.2,
-       "min": 15.5,
+       "max": 17.7,
+       "min": 15.2,
        "regen": 0,
-       "boeen": 47.5
+       "boeen": 56.5
       },
       {
        "d": "2026-12-23",
        "code": 2,
-       "max": 16.9,
-       "min": 15.2,
+       "max": 17.7,
+       "min": 13.8,
        "regen": 0,
-       "boeen": 44.3
+       "boeen": 50.8
       },
       {
        "d": "2026-12-24",
-       "code": 45,
-       "max": 18.3,
-       "min": 10.2,
+       "code": 1,
+       "max": 17,
+       "min": 9.7,
        "regen": 0,
-       "boeen": 27
+       "boeen": 36
       },
       {
        "d": "2026-12-25",
-       "code": 45,
-       "max": 18,
-       "min": 8.8,
+       "code": 1,
+       "max": 16.7,
+       "min": 8.1,
        "regen": 0,
-       "boeen": 47.5
+       "boeen": 45.4
+      },
+      {
+       "d": "2026-12-26",
+       "code": 0,
+       "max": 18.1,
+       "min": 10.2,
+       "regen": 0,
+       "boeen": 22.3
       }
      ]
     }
    ]
   },
   "warnungen": {
-   "stand": "2026-12-19T15:00:38.714Z",
+   "stand": "2026-12-20T05:18:59.723Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
      "level": "red",
-     "von": "2026-12-19T21:00:00",
+     "von": "2026-12-20T00:28:00",
      "bis": "2026-12-20T15:00:00",
      "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima. Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-    },
-    {
-     "typ": "Hoher Seegang",
-     "level": "orange",
-     "von": "2026-12-19T18:00:00",
-     "bis": "2026-12-19T21:00:00",
-     "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
     },
     {
      "typ": "Hoher Seegang",
@@ -170,43 +163,15 @@
     {
      "typ": "Hoher Seegang",
      "level": "yellow",
-     "von": "2026-12-19T12:28:00",
-     "bis": "2026-12-19T18:00:00",
-     "text": "Na costa Ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-    },
-    {
-     "typ": "Hoher Seegang",
-     "level": "yellow",
      "von": "2026-12-21T00:00:00",
-     "bis": "2026-12-21T09:00:00",
+     "bis": "2026-12-21T12:00:00",
      "text": "Na costa ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     }
    ]
   },
   "risiko": {
-   "stand": "2026-12-19T15:00:38.957Z",
+   "stand": "2026-12-20T05:19:00.023Z",
    "d0": {
-    "datum": "2026-12-19",
-    "kreise": {
-     "0801": 1,
-     "0802": 1,
-     "0803": 1,
-     "0804": 1,
-     "0805": 1,
-     "0806": 1,
-     "0807": 1,
-     "0808": 1,
-     "0809": 1,
-     "0810": 1,
-     "0811": 1,
-     "0812": 1,
-     "0813": 1,
-     "0814": 1,
-     "0815": 1,
-     "0816": 1
-    }
-   },
-   "d1": {
     "datum": "2026-12-20",
     "kreise": {
      "0801": 1,
@@ -226,6 +191,27 @@
      "0815": 1,
      "0816": 1
     }
+   },
+   "d1": {
+    "datum": "2026-12-21",
+    "kreise": {
+     "0801": 1,
+     "0802": 1,
+     "0803": 1,
+     "0804": 1,
+     "0805": 1,
+     "0806": 1,
+     "0807": 1,
+     "0808": 1,
+     "0809": 1,
+     "0810": 1,
+     "0811": 1,
+     "0812": 1,
+     "0813": 1,
+     "0814": 1,
+     "0815": 1,
+     "0816": 1
+    }
    }
   },
   "feuer": {
@@ -233,5 +219,5 @@
    "liste": []
   }
  },
- "updated": "2026-12-19T15:00:39.847Z"
+ "updated": "2026-12-20T05:19:00.238Z"
 }

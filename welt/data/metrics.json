@@ -255,7 +255,7 @@
    ],
    [
     "2026-12-18",
-    90.02
+    87.8
    ]
   ],
   "GC=F": [
@@ -945,6 +945,19 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
   }
  ],
- "gdacs": [],
- "updated": "2026-12-19T15:01:54.310Z"
+ "gdacs": [
+  {
+   "type": "EQ",
+   "art": "Erdbeben",
+   "level": "Orange",
+   "name": "Earthquake in Turkey",
+   "country": "Turkey",
+   "from": "2026-12-19",
+   "to": "2026-12-19",
+   "lon": 43.7259,
+   "lat": 38.91,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
+  }
+ ],
+ "updated": "2026-12-20T05:19:58.203Z"
 }
