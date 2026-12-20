@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-20T09:06:13.481Z",
+ "fetched": "2026-12-20T13:38:49.593Z",
  "hours": 48,
  "sources": [
   {
    "name": "Auto Bild",
    "ok": true,
    "items": [
+    {
+     "title": "Renault Koleos Techno: großes Allrad-SUV zum günstigen Kurs",
+     "url": "https://www.autobild.de/artikel/suv-renault-koleos-209-euro-leasing-carwow-28867949.html",
+     "date": "2026-12-20T09:00:00.000Z",
+     "text": "Der Renault Koleos mit 185-PS-Diesel und Allradantrieb lässt sich bei Carwow ohne Anzahlung für 179 Euro im Monat leasen. Wir haben das Angebot nachgerechnet!"
+    },
     {
      "title": "Kleine Elektro-SUV mit über 200 PS im Vergleich",
      "url": "https://www.autobild.de/artikel/mini-aceman-se-skoda-epiq-55-test-d332fd5-28943787.html",
@@ -143,56 +149,134 @@
      "url": "https://www.autobild.de/artikel/abknickende-vorfahrt-dieser-vermeintlich-kleine-fahrfehler-kann-teuer-werden-be030fd-28950125.html",
      "date": "2026-12-18T13:55:00.000Z",
      "text": "Blinken oder nicht? An Kreuzungen mit abknickender Vorfahrt geraten selbst erfahrene Autofahrer ins Grübeln. Dabei ist die Regel eindeutig."
-    },
-    {
-     "title": "Neuer Michelin-Sportreifen soll deutlich länger halten",
-     "url": "https://www.autobild.de/artikel/michelin-loest-beliebten-sportreifen-ab---nch-fast-zehn-jahren-a5bca5b-28943591.html",
-     "date": "2026-12-18T13:18:00.000Z",
-     "text": "Der Pilot Sport 4 S ist bei Sportwagenfahrern seit Jahren eine feste Größe. Jetzt präsentiert Michelin seinen Nachfolger. Was der neue Reifen besser können soll und ob sich der Umstieg lohnt."
-    },
-    {
-     "title": "Aufgefrischter Elektro-Megane mit mehr Reichweite und neuer Front",
-     "url": "https://www.autobild.de/artikel/renault-megane-e-tech-elektrisch-2026-facelift-907b209-28949803.html",
-     "date": "2026-12-18T12:41:00.000Z",
-     "text": "Renault frischt den Megane E-Tech auf: Das E-Auto bekommt einen neuen Akku mit bis zu 481 Kilometer WLTP-Reichweite und schnellerer Ladetechnik. Auch das Design wurde überarbeitet."
-    },
-    {
-     "title": "Audi baut einen Defender-Gegner!",
-     "url": "https://www.autobild.de/artikel/audi-offroad-suv-erster-q-mit-leiterrahmen--2d071e0-28952609.html",
-     "date": "2026-12-18T12:05:00.000Z",
-     "text": "Audi bringt ein neues SUV, das auf den ersten Blick nicht ins Portfolio passt. Robust und geländegängig soll es werden. Alle Infos!"
-    },
-    {
-     "title": "Bye-bye, Colt Seavers",
-     "url": "https://www.autobild.de/artikel/lee-majors-aus-ein-colt-fuer-alle-faelle-ist-tot-b6f4a2c-28945473.html",
-     "date": "2026-12-18T12:04:00.000Z",
-     "text": "Er zeigte einer ganzen Generation, dass Pick-up-Trucks fliegen können: Lee Majors in der Rolle des Colt Seavers mit seinem GMC K-2500 Sierra Grande. AUTO BILD erinnert an den Star und den Truck."
-    },
-    {
-     "title": "Elektroauto für unter 10.000 Euro! Was taugt dieser günstige Dacia?",
-     "url": "https://www.autobild.de/artikel/gebrauchtwagen-angebot-dacia-spring-electric-7f58e8e-28953807.html",
-     "date": "2026-12-18T11:40:00.000Z",
-     "text": "Wer für den täglichen Weg zur Arbeit oder zum Einkaufen ein günstiges Elektroauto sucht, könnte bei diesem Dacia Spring fündig werden. Aktuell im AUTO BILD-Gebrauchtwagenmarkt!"
-    },
-    {
-     "title": "Nissan lässt eine Legende aufleben",
-     "url": "https://www.autobild.de/artikel/nissan-skyline-erlkoenig-verraet-erste-details-f8e158e-28817707.html",
-     "date": "2026-12-18T11:27:00.000Z",
-     "text": "Kurz vor der Weltpremiere gewährt Nissan einen ersten Blick auf die neue Skyline-Generation. Trotz Tarnung verrät der Erlkönig bereits einige spannende Details."
-    },
-    {
-     "title": "Großer Opel-Kombi jetzt für weniger als 19.000 Euro",
-     "url": "https://www.autobild.de/artikel/gebrauchtwagen-angebot-opel-insignia-sports-tourer-elegance-2.0-908e09a-28953611.html",
-     "date": "2026-12-18T11:05:00.000Z",
-     "text": "174 PS, Diesel, Automatik und viel Platz: Dieser Opel Insignia aus erster Hand kostet inzwischen nicht einmal mehr die Hälfte des damaligen Listenpreises. Jetzt im AUTO BILD-Gebrauchtwagenmarkt."
     }
    ]
   },
   {
    "name": "Auto Bild Klassik (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Nur Klassiker, Youngtimer, Preise und Wertentwicklung. Doppelte mit dem Auto-Bild-Feed nur einmal.",
+   "ok": true,
+   "items": [
+    {
+     "title": "In Frankreich kostet der Corsa 8000 Euro weniger als bei uns! - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUhBZEE3VmRiU2wwVlZpWlBUdE9MQy1WNW5Sc0tLSzVnbzYxcWpWQVBsNHVLeGxjeG9aN0cxNkUwNVJ4V0ZlUEJ6bGU4VjVMNnV6N3RlSWdaNFV0enFfQTJYZzRFRjFSRktobEw3dDlkbG5rRlBLd2NMS1pNaUdvLVpiY2IxUld1OE5tN3R0bFQxOXY3RktOU2JzNlRtdw?oc=5",
+     "date": "2026-12-19T05:00:00.000Z",
+     "text": "In Frankreich kostet der Corsa 8000 Euro weniger als bei uns! Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Frischekur für den 5er: BMW krempelt die Businessklasse um - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTMwc0RZUjZLLXhDb01xeW1aYmZMcm9pU2t3alRIa0gtSHhtT0ExYjJQcFJ3RExZdl9iR3lHcmJjRzdySzdsZjE5Ykx1TFpWZkdSWXp5V0xFYmNJS1V2c0ZMS3BBcHhxS1ROMzN6cUlGNF93d1JaM1RCNF9OM0hlXzFQMmFabDNVMFBV?oc=5",
+     "date": "2026-12-20T05:00:00.000Z",
+     "text": "Frischekur für den 5er: BMW krempelt die Businessklasse um Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Lidu Cube 800: Dieser Wohnwagen aus China sieht aus wie ein Tiny House - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHQ1NzBxX01yS212Z1NUbGgydTZ1bGVpV0NZM2U3WF9DWWdLSm05OWV0Vm9kRkFxTjhVQW5TaXJMRERTSDg3bDV2eS0tZ0VqbWZUWEhCYXRsZzRETzk1M25rRG83RTVKV29SY3MyemlkMGotN25BMWRMbTdMaE5xZw?oc=5",
+     "date": "2026-12-19T05:00:00.000Z",
+     "text": "Lidu Cube 800: Dieser Wohnwagen aus China sieht aus wie ein Tiny House Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Blinken oder nicht? Bei abknickender Vorfahrt wird es knifflig - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTS1hRlljNk84RGVHLXFnbDN2b0ZtUHJjQ0ZNeDU0TDVkS0IxRWs4dXA0d1U1NWJiYWpKRzc2V054dFFGZmdNbzZNMDB0aDRCNkkwdnFUYkljYXNhQ2pQcUdnZTVZaHdNVDctOFNrei1RV29mR01WcXF5MXBCUlVvM2F2dVh4SEZwR2liMGgwcjQ4LUxKSjJiMDVGdWJBTGlHVHVySEU4d0ZvZVZYVmhSLS13eENDNl9VRWItM0VYVmR5ZFhvM0pMSjln?oc=5",
+     "date": "2026-12-18T13:55:00.000Z",
+     "text": "Blinken oder nicht? Bei abknickender Vorfahrt wird es knifflig Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Aus dem Kompaktwagen wurde ein Muscle Car – was steckt im Ford Focus? - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb1hHRUNFUTY3Z1dQMGpqNHN1WDRSTGF3TVlPcVJ4endLYURKb1R1SGJqVlVvelNGQS1aWWRmY0lEWGJFYzFNaHA4bHhwVnhWQU1NT1pGb05DRTZkX3RNcFdZZHNaZnVLNlRhQ3JQVnFLRjRoMVNlVTN3Z1dVM0Jyb1JSSm51SHdfYkMySE51OTdFQTQ?oc=5",
+     "date": "2026-12-18T16:23:00.000Z",
+     "text": "Aus dem Kompaktwagen wurde ein Muscle Car – was steckt im Ford Focus? Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Formel 1-Lenkrad und royaler Name: Was steckt hinter dem HOF Sir Class 2026? - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmtyNVg5ZDlNeDVVODRzclpKdkt2ck1SRXllaFZkNzdYNTVMbklfWTFwcHVzaXhTOU41RWdIdVV5MGV3cndBZVNUZzhrLTNxeGhGX0llNWY5WmpSZm1GUWI2U1l5VnQ3SWZtUnZNNUV1SFlzc0IyMWs1ZVZmVm15T1dOUWZUdGhNRkI5UXcyRjRCLWlmaC1n?oc=5",
+     "date": "2026-12-19T04:50:00.000Z",
+     "text": "Formel 1-Lenkrad und royaler Name: Was steckt hinter dem HOF Sir Class 2026? Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Citroën ë-C3 Aircross: Leasing über 36 Monate im Faktencheck - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNampiUm1oTmUyWXVzVjZQYlZOaDJvblFsb3ZkcTcwLTBNN1NJNlRfWk9HaGN3Z1oyeWc4OVoxdGZ4alBtTFNjdGdwVWlTUi1rbC1yZWVLWVNZVlR5SWo1WU1IVUh3N0NIRzRXeWtBWW9rYklpZXQyWG5HcVNCb090bjRMaEdBNVI4SGVyNXk5MXRoOVFHU3M5WVoyam83WVNmWVl0TjBld2NSeDk3RkE?oc=5",
+     "date": "2026-12-19T12:00:00.000Z",
+     "text": "Citroën ë-C3 Aircross: Leasing über 36 Monate im Faktencheck Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Warum dieser 1991er BMW Z1 so besonders ist und was er kostet - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDhGZno2am42UkdFYmJHTHYwQnJ5UXBaVXo5T1E0VVUwbmdGTEgydjg2REVCNGNaQnp4dG5hMEZUektRZ1RBT0JoN3VQcXR0NUtLVDRsR0hXOXk2YXVXNktndUctaHB0NjV2d0RmWTAxemZiSXZ5Tlk1Nnl0d1U0T2tGYXVud1hGSHNvQ0ZmcFktZDZZM19SZkhzVHAwaUN0ODJQZFFR?oc=5",
+     "date": "2026-12-18T14:32:00.000Z",
+     "text": "Warum dieser 1991er BMW Z1 so besonders ist und was er kostet Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "JP Kraemer, sein Nissan-Umbau und die Probleme hinter dem Erfolg - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUVWcGZZempxTDJWSTkxUXBUb1RuaE80dy0yYV84elRXRjhHZU40WDFJb19Sc2lXOTgxamktYkdIQXVYM0JqQVRXWW1HbHpWZ0VXbjBwZTNvR19TdjluR1NBV0tKTjlpS0xZVVVfUjBXNjMzZ2ZQRjVvNXBKeEIzbl94M3VBNS00Yno5LVU2VVFwRHE1TmxCXzQzcnkxS3ZCek56WEVycThkeWtwWnRHUUhYRTVDX0E1YWNLX2sxaVJIcllrSnpN?oc=5",
+     "date": "2026-12-18T15:09:00.000Z",
+     "text": "JP Kraemer, sein Nissan-Umbau und die Probleme hinter dem Erfolg Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Teure Autos: Warum Porsche-Fahrer häufig als arrogant gelten - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaVlUWWxqY3owcW84Q3F0YzI2R052Vmg2YnNNMEZCbzZQUzFTUzBUaUFKSlhuNjR4bk1jMmRUdERiazYtQjM3dl83VWF0amtWTWxDc2Q2aVBUeTF2bklvUTVwNkFac0RWN3lMaVJmQmEwdW5CaWY4elFLZFVNOXl2aTZhd2xWYjRUeGNNcFlZNjJBOHJYZ2k2NkVnRF9kZXZSbUloMHV5YzNUMVlUZU5XUTFwdjl0YlR0UmxVMFp3?oc=5",
+     "date": "2026-12-20T05:04:00.000Z",
+     "text": "Teure Autos: Warum Porsche-Fahrer häufig als arrogant gelten Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Wintertest: So viel Strom spart das Vorheizen bei Elektroautos - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE1rVk95MnJLZlBENkhTU29LMU96MlBRc2h1ZGNHSGV1TU9fU0M5M2E2MnlFRDQ3RGhpYnVoNDI3M05oU19XQkI3bmFiX05KOUhhSkgyREFTcF9EV3IteUI2VXpfVTcxVzA5Y2RXY3g2N2JIRmNpbkk3UmNkcktGMVRCQ3JqNElSc2pGVHg5TDRDWG9JZjRhUFpiQQ?oc=5",
+     "date": "2026-12-19T05:55:00.000Z",
+     "text": "Wintertest: So viel Strom spart das Vorheizen bei Elektroautos Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Dacia Duster: Diese versteckten Defekte fallen beim TÜV auf - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSDlUQjVjbjNXYlI1R3MxTkNOLXQ5ejMzTFNYZlFMbU1LMGp4amg3Q3UtcGlRRDRVNzk1UlRTVUFublF2V1VUcGhMdjVULS1vMXo3YTA0bmtOUHQzcXBPUjdHS2RjbDNJa3JRYmxZaENrUkJnUHpIaERHeUFNU0dkVU9GOGc3bXVramxZ?oc=5",
+     "date": "2026-12-19T15:35:00.000Z",
+     "text": "Dacia Duster: Diese versteckten Defekte fallen beim TÜV auf Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Honda CR-V: zwei Antriebe, ein ungewöhnliches Konzept - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Q0VfMmFycGlaLV9NaU51bzZSYmliYmgyblhGbkVZRkdheXNoT0MxaS1xOWJhcklReFNhSXdHVVNhYW1qVFFvemF0azI1bVl3aWZpS1FJckJ2NlptWDJoWUJ3?oc=5",
+     "date": "2026-12-20T05:00:00.000Z",
+     "text": "Honda CR-V: zwei Antriebe, ein ungewöhnliches Konzept Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Diese Tücken bringt der gebrauchter Megane E-Tech Electric mit - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVlRRWpLdG5uZjVrN3FCYnlwbk9xRW4xekt0WC1hbW5RMXhHNXJCQU1IMkFGYmZyVGkzTmRwazlkNUs1QVdhRW12elNwVEc1NjU4MW56MHZMeFdvRDh3Z29lbkxZa3doVmdJSHhQTnRBd2RmMVMwc0ljQ29jWnhnTTBEbTlSYjZIQmtpZ3Azbk1GTzc5TEJVYUZCMEVzWjc5aC1zUDRfYw?oc=5",
+     "date": "2026-12-19T05:53:00.000Z",
+     "text": "Diese Tücken bringt der gebrauchter Megane E-Tech Electric mit Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Mercedes VLE 300 im Test: Luxus im Großfromat - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmtvbjVrWFVBR0hiN2VDejFhOE00akV6ZDFLVXBxWWl2MFZKWllIcVdBY3QxUWljQW96ZVJaX2hXRjZucEh1WlVTdm9wS3NNNktJZ1lhSTJiZEtlYktpYTJKUWE3WGkwWTlLNFdYeEVCM3dtd1RSTnM3cERiZ1lCXw?oc=5",
+     "date": "2026-12-19T05:00:00.000Z",
+     "text": "Mercedes VLE 300 im Test: Luxus im Großfromat Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Skoda Superb Plug-in-Hybrid: ein Lademeister im doppelten Sinne - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGhHbk1lcHBaMndaWlU1b1lNMUJHZ3oybTZ4X3VGV0Jyb3FGN2ltQWFyS1dWb3VNUl93MVA5cEduMGdfLVpzeEl6U1BTXy1GYW1HemVqVUFvMENSbG45WjJkQS1LTFdqQ3VpbE8tTWVrc3ptQkN2YnJmTTBJUGRoR1FoTUlJOGZmSi1HMA?oc=5",
+     "date": "2026-12-19T15:18:00.000Z",
+     "text": "Skoda Superb Plug-in-Hybrid: ein Lademeister im doppelten Sinne Autobild.de",
+     "via": "Autobild.de"
+    },
+    {
+     "title": "Kleine Elektro-SUV mit über 200 PS im Vergleich - Autobild.de",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVhCVkdFVVpBcHAtb2NSUmtOaDUta0RPNFNKN19mRXVtMjZhZUozQXhkX2ktVVB1MjN2UmduQjFXeGphVVd3NzNmNHB6bzJLZzdrY1Q1bXFXRTg2ak5sSHBNTUQ2MG9Zc3hBWS1oNjZlVUZycjNZdWZKb29YTVI4eGszWlhSakswVWdSMWF3SFk?oc=5",
+     "date": "2026-12-20T05:34:00.000Z",
+     "text": "Kleine Elektro-SUV mit über 200 PS im Vergleich Autobild.de",
+     "via": "Autobild.de"
+    }
+   ]
   },
   {
    "name": "auto motor und sport (Google News)",
@@ -206,17 +290,17 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Audi Q8 TDi und BMW X6 30d im Test: Viel Sport für die große Reise - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzZ1VmNyWlBzRDBzVm95Zk05SkRleTZGU1hBR1h0SHlUaG9aQmRnSFJ5VXZQREhxdW56YVZsM2VXVU54LVJEeTd0OUNlSEVyYjBnc3Q3enlpX05hUDc1SDBnOHR0TTBwTGhUVHBEYllfdTJfaHgxMWtheDJMc1lUZ1B1UVpiMXpjYmp6clkwcXl0WmdLeURUalpUVGlJNjUxNGdOTVYwYTVXWDRMdlE?oc=5",
-     "date": "2026-12-20T05:03:54.000Z",
-     "text": "Audi Q8 TDi und BMW X6 30d im Test: Viel Sport für die große Reise Auto Motor und Sport",
+     "title": "ICE-Unglück nahe Potsdam: Immer mehr Details kommen ans Licht - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0txMkpHeUJBbWh5cmI0WlJuemxZOTJ1eWdDSTBPQkExaE1DTnhOVXNXUmNGSXp0UDlJYlllMmt1VkVDZUFaeVR5ZDJ1dGtteFlsbHI5VmpCdGRVOTZFRk5ScUYzQWpsUzB3d012VWtod05hbXoweTRQRGRYTVlzeFhRMVdZY1NjWk0zTWRmVFJvdHJESkhFekdYNm5JSTA?oc=5",
+     "date": "2026-12-19T11:25:13.000Z",
+     "text": "ICE-Unglück nahe Potsdam: Immer mehr Details kommen ans Licht Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "ICE-Unglück nahe Potsdam: Immer mehr Details kommen ans Licht - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0txMkpHeUJBbWh5cmI0WlJuemxZOTJ1eWdDSTBPQkExaE1DTnhOVXNXUmNGSXp0UDlJYlllMmt1VkVDZUFaeVR5ZDJ1dGtteFlsbHI5VmpCdGRVOTZFRk5ScUYzQWpsUzB3d012VWtod05hbXoweTRQRGRYTVlzeFhRMVdZY1NjWk0zTWRmVFJvdHJESkhFekdYNm5JSTA?oc=5",
-     "date": "2026-12-19T07:44:09.000Z",
-     "text": "ICE-Unglück nahe Potsdam: Immer mehr Details kommen ans Licht Auto Motor und Sport",
+     "title": "Audi Q8 TDi und BMW X6 30d im Test: Viel Sport für die große Reise - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzZ1VmNyWlBzRDBzVm95Zk05SkRleTZGU1hBR1h0SHlUaG9aQmRnSFJ5VXZQREhxdW56YVZsM2VXVU54LVJEeTd0OUNlSEVyYjBnc3Q3enlpX05hUDc1SDBnOHR0TTBwTGhUVHBEYllfdTJfaHgxMWtheDJMc1lUZ1B1UVpiMXpjYmp6clkwcXl0WmdLeURUalpUVGlJNjUxNGdOTVYwYTVXWDRMdlE?oc=5",
+     "date": "2026-12-20T05:10:14.000Z",
+     "text": "Audi Q8 TDi und BMW X6 30d im Test: Viel Sport für die große Reise Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -236,8 +320,29 @@
     {
      "title": "680 PS für den Alltag? Zeekr 7X AWD Privilege im Test - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzROeXRJb3FHaEFSY2pZbnMta2xRVUotREc3cGh0NmZfRE5lRWI4Qi1JSEtvdG0ydUJsMldqRU1YemtKbktVQjd3eFBCNW5DU052MFJHal8xR2llaDV2MEwxWE1aTnIzTGExdm1pTndiZkhmZmVYcFEyejU3M1A2MnVrZjJ3M1JURUt2UkdZNTd3d3A4UHpuNVFPNA?oc=5",
-     "date": "2026-12-20T05:03:52.000Z",
+     "date": "2026-12-20T06:10:35.000Z",
      "text": "680 PS für den Alltag? Zeekr 7X AWD Privilege im Test Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
+     "title": "Sieben DAB+ Adapter fürs Auto im Vergleich - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFVJSTJFRlhOQnMxNTZsU1RLRUwweUh1enV0b2Y0TnBXX01OMHZMeGtQclMxdHlFZTR3eUJwbS1xcXNDR1V3NnltLVpBbU1QQU1BVFJFNGIwRUhoYk0tTURZRWVZYmdUSlUwQ295Y0VFYVNJd0xMZXdBbWJOTG9SbmxBbHFhOHlROVpGT1FYV1g?oc=5",
+     "date": "2026-12-20T06:06:36.000Z",
+     "text": "Sieben DAB+ Adapter fürs Auto im Vergleich Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
+     "title": "11.000/min mit Titanpleueln: Power-Motor für luftgekühlte Porsche 911 - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWE9nU2dUMmM3dENvZHZWb2oxMmZqODl2RVV2b0VRdUdUSE90UFdJTUN6eWNlS3V3ajNuY1dUdlExNWNzVjZkYWpMVnJRLXo2NTJ4cmwyd290ZUJKUW5QT1pFSjhaQk9IdVJOSmlMOXNjT0lXQ2xMb2M2Y1laQ1U0eHdBdEJndlVkQWZSZ3ROTXI0Nmc5aXhlQTFlMjRtNzJEWXpZVTZ3OFJFQjRsc0U3MXVR?oc=5",
+     "date": "2026-12-20T13:10:45.000Z",
+     "text": "11.000/min mit Titanpleueln: Power-Motor für luftgekühlte Porsche 911 Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
+     "title": "Wert verdreifacht: Ist der Golf GTI G60 ein Kauftipp? - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmZtWnBHUmoyc3FZQ2hiTElBWURyNG8zRnF3c1loa3Y3MHEzWTVKc2N0SkZ4dDJvWUh2RDdvclhzZkVHYWkyUWp2WUh6MmQ4WlZ4QXhPZzE1NHowcC12Y2I1T2paaU1ZdFRDMV81RDZ0bXBNM2R2Q2lGQXZCX3puc00zZG8xWkVVc2YybW9RUkdROUFUTngyLXRmd0NMZw?oc=5",
+     "date": "2026-12-19T09:45:13.000Z",
+     "text": "Wert verdreifacht: Ist der Golf GTI G60 ein Kauftipp? Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -255,10 +360,10 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Wert verdreifacht: Ist der Golf GTI G60 ein Kauftipp? - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmZtWnBHUmoyc3FZQ2hiTElBWURyNG8zRnF3c1loa3Y3MHEzWTVKc2N0SkZ4dDJvWUh2RDdvclhzZkVHYWkyUWp2WUh6MmQ4WlZ4QXhPZzE1NHowcC12Y2I1T2paaU1ZdFRDMV81RDZ0bXBNM2R2Q2lGQXZCX3puc00zZG8xWkVVc2YybW9RUkdROUFUTngyLXRmd0NMZw?oc=5",
-     "date": "2026-12-19T09:45:13.000Z",
-     "text": "Wert verdreifacht: Ist der Golf GTI G60 ein Kauftipp? Auto Motor und Sport",
+     "title": "Bis zu 80 km/h mit T1b: Krone AgriTruck und die Lkw-Maut - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmVlZVhyaHZlQlRidERwczFzS3VhVndwcFEzakVBekRVVjB4VER3THBqMnQ3UTUzSlJ3cllHUHBQdGxWUm16Q24zRThRamhEdDlPaUc2SzkwUXlrUDNNSGhVR1o1QURHdnEwbVJFZC1SU3Vmd2lVUXFlUF92QllwUlluZXZjd1Nzemhza0Q4elRNZjFnTmo3d1ZkMFh2b1NhZGhXVw?oc=5",
+     "date": "2026-12-20T09:10:41.000Z",
+     "text": "Bis zu 80 km/h mit T1b: Krone AgriTruck und die Lkw-Maut Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -269,13 +374,6 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Alle 90 Sekunden ein E-Lkw bei DHL – wie bleibt da Zeit zum Laden? - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVNaMFRzOWJYQ2VRMHV4UVpiN1hncnJQWW4ySzljQkM5ZWxpR3QwdF9wejVvYS1hdlU5bndJSUFXQlhBMU9LVDdNMWJaMU52NXc5RnZGeUtfWUo0R0lSdGJwYlBmQzJZUmhEUldDTFM3dy1kMTh4cnhpMDZfTVZWN3VsY2tRYmpiM0xhU1dVc2lkOE5jRVVQUjJQQ3NjbXExeDNVanNzM19aWE1sR0E1NFlB?oc=5",
-     "date": "2026-12-19T12:55:13.000Z",
-     "text": "Alle 90 Sekunden ein E-Lkw bei DHL – wie bleibt da Zeit zum Laden? Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
      "title": "Mercedes Baby-G aus Kecskemét – warum der Standort keine Technikgarantie ist - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnRsaG5UdEhOaU9YUWVPQllRbVdfU3VrTXpxcVZ5UjRYYmlTSFNYNEY0YUlBdDJMVHVQaEN1NGZxZ3g0ZHhBYjg2dXN2RkpZMUZsNWY1S0VQZTNwR1BMOXFJZUU2VUdpaWdkTE1UbXd6Y0ZRNGIyaGl6SExoR1d0LVBrMGtDVVEtbjZPVTFlVVRCaEZUS2ZpUDlZX0ZZQ3RlN1NzMms5VWU?oc=5",
      "date": "2026-12-19T15:04:19.000Z",
@@ -283,10 +381,24 @@
      "via": "Auto Motor und Sport"
     },
     {
+     "title": "Alle 90 Sekunden ein E-Lkw bei DHL – wie bleibt da Zeit zum Laden? - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVNaMFRzOWJYQ2VRMHV4UVpiN1hncnJQWW4ySzljQkM5ZWxpR3QwdF9wejVvYS1hdlU5bndJSUFXQlhBMU9LVDdNMWJaMU52NXc5RnZGeUtfWUo0R0lSdGJwYlBmQzJZUmhEUldDTFM3dy1kMTh4cnhpMDZfTVZWN3VsY2tRYmpiM0xhU1dVc2lkOE5jRVVQUjJQQ3NjbXExeDNVanNzM19aWE1sR0E1NFlB?oc=5",
+     "date": "2026-12-19T12:55:13.000Z",
+     "text": "Alle 90 Sekunden ein E-Lkw bei DHL – wie bleibt da Zeit zum Laden? Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
      "title": "Negativer Ausblick: Moody’s warnt Volkswagen - und was das bedeutet - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc19Wc3ZjOXpxZWlLZGEyMTExRVVSZWdxa01sdV92TG5keHRTeFBrajhNRjZtTEF2T2c2eTZHLUFBWElmX2RYZGVsdVV1VTZYaFNfZUJ3Y2NpRF9rMlk4LUhubGJfRnM5VHVGTnM2N2NsamdJb255Zi1tVzhyVGthZVdiRmZWcnYwQ1ZzXzBrMnRoZkFJRUp0ajg0d0ZiVFlNZEJvRzJ0ek9QcE5nTmc?oc=5",
      "date": "2026-12-19T13:55:52.000Z",
      "text": "Negativer Ausblick: Moody’s warnt Volkswagen - und was das bedeutet Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
+     "title": "Zehnmal schneller regeln: BMW iX3 mit Heart of Joy - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzAwbWVya2NMQUhEU01Kbmk4YVBadlJad0dZOWlNS3ZVWmdqekl0ckZZQzctRTZDVWowLUhDZHBKdGV5MC1PQjFxblRsY2VuUTB6OTlaYjBuMTBUT21Rb2xfdm9RSHpUVnN6WmxFNXhJMnBHWkpHazkwckdUbWdwbzFQS2NpRGNadG1OaV9senhlVWpNWHc?oc=5",
+     "date": "2026-12-20T11:09:27.000Z",
+     "text": "Zehnmal schneller regeln: BMW iX3 mit Heart of Joy Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -339,38 +451,10 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Sieben DAB+ Adapter fürs Auto im Vergleich - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFVJSTJFRlhOQnMxNTZsU1RLRUwweUh1enV0b2Y0TnBXX01OMHZMeGtQclMxdHlFZTR3eUJwbS1xcXNDR1V3NnltLVpBbU1QQU1BVFJFNGIwRUhoYk0tTURZRWVZYmdUSlUwQ295Y0VFYVNJd0xMZXdBbWJOTG9SbmxBbHFhOHlROVpGT1FYV1g?oc=5",
-     "date": "2026-12-20T04:06:14.000Z",
-     "text": "Sieben DAB+ Adapter fürs Auto im Vergleich Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
-     "title": "Neuer BMW M3 CS: Ist das wirklich der elektrische Super-Dreier? - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUVsOVlZZm45RW9SbE55Tk9ETGEtS01kNXRyZDJyVF9qZDlwMGlXTmlvczVkcWwxRVZDUWkxTS1HOHdTRXFQajNxaTZESXk3RDFpQ05jVHNGX2c3NzZCNXRlUy1pOTZKdUYtcXh4aWtEcktjM3hoR3VxTVFLTE4xNkx0b3lvZ1hjZDlRRDZON1hqNXc1LUJheE1aQVU?oc=5",
-     "date": "2026-12-19T16:05:27.000Z",
-     "text": "Neuer BMW M3 CS: Ist das wirklich der elektrische Super-Dreier? Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
-     "title": "Sternzeichen Krebs: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaFphWlhidnY5MDd3S0F3Qm03ZXlXT2F3c1V5S21OZTFzZ1RmNmhFWHl6SkdkLXg0T1lUWTN3YTdhN1VYdUlpREFMbnk5NktCRG5LNkQ1cUJBcWFTeF82NWt1V0wzRnZwNVlPRnY4ZE9xeFRlVkdfd3dvNFJCZW84QUVacw?oc=5",
-     "date": "2026-12-19T06:09:23.000Z",
-     "text": "Sternzeichen Krebs: Charakter, Stärken und Fahrstil Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
      "title": "Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWDJHTkxBS2dHMFN3NHpFa1hVV2kzMkxjZnNMOHB6ajZGVnJCMGZVaW05TWM3RE1pVmtMOF9vZm84TlJ2bWxtSWVrTlFwY2RTdkVxakhNTVBjWmt5QS01ZEF5T05hNzFFeTBqYkxpbFlJNGxnLThQQ1Rkek96MVd2bG5LLWplRXc?oc=5",
      "date": "2026-12-20T05:27:53.000Z",
      "text": "Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
-     "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm9jV3ZHSkpBNXZFd0tNdHhLWVhxSlJNN1BRM2l3dnZZOEFCZVZjbkhUbzZKRVpmckhfUGRBcjlUVUFLZkF0QkdHakY0Uk1ZMmRHcl9OX3Z0Wi1ZX0ZwSE45b2Q0OHdYak9EeldhLVJURUlSa0VPNjlacUZQSTZYTE40NA?oc=5",
-     "date": "2026-12-19T06:09:23.000Z",
-     "text": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -381,17 +465,17 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMU9QcFpTZE5ETkl3SzFPb2pHTlJLQUZEbVU5RFA2WkdSVnUtZlFfZHE2bGlNV09MVnpnZzZIVldZOFZyRVZUTHMwZVJpdmFtM3pkd1JPQ0VMbnBaSUZDR09weFBJcGRZNGM5QWpOQ3RDWFFsNWZPVzdNQ09wQjBYWVRhVGpsSW8?oc=5",
+     "title": "Sternzeichen Krebs: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaFphWlhidnY5MDd3S0F3Qm03ZXlXT2F3c1V5S21OZTFzZ1RmNmhFWHl6SkdkLXg0T1lUWTN3YTdhN1VYdUlpREFMbnk5NktCRG5LNkQ1cUJBcWFTeF82NWt1V0wzRnZwNVlPRnY4ZE9xeFRlVkdfd3dvNFJCZW84QUVacw?oc=5",
      "date": "2026-12-19T06:09:23.000Z",
-     "text": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+     "text": "Sternzeichen Krebs: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Sternzeichen Stier: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2duQ09qcVBwNFZJNEx4LVk2Z3BCeWZybnQ1eVpLUzVmMWR1azNTcnlvTGt6OHJZY1htUGpMNFhlY3k0LTJMQlJSVi1Ja05PQ2hJVlJvVDMydUhzNkZ0eFBncE5FYWNzOFJoZ2o1OXRmVTl0Znc5ZUJfNVh2NFhlMXdiQQ?oc=5",
+     "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm9jV3ZHSkpBNXZFd0tNdHhLWVhxSlJNN1BRM2l3dnZZOEFCZVZjbkhUbzZKRVpmckhfUGRBcjlUVUFLZkF0QkdHakY0Uk1ZMmRHcl9OX3Z0Wi1ZX0ZwSE45b2Q0OHdYak9EeldhLVJURUlSa0VPNjlacUZQSTZYTE40NA?oc=5",
      "date": "2026-12-19T06:09:23.000Z",
-     "text": "Sternzeichen Stier: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+     "text": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -402,10 +486,10 @@
      "via": "Auto Motor und Sport"
     },
     {
-     "title": "Sternzeichen Skorpion: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHVLNnh4WG42WDh6YXk4blZPUHhUeW05Y21zNHBhc2Q0Q250em1MR3NLT3dENVBNLUpIdkt1bmJPUkhLX1VSdzF0ZUs5QkUzVWhIWDBHRkZmMXo5ZU42V1NxVzdheUN6X2pJaDFWdU5KdjhjWWpPRW1OZXpzbzB0VkVLY04zTlU?oc=5",
+     "title": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMU9QcFpTZE5ETkl3SzFPb2pHTlJLQUZEbVU5RFA2WkdSVnUtZlFfZHE2bGlNV09MVnpnZzZIVldZOFZyRVZUTHMwZVJpdmFtM3pkd1JPQ0VMbnBaSUZDR09weFBJcGRZNGM5QWpOQ3RDWFFsNWZPVzdNQ09wQjBYWVRhVGpsSW8?oc=5",
      "date": "2026-12-19T06:09:23.000Z",
-     "text": "Sternzeichen Skorpion: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+     "text": "Sternzeichen Schütze: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     }
    ]
@@ -485,12 +569,6 @@
      "url": "https://www.focus.de/auto/news/deutschland-kommt-dem-fahrerlosen-auto-ein-grosses-stueck-naeher_d8b612e9-85d3-497d-a593-d535fbc62bfa.html",
      "date": "2026-12-18T14:52:00.000Z",
      "text": "Teslas Fahrassistenz kommt nach Deutschland. Für den US-Autobauer geht es dabei aber um weit mehr als ein Software-Update."
-    },
-    {
-     "title": "Hamburg schafft kostenloses Parken für E-Autos ab",
-     "url": "https://www.focus.de/auto/elektroauto/hamburg-schafft-kostenloses-parken-fuer-e-autos-ab_e9e7369e-f787-4d94-b3a7-d7db894c9685.html",
-     "date": "2026-12-18T12:23:00.000Z",
-     "text": "Zehn Jahre lang parkten Hamburgs E-Auto-Fahrer kostenlos. In Zukunft kostet der Stellplatz meist ein bis zwei Euro pro Stunde."
     }
    ]
   },
@@ -524,12 +602,6 @@
      "text": "Eine ganze Region fiebert mit: Sieben Monate lang wird die Säntis-Schwebebahn erneuert. Die Schweizer Monteure arbeiten in schwindelerregender Höhe, der Aufwand ist immens."
     },
     {
-     "title": "Fünf am Freitag: Die Weihnachtsbücherkiste",
-     "url": "https://www.faz.net/aktuell/technik-motor/buecher-zum-fest-luxusautos-wissen-fuer-kinder-und-gutes-essen-accg-201202897.html",
-     "date": "2026-12-18T09:09:19.000Z",
-     "text": "Alle Jahre wieder steht das Weihnachtsfest vor der Tür, und der Geschenkekauf ist noch nicht erledigt. Unsere Vorschläge für Bücher aus der Technik- und Motorwelt, die sich gut unter dem Weihnachtsbaum machen."
-    },
-    {
      "title": "Weihnachtszeit: Trostpflaster",
      "url": "https://www.faz.net/aktuell/technik-motor/technik-geschenke-zu-weihnachten-warum-nicht-ein-buch-201764507.html",
      "date": "2026-12-18T16:11:01.000Z",
@@ -540,42 +612,23 @@
   {
    "name": "Spiegel Mobilität",
    "ok": true,
-   "items": [
-    {
-     "title": "Spritpreise: Bundesrat beschließt Spritpreisdeckel ab Januar",
-     "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss",
-     "date": "2026-12-18T09:35:00.000Z",
-     "text": "Diesel und Benzin sind gerade besonders teuer. Ab dem neuen Jahr sollen die Preise gedeckelt werden – dem hat nun auch der Bundesrat zugestimmt. Was das für Autofahrer bedeutet."
-    },
-    {
-     "title": "E-Autos: Jeder vierte geförderte Elektro-Neuwagen stammt aus China",
-     "url": "https://www.spiegel.de/mobilitaet/e-autos-jeder-vierte-gefoerderte-elektro-neuwagen-stammt-aus-china-a-44dc5b85-5131-4716-99f5-d7190feee4a2#ref=rss",
-     "date": "2026-12-18T09:13:00.000Z",
-     "text": "Bis zu 6000 Euro: Wer sich ein neues Elektroauto zulegt, kann mit üppigen Zuwendungen vom Staat rechnen. Die bezuschussten Autos stammen jedoch meist nicht aus Deutschland. Kritiker fordern eine Neuregelung."
-    }
-   ]
+   "items": []
   },
   {
    "name": "heise Autos",
    "ok": true,
    "items": [
     {
+     "title": "Tesla plant Tausende neue Mitarbeiter für Werksausbau",
+     "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html",
+     "date": "2026-12-20T13:13:00.000Z",
+     "text": "Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant."
+    },
+    {
      "title": "E-Auto-Förderung: Meiste Bewilligungen für Autos aus China",
      "url": "https://www.heise.de/news/E-Auto-Praemie-Autos-aus-China-und-Deutschland-Kopf-an-Kopf-11566233.html",
      "date": "2026-12-18T14:53:00.000Z",
      "text": "Laut einer Auswertung von T&E entfallen zurzeit etwas mehr bewilligte E-Auto-Förderfälle auf in China gebaute Fahrzeuge als auf solche aus deutschen Werken."
-    },
-    {
-     "title": "Spritpreisdeckel kommt: Bundesrat stimmt zu",
-     "url": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html",
-     "date": "2026-12-18T10:03:00.000Z",
-     "text": "Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsverfahren verhindert."
-    },
-    {
-     "title": "„Neue Möglichkeiten für Abenteuer“: Audi USA baut Offroader mit Scout",
-     "url": "https://www.heise.de/news/Neue-Moeglichkeiten-fuer-Abenteuer-Audi-USA-baut-Offroader-mit-Scout-11565612.html",
-     "date": "2026-12-18T09:48:00.000Z",
-     "text": "Audi lässt im Scout-Werk in South Carolina ein SUV für Nordamerika bauen. Basis ist Scouts Leiterrahmenplattform, über Antriebe ist noch nichts bekannt."
     }
    ]
   },
@@ -584,6 +637,12 @@
    "focus": "Nur große Nachrichten: elektrische Sportwagen, wichtige Modelle von Porsche, Mercedes, BMW, Audi, große Änderungen bei Förderung oder Preisen. Keine Ladesäulen-, Nutzfahrzeug- oder Zulieferer-Kleinmeldungen.",
    "ok": true,
    "items": [
+    {
+     "title": "Elektrische Mercedes C-Klasse im Test: 510 km Reichweite im Winter",
+     "url": "https://www.electrive.net/2026/12/20/elektrische-mercedes-c-klasse-im-test-510-km-reichweite-im-winter/",
+     "date": "2026-12-20T10:00:00.000Z",
+     "text": "Die elektrische C-Klasse als C 400 4MATIC mit 360 kW Leistung fährt flüsterleise, federt mit Luftfahrwerk wie ein Auto der Oberklasse und lädt in 22 Minuten von zehn auf 80 Prozent. Wer alle Annehmlichkeiten haben möchte, die sie im Test so angenehm gemacht hat, zahlt allerdings kräftig drauf."
+    },
     {
      "title": "DHL: Warum die Elektrifizierung von 100.000 Lkw so schwierig ist",
      "url": "https://www.electrive.net/2026/12/19/dhl-elektro-lkw-vortrag/",
@@ -619,42 +678,6 @@
      "url": "https://www.electrive.net/2026/12/18/lkw-depotladen-the-mobility-house-solutions-kooperiert-mit-depotcharge/",
      "date": "2026-12-18T14:30:00.000Z",
      "text": "The Mobility House Solutions und Depotcharge gehen eine Partnerschaft für die Elektrifizierung von Logistikflotten ein. Wer mit The Mobility House Solutions Ladeinfrastruktur am Depot aufbaut, kann sie über Depotcharge auch für Dritte zugänglich machen – und so von Beginn an besser auslasten."
-    },
-    {
-     "title": "Geely kauft Volvo die Fabrik in Chengdu und die Mehrheit am Werk in Gent ab",
-     "url": "https://www.electrive.net/2026/12/18/geely-kauft-volvo-die-fabrik-in-chengdu-und-die-mehrheit-am-werk-in-gent-ab/",
-     "date": "2026-12-18T13:35:34.000Z",
-     "text": "Volvo Cars veräußert sein chinesisches Werk in Chengdu und die Mehrheit seines belgischen Werks in Gent an Mutterkonzern Geely. In beiden Fabriken sollen zwar weiterhin Volvo-Fahrzeuge vom Band laufen, aber Geely geht diesen Schritt vor allem, um Synergien zu heben und sich Produktionskapazitäten in Europa zu sichern."
-    },
-    {
-     "title": "Dürr und UniverCell erproben Trockenbeschichtung für Batteriezellen",
-     "url": "https://www.electrive.net/2026/12/18/duerr-univercell-beschichtet-batterie/",
-     "date": "2026-12-18T13:30:00.000Z",
-     "text": "Der Anlagenbauer Dürr und der deutsche Batteriezellhersteller UniverCell haben eine Entwicklungspartnerschaft zur Trockenbeschichtung von Elektroden vereinbart. In einem auf rund sechs Monate angelegten Projekt wollen die Partner die Technologie entlang der gesamten Prozesskette von der Elektrode bis zur fertigen Batteriezelle erproben."
-    },
-    {
-     "title": "Bundesrat macht Weg für Netzanschlusspaket und EmoG-Novelle frei",
-     "url": "https://www.electrive.net/2026/12/18/bundesrat-netzanschlusspaket-emog/",
-     "date": "2026-12-18T13:00:00.000Z",
-     "text": "Die Elektromobilität profitiert gleich von zwei Gesetzesänderungen, die am 18. Dezember die letzte parlamentarische Hürde genommen haben: Der Bundesrat hat sowohl das sogenannte Netzanschlusspaket als auch die Novelle des Elektromobilitätsgesetzes (EmoG) passieren lassen."
-    },
-    {
-     "title": "Geodis und Sennder: E-Lkw-Korridor für Castrol nach Belgien und Deutschland",
-     "url": "https://www.electrive.net/2026/12/18/geodis-und-sennder-e-lkw-korridor-fuer-castrol-nach-belgien-und-deutschland/",
-     "date": "2026-12-18T12:30:00.000Z",
-     "text": "Geodis und Sennder betreiben für Castrol einen vollelektrischen Straßengüterkorridor zwischen Belgien und Deutschland. Die Strecke verbindet Gent, Elsdorf und Evergem. Nach dem Start mit zwei elektrischen Lkw der 42-Tonnen-Klasse wächst die Flotte nun auf vier Fahrzeuge an."
-    },
-    {
-     "title": "Bund initiiert Marktkonsultation zur geplanten Ladenetz-Ausschreibung",
-     "url": "https://www.electrive.net/2026/12/18/bund-initiiert-marktkonsultation-zur-geplanten-ladenetz-ausschreibung/",
-     "date": "2026-12-18T11:30:00.000Z",
-     "text": "Das Verkehrsministerium und die Autobahn GmbH konsultieren Marktakteure zur bevorstehenden Ausschreibung weiterer Pkw-Schnellladeparks an unbewirtschafteten Rastanlagen. Also auf jenen Flächen, auf denen auch jetzt schon die Ladehubs des Deutschlandnetzes entstehen. Eine Ausschreibung zu bewirtschafteten Rastanlagen lässt weiter auf sich warten."
-    },
-    {
-     "title": "25 Millionen Euro für Candela: Fertigung der E-Fähre P-12 soll weiter wachsen",
-     "url": "https://www.electrive.net/2026/12/18/25-millionen-euro-fuer-candela-fertigung-der-e-faehre-p-12-soll-weiter-wachsen/",
-     "date": "2026-12-18T10:00:00.000Z",
-     "text": "E-Boot-Hersteller Candela hat eine Finanzierungsrunde über 25 Millionen Euro abgeschlossen, um die Fertigung der elektrischen Tragflügel-Fähre P-12 auszubauen. Damit beläuft sich das gesamte Kapital seit der Gründung des schwedischen Unternehmens auf 155 Millionen Euro."
     }
    ]
   },
@@ -674,18 +697,6 @@
      "url": "https://www.kfz-betrieb.vogel.de/rund-jedes-vierte-gefoerderte-auto-kommt-aus-china-a-95e24995217991c81dbbbd2655474587/",
      "date": "2026-12-18T15:31:33.000Z",
      "text": "Die Kaufprämie für E-Autos kurbelt zwar sichtbar die Elektroverkaufszahlen an. Doch ein großer Teil der Gelder fördert keine europäischen Hersteller. Marktbeobachter sehen Handlungsbedarf."
-    },
-    {
-     "title": "Aus vom Verbrenner-Aus muss in die Verlängerung",
-     "url": "https://www.kfz-betrieb.vogel.de/aus-vom-verbrenner-aus-muss-in-die-verlaengerung-a-71426d750a174111b8ec0f7ae351860a/",
-     "date": "2026-12-18T12:35:00.000Z",
-     "text": "Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Sie sind weiter uneins. Der erwartete Beschluss zur künftigen Regelung des Verbrenner-Aus ist weiterhin nicht gefallen."
-    },
-    {
-     "title": "Gemeinsam auf Solarkurs",
-     "url": "https://www.kfz-betrieb.vogel.de/gemeinsam-auf-solarkurs-a-b8c6067b0899a9b5e5a54544a19ee572/",
-     "date": "2026-12-18T09:30:00.000Z",
-     "text": "Axalta verlängert seine Kooperation mit dem Innoptus Solar Team für weitere zwei Jahre. Das Unternehmen unterstützt damit die belgischen Ingenieurstudenten bei der Entwicklung eines neuen Solarrennwagens und fördert so den MINT-Nachwuchs."
     }
    ]
   },
@@ -694,6 +705,42 @@
    "focus": "Nur Autoindustrie, Verbrenner-Aus und Verkehrspolitik mit Bedeutung für Autofans. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Der Teufel trägt Mager",
+     "url": "https://nius.de/gesellschaft/der-teufel-traegt-mager",
+     "date": "2026-12-20T12:51:11.000Z",
+     "text": "Hollywood zeigt Kante – und zwar im Gesicht."
+    },
+    {
+     "title": "Die große NIUS-Weihnachtsshow mit Andreas Dorfmann bei NIUS Radio",
+     "url": "https://nius.de/nius-live/nius-radio-weihnachtsshow-mit-andreas-dorfmann",
+     "date": "2026-12-20T12:36:29.000Z",
+     "text": "Einschalten und weitersagen: die große NIUS-Weihnachts-Show mit Andreas Dorfmann am 24.12.2026 ab 8 Uhr, nur bei NIUS Radio!"
+    },
+    {
+     "title": "CDU in Sachsen-Anhalt stellt Brandmauer zur AfD auf den Prüfstand",
+     "url": "https://nius.de/nachrichten/brandmauer-cdu-sachsen-anhalt-afd",
+     "date": "2026-12-20T11:36:25.000Z",
+     "text": "Der frühere Innenminister Holger Stahlknecht soll eine Strategiekommission leiten. Ab Januar will die Partei auch über die bisherigen Kooperationsverbote gegenüber AfD und Linkspartei beraten."
+    },
+    {
+     "title": "Feministinnen stürmen live den Sport1-„Doppelpass“",
+     "url": "https://nius.de/news/feministinnen-stuermen-live-den-sport1-doppelpass",
+     "date": "2026-12-20T11:22:35.000Z",
+     "text": "Zwei Frauen stürmen den Sport1-„Doppelpass“ und protestieren mit der Parole „Gewalt ist kein Sport“. Moderator Florian König reagiert."
+    },
+    {
+     "title": "Fentanyl in E-Zigaretten: US-Fahnder finden 250 Todes-Vapes in Detroit",
+     "url": "https://nius.de/ausland/fentanyl-vapes-detroit-usa",
+     "date": "2026-12-20T10:18:00.000Z",
+     "text": "250 Fentanyl-Vapes im Haus eines 74-Jährigen: US-Ermittler warnen vor einer neuen Masche, die auf Kinder zielt."
+    },
+    {
+     "title": "Wirtschaftsrat-Boss zieht Jahresbilanz: Klingbeils gescheiterte Sparvorsätze",
+     "url": "https://nius.de/wirtschaft/wirtschaftsrat-boss-steiger-klingbeils-gescheiterte-sparvorsaetze",
+     "date": "2026-12-20T10:14:51.000Z",
+     "text": "Wirtschaftsrat-Boss Wolfgang Steiger zieht Jahresbilanz: 210 Milliarden Euro neue Schulden, verschleppte Reformen und Klingbeils gescheiterte Sparvorsätze."
+    },
     {
      "title": "Mehring mit klarer Mehrheit zum neuen Landeschef der Freien Wähler gewählt",
      "url": "https://nius.de/politik/fabian-mehring-landeschef-freie-waehler",
@@ -719,7 +766,7 @@
      "text": "Neue EU-Klimavorgaben drohen dem Thüringer Familienunternehmen Fliegl Trailer Millionenstrafen zu bescheren. Firmenchef Helmut Fliegl erwägt deshalb, die Produktion ins Ausland zu verlagern, und warnt vor einer Abwanderungswelle in seiner Branche."
     },
     {
-     "title": "Nach Siegmund-Erfolg: EU-Abgeordnete wollen Soziale Medien regulieren",
+     "title": "Nach Siegmund-Erfolg: EU-Abgeordnete wollen soziale Medien regulieren",
      "url": "https://nius.de/politik/eu-abgeordnete-soziale-medien-initiative",
      "date": "2026-12-19T12:37:30.000Z",
      "text": "Eine fraktionsübergreifende Initiative von 14 EU-Abgeordneten verlangt von der EU-Kommission unter Ursula von der Leyen, vor der Landtagswahl in Nordrhein-Westfalen am 25. April 2027 wirksame Schritte gegen soziale Netzwerke zu unternehmen – weil die AfD dort zu erfolgreich ist."
@@ -837,42 +884,6 @@
      "url": "https://nius.de/wirtschaft/sparkassen-reuter-verarmung-bevoelkerung-warnung",
      "date": "2026-12-18T14:55:01.000Z",
      "text": "7,36 Millionen Erwachsene überschuldet: Der oberste Sparkassen-Mann schlägt Alarm und nimmt sich Berlins Linke vor."
-    },
-    {
-     "title": "AfD scheitert vor Verfassungsgerichtshof: Wahlausschüsse dürfen Bürgermeisterkandidaten ausschließen",
-     "url": "https://nius.de/politik/afd-scheitert-vor-verfassungsgerichtshof-wahlausschuesse-duerfen-buergermeisterkandidaten-ausschliessen",
-     "date": "2026-12-18T14:35:08.000Z",
-     "text": "Der Verfassungsgerichtshof Rheinland-Pfalz hat am Freitag eine Klage der AfD-Landtagsfraktion gegen die gesetzlichen Grundlagen für den Ausschluss von Bürgermeisterkandidaten abgewiesen"
-    },
-    {
-     "title": "Siegmund: Merz hat mir nicht die Hand gegeben",
-     "url": "https://nius.de/nius-live/siegmund-merz-nicht-hand-gegeben",
-     "date": "2026-12-18T14:33:46.000Z",
-     "text": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) hat in einem Interview bei NIUS Live mit Julian Reichelt und Pauline Voss eine erste Bilanz seiner ersten zehn Tage im Amt gezogen."
-    },
-    {
-     "title": "Als es um die Pressefreiheit von NIUS geht, entzieht der CDU-Ausschusschef dem AfD-Abgeordneten das Wort",
-     "url": "https://nius.de/politik/pressefreiheit-nius-cdu-ausschusschef-afd",
-     "date": "2026-12-18T14:26:11.000Z",
-     "text": "Der Druck der neuen Zeitung „NIUS – Die Wochenzeitung für Deutschland“ ist zu einem Politikum geworden, nachdem die beauftragte Druckerei der VRM-Verlagsgruppe allen voran durch die SPD und Gewerkschaften so sehr unter Druck gesetzt worden ist, dass sie den Auftrag storniert hat."
-    },
-    {
-     "title": "SPD, Grüne und FDP im EU-Parlament wollen Waren aus israelischen „Siedlungen” boykottieren",
-     "url": "https://nius.de/kommentar/eu-parlament-israel-import-stopp",
-     "date": "2026-12-18T13:24:56.000Z",
-     "text": "SPD-, FDP- und Grünen-Parlamentarier wollen Boykott israelischer Waren, wenn die Hersteller am „falschen“ Ort wohnen."
-    },
-    {
-     "title": "Ulrich Siegmund exklusiv – Sein erster Auftritt im Bundesrat",
-     "url": "https://nius.de/nius-live/ulrich-siegmund-exklusiv-erster-bundesratsauftritt",
-     "date": "2026-12-18T13:19:02.000Z",
-     "text": "Bei NIUS Live am Abend beleuchten wir immer das Wichtigste vom Tage. Am Freitag, den 18. Dezember, begrüßt NIUS-Moderator Andreas Dorfmann im NIUS-Radio-Studio folgende Gäste: Frank Hauke, Journalist bei der Jungen Freiheit, sowie Chris Hayn, Redaktionsleiter NIUS Live."
-    },
-    {
-     "title": "Forscher setzen 1,2 Millionen Tiere für Versuche ein – mehr Ratten und Kaninchen",
-     "url": "https://nius.de/gesellschaft/millionen-tierversuche-ratten-kaninchen",
-     "date": "2026-12-18T12:31:10.000Z",
-     "text": "In Deutschland ist die Zahl der Versuchstiere im vergangenen Jahr um rund acht Prozent gesunken."
     }
    ]
   },
@@ -894,13 +905,6 @@
      "date": "2026-12-17T16:52:11.000Z",
      "text": "Brandgefahr beim Kia Soul EV: Ist in Österreich erneut ein E-Auto mit Batterie-Rückruf ausgebrannt? Anwalt.de",
      "via": "Anwalt.de"
-    },
-    {
-     "title": "Verbindlicher Fahrzeugrückruf: Was, wenn es den Hersteller nicht mehr gibt? - autohaus.de",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRjdSdGQyOUtnQ0JoTTUxYmFiQjQtUTBwMVJRMDhqak5GVHdFOWxJREVlZVRQcldhRnAyLUt4eWJta2VQSGZRZDdlU19jZHdFVFFqWW9jcmpGamF5OGxrRWZfV0tzY2JtdmFQdkxYS2RHc0pua2ZMS0Uta0VncTZZUktQVHd6LXRpUVprdXJxQnJuME9aOG9fTlFoLUZLeUVGTGM5Sk5jMGxnSkhaaWVUY2NkRnhxZzFQNW9DWGFqMA?oc=5",
-     "date": "2026-12-18T09:42:00.000Z",
-     "text": "Verbindlicher Fahrzeugrückruf: Was, wenn es den Hersteller nicht mehr gibt? autohaus.de",
-     "via": "autohaus.de"
     }
    ]
   },
@@ -917,6 +921,13 @@
      "via": "ADAC"
     },
     {
+     "title": "Neue Regeln in Österreich: Das ändert sich 2027 für Autofahrer - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2RQMUU5TEk5VGpacTJlXzhfYTJ5dHJ0bEFPYXZXT0dXSmhJRlVwRVRtcFVkQkRDcmVuSkwwbjdIQVU1R1JxdXJnczZMTU13NUsweC16dlpkS2kycHd1SllHVlRJQWlUVHVNUERFNkNrMnRFeEhtRDBhS2Rhem9wcjRoZHJCS1dzTDFRa3F2UmlYV0RMTjBOOFBqSnMtMXludUFpTnh1NEc5RW9SVGc?oc=5",
+     "date": "2026-12-20T09:13:11.000Z",
+     "text": "Neue Regeln in Österreich: Das ändert sich 2027 für Autofahrer Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
      "title": "Führerschein, Ladesäulen und mehr ab 2027: Diese neuen Regeln kommen für Hessens Autofahrer - Frankfurter Rundschau",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlk2bll0Q1paRnZ2bkczY2hnNnpTVzBzWU0tWjhmRlBobVEtY3ZWVU52SVJ5MDJzd3dtZmU3cTRsazd4ZjNsR1BUR3F3cDJna0ZmdnMzTFdERWFGenR0ek01YVlpbk5ZSlpIb3lqeGp3Zi1XRG1fZTY2VHVGY0ZzcUd4NWhOZy12OFRaZ0RzV05iZ29kVGZFdlFB?oc=5",
      "date": "2026-12-20T05:00:00.000Z",
@@ -931,18 +942,18 @@
      "via": "ka-news"
     },
     {
+     "title": "Autofahrer aufgepasst: Diese neuen Regeln und Kosten kommen 2027 - Teltarif",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDNlS21IS1FQZXhwZ0FiRFRqWnc2UWZ1Y00zMWpuSGEyajlEbURLS3FVeFpKUEgzdDVIbW1TVURvOG00V19hNVYyU29PZnpVMG8wdk83V0hVTE9kbVotRzVtai1JZ3Y0ek5aM1NqQVd3ekozTjFZcnNPNklXWTVGSFZuZWJDNUJ6alg5eQ?oc=5",
+     "date": "2026-12-18T14:48:00.000Z",
+     "text": "Autofahrer aufgepasst: Diese neuen Regeln und Kosten kommen 2027 Teltarif",
+     "via": "Teltarif"
+    },
+    {
      "title": "Führerschein, Spritpreise, neue Regeln: Das ändert sich 2027 für Autofahrer - RTF.1 Regionalfernsehen",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSeFFQLUdSSElvUVNrVHVZM1BvNVZWRXhjRVFPTTc5MXVFa19XWXc3TTZuclpwRk80MjV3MFpvblVOTnM3VEczT2lnMzBKQQ?oc=5",
      "date": "2026-12-17T13:53:14.000Z",
      "text": "Führerschein, Spritpreise, neue Regeln: Das ändert sich 2027 für Autofahrer RTF.1 Regionalfernsehen",
      "via": "RTF.1 Regionalfernsehen"
-    },
-    {
-     "title": "Autofahrer aufgepasst: Diese neuen Regeln und Kosten kommen 2027 - Teltarif",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDNlS21IS1FQZXhwZ0FiRFRqWnc2UWZ1Y00zMWpuSGEyajlEbURLS3FVeFpKUEgzdDVIbW1TVURvOG00V19hNVYyU29PZnpVMG8wdk83V0hVTE9kbVotRzVtai1JZ3Y0ek5aM1NqQVd3ekozTjFZcnNPNklXWTVGSFZuZWJDNUJ6alg5eQ?oc=5",
-     "date": "2026-12-18T15:01:55.000Z",
-     "text": "Autofahrer aufgepasst: Diese neuen Regeln und Kosten kommen 2027 Teltarif",
-     "via": "Teltarif"
     },
     {
      "title": "Neue Verkehrsregeln 2027: E-Autofahrer jubeln, Raser zittern - Blick",
@@ -973,16 +984,9 @@
      "via": "dpa-factchecking"
     },
     {
-     "title": "Das ändert sich 2027 für Autofahrer - Blick",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zM1VBOE9rV00wbmg0TFdSOGpvN2kxN1RlLXpObDJ1alYxN2JKQUtzTlV0bnZ0dm9xTUlkWEtLVU01Yy11a09Zd0RRbkNoZklfLU1oa3RmYVUtenV1eEhlUVZwRjhCVEJoODUtRnhrejlRRjhURG4yTkxHTUVNSU0?oc=5",
-     "date": "2026-12-16T11:07:00.000Z",
-     "text": "Das ändert sich 2027 für Autofahrer Blick",
-     "via": "Blick"
-    },
-    {
      "title": "Spritpreisdeckel beschlossen: Diese Regeln gelten ab Januar 2027 - Teltarif",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlg1ay14TU9JZ01lRnU4MTVsR0NsVkRqbmlMdWE0YURVWk1EM3dsbTJva01pN1JialAzUjdNUGVFUEpPUFZtS204MGlBRXFGc0g0N2laSjU4QUN5b0lpUU50WnNwUTBXSi1WQ1RWMU4zcUpWUWFTM1ZtTE9JT2k1X3UtYnRKZU5xWEdYTk4wSkZDdGhLWjFSeTVlRUZ0dw?oc=5",
-     "date": "2026-12-18T11:35:27.000Z",
+     "date": "2026-12-18T11:33:00.000Z",
      "text": "Spritpreisdeckel beschlossen: Diese Regeln gelten ab Januar 2027 Teltarif",
      "via": "Teltarif"
     },
@@ -1040,31 +1044,17 @@
      "via": "Tuningblog"
     },
     {
+     "title": "11.000/min mit Titanpleueln: Power-Motor für luftgekühlte Porsche 911 - Auto Motor und Sport",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWE9nU2dUMmM3dENvZHZWb2oxMmZqODl2RVV2b0VRdUdUSE90UFdJTUN6eWNlS3V3ajNuY1dUdlExNWNzVjZkYWpMVnJRLXo2NTJ4cmwyd290ZUJKUW5QT1pFSjhaQk9IdVJOSmlMOXNjT0lXQ2xMb2M2Y1laQ1U0eHdBdEJndlVkQWZSZ3ROTXI0Nmc5aXhlQTFlMjRtNzJEWXpZVTZ3OFJFQjRsc0U3MXVR?oc=5",
+     "date": "2026-12-20T13:10:45.000Z",
+     "text": "11.000/min mit Titanpleueln: Power-Motor für luftgekühlte Porsche 911 Auto Motor und Sport",
+     "via": "Auto Motor und Sport"
+    },
+    {
      "title": "Porsche 911 Carrera 3.2: Der beste luftgekühlte Porsche-Motor? - Auto Motor und Sport",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjBBeEFIRmdtSkNhaHpaRGhyZ1o4XzNnZnNOZmluYnA0R3kwNjBkNk51T2lfVUd3Q2lZcFg0Uk1YMDlUeno1UlJTY0NLOVJ6WWpQMHdPVGl1c2JyNF96MXJTcGpuUmc2a1J5WDZZaGctNVlLa3A0akJfbFNWLUNGR1FDb2cxM0ZQQkQ0OXhYbzR3bjk0YzlMMmJFbm5mT3ZKOHpGLUNHOGw4SlU?oc=5",
      "date": "2026-12-18T13:16:06.000Z",
      "text": "Porsche 911 Carrera 3.2: Der beste luftgekühlte Porsche-Motor? Auto Motor und Sport",
-     "via": "Auto Motor und Sport"
-    },
-    {
-     "title": "Leidenschaft altert nicht - Porsche Newsroom",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1VyZFMyU29VOU93ZTBOanlRZE1ha2tRbS15dkVtNTJyUHk2QUxLR2Z2T3p0LVdJVFFkWkV3b0R3UldENUVLZWt3LTZGSzJnZjhTQ1IxZFZCeGxBRTdqb3RHMXdNOFRNMjJ6N2FlT3FqNDJmX1c5NHRrcnE1WTVfN1BxcjN4S3FZT1FHZ2JkMmpwQ1kyZVVWSDMyaW1HbkpmYV9rZ0E3dmxBczZw?oc=5",
-     "date": "2026-12-17T07:58:10.000Z",
-     "text": "Leidenschaft altert nicht Porsche Newsroom",
-     "via": "Porsche Newsroom"
-    },
-    {
-     "title": "Drei Porsche-911-Restomods aus dem Archiv: Singer, Kaege und Tuthill - Tuningblog",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnJvOHo0ZXUtN2pEbDQ3UjRhLVFsano4R04wVEtuc1RWRmc1RTNwa1g5akVSTUJqRUtQTDlMY0ZjQl8tTmx6N093dkRQMnhlNDJmUGVKR3lXNldXbG9vM2tubTl6RlZlY2JiUHU5bEdzSThnWmZjVkJZQUhYTjctQ2ZjTERmSFRVTEFheDdkaWhQRGxESHlBUTk0M3VTck5zQmJoeVhB?oc=5",
-     "date": "2026-12-19T10:49:51.000Z",
-     "text": "Drei Porsche-911-Restomods aus dem Archiv: Singer, Kaege und Tuthill Tuningblog",
-     "via": "Tuningblog"
-    },
-    {
-     "title": "Neue Porsche 911 angekündigt: Kommt der Turbo ohne Flügel? - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlIxTEczczQ4MUtnMmxwTnM3NzBHNGtMT1dBMmJ0Smg2aW4zMWtENUIySjVucHYtMVdPWDdLSU9YUkFEM2otMU1ZZTFQbUNYVENrTThWWG42bmNJRnBDQVlmT1cwcXNXaFh4MldsMkhiTElxelhuMDMtVnpQSks3RnN1cE5paEpvY3VrTk1NNlVqN0ZGcXlhVkRkM2hjZ3dYdEpJMWtmSnM?oc=5",
-     "date": "2026-12-16T13:01:07.000Z",
-     "text": "Neue Porsche 911 angekündigt: Kommt der Turbo ohne Flügel? Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
@@ -1075,10 +1065,24 @@
      "via": "Tuningblog"
     },
     {
+     "title": "Leidenschaft altert nicht - Porsche Newsroom",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1VyZFMyU29VOU93ZTBOanlRZE1ha2tRbS15dkVtNTJyUHk2QUxLR2Z2T3p0LVdJVFFkWkV3b0R3UldENUVLZWt3LTZGSzJnZjhTQ1IxZFZCeGxBRTdqb3RHMXdNOFRNMjJ6N2FlT3FqNDJmX1c5NHRrcnE1WTVfN1BxcjN4S3FZT1FHZ2JkMmpwQ1kyZVVWSDMyaW1HbkpmYV9rZ0E3dmxBczZw?oc=5",
+     "date": "2026-12-17T07:58:10.000Z",
+     "text": "Leidenschaft altert nicht Porsche Newsroom",
+     "via": "Porsche Newsroom"
+    },
+    {
      "title": "Porsche 911 Carrera 2.7 MFI erzielt 138.000 Euro bei Auktion - Tuningblog",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlhfX3lMa2RKNmFqTzFFV25mMjY3TWprNy1UWC1faWNnTVVLZnNOZUxTNFFfSl93QW9qeW1ydVBwMUtBM0wtelZCNU5zd05mcE90NnZYLVc2aXF1QzNQREpZRTZ6Tnp0d1BBb1ZOSFFydndDVkxibmplZ3lpUzVrSmMzOEVaS3dGbGJLVzJn?oc=5",
      "date": "2026-12-17T07:08:44.000Z",
      "text": "Porsche 911 Carrera 2.7 MFI erzielt 138.000 Euro bei Auktion Tuningblog",
+     "via": "Tuningblog"
+    },
+    {
+     "title": "Drei Porsche-911-Restomods aus dem Archiv: Singer, Kaege und Tuthill - Tuningblog",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnJvOHo0ZXUtN2pEbDQ3UjRhLVFsano4R04wVEtuc1RWRmc1RTNwa1g5akVSTUJqRUtQTDlMY0ZjQl8tTmx6N093dkRQMnhlNDJmUGVKR3lXNldXbG9vM2tubTl6RlZlY2JiUHU5bEdzSThnWmZjVkJZQUhYTjctQ2ZjTERmSFRVTEFheDdkaWhQRGxESHlBUTk0M3VTck5zQmJoeVhB?oc=5",
+     "date": "2026-12-19T10:49:51.000Z",
+     "text": "Drei Porsche-911-Restomods aus dem Archiv: Singer, Kaege und Tuthill Tuningblog",
      "via": "Tuningblog"
     },
     {
@@ -1110,39 +1114,18 @@
    "ok": true,
    "items": [
     {
+     "title": "Ferrari F40 als Retro-Hypercar: Uygar entwirft einen Partner für den F80 - Tuningblog",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDTXZPUUpzZGZQNnI2NEJzR2t3YjhMRmJPMVdCTFA5S2FBcHFHY20tLS1WeXIzWHpRRlFNMWgwa3Y2UllKM3FMcXdrVzNZb2VZZ0tLRDIyUURib2RoQms3QTBlc204RkhzY255YUdwamczdFhGejRNZmF3?oc=5",
+     "date": "2026-12-20T09:52:08.000Z",
+     "text": "Ferrari F40 als Retro-Hypercar: Uygar entwirft einen Partner für den F80 Tuningblog",
+     "via": "Tuningblog"
+    },
+    {
      "title": "Peugeot E-T16 Concept: Hypercar im Kleinwagenformat - Autogazette.de",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWdHcEFDbTY2VFFUMFFvN3VQbms4TzVJakFiS2NHbnNFWThwTmxaQmtPS2otSHdiU29KS3ZHM0FFVXFVQ0dEVnBBZmkwamxxT08zRkt6eXc4TFROYm0xZXN1bmNFZW9Ob2F0REdsd1ktQzIxckQ4ZjZpNXBhX2ZqYXRYSFJwQWh6c0RjSm5zRlNDV3NiLWpQSWhmMHpEZ1NUVjBfRGo2YnRIZGxJeEVNZnhMTQ?oc=5",
      "date": "2026-12-18T06:33:04.000Z",
      "text": "Peugeot E-T16 Concept: Hypercar im Kleinwagenformat Autogazette.de",
      "via": "Autogazette.de"
-    },
-    {
-     "title": "Porsche 911 GT3 RS erzielt 455.000 US-Dollar bei Online-Auktion - Tuningblog",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sdVh5QlVCRnl6ZzFhVVBwUmQ4SEJvZGVhVHhzQ25vb1pxUUVJcmRSN3pMM3I5NDREUUFHNzZWZjJLZnhaRmJXelQzbUJQbVAwR2xoOV9TYmxlVTZraDJwSlR2cjE4TTMyR19KeC00SjhWZTBoaDFIcGRicw?oc=5",
-     "date": "2026-12-17T18:23:32.000Z",
-     "text": "Porsche 911 GT3 RS erzielt 455.000 US-Dollar bei Online-Auktion Tuningblog",
-     "via": "Tuningblog"
-    },
-    {
-     "title": "Hypercar im Kleinformat – Vorstellung: Peugeot E-T16 Concept - 24auto.de",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnRtb3BFaWJvakxVaElGcFA3N2FmMl9wZUwtWk5seUh6Q1d6QUdMN1pBZG95REpBdWxST0owLUl0MFRrUzRpclhTWE9xVU9TSHd4Zi1ISTRKTnFyYTlMS1BselZ3OEtEVUtIZFBJb0p4UXNsQWgyTU5aN09jODlhbW1EaXhHN3VPM1Z5OGFJSE1GZkgyVm9PUFJQOW9JZFFW?oc=5",
-     "date": "2026-12-17T09:38:27.000Z",
-     "text": "Hypercar im Kleinformat – Vorstellung: Peugeot E-T16 Concept 24auto.de",
-     "via": "24auto.de"
-    },
-    {
-     "title": "Chinas neuer Elektro-Supersportwagen unterbietet Porsche, Rimac und Xiaomi – doch gegen die schnellsten Verbrenner und Hybrid-Sportwagen reicht es noch nicht.: Hot-Lap-VIDEO: DENZA Z Racing: Mit 1.604 PS zum Nordschleifen-Rekord - News - VAU-MAX.de",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEE1amJhLTRSXzgxdWNORVB1bEZzRmRHR2dpdEVhbi1RNnZtU09JM1NaeDVxanprMEJ0eGp5VHBsSG15U0QxaFdZalR3M3Y3cmg5cmNONVhCUHJQd2VLcm1valRiWWVHeXBDVDR0WHpVVmV1NHFhVlRMWVZKX2ttZ3FSek16cFhwLUsxNVNBS0ppQlJ0TGFDdk8weTNkMHdkNkhTRzA1TE1LOUUy?oc=5",
-     "date": "2026-12-17T10:47:03.000Z",
-     "text": "Chinas neuer Elektro-Supersportwagen unterbietet Porsche, Rimac und Xiaomi – doch gegen die schnellsten Verbrenner und Hybrid-Sportwagen reicht es noch nicht.: Hot-Lap-VIDEO: DENZA Z Racing: Mit 1.604 PS zum Nordschleifen-Rekord - News VAU-MAX.de",
-     "via": "VAU-MAX.de"
-    },
-    {
-     "title": "Denza Z Racing: Chinesischer Elektro-Supersportwagen unterbietet die Bestzeit von Porsche - InsideEVs.de",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKekxQeGVkYUtmVGk3LWNHampxcUhwTkVtZ3hRempFVGtuUG16VW0tYU94U0Z0MnJYbFFiYy1FTk5Bc2Nkbk1yODFRakhnUVB0djQ3N3UwU3lVOW9pMi13M3dsTHU2TF8t?oc=5",
-     "date": "2026-12-17T12:37:00.000Z",
-     "text": "Denza Z Racing: Chinesischer Elektro-Supersportwagen unterbietet die Bestzeit von Porsche InsideEVs.de",
-     "via": "InsideEVs.de"
     },
     {
      "title": "El superdeportivo Denza Z marca un nuevo récord de vuelta rápida en Nürburgring - Highmotor",
@@ -1152,11 +1135,11 @@
      "via": "Highmotor"
     },
     {
-     "title": "Insolvenz: Deutscher Formel-1-Zulieferer soll verkauft werden - BILD",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3V6VTJqOUtMZEY1QkFweEhGT25sTVprUVoycjdVN3pMUFB6WVdlQXlDSVR6YnBRVGdpNS0yanY1b3ZRbENJdXJleFVJc3NKVUZqQ2xpdzdVaDQtcGlMeTliV0E5UVI0VUY1MU1rcHB2WlV0aU9aS1hwLVFzNFlCVXhrTDFVQW1lcVI5VkdyNV9GMEhSdXhWT09EWmEyT0hvNUNYaGZQalU5NDFDOTM1cjd6STM3T3dCdmNDUkNzYll3Z1hM?oc=5",
-     "date": "2026-12-18T15:45:21.000Z",
-     "text": "Insolvenz: Deutscher Formel-1-Zulieferer soll verkauft werden BILD",
-     "via": "BILD"
+     "title": "Porsche 911 GT3 RS erzielt 455.000 US-Dollar bei Online-Auktion - Tuningblog",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sdVh5QlVCRnl6ZzFhVVBwUmQ4SEJvZGVhVHhzQ25vb1pxUUVJcmRSN3pMM3I5NDREUUFHNzZWZjJLZnhaRmJXelQzbUJQbVAwR2xoOV9TYmxlVTZraDJwSlR2cjE4TTMyR19KeC00SjhWZTBoaDFIcGRicw?oc=5",
+     "date": "2026-12-17T18:23:32.000Z",
+     "text": "Porsche 911 GT3 RS erzielt 455.000 US-Dollar bei Online-Auktion Tuningblog",
+     "via": "Tuningblog"
     },
     {
      "title": "Sportcoupé mit V12-Sauger: Dieser Aston Martin DB9 kostet nur rund 26.000 Euro! - Autobild.de",
@@ -1164,6 +1147,13 @@
      "date": "2026-12-18T05:17:00.000Z",
      "text": "Sportcoupé mit V12-Sauger: Dieser Aston Martin DB9 kostet nur rund 26.000 Euro! Autobild.de",
      "via": "Autobild.de"
+    },
+    {
+     "title": "Insolvenz: Deutscher Formel-1-Zulieferer soll verkauft werden - BILD",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3V6VTJqOUtMZEY1QkFweEhGT25sTVprUVoycjdVN3pMUFB6WVdlQXlDSVR6YnBRVGdpNS0yanY1b3ZRbENJdXJleFVJc3NKVUZqQ2xpdzdVaDQtcGlMeTliV0E5UVI0VUY1MU1rcHB2WlV0aU9aS1hwLVFzNFlCVXhrTDFVQW1lcVI5VkdyNV9GMEhSdXhWT09EWmEyT0hvNUNYaGZQalU5NDFDOTM1cjd6STM3T3dCdmNDUkNzYll3Z1hM?oc=5",
+     "date": "2026-12-18T15:45:21.000Z",
+     "text": "Insolvenz: Deutscher Formel-1-Zulieferer soll verkauft werden BILD",
+     "via": "BILD"
     },
     {
      "title": "Fast 3.900 Teile: Dieser Lego-Supersportwagen kommt mit funktionierendem V8-Motor - T-Online",
@@ -1208,11 +1198,18 @@
    "ok": true,
    "items": [
     {
-     "title": "Viel älter als gedacht: Welche Geschichte der DTM-Mercedes von Verstappen hat - Motorsport-Total.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUFFoblRhSl9pSExrNkFNbzFvc3czRkY4QjBUbVQ0c2ZBcFpTc1hoMkhqbEFkSlZxQVJfcmtrc2F0T25JbEpQX3BRdVBZN3RVanQtb19rV0JoRU1LcGhQRFNHWmkwT3dIbE01Q2ZpTlk1VjcwM2NQRkdxNEcyUUpqb0VhQkJVTWxHSzlDZVJLTzVkVmlFWjM5YnZfQklmLXZuWWdzNk0xNVNDbVhNYkRadnhZcE5wRUUzMVVPTS1PMGdJMVdaX3Zz?oc=5",
-     "date": "2026-12-19T14:21:00.000Z",
-     "text": "Viel älter als gedacht: Welche Geschichte der DTM-Mercedes von Verstappen hat Motorsport-Total.com",
+     "title": "BoP-Debatte WEC 2030: Auch Aston Martin widerspricht Ferrari - Motorsport-Total.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb25MS1dUTjg3SUxJZW5nMW04cXE5bXBVVzBqNTBwUUMzektyNkhtV0J0dFl0LXBQSE55bDJrVzRWSE5NdVpfTlhEc0dtNUFiQnpNSXQwUUNBREpTU0lDT3FJZVdVMFNvc2s0S0IzTGlpVzBINkJGcTJDSzA0MFdIVTkwanZEWmtVd1l5SEJRSnBacGhZMTd0NTJpRUtFcVFnRWxkdU9aSk1FQ3Niblk2TFV0b3B2ODZONnFTNlJHX091ZXFBa2ZUVg?oc=5",
+     "date": "2026-12-20T12:10:04.000Z",
+     "text": "BoP-Debatte WEC 2030: Auch Aston Martin widerspricht Ferrari Motorsport-Total.com",
      "via": "Motorsport-Total.com"
+    },
+    {
+     "title": "So viele Fans kamen 2026 zur DTM! ADAC veröffentlicht Zuschauerzahlen - Motorsport-Magazin.com",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUhNMVY0amEyVC1IVUZ2UzBQemllWlRvNFpoYjQ0TEswNkpjZEpVaFR2SU9hVlBuZlZ3NDNOWjFOMkM0d1laR0pOR3puX05fWVJWMEk4M3V1SzlLOW5TM04xcTRlU0pYdWd1cHFicHJESmNhYzJ5YU43SnBVWUNyanlYQ0hEQ3lZSFRvWDhmbDVPUGdoUzNLc1Z4YVAwWlduWWdpWjJFcHpKd0poNUhfLVNNOEVEdU5ucDd6eU5SNUJmMEQwdkFmTnpNcExtS1BpdTgzZ3lB?oc=5",
+     "date": "2026-12-18T09:24:00.000Z",
+     "text": "So viele Fans kamen 2026 zur DTM! ADAC veröffentlicht Zuschauerzahlen Motorsport-Magazin.com",
+     "via": "Motorsport-Magazin.com"
     },
     {
      "title": "F1, Formel E und WEC: Fanbasis und Überschneidung im Vergleich - Formula Live Pulse",
@@ -1229,18 +1226,11 @@
      "via": "Kicker"
     },
     {
-     "title": "So viele Fans kamen 2026 zur DTM! ADAC veröffentlicht Zuschauerzahlen - Motorsport-Magazin.com",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUhNMVY0amEyVC1IVUZ2UzBQemllWlRvNFpoYjQ0TEswNkpjZEpVaFR2SU9hVlBuZlZ3NDNOWjFOMkM0d1laR0pOR3puX05fWVJWMEk4M3V1SzlLOW5TM04xcTRlU0pYdWd1cHFicHJESmNhYzJ5YU43SnBVWUNyanlYQ0hEQ3lZSFRvWDhmbDVPUGdoUzNLc1Z4YVAwWlduWWdpWjJFcHpKd0poNUhfLVNNOEVEdU5ucDd6eU5SNUJmMEQwdkFmTnpNcExtS1BpdTgzZ3lB?oc=5",
-     "date": "2026-12-18T09:24:00.000Z",
-     "text": "So viele Fans kamen 2026 zur DTM! ADAC veröffentlicht Zuschauerzahlen Motorsport-Magazin.com",
-     "via": "Motorsport-Magazin.com"
-    },
-    {
-     "title": "Aufstellung | FC Lannion - FC Le Mans : | 9. Runde | Coupe de France 2026/27 - Kicker",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkNlVkg2LWJQT25LWF9heklxWUctNGtxRkVlZnZvbER3Vl9xXzV5a1NfdHRHT2RRYkh4Y2g1SGJjaE1HRWdjWEZZMURXZ1lvVDA3NFlwaG9tLVcxY3EwUlJ3THA4NHpFYkJmTmZydjBhVVI2YkdaczB6MWpZUm52N1pBcTZ6NU1sWkVzWA?oc=5",
-     "date": "2026-12-19T16:36:21.000Z",
-     "text": "Aufstellung | FC Lannion - FC Le Mans : | 9. Runde | Coupe de France 2026/27 Kicker",
-     "via": "Kicker"
+     "title": "Viel älter als gedacht: Welche Geschichte der DTM-Mercedes von Verstappen hat - Motorsport-Total.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUFFoblRhSl9pSExrNkFNbzFvc3czRkY4QjBUbVQ0c2ZBcFpTc1hoMkhqbEFkSlZxQVJfcmtrc2F0T25JbEpQX3BRdVBZN3RVanQtb19rV0JoRU1LcGhQRFNHWmkwT3dIbE01Q2ZpTlk1VjcwM2NQRkdxNEcyUUpqb0VhQkJVTWxHSzlDZVJLTzVkVmlFWjM5YnZfQklmLXZuWWdzNk0xNVNDbVhNYkRadnhZcE5wRUUzMVVPTS1PMGdJMVdaX3Zz?oc=5",
+     "date": "2026-12-19T14:21:00.000Z",
+     "text": "Viel älter als gedacht: Welche Geschichte der DTM-Mercedes von Verstappen hat Motorsport-Total.com",
+     "via": "Motorsport-Total.com"
     },
     {
      "title": "Knapp 600.000 Dollar und schon ausverkauft: McLarens Hommage an eine Legende - Motorsport-Magazin.com",
@@ -1257,39 +1247,11 @@
      "via": "Motorsport-Total.com"
     },
     {
-     "title": "Nach Känguru-Ekel 2026: HRT und Mies kehren 2027 nach Bathurst zurück - Motorsport-Total.com",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDM0dkt0VnRYNzU1NU0tZS0tRy1YTzlxb1VkeXdFc2N1dXF3OUhQMFdtU0lXWXpPbFY3S0l3RFBwZUhtbjdwMkNrRS1iaXdtYnRHTFpkSmVGVFlEa3IyaUVUS2s2MDYzOUs2cF9Hb0hRQ1d6Z290U0FaSXBCbnl6WTFkeGZtQ0t5NVVaSlNzbUZOM015OTdGdlBLRU9GbEZid0kwRzFiT3BDVlhicVZkUUFNUU83ZGNfSXZmZ1duenZLb0hUYWFpZFZWdHFpbzZLUkRTTmdmZ3FXbk1zRmxuYw?oc=5",
-     "date": "2026-12-19T12:38:08.000Z",
-     "text": "Nach Känguru-Ekel 2026: HRT und Mies kehren 2027 nach Bathurst zurück Motorsport-Total.com",
-     "via": "Motorsport-Total.com"
-    },
-    {
      "title": "Fotostrecke: Max Verstappen testet legendären Class-1-Mercedes aus der DTM - Motorsport-Total.com",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzk2R2MyU283Yy1PblkxYjhpanVlRzk4NndBVFlMNlNQOFoyQ0NpcUxSTnNPYkNsVm5HcnRXQ0Vsc3VIdFE3eERtNnFWakxCN1N1emgzWk85QU5lZ1BnZURfLXVWX2FWRlFlYWRQX29EcGRlRGFfbFJCbEREcnRVb1NEbjFpVkFCcUdYV2ZYT1g1NjI3WU5IekZyMGNrQ1E1LXFPODhqNDFVQUdMSmNjYXdPNHRWbTZhbjZzNWlLWmRUMXo3ZFZiaG1Scw?oc=5",
      "date": "2026-12-18T12:55:48.000Z",
      "text": "Fotostrecke: Max Verstappen testet legendären Class-1-Mercedes aus der DTM Motorsport-Total.com",
      "via": "Motorsport-Total.com"
-    },
-    {
-     "title": "Keine Evo-Joker für Genesis GMR-001: \"Erst Paket verstehen\" - Motorsport-Total.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeHFSbVd0QWVBdUxGWTlIa3loOHRaZTlmVElsMGRWc0R3X3JuVnM0dGFVYmhDaGpJbTRaZGNkSHU0cHJ1VlBCMGxCZXpGSi1xVTNCdk55QjJ4N2RZdGNUel9DNEtyREZnMHFQTUw5TjhtYTNZX2I2WWkzc2hJMjRhRmpLTGJmWWtVZE5WYU1BUkVyenZPTkJnVGZ1V0IzMXFVSTVlN21heXRGdGhsRVhqR3dqWUIwa29ZMk5BQ3ZveFBlQkVWN0E?oc=5",
-     "date": "2026-12-17T11:40:00.000Z",
-     "text": "Keine Evo-Joker für Genesis GMR-001: \"Erst Paket verstehen\" Motorsport-Total.com",
-     "via": "Motorsport-Total.com"
-    },
-    {
-     "title": "Verstappen testet plötzlich legendäres DTM-Auto von Mercedes - F1-Insider.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94WGZzdWJud0FuT3ZaaXJaU0JmV1ZLdVNOdGJ2VWdnZm9WS1NVVlVyLVRmbDlmMjFPQkdLcDZ0aEhBMUxFUlZ3ak1WYzUxN1Uxa281S1I2N1U3bG5tRjhOOFVyUndIcTVvQTM2djFjbTZjNVBxX0E?oc=5",
-     "date": "2026-12-17T11:10:30.000Z",
-     "text": "Verstappen testet plötzlich legendäres DTM-Auto von Mercedes F1-Insider.com",
-     "via": "F1-Insider.com"
-    },
-    {
-     "title": "Ferrari in Monza: The Red Line blickt hinter die WEC-Kulissen - Formula Live Pulse",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWU1mVVZ5cE1XX0oxcVRQeldCMGo0SEpUR0hVYm94dTM3elBuVk1TejFTTVVyajlZd3lQbHhYMkZhUUJyYkcxbEpteWlIY3lwSHpqVVBUWFVmZU00dTI3elVNMXpwSGdYZ1lGVGwwUC1rVjZaQjYzb0ZQZGFlVzJ0LTEwTExySkpJUG9TbU5EVTE3Rk9HOExv?oc=5",
-     "date": "2026-12-19T09:36:16.000Z",
-     "text": "Ferrari in Monza: The Red Line blickt hinter die WEC-Kulissen Formula Live Pulse",
-     "via": "Formula Live Pulse"
     },
     {
      "title": "Heinrich nach Traumsaison 2026: \"Nicht für selbstverständlich nehmen\" - Motorsport-Total.com",
@@ -1303,6 +1265,20 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalFWNVkxeWZqaW9KaEJYdjlOM3FVZnRCdlhWS0VLNHpYVEV1WF9Wcm9TaXJ6MkZZUEhEQTVBaE5WamR6NXpoM01udmczaFlwN2NLbERXc1JFQXBVenFiMmhYcFF6SUc4dm5FZmlIT1Ixd21jVFdkRmZDa2hmTjhBWWZxLWh1aGNtdkJnckFOY2JXZlk2Wm9HSE80RzBTdERhQTYtUnFDYm5iSVczMnZtZDM3dUpSeEdadlZNY0FCN3hVLXlrUXB1LWlhTGw5S0VIelhaYmNuMFpGVFdT?oc=5",
      "date": "2026-12-18T09:03:04.000Z",
      "text": "McLaren nimmt Sorgen von Stephane Ratel um die GT3-Zukunft \"sehr ernst\" Motorsport-Total.com",
+     "via": "Motorsport-Total.com"
+    },
+    {
+     "title": "Aufstellung | FC Lannion - FC Le Mans : | 9. Runde | Coupe de France 2026/27 - Kicker",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkNlVkg2LWJQT25LWF9heklxWUctNGtxRkVlZnZvbER3Vl9xXzV5a1NfdHRHT2RRYkh4Y2g1SGJjaE1HRWdjWEZZMURXZ1lvVDA3NFlwaG9tLVcxY3EwUlJ3THA4NHpFYkJmTmZydjBhVVI2YkdaczB6MWpZUm52N1pBcTZ6NU1sWkVzWA?oc=5",
+     "date": "2026-12-19T16:36:21.000Z",
+     "text": "Aufstellung | FC Lannion - FC Le Mans : | 9. Runde | Coupe de France 2026/27 Kicker",
+     "via": "Kicker"
+    },
+    {
+     "title": "Nach Känguru-Ekel 2026: HRT und Mies kehren 2027 nach Bathurst zurück - Motorsport-Total.com",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDM0dkt0VnRYNzU1NU0tZS0tRy1YTzlxb1VkeXdFc2N1dXF3OUhQMFdtU0lXWXpPbFY3S0l3RFBwZUhtbjdwMkNrRS1iaXdtYnRHTFpkSmVGVFlEa3IyaUVUS2s2MDYzOUs2cF9Hb0hRQ1d6Z290U0FaSXBCbnl6WTFkeGZtQ0t5NVVaSlNzbUZOM015OTdGdlBLRU9GbEZid0kwRzFiT3BDVlhicVZkUUFNUU83ZGNfSXZmZ1duenZLb0hUYWFpZFZWdHFpbzZLUkRTTmdmZ3FXbk1zRmxuYw?oc=5",
+     "date": "2026-12-19T12:38:08.000Z",
+     "text": "Nach Känguru-Ekel 2026: HRT und Mies kehren 2027 nach Bathurst zurück Motorsport-Total.com",
      "via": "Motorsport-Total.com"
     },
     {
@@ -1325,13 +1301,6 @@
      "date": "2026-12-19T19:24:50.000Z",
      "text": "Spielschema | FC Lannion - FC Le Mans 0:2 | 9. Runde | Coupe de France 2026/27 kicker",
      "via": "kicker"
-    },
-    {
-     "title": "Aufstellung | FC Lannion - FC Le Mans : | 9. Runde | Coupe de France 2026/27 - kicker.ch",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzluQ0xWdndoeEtfdGJBNHg0MnlIX0JCdzRyN3ZHZXYxVDNsODJvLW9wd24wWmk1NkpKQi1uaWFtb0NUSmRPU1VteGxNc2ZucU84NjFoemRkNlRZdGlOdWROb2FkVjg1RERDTk9PZnVFbGlENUdJNzdhdWFrbXM4LW9WTkxkaXVmTlNRYg?oc=5",
-     "date": "2026-12-19T16:53:28.000Z",
-     "text": "Aufstellung | FC Lannion - FC Le Mans : | 9. Runde | Coupe de France 2026/27 kicker.ch",
-     "via": "kicker.ch"
     }
    ]
   },
@@ -1345,15 +1314,7 @@
    "name": "Google News: Szene Hamburg",
    "focus": "Treffen, Messen, Ausfahrten und Szene-Neuigkeiten in Hamburg und Norddeutschland. Rubrik Szene & Termine. Keine Unfall- oder Polizeimeldungen, keine Tuner-Kontrollen.",
    "ok": true,
-   "items": [
-    {
-     "title": "Dieses Auto finden alle Türken cool! - Autobild.de",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX3B6TW9iTUNGX3d0SGktaHpYT0FTVEdqZDZial83WEJXbWZXRThnYVVpVTh3SEdRU0VkQThvMEpmSlpzQ0d2YTBtRnNVblVtQzRwbWVONUlxaEY1NDFyV29mcEpxOVVKUm5jemRmRE9zSEZ6SzQ1MnYtXzkybWhvNG15WGMyZUxzRm1kcDBXRVZBVmYyaHkzWQ?oc=5",
-     "date": "2026-12-15T11:35:00.000Z",
-     "text": "Dieses Auto finden alle Türken cool! Autobild.de",
-     "via": "Autobild.de"
-    }
-   ]
+   "items": []
   }
  ]
 }

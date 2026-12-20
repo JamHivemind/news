@@ -1,11 +1,23 @@
 {
- "fetched": "2026-12-20T09:07:24.901Z",
+ "fetched": "2026-12-20T13:39:56.835Z",
  "hours": 48,
  "sources": [
   {
    "name": "tagesschau Wirtschaft",
    "ok": true,
    "items": [
+    {
+     "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+     "date": "2026-12-20T12:21:16.000Z",
+     "text": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute."
+    },
+    {
+     "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+     "date": "2026-12-20T10:42:44.000Z",
+     "text": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes."
+    },
     {
      "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
@@ -31,34 +43,10 @@
      "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China."
     },
     {
-     "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
-     "date": "2026-12-18T10:23:08.000Z",
-     "text": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen."
-    },
-    {
-     "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-     "date": "2026-12-18T11:30:51.000Z",
-     "text": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme."
-    },
-    {
-     "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-     "date": "2026-12-18T13:15:30.000Z",
-     "text": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein."
-    },
-    {
      "title": "Wirtschaft vor acht vom 18.12.2026",
      "url": "https://www.tagesschau.de/video/video-1703840.html",
      "date": "2026-12-18T18:52:25.000Z",
      "text": "Wirtschaft vor acht vom 18.12.2026"
-    },
-    {
-     "title": "Update Wirtschaft vom 18.12.2026",
-     "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-     "date": "2026-12-18T09:08:15.000Z",
-     "text": "Update Wirtschaft vom 18.12.2026"
     }
    ]
   },
@@ -67,13 +55,31 @@
    "ok": true,
    "items": [
     {
-     "title": "Deutsche Bahn: Verkehrsminister Bilger will Ticketschranken an Bahnhöfen testen",
+     "title": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss",
+     "date": "2026-12-20T13:14:00.000Z",
+     "text": "Bei einem Cyberangriff auf das französische Geldhaus Crédit Mutuel Arkéa sind offenbar 220 Millionen Euro gestohlen worden – mehr als doppelt so viel wie zunächst angenommen. Gegen neun Verdächtige wird ermittelt."
+    },
+    {
+     "title": "Flugpreise: Preise für Tickets ab Deutschland haben sich seit 2010 verdoppelt",
+     "url": "https://www.spiegel.de/wirtschaft/service/flugpreise-preise-fuer-tickets-ab-deutschland-haben-sich-seit-2010-verdoppelt-a-fc50813f-c6c9-48ce-bab5-ec12b142fa88#ref=rss",
+     "date": "2026-12-20T11:44:00.000Z",
+     "text": "Die hohen Energiekosten setzen Airlines und Flughäfen zu. Zugleich buchen viele kurzfristiger und weichen auf nähere Ziele aus. Was im kommenden Jahr auf Reisende zukommt."
+    },
+    {
+     "title": "Leipzig: Deutsche Bahn kauft Hauptbahnhof zurück",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759#ref=rss",
+     "date": "2026-12-20T10:28:00.000Z",
+     "text": "Vor rund 30 Jahren hatte die Bahn eines der bekanntesten Bahnhofsgebäude Deutschlands an einen Investor verkauft. Nun soll der Leipziger Hauptbahnhof wieder Eigentum der Deutschen Bahn werden."
+    },
+    {
+     "title": "Deutsche Bahn soll Ticketschranken testen",
      "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss",
      "date": "2026-12-20T08:27:00.000Z",
      "text": "In Ländern wie Frankreich oder Großbritannien kommen Reisende im Fernverkehr nur mit einem gültigen Ticket auf den Bahnsteig. Der Bundesverkehrsminister will das nun auch in Deutschland probieren."
     },
     {
-     "title": "Teslawerk in Grünheide: Produktion von Robotaxis erfordert Tausende Mitarbeiter",
+     "title": "Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant",
      "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss",
      "date": "2026-12-20T07:31:00.000Z",
      "text": "Tesla plant eine neue Produktionshalle in Grünheide bei Berlin, in der langfristig bis zu einer Million Robotaxis entstehen könnten. Dazu will das Unternehmen Tausende Beschäftigte einstellen."
@@ -131,54 +137,6 @@
      "url": "https://www.spiegel.de/wirtschaft/new-york-city-neues-gesetz-soll-paketzusteller-besser-schuetzen-a-bbefc84e-70d7-4dee-9d8b-6b2c5b9165dd#ref=rss",
      "date": "2026-12-18T14:27:00.000Z",
      "text": "Versandhändler dürfen Paketboten von Subunternehmen künftig keine direkten Vorgaben mehr zu Paketmengen und Routen machen. Amazon soll mit einer millionenschweren Kampagne gescheitert sein."
-    },
-    {
-     "title": "Bundesrat: Länder beschließen Stromsteuersenkung und Änderung der Bonpflicht",
-     "url": "https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss",
-     "date": "2026-12-18T13:31:00.000Z",
-     "text": "Der Bundesrat hat neben einer Arbeitsgruppe zur AfD-Prüfung eine Reihe von Gesetzen beschlossen, für die zuvor bereits der Bundestag gestimmt hatte. Die Entscheidungen im Überblick."
-    },
-    {
-     "title": "Immobilien: Selbst Spitzenverdiener müssen jetzt beim Hauskauf sparen",
-     "url": "https://www.spiegel.de/wirtschaft/service/immobilien-selbst-spitzenverdiener-muessen-jetzt-beim-hauskauf-sparen-a-5c09c40f-9e09-4402-99b8-00a9f468be17#ref=rss",
-     "date": "2026-12-18T12:28:00.000Z",
-     "text": "Die gestiegenen Zinsen machen das Bauen teuer: Kreditfinanzierungen scheitern, Investoren rutschen in die Pleite. Welche Chancen es noch gibt."
-    },
-    {
-     "title": "Mediahuis und Lensing: Belgische Mediengruppe will Regionalzeitungen in NRW übernehmen",
-     "url": "https://www.spiegel.de/wirtschaft/mediahuis-und-lensing-belgische-mediengruppe-will-regionalzeitungen-in-nrw-uebernehmen-a-f002abcd-a907-454d-9c52-9198495d4c7b#ref=rss",
-     "date": "2026-12-18T11:51:00.000Z",
-     "text": "Der Medienmarkt in Nordrhein-Westfalen verdichtet sich weiter: Titel wie die »Ruhr Nachrichten« und die »Münsterland Zeitung« sollen künftig von einem belgischen Unternehmen herausgegeben werden."
-    },
-    {
-     "title": "Rumänien verlangt 91,5 Tonnen Gold von Russland zurück",
-     "url": "https://www.spiegel.de/wirtschaft/goldschatz-rumaenien-verlangt-91-5-tonnen-gold-von-russland-zurueck-a-d80721e5-cc69-453c-8fcd-f394050258b8#ref=rss",
-     "date": "2026-12-18T11:38:00.000Z",
-     "text": "Im Ersten Weltkrieg brachte Rumänien seine Goldreserven in Russland in Sicherheit. Nun verlangt Bukarest das Edelmetall im Wert von fast elf Milliarden Euro zurück."
-    },
-    {
-     "title": "Deutsche Post: Porto für Standardbriefe steigt auf 1,15 Euro",
-     "url": "https://www.spiegel.de/wirtschaft/service/deutsche-post-porto-fuer-standardbriefe-steigt-auf-1-15-euro-a-e3647115-4f2d-49b8-91e8-aaa40fbf7c60#ref=rss",
-     "date": "2026-12-18T10:43:00.000Z",
-     "text": "Die Post argumentiert mit sinkenden Briefmengen und steigenden Kosten: Das Porto für einen Standardbrief oder eine Postkarte steigt ab Januar auf 1,15 Euro. Auch Pakete werden teurer."
-    },
-    {
-     "title": "Deutschland und Kanada: Handel wächst rasant",
-     "url": "https://www.spiegel.de/wirtschaft/deutschland-und-kanada-handel-waechst-rasant-a-9b6205df-2c4a-4804-a5a5-49ec02361a06#ref=rss",
-     "date": "2026-12-18T10:32:00.000Z",
-     "text": "Die EU schmiedet mit Kanada eine »Allianz für die Zukunft«. Deutschland könnte davon profitieren, denn schon jetzt wächst der Handel mit dem Land stark."
-    },
-    {
-     "title": "Wohnungsbau in Deutschland: Zahl der Genehmigungen zieht an",
-     "url": "https://www.spiegel.de/wirtschaft/wohnungsbau-in-deutschland-zahl-der-genehmigungen-zieht-an-a-4c8ec451-37ed-4c2e-b270-b07cd7854ad8#ref=rss",
-     "date": "2026-12-18T10:25:00.000Z",
-     "text": "Deutsche Behörden haben bis Oktober Tausende Wohnungsbaugenehmigungen mehr erteilt als im Vorjahr. Laut Experten ist das aber noch kein Grund, aufzuatmen."
-    },
-    {
-     "title": "Rente: Clemens Fuest kritisiert Friedrich Merz und SPD für Kurs in der Alterssicherung",
-     "url": "https://www.spiegel.de/wirtschaft/service/rente-clemens-fuest-kritisiert-friedrich-merz-und-spd-fuer-kurs-in-der-alterssicherung-a-cf24ebc7-a95d-48d3-8dec-60882c499734#ref=rss",
-     "date": "2026-12-18T10:17:00.000Z",
-     "text": "Dem Kanzler fehlt der Plan, die SPD torpediert die Rentenreform, und die AfD feiert: Ifo-Chef Clemens Fuest fordert von der Regierung mehr Mut zu unpopulären Entscheidungen."
     }
    ]
   },
@@ -187,46 +145,10 @@
    "ok": true,
    "items": [
     {
-     "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
-     "date": "2026-12-19T17:35:46.000Z",
-     "text": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor. Maßgeblich dazu beigetragen hat ein Bündnis mit der Opel-Mutter Stellantis."
-    },
-    {
-     "title": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-plant-in-gruenheide-mit-tausenden-neuen-mitarbeitern-accg-201792680.html",
-     "date": "2026-12-20T08:37:04.000Z",
-     "text": "20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der Gigafactory den Ausbau zur Cybercab-Produktion vorbereiten. Das sind noch nicht alle Pläne für 2027."
-    },
-    {
-     "title": "ein Insolvenzverwalter bekennt: Die Todesursachen der Unternehmen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/todesursache-von-firmen-was-insolvenzverwalter-moenning-aus-3500-faellen-lernt-accg-201723967.html",
-     "date": "2026-12-20T08:20:13.000Z",
-     "text": "Sanierer und Abwickler wie Rolf-Dieter Mönning müssen entscheiden, ob ein kriselndes Unternehmen noch eine zweite Chance bekommt. Doch bei prominenten Fällen redet die Öffentlichkeit mit. Wer weiß es besser?"
-    },
-    {
-     "title": "Business-Ticker: Trumpf-Chefin Leibinger: Die SPD ist wirklich ein großes Problem",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trumpf-chefin-leibinger-die-spd-ist-wirklich-ein-grosses-problem-faz-200452404.html",
-     "date": "2026-12-20T08:31:13.000Z",
-     "text": "Hackerangriff trifft Aldi in Australien +++ Anthropic schränkt KI-Forschung mit Claude ein +++ alle Neuigkeiten im Unternehmen-Liveblog"
-    },
-    {
-     "title": "Kontrolle von Reisenden: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/steffen-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen-accg-201792577.html",
-     "date": "2026-12-20T07:50:29.000Z",
-     "text": "Der Verkehrsminister will schon bald konkrete Pläne für Ticketschranken vorstellen. Beim Schienennetz will der Bund mehr mitreden."
-    },
-    {
-     "title": "Selektive Berichterstattung?: Was Ökonomen verschweigen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/was-oekonomen-verschweigen-studie-von-edward-miguel-deckt-schwaechen-auf-201775135.html",
-     "date": "2026-12-19T17:39:20.000Z",
-     "text": "Forschungsergebnisse verschwinden oft in der Schublade. Womöglich hat das problematische Gründe."
-    },
-    {
-     "title": "Gesundheitssystem: Die Revolution kommt auf Seite 255",
-     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/gesundheitsreform-was-auf-seite-255-des-gutachtens-wirklich-steckt-201785234.html",
-     "date": "2026-12-19T17:10:33.000Z",
-     "text": "Alle reden vom Alkoholverbot für Kioske und Tankstellen. Dabei gibt es viel wichtigere Reformvorschläge für das Gesundheitssystem."
+     "title": "Debatte um Wohnraum: Warum Babyboomer nicht ausziehen",
+     "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/babyboomer-und-wohnraum-warum-senioren-nicht-ausziehen-wollen-accg-201691423.html",
+     "date": "2026-12-20T08:54:45.000Z",
+     "text": "Menschen aus der Generation der Babyboomer sehen sich nicht in der Pflicht, liebgewonnenen Wohnraum freizugeben. Wer ausziehen will, stößt oft auf mehrere Probleme."
     },
     {
      "title": "Automobilkrise: Warum der Mercedes-Deal den Industriestandort nicht rettet",
@@ -235,28 +157,58 @@
      "text": "Unternehmen und Arbeitnehmer haben für beide Seiten schmerzhafte Kompromisse vereinbart. Die Probleme löst der Abschluss aber nicht."
     },
     {
+     "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
+     "date": "2026-12-19T17:35:46.000Z",
+     "text": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor. Maßgeblich dazu beigetragen hat ein Bündnis mit der Opel-Mutter Stellantis."
+    },
+    {
+     "title": "Business-Ticker: Trumpf-Chefin Leibinger: Die SPD ist wirklich ein großes Problem",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trumpf-chefin-leibinger-die-spd-ist-wirklich-ein-grosses-problem-faz-200452404.html",
+     "date": "2026-12-20T08:31:13.000Z",
+     "text": "Hackerangriff trifft Aldi in Australien +++ Anthropic schränkt KI-Forschung mit Claude ein +++ alle Neuigkeiten im Unternehmen-Liveblog"
+    },
+    {
+     "title": "Gelbe Limousinen: Der Wandel im Taxigewerbe lässt den alten Platzhirsch Mercedes zurück",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wandel-im-taxigewerbe-laesst-platzhirsch-mercedes-zurueck-accg-201687150.html",
+     "date": "2026-12-20T13:27:34.000Z",
+     "text": "Im Taxigewerbe zählen heute nicht mehr allein Stern und Tradition, sondern vor allem der Preis für ein Fahrzeug. Mercedes-Benz gefiel sich lange in der Rolle des Taxiausstatters. Nun will der Hersteller dorthin zurück."
+    },
+    {
+     "title": "Otto Graf Lambsdorff: Mehr Markt, weniger Staat",
+     "url": "https://www.faz.net/aktuell/wirtschaft/otto-graf-lambsdorff-der-marktgraf-und-sein-bleibendes-vermaechtnis-accg-201773866.html",
+     "date": "2026-12-20T12:28:29.000Z",
+     "text": "Der frühere Wirtschaftsminister und Autor des ersten Wendepapiers wäre am 20. Dezember 100 Jahre alt geworden. Warum wir uns an Otto Graf Lambsdorff erinnern sollten."
+    },
+    {
+     "title": "Deutsche Konjunktur: Es sind verlorene Wohlstandsjahre",
+     "url": "https://www.faz.net/aktuell/wirtschaft/deka-chefvolkswirt-ulrich-kater-es-geht-nicht-voran-accg-201784445.html",
+     "date": "2026-12-20T11:43:01.000Z",
+     "text": "Die deutsche Industrie produziert immer weniger. In den USA, der Schweiz, Schweden und Japan wächst die Wirtschaft schon lange schneller."
+    },
+    {
+     "title": "Gesundheitssystem: Die Revolution kommt auf Seite 255",
+     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/gesundheitsreform-was-auf-seite-255-des-gutachtens-wirklich-steckt-201785234.html",
+     "date": "2026-12-19T17:10:33.000Z",
+     "text": "Alle reden vom Alkoholverbot für Kioske und Tankstellen. Dabei gibt es viel wichtigere Reformvorschläge für das Gesundheitssystem."
+    },
+    {
      "title": "Gesetz in New York: Amazons Angstkampagne",
      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/amazons-angstkampagne-in-new-york-ist-gescheitert-201789361.html",
      "date": "2026-12-18T18:49:04.000Z",
      "text": "Der Onlinehändler hat sich erfolglos gegen ein Gesetzesvorhaben gestemmt, das seine Paketzustellung in New York schärfer reguliert. Inmitten der stärker werdenden Anti-Tech-Stimmung wird das wohl kein Einzelfall bleiben."
     },
     {
-     "title": "Eishockey: Die amerikanische NHL will Deutschland mit viel Geld erobern",
-     "url": "https://www.faz.net/aktuell/wirtschaft/nhl-plant-millionenoffensive-in-deutschland-was-steckt-dahinter-accg-201781622.html",
-     "date": "2026-12-19T14:47:43.000Z",
-     "text": "Deutschland wird zum Austragungsort regulärer NHL-Saisonspiele. Warum die Deutsche Eishockey Liga das trotz Millioneninvestments in den deutschen Markt kritisch sieht."
+     "title": "Von Leo bis Frank Zander: Fünf Köpfe, auf die Sie diese Woche achten sollten",
+     "url": "https://www.faz.net/aktuell/wirtschaft/frank-zander-laedt-2500-obdachlose-zum-weihnachtsessen-ein-accg-201764813.html",
+     "date": "2026-12-20T11:31:55.000Z",
+     "text": "Wer von Montag bis Sonntag eine Rolle spielt – und warum. Darunter: Papst Leo und Schlagerlegende Frank Zander."
     },
     {
-     "title": "Nach Preisexplosion: Welche Weihnachtsprodukte wieder günstiger sind",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/welche-weihnachtsprodukte-im-supermarkt-wieder-guenstiger-sind-accg-201786658.html",
-     "date": "2026-12-19T12:09:42.000Z",
-     "text": "In den vergangenen Jahren stiegen die Preise für Schokoladenprodukte wie Weihnachtsmänner stark an. Einige sind nun gefallen. Aber es gibt Unterschiede zwischen Dominosteinen und gefüllten Lebkuchenherzen."
-    },
-    {
-     "title": "Chefs von Mercedes und Lufthansa: Källenius: „Als Neu-Deutscher muss ich sagen, man hat hier eine Neigung zur Selbstkritik“",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/vom-deutschen-markt-allein-koennen-wir-nicht-mehr-leben-chefs-von-mercedes-und-lufthansa-accg-201779756.html",
-     "date": "2026-12-18T09:40:28.000Z",
-     "text": "140 Jahre Automobil bei Mercedes, 100 Jahre Lufthansa: Die Chefs Ola Källenius und Carsten Spohr sprechen über die Stimmung in Deutschland, Fehler in der Klimapolitik – und die Mobilität der Zukunft."
+     "title": "Ordnung der Wirtschaft: Evidenz braucht Ordnung",
+     "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/tim-krieger-warum-ordnungspolitik-noetig-bleibt-accg-201659905.html",
+     "date": "2026-12-20T11:30:25.000Z",
+     "text": "Empirische Befunde sind in der Wirtschaftspolitik unverzichtbar. Welche Aufgaben der Staat übernehmen soll, entscheiden sie aber nicht allein."
     },
     {
      "title": "„Formular-Wahnsinn“: Hausärzte kritisieren Teilkrankschreibung als realitätsfern",
@@ -277,28 +229,34 @@
      "text": "Der französische Haushalt steht. Konjunkturell ist jedoch kaum eine Besserung in Sicht, und politisch bleibt die Lage schwer kalkulierbar."
     },
     {
-     "title": "Mängel und Versäumnisse: Ärger wegen Arbeitsbedingungen auf BYD-Baustelle in Ungarn",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/byd-werk-in-ungarn-schwere-vorwuerfe-gegen-arbeitsbedingungen-auf-der-baustelle-201785970.html",
-     "date": "2026-12-18T19:33:23.000Z",
-     "text": "Ungarns Behörden verhängen Bußgelder wegen arbeitsrechtlicher Mängel und Versäumnisse. Doch für die chinesischen Arbeiter auf der Baustelle des Autoherstellers ändert sich nichts, sagen Kritiker."
+     "title": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html",
+     "date": "2026-12-20T10:19:49.000Z",
+     "text": "Die Bahn wird wieder Eigentümerin des größten Kopfbahnhofs in Europa. Sie nutzt ein spezielles Rückkaufrecht."
     },
     {
-     "title": "Wirecard-Prozess: Volle Aufmerksamkeit auf den Kronzeugen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wirecard-prozess-bellenhaus-verteidiger-fordern-milde-strafe-fuer-kronzeugen-201789622.html",
-     "date": "2026-12-18T18:44:46.000Z",
-     "text": "Die Anklage im Wirecard-Prozess stützt sich auf den Kronzeugen Bellenhaus. Doch sie forderte sechs Jahre Haft für ihn. Seine Verteidiger warnen vor einem Signal an Kronzeugen – und wollen eine milde Strafe."
+     "title": "Buchhandlung Schropp: Berlins zweitältestes Unternehmen schließt nach 285 Jahren",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/buchhandlung-schropp-in-berlin-schliesst-nach-285-jahren-accg-201792704.html",
+     "date": "2026-12-20T09:00:18.000Z",
+     "text": "Die Buchhandlung Schropp macht im Frühjahr zu. Eine lange Geschichte endet, die einst mit einem Nürnberger Kaufmann begann."
     },
     {
-     "title": "Neues Gesetz: New York setzt Amazon Grenzen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/new-york-beschraenkt-amazon-zohran-mamdani-feiert-triumph-gegen-den-konzern-201788765.html",
-     "date": "2026-12-18T17:47:11.000Z",
-     "text": "Ein neues Gesetz zwingt den Onlinehändler, die Auslieferung seiner Pakete in der amerikanischen Metropole umzustellen. Es nimmt Amazon die Kontrolle über ein Netz von Subunternehmern."
+     "title": "Grünheide: Tesla plant mit Tausenden neuen Mitarbeitern für den Werksausbau",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-plant-in-gruenheide-mit-tausenden-neuen-mitarbeitern-accg-201792680.html",
+     "date": "2026-12-20T08:37:04.000Z",
+     "text": "20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der Gigafactory den Ausbau zur Cybercab-Produktion vorbereiten. Das sind noch nicht alle Pläne für 2027."
     },
     {
-     "title": "Neuer Wolkenkratzer: Eine Büro-Pyramide für drei Milliarden Pfund",
-     "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/riesiger-wolkenkratzer-in-london-jp-morgan-baut-glaspyramide-fuer-3-milliarden-pfund-accg-201776910.html",
-     "date": "2026-12-18T12:22:32.000Z",
-     "text": "Die US-Bank J.P. Morgan baut ein neues Hauptquartier – es wird das größte Bürogebäude in London. Dazu sind in der Metropole an der Themse weitere Großprojekte geplant."
+     "title": "Indexmieten: „Die Anhebung der Mieten in laufenden Verträgen ist enorm wichtig“",
+     "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/indexmieten-deckeln-immobilienoekonom-ralph-henger-haelt-das-fuer-einen-fehler-accg-201772551.html",
+     "date": "2026-12-20T10:30:10.000Z",
+     "text": "Die Bundesregierung will die Indexmieten deckeln. Ein Fehler, der Mietern wie Vermietern schadet, sagt der Immobilienökonom Ralph Henger."
+    },
+    {
+     "title": "Kontrolle von Reisenden: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
+     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/steffen-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen-accg-201792577.html",
+     "date": "2026-12-20T07:50:29.000Z",
+     "text": "Der Verkehrsminister will schon bald konkrete Pläne für Ticketschranken vorstellen. Beim Schienennetz will der Bund mehr mitreden."
     },
     {
      "title": "Schritt zur Wiedereröffnung: Auftrag für Neubau an Bonner Nordbrücke vergeben",
@@ -319,6 +277,12 @@
      "text": "Die Produktivitätsunterschiede zwischen Unternehmen sind in Deutschland ähnlich groß wie in anderen europäischen Staaten. Da schlummert ungenutztes Wachstumspotential, vermutet der Sachverständigenrat."
     },
     {
+     "title": "Selektive Berichterstattung?: Was Ökonomen verschweigen",
+     "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/was-oekonomen-verschweigen-studie-von-edward-miguel-deckt-schwaechen-auf-201775135.html",
+     "date": "2026-12-19T17:39:20.000Z",
+     "text": "Forschungsergebnisse verschwinden oft in der Schublade. Womöglich hat das problematische Gründe."
+    },
+    {
      "title": "DGB-Chefin: Fahimi: Hohe Arbeitskosten kein Grund für Wirtschaftsschwäche",
      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/yasmin-fahimi-hohe-arbeitskosten-kein-grund-fuer-wirtschaftsschwaeche-accg-201791420.html",
      "date": "2026-12-19T10:46:03.000Z",
@@ -329,12 +293,6 @@
      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/teilkrankschreibung-im-job-wie-soll-das-gehen-201789212.html",
      "date": "2026-12-18T17:04:26.000Z",
      "text": "Wer sich auf der Arbeit krankmeldet, fällt bisher im Prinzip komplett aus. Künftig sollen mehr Spielräume möglich werden. Dafür stehen nun auch Regeln – bis zum Start dauert es aber noch."
-    },
-    {
-     "title": "Britischer Premier: Wie will Burnham das alles bezahlen?",
-     "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/britische-wirtschaft-enttaeuscht-von-andy-burnhams-plaenen-accg-201789068.html",
-     "date": "2026-12-18T13:27:24.000Z",
-     "text": "Als „Hoffnung für Britannien“ verkauft Premierminister Andy Burnham seinen Zehnjahresplan. Doch der ist vage – und in zentralen Fragen fehlen konkrete Antworten. Die britische Wirtschaft reagiert enttäuscht."
     },
     {
      "title": "F.A.Z.-Serie Schneller schlau: Kein Luxus ohne Frankreich",
@@ -348,6 +306,114 @@
    "name": "Handelsblatt",
    "ok": true,
    "items": [
+    {
+     "title": "+++ Bundespolitik +++: „Nicht bewusst missverstehen“ – Wüst wirbt für Kompromiss bei AfD-Verbotsprüfung",
+     "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-wuest-wirbt-fuer-kompromiss-bei-afd-verbotspruefung/100137034.html",
+     "date": "2026-12-20T13:35:48.000Z",
+     "text": "Kretschmer fordert stärkeres Wirtschaftsprofil der CDU +++ CDU Sachsen-Anhalt will über neuen Kurs beraten +++ Rüstungsdirektor kritisiert Industrie scharf +++ Der Newsblog."
+    },
+    {
+     "title": "Konflikt im Libanon: Machtkampf im Libanon: Wofür die Hisbollah protestiert",
+     "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-machtkampf-im-libanon-wofuer-die-hisbollah-protestiert/100279250.html",
+     "date": "2026-12-20T13:23:13.000Z",
+     "text": "Seit Anfang Dezember ruft die Hisbollah zu Protesten auf. Erneut kommt es zu einer Großkundgebung. Was steht auf dem Spiel?"
+    },
+    {
+     "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
+     "url": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten/100279152.html",
+     "date": "2026-12-20T13:06:01.000Z",
+     "text": "Bundesinnenminister Dobrindt stößt mit seinen Vorbehalten gegen die Prüfung eines AfD-Verbots auf heftige Kritik. In Sachsen-Anhalt lockert die AfD bereits die Extremismusprüfungen."
+    },
+    {
+     "title": "Autoindustrie: Wie immer mehr China-Technik in die Autos von Opel und VW kommt",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/autoindustrie-wie-immer-mehr-china-technik-in-die-autos-von-opel-und-vw-kommt/100278544.html",
+     "date": "2026-12-20T12:55:08.000Z",
+     "text": "Europas Autobauer arbeiten auf dem Heimatkontinent immer enger mit chinesischen Partnern zusammen. Kurzfristig sparen sie damit Zeit und Geld. Doch die Strategie birgt Risiken."
+    },
+    {
+     "title": "Sportartikel: Eigentümer der Skimarke Blizzard: „Wenn es schneit, hätten die Händler die Ware am liebsten schon gestern“",
+     "url": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmer/sportartikel-fuer-skifabrikant-blizzard-ist-der-fruehe-schnee-der-wertvollste/100269069.html",
+     "date": "2026-12-20T12:50:22.000Z",
+     "text": "Familienunternehmer Alberto Zanatta weiß jetzt schon, dass es eine ertragreiche Wintersaison wird. In den nächsten Jahren möchte er sich aber nicht mehr auf das Wetter verlassen."
+    },
+    {
+     "title": "Sicherheit im Bahnverkehr: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
+     "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-im-bahnverkehr-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279267.html",
+     "date": "2026-12-20T12:34:41.000Z",
+     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen."
+    },
+    {
+     "title": "Nach Bundesratsbeschluss: Wird ein AfD-Verbot geprüft? Wüst dringt auf Einigung",
+     "url": "https://www.handelsblatt.com/politik/deutschland/nach-bundesratsbeschluss-wird-ein-afd-verbot-geprueft-wuest-dringt-auf-einigung/100279207.html",
+     "date": "2026-12-20T12:32:43.000Z",
+     "text": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe, um die Erfolgschancen eines Verbotsverfahrens auszuloten. Der Bundesinnenminister hält dagegen. Wo liegt die Lösung?"
+    },
+    {
+     "title": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
+     "url": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
+     "date": "2026-12-20T12:03:07.000Z",
+     "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht."
+    },
+    {
+     "title": "Kolumne „Inside America“: Warum der CEO von Anthropic mit seinem Pferd Calypso spricht",
+     "url": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-inside-america-warum-der-ceo-von-anthropic-mit-seinem-pferd-calypso-spricht/100278791.html",
+     "date": "2026-12-20T11:43:42.000Z",
+     "text": "Die Künstliche Intelligenz ist im US-Mainstream angekommen. Die Rollen von Schurke und Held sind dabei meisterlich verteilt. Mit offenem Ende."
+    },
+    {
+     "title": "Israel vor neuer Zerreißprobe: Eisenkot warnt nach Gewaltprotesten vor weiterer Eskalation",
+     "url": "https://www.handelsblatt.com/politik/international/israel-vor-neuer-zerreissprobe-eisenkot-warnt-nach-gewaltprotesten-vor-weiterer-eskalation/100279198.html",
+     "date": "2026-12-20T11:23:04.000Z",
+     "text": "Bei Protesten der rechten Opposition kommt es in Tel Aviv erneut zu schweren Ausschreitungen. Netanjahu heizt die Proteste an. Experten warnen vor einer Gefahr für die Stabilität des Landes."
+    },
+    {
+     "title": "Gesundheit: Viele Krankenkassen senken Zusatzbeitrag",
+     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/gesundheit-viele-krankenkassen-senken-zusatzbeitrag/100279256.html",
+     "date": "2026-12-20T11:15:05.000Z",
+     "text": "Vor dem Jahreswechsel können Millionen Kassenmitglieder auf eine Senkung des Beitragssatzes hoffen. Damit sind die Anbieter aber nicht zwangsläufig preiswert, warnt eine Expertin."
+    },
+    {
+     "title": "Konsum: Händler unzufrieden mit schwachem Weihnachtsgeschäft",
+     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/konsum-haendler-unzufrieden-mit-schwachem-weihnachtsgeschaeft/100279254.html",
+     "date": "2026-12-20T10:53:16.000Z",
+     "text": "Die Menschen kaufen in diesem Jahr in der Vorweihnachtszeit weniger ein – zumindest melden die deutschen Einzelhändler maue Geschäfte. Aber noch besteht Hoffnung für die Unternehmen."
+    },
+    {
+     "title": "US-Militär: Erneuter Angriff auf mutmaßliches Drogenschiff im Pazifik",
+     "url": "https://www.handelsblatt.com/politik/international/us-militaer-erneuter-angriff-auf-mutmassliches-drogenschiff-im-pazifik/100279244.html",
+     "date": "2026-12-20T10:33:20.000Z",
+     "text": "Drei Menschen überleben den Angriff und gelangen auf ein Schiff der US-Küstenwache. Seit September 2025 geht das US-Militär verstärkt gegen mutmaßliche Schmugglerboote vor."
+    },
+    {
+     "title": "Die Welt in Bildern: Blickfang",
+     "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
+     "date": "2026-12-20T10:30:00.000Z",
+     "text": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
+    },
+    {
+     "title": "Händlerumfrage: Händler unzufrieden mit schwachem Weihnachtsgeschäft",
+     "url": "https://www.handelsblatt.com/politik/deutschland/haendlerumfrage-haendler-unzufrieden-mit-schwachem-weihnachtsgeschaeft/100279251.html",
+     "date": "2026-12-20T10:29:25.000Z",
+     "text": "Die Menschen kaufen in diesem Jahr in der Vorweihnachtszeit weniger ein - zumindest melden die deutschen Einzelhändler maue Geschäfte. Aber noch besteht Hoffnung für die Unternehmen."
+    },
+    {
+     "title": "Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland",
+     "url": "https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html",
+     "date": "2026-12-20T09:48:31.000Z",
+     "text": "Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026. Auf sich persönlich und das Land blicken sie dabei unterschiedlich."
+    },
+    {
+     "title": "Industrie: Grohe führte den japanischen Badhersteller Lixil einst in die Krise – jetzt wächst die Marke",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie-grohe-fuehrte-lixil-in-die-krise-jetzt-waechst-die-marke/100278593.html",
+     "date": "2026-12-20T09:19:53.000Z",
+     "text": "Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke. Zu viel, sagt der Chef. Der Deal zahlt sich langfristig aber aus – auch wegen Toilettentechnik aus Japan."
+    },
+    {
+     "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
+     "date": "2026-12-20T09:15:18.000Z",
+     "text": "Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes. Die Bundesregierung helfe nicht weiter, vor allem an der SPD übt Nicola Leibinger-Kammüller Kritik."
+    },
     {
      "title": "Ebola im Kongo: WHO-Chef in Ebola-Region: Frieden ist die beste Medizin",
      "url": "https://www.handelsblatt.com/technik/forschung-innovation/ebola-im-kongo-who-chef-in-ebola-region-frieden-ist-die-beste-medizin/100279229.html",
@@ -370,31 +436,13 @@
      "title": "+++ Newsblog USA +++: US-Vizepräsident Vance auf konservativer Konferenz ausgebuht",
      "url": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-auf-konservativer-konferenz-ausgebuht/29669594.html",
      "date": "2026-12-20T07:50:20.000Z",
-     "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben +++ Der Newsblog."
-    },
-    {
-     "title": "+++ Bundespolitik +++: „Lieferketten lassen zu wünschen übrig“ – Rüstungsdirektor kritisiert Industrie scharf",
-     "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ruestungsdirektor-kritisiert-industrie-scharf/100137034.html",
-     "date": "2026-12-20T07:41:59.000Z",
-     "text": "CDU Sachsen-Anhalt will in Kommission über neuen Kurs beraten +++ MDR-Intendant: „Wir sind kein Regierungsfunk“ +++ Merz: „Wir tun alles, damit Weihnachtsmärkte sicher bleiben“ +++ Der Newsblog."
-    },
-    {
-     "title": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf",
-     "url": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html",
-     "date": "2026-12-20T07:35:34.000Z",
-     "text": "Tausende demonstrieren in Tel Aviv erneut gegen die neue Regierung unter Gadi Eisenkot. Polizisten werden mit Steinen beworfen – und Demonstranten blockieren stundenlang das Haus des Parlamentschefs."
+     "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ US-Senat blockiert Verteidigungsgesetz +++ Der Newsblog."
     },
     {
      "title": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
      "url": "https://www.handelsblatt.com/politik/deutschland/bahn-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279222.html",
      "date": "2026-12-20T07:27:51.000Z",
      "text": "In anderen Ländern sind Schranken an großen Bahnhöfen üblich, in Deutschland gibt es sie nicht. Einige Bahnhofshallen hält der Verkehrsminister aber für einen Test geeignet."
-    },
-    {
-     "title": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
-     "url": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
-     "date": "2026-12-20T06:45:59.000Z",
-     "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht."
     },
     {
      "title": "Beyond the obvious: Was für ein Jahr 2026 (1)",
@@ -421,12 +469,6 @@
      "text": "Teure Energie setzt Airlines und Flughäfen zu. Zugleich buchen Urlauber kurzfristiger und weichen auf nähere Ziele aus – was die Branche für den Winter erwartet."
     },
     {
-     "title": "AfD-Verbotsverfahren: AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbotsverfahren-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt/100279207.html",
-     "date": "2026-12-20T04:00:10.000Z",
-     "text": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Doch der Bundesinnenminister tritt auf die Bremse. Das sorgt für Ärger."
-    },
-    {
      "title": "Nicola Leibinger-Kammüller: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
      "url": "https://www.handelsblatt.com/politik/deutschland/nicola-leibinger-kammueller-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279203.html",
      "date": "2026-12-20T03:00:46.000Z",
@@ -443,90 +485,6 @@
      "url": "https://www.handelsblatt.com/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279196.html",
      "date": "2026-12-20T02:00:07.000Z",
      "text": "Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten. Damit kommt für gesetzlich Versicherte zum 1. Januar eine ziemlich unpopuläre Maßnahme."
-    },
-    {
-     "title": "Protest gegen Trump-Regierung: JD Vance auf konservativer Jugendkonferenz ausgebuht",
-     "url": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht/100279190.html",
-     "date": "2026-12-19T23:41:10.000Z",
-     "text": "Eigentlich ist es eine Art Heimspiel für Republikaner, wenn sie auf die konservative Jugendkonferenz von Turning Point USA gehen. Doch im Fall von JD Vance verlief sein Auftritt anders."
-    },
-    {
-     "title": "Israel: Netanjahu bei Protest: „Sie werden uns nicht zum Schweigen bringen“",
-     "url": "https://www.handelsblatt.com/politik/international/israel-netanjahu-bei-protest-sie-werden-uns-nicht-zum-schweigen-bringen/100279151.html",
-     "date": "2026-12-19T23:26:08.000Z",
-     "text": "Israels abgewählter Premier mobilisiert seine Anhänger gegen die neue Regierung. Auf den Straßen eskaliert die Gewalt und die Angst vor einem politischen Attentat wächst."
-    },
-    {
-     "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
-     "url": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html",
-     "date": "2026-12-19T22:40:49.000Z",
-     "text": "Warum will Trump unbedingt vermeiden, dass die geschwärzten Epstein-Akten veröffentlicht werden? Ein prominenter Republikaner bringt eine Spekulation auf. Die First Lady wehrt sich dagegen."
-    },
-    {
-     "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
-     "url": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-rechte-opposition-protestiert-gegen-israelische-regierung/100279182.html",
-     "date": "2026-12-19T21:54:21.000Z",
-     "text": "Das zweite Wochenende in Folge demonstrieren Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung. Nach Ausschreitungen verstärkt die Polizei in Tel Aviv ihr Aufgebot."
-    },
-    {
-     "title": "Anschlag am Breitscheidplatz: Zehn Jahre nach Terroranschlag: Berlin gedenkt der Opfer",
-     "url": "https://www.handelsblatt.com/politik/deutschland/anschlag-am-breitscheidplatz-zehn-jahre-nach-terroranschlag-berlin-gedenkt-der-opfer/100279155.html",
-     "date": "2026-12-19T20:10:12.000Z",
-     "text": "„Mein Glück entglitt“, sagt eine Hinterbliebene bei einer Andacht. Zehn Jahre nach dem Weihnachtsmarkt-Anschlag herrscht in Berlin wieder erhöhte Alarmbereitschaft. Ein Gefährder wird festgenommen."
-    },
-    {
-     "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – Proteste kleiner",
-     "url": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-proteste-kleiner/100279166.html",
-     "date": "2026-12-19T19:33:39.000Z",
-     "text": "Mit 70.000 Polizisten sichert Frankreich angekündigte Proteste ab. Die Beteiligung blieb unter früheren Hochständen. Innenminister Nuñez spricht am Abend von 662 Festnahmen."
-    },
-    {
-     "title": "Gastronomie: „Jeden Tag neu beweisen, dass wir nicht nur Töchter sind\" - So gelingt der Generationenwechsel",
-     "url": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmen-diese-familie-beliefert-die-deutsche-gastronomie/100275586.html",
-     "date": "2026-12-19T18:30:00.000Z",
-     "text": "Ralf Bos war Koch, Tourmanager, Anrufbeantworterverkäufer – und Lieferant der Spitzengastronomie. Heute hält er keinen Anteil mehr an Bos Food. Fünf Regeln, wie eine Übergabe gelingt."
-    },
-    {
-     "title": "Parteitag in München: Mehring und Rahm – Bayerns Freie Wähler haben Führungsduo",
-     "url": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html",
-     "date": "2026-12-19T17:01:40.000Z",
-     "text": "Seit gut sechs Wochen ist Hubert Aiwanger jetzt tot. Die Freien Wähler suchen seither den Weg zurück in den Alltag – und stellen nun die bayerische Parteispitze neu auf."
-    },
-    {
-     "title": "SPD: SPD-Gremien nominieren Team um Schwesig und Heil",
-     "url": "https://www.handelsblatt.com/politik/deutschland/spd-spd-gremien-nominieren-team-um-schwesig-und-heil/100279173.html",
-     "date": "2026-12-19T16:43:41.000Z",
-     "text": "Nach der Entscheidung für Manuela Schwesig und Hubertus Heil als Doppelspitze sind nun auch sechs Stellvertreterinnen und Stellvertreter nominiert. Eine Position im Präsidium ist ganz neu."
-    },
-    {
-     "title": "Personalpaket: SPD-Personalpaket geschnürt: Bovenschulte soll Vize werden",
-     "url": "https://www.handelsblatt.com/politik/deutschland/personalpaket-spd-personalpaket-geschnuert-bovenschulte-soll-vize-werden/100279171.html",
-     "date": "2026-12-19T16:34:10.000Z",
-     "text": "Nach der Entscheidung für Manuela Schwesig und Hubertus Heil als Doppelspitze sind nun auch sechs Stellvertreterinnen und Stellvertreter nominiert. Eine Position im Präsidium ist ganz neu."
-    },
-    {
-     "title": "Trump Watch: Jahresrückblick: Wir kommentieren die skurrilsten Momente Trumps 2026",
-     "url": "https://www.handelsblatt.com/audio/trump-watch-podcast/trump-watch-jahresrueckblick-wir-kommentieren-die-skurrilsten-momente-trumps-2026/100279108.html",
-     "date": "2026-12-19T16:33:31.000Z",
-     "text": "Christian und Nicole reagieren spontan auf eine Auswahl kurioser Szenen des US-Präsidenten, die Videoredakteur René herausgesucht hat."
-    },
-    {
-     "title": "KI: Verschlüsselung in Gefahr: Droht dem Internet der Enigma-Moment?",
-     "url": "https://www.handelsblatt.com/technik/ki/ki-verschluesselung-in-gefahr-droht-dem-internet-der-enigma-moment/100277709.html",
-     "date": "2026-12-19T16:23:09.000Z",
-     "text": "Niemand sieht sie, alle vertrauen ihr: Kryptografie schützt Onlinebanking, Chats und Software-Updates. Technische Durchbrüche durch KI stellen das infrage. Die Zeit wird knapp."
-    },
-    {
-     "title": "Die Welt in Bildern: Blickfang",
-     "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-     "date": "2026-12-19T16:15:58.000Z",
-     "text": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
-    },
-    {
-     "title": "+++ Ukraine-Krieg +++: Ukrainer greifen Drohnen-Stützpunkt in Russland an",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html",
-     "date": "2026-12-19T15:47:00.000Z",
-     "text": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog."
     }
    ]
   },
@@ -558,18 +516,6 @@
      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/beschluesse-des-ezb-rats-ohne-zinsbeschluesse--1019466",
      "date": "2026-12-18T14:00:00.000Z",
      "text": "Am 2. Dezember 2026 veröffentlichte die EZB einen Bericht über das Projekt zum digitalen Euro, der deutliche Fortschritte bei den Vorbereitungen für eine mögliche Einführung des digitalen Euro aufzeigt. Dazu zählen der Aufbau der technischen Grundlagen sowie die Schaffung der Voraussetzungen für ein Pilotprojekt, das in der zweiten Jahreshälfte 2027 beginnen soll. Der Bericht und eine entsprechende Pressemitteilung sind auf der Website der EZB abrufbar."
-    },
-    {
-     "title": "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting economic activity – inflation remains elevated",
-     "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
-     "date": "2026-12-18T10:00:00.000Z",
-     "text": "In its current Forecast for Germany, the Deutsche Bundesbank is expecting a sustained upswing. Economic activity was stronger than expected in the June forecast,” Bundesbank President Joachim Nagel explained. In the coming years, the upswing will be driven by higher government spending, rising exports and a gradual recovery in private domestic demand. Inflation remains elevated."
-    },
-    {
-     "title": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
-     "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
-     "date": "2026-12-18T10:00:00.000Z",
-     "text": "Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet, erklärte Bundesbankpräsident Joachim Nagel. Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage. Entgegen den Erwartungen aus dem Juni bleibe die Inflation aber vor allem wegen der gestiegenen Energ"
     }
    ]
   },
@@ -578,39 +524,11 @@
    "ok": true,
    "items": [
     {
-     "title": "Konjunktur: Bundesbank erwartet anhaltenden Aufschwung in Deutschland - WirtschaftsWoche",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSnBrVWtxRk9KVE9keElJRTF6MGJKaVBsblQyYU1YbHFBMHo1Y0hVaVVMQWJRNm9WcDVkU2lQVkdENzlpdWFuS1JDaUxjV0U2MW0ydWNQRUVNNExIWDE3MHl2S3dORmNveHBiR2poMEY1NTJYTE90STVUWV9wMlJIX01ZQlN4anRESlN6Y2FDUk1INlN2VTdmWmhFV1N2TUhUbl9fZjQ3TTBnVE5mQlB6b0NFT2lLWERXYkxIWXJFYw?oc=5",
-     "date": "2026-12-18T13:13:06.000Z",
-     "text": "Konjunktur: Bundesbank erwartet anhaltenden Aufschwung in Deutschland WirtschaftsWoche",
-     "via": "WirtschaftsWoche"
-    },
-    {
-     "title": "Konsumlaune in Deutschland fällt ins Bodenlose - n-tv.de",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzBoZjdibEoyUzR5VENWbE9tTlR0aldGTTRKMEdvdG9pNFdhRmJtMnd1QjJnbms0a3RyTHNuZEZRWTBDVEYwV2lLT0ZLOFdZWWlEMXRRTlpIQ2d1WGVtTGwwWDBGem5ONFlWbzVlX3FJUFRfekxWSERsZXFBTkw5cDJuM2R0cnMwYzlQYW5BazZhMkVzSDJVSFFR?oc=5",
-     "date": "2026-12-18T09:56:27.000Z",
-     "text": "Konsumlaune in Deutschland fällt ins Bodenlose n-tv.de",
-     "via": "n-tv.de"
-    },
-    {
-     "title": "Wirtschaft Bundesrat beschließt Energiegesetze - Deutschlandfunk",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1p5QlNvcVBpUUFXUHBURU5uZlpnVkIwTzhoV05NSVU5SVVtT2Rvb1NjdjJFMDlJVFZZdm9Ka20yMXk1aDM3UFA4aWFkWWZtQ21sTmxrbHdoT3Z2eE11TlcwcWNkeUxxQjlCS2YxWjBTV3NKdUlsNVJmVlYzOUJObVdsNXYwR1pfQl9wTW83RWU?oc=5",
-     "date": "2026-12-18T12:00:00.000Z",
-     "text": "Wirtschaft Bundesrat beschließt Energiegesetze Deutschlandfunk",
-     "via": "Deutschlandfunk"
-    },
-    {
-     "title": "Bundesbank sieht anhaltenden Aufschwung - Wirtschaft - SZ.de - SZ.de",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLVUzRXhvWi1RUDZuLW05M0lpYmJyR0Z5ODFKeWdVR2I3czBxMzJnekZzSU45ZTdJM3IyUXRENFVPUHlSTkVUTk51cl9mNThEVFVUTndUaE4ta0E2Z1Fia1dVTVhxY21GTkZfVktEd2ZhZURnUTdHVkdYb3lKTm1OUFNHTjJ6RnlwcTd0T0FlcTN4cTZwWkZF?oc=5",
-     "date": "2026-12-18T11:30:15.000Z",
-     "text": "Bundesbank sieht anhaltenden Aufschwung - Wirtschaft - SZ.de SZ.de",
-     "via": "SZ.de"
-    },
-    {
-     "title": "Einfuhrpreise Deutschland: Welche Faktoren die Einfuhrpreise beeinflussen - WirtschaftsWoche",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZPb2FiV0lrYWhzMWZPYzl4bDB1N1ZheVBVWTFTZHY0dmNYa0p5aGJ1bzRlM2JGQ1RNam9mb1BjV285YXBuLWRha0ZkSTVYR2RDaExBMVBicXg5NUpWMDRLOVNhQVJ1bWVkNGFuRVlOQ2hJQTd6Z3BzYVFidzVTdURLNHF1dlZTeVpzU0NRbmFra2hmVHM1S0k0VTFpWUV0X3RSQlRuZkRzUTZXcG1NeGlOZnFqZ2JabnJDTFViTjA5Nmhv?oc=5",
-     "date": "2026-12-18T09:36:06.000Z",
-     "text": "Einfuhrpreise Deutschland: Welche Faktoren die Einfuhrpreise beeinflussen WirtschaftsWoche",
-     "via": "WirtschaftsWoche"
+     "title": "Händler unzufrieden mit schwachem Weihnachtsgeschäft - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNm9yZjMtYjJIaGZGQTZTS21YNjRFbkY1RUEzUDhKZnliSHoxa2VlSEpac1hpWXFHN00tUTFJWEtiRkphMk5PX2pRNFpJVjJJV0JQT0FoanZpbDNFVFRHRjNqQU1aWWVRa1VQaWxVRVJIZWhFUkFiamhiOWljRHhselVNMW02T0FoOVdHVDE4RGp6TnhmNlYwRElDaWhyTlZRWEdtME1WRHJpM2ZqNEVZTGJxTFZqVkhyNElPb3R1a2tPaFI4ZTJpQjN3?oc=5",
+     "date": "2026-12-20T10:29:00.000Z",
+     "text": "Händler unzufrieden mit schwachem Weihnachtsgeschäft Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
     },
     {
      "title": "Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht - Allgemeine Zeitung",
@@ -620,17 +538,17 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Maue Käuferstimmung: Konsum kann nicht zu Wachstum beitragen - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHhRbWpmLTZYOEpCbm1rOFUwVGhaNlpfR2UwVk9YZ1RsV3otQlVrSFV5LXFsOXM5S09kLVR0VXVwdFE3TjRNYW9oVFBSQUMzWk9CQU1QMkpvODB3TFBiNVV1SjQxRUQ0SDl1Z0paZ2NtU2czdGM0eEN5M0NZVVMwcnFSQjhlQmFjbERZekR5MnZoTUhVUWFJb1EzXzFnSGxjVVZLdnlVeXp2cGV1V09BUnNMRi1hbG1WUnpEOHhUSnFPemJ5TWhycUxHUlQ3TG5LUkE?oc=5",
-     "date": "2026-12-18T10:48:00.000Z",
-     "text": "Maue Käuferstimmung: Konsum kann nicht zu Wachstum beitragen Allgemeine Zeitung",
+     "title": "Tesla plant Tausende neue Mitarbeiter für Werksausbau - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGFBVnkxWnpqVzZqWFVSdzB5VFBCZTZsb3RQVmNTNHI4ZFBYcDhXX0lEcG5YWjc1SXdKQW5INmN3N2tRVDBuYUZOakx2ZGtxUXh5cmZ5TG12THlreUZPRDBhejhTRXNzUkQwYkhpaFN5azJHZk9sRGJtbHJjcGpKRjMzSzJXamEtcjJZNFhlNTlTLVhnOEFkVVE3a0ZfZ3hxREhCUWNMMzBwYi1wenM3Ynlzd2NQakk4Ym92RTByLWIyX19hNnpHZkRB?oc=5",
+     "date": "2026-12-19T20:00:00.000Z",
+     "text": "Tesla plant Tausende neue Mitarbeiter für Werksausbau Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Spritpreisdeckel kommt - Bundesrat gibt grünes Licht - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXk2bVBhY2ZQWVF1MlkyYTE4ek03bXhLQ1ZQOEUySjhBeDdKN2hzOFBpZFJxaWNoZ1pNazZVdUl5TjhZYUxlNU5WcjJWX2R5M3V0a2EzQWhfaFlKenFJQWVxT0lrY2VCNEZscnZ0X1BBYzFXdW1JYzBlRlNhZkkyQjhMamZ6aVBNYXRHNjIyMjZfZzBYVThLQnROYncwSDVqU0dJNXdWYXI3SHBjTk9yTFlyUkpXaEdzUjdtZ2RfVnN1WW5HSFE?oc=5",
-     "date": "2026-12-18T11:19:00.000Z",
-     "text": "Spritpreisdeckel kommt - Bundesrat gibt grünes Licht Allgemeine Zeitung",
+     "title": "Teure Tickets, weniger Ziele: Fliegen wird 2027 schwieriger - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS3U3cEhFZU9CWlBjVzFZbDh1TkRHaGJiRUNCeEY5cnFlRUoyTkZLZklXc0NJb3pWMkt2MmpBUUw5TDhlWkhhNUx3bERaNWhtWTJXZk00LXRWcUtENS1mbkRYLTJiZmFSVVBCVVZqNkFZRmVuOGJFczBvZWJZNEhyV0h4a0V1ZDhFazBNV0pFRV9jeV9jaXRndzI5RXdBeFU4Tk9UWC12Q1BYTXpNSDJ4cm92bk9lNDBYdjhiNGM1YUp1V0tZVFFuRVl4VDM0QQ?oc=5",
+     "date": "2026-12-19T19:00:00.000Z",
+     "text": "Teure Tickets, weniger Ziele: Fliegen wird 2027 schwieriger Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
     },
     {
@@ -660,13 +578,6 @@
      "date": "2026-12-18T13:56:00.000Z",
      "text": "Kein Erdkabel-Vorrang mehr bei neuen „Stromautobahnen“ Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
-    },
-    {
-     "title": "Briefporto steigt so stark wie noch nie - Allgemeine Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaDJOR3dTVDhaUzNLRXVZUUd4dVZjamtnTHZ4YlhaQ1dONWt4ampBcmd4dXpFNThLWFkyTUp2T21HSHVkSWJTakI1SUVKVmNlcUZqTjFURmFxM1FGVHBJODVUbWVJbjlsSk1nWUwyTWtRdDFXN3Y4NHFJSXJaeEFMWVZzX24tQnBDVEdXZDdRNDJuaDFYa3h1UnRNbmhtSzVabnJtZkFJYS1Ka0RiUTROemFwOWt5dw?oc=5",
-     "date": "2026-12-18T09:56:00.000Z",
-     "text": "Briefporto steigt so stark wie noch nie Allgemeine Zeitung",
-     "via": "Allgemeine Zeitung"
     }
    ]
   },
@@ -675,6 +586,42 @@
    "focus": "Nur Wirtschaft, Arbeitsmarkt, Energie- und Strompreise, Haushalt. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Der Teufel trägt Mager",
+     "url": "https://nius.de/gesellschaft/der-teufel-traegt-mager",
+     "date": "2026-12-20T12:51:11.000Z",
+     "text": "Hollywood zeigt Kante – und zwar im Gesicht."
+    },
+    {
+     "title": "Die große NIUS-Weihnachtsshow mit Andreas Dorfmann bei NIUS Radio",
+     "url": "https://nius.de/nius-live/nius-radio-weihnachtsshow-mit-andreas-dorfmann",
+     "date": "2026-12-20T12:36:29.000Z",
+     "text": "Einschalten und weitersagen: die große NIUS-Weihnachts-Show mit Andreas Dorfmann am 24.12.2026 ab 8 Uhr, nur bei NIUS Radio!"
+    },
+    {
+     "title": "CDU in Sachsen-Anhalt stellt Brandmauer zur AfD auf den Prüfstand",
+     "url": "https://nius.de/nachrichten/brandmauer-cdu-sachsen-anhalt-afd",
+     "date": "2026-12-20T11:36:25.000Z",
+     "text": "Der frühere Innenminister Holger Stahlknecht soll eine Strategiekommission leiten. Ab Januar will die Partei auch über die bisherigen Kooperationsverbote gegenüber AfD und Linkspartei beraten."
+    },
+    {
+     "title": "Feministinnen stürmen live den Sport1-„Doppelpass“",
+     "url": "https://nius.de/news/feministinnen-stuermen-live-den-sport1-doppelpass",
+     "date": "2026-12-20T11:22:35.000Z",
+     "text": "Zwei Frauen stürmen den Sport1-„Doppelpass“ und protestieren mit der Parole „Gewalt ist kein Sport“. Moderator Florian König reagiert."
+    },
+    {
+     "title": "Fentanyl in E-Zigaretten: US-Fahnder finden 250 Todes-Vapes in Detroit",
+     "url": "https://nius.de/ausland/fentanyl-vapes-detroit-usa",
+     "date": "2026-12-20T10:18:00.000Z",
+     "text": "250 Fentanyl-Vapes im Haus eines 74-Jährigen: US-Ermittler warnen vor einer neuen Masche, die auf Kinder zielt."
+    },
+    {
+     "title": "Wirtschaftsrat-Boss zieht Jahresbilanz: Klingbeils gescheiterte Sparvorsätze",
+     "url": "https://nius.de/wirtschaft/wirtschaftsrat-boss-steiger-klingbeils-gescheiterte-sparvorsaetze",
+     "date": "2026-12-20T10:14:51.000Z",
+     "text": "Wirtschaftsrat-Boss Wolfgang Steiger zieht Jahresbilanz: 210 Milliarden Euro neue Schulden, verschleppte Reformen und Klingbeils gescheiterte Sparvorsätze."
+    },
     {
      "title": "Mehring mit klarer Mehrheit zum neuen Landeschef der Freien Wähler gewählt",
      "url": "https://nius.de/politik/fabian-mehring-landeschef-freie-waehler",
@@ -700,7 +647,7 @@
      "text": "Neue EU-Klimavorgaben drohen dem Thüringer Familienunternehmen Fliegl Trailer Millionenstrafen zu bescheren. Firmenchef Helmut Fliegl erwägt deshalb, die Produktion ins Ausland zu verlagern, und warnt vor einer Abwanderungswelle in seiner Branche."
     },
     {
-     "title": "Nach Siegmund-Erfolg: EU-Abgeordnete wollen Soziale Medien regulieren",
+     "title": "Nach Siegmund-Erfolg: EU-Abgeordnete wollen soziale Medien regulieren",
      "url": "https://nius.de/politik/eu-abgeordnete-soziale-medien-initiative",
      "date": "2026-12-19T12:37:30.000Z",
      "text": "Eine fraktionsübergreifende Initiative von 14 EU-Abgeordneten verlangt von der EU-Kommission unter Ursula von der Leyen, vor der Landtagswahl in Nordrhein-Westfalen am 25. April 2027 wirksame Schritte gegen soziale Netzwerke zu unternehmen – weil die AfD dort zu erfolgreich ist."
@@ -818,42 +765,6 @@
      "url": "https://nius.de/wirtschaft/sparkassen-reuter-verarmung-bevoelkerung-warnung",
      "date": "2026-12-18T14:55:01.000Z",
      "text": "7,36 Millionen Erwachsene überschuldet: Der oberste Sparkassen-Mann schlägt Alarm und nimmt sich Berlins Linke vor."
-    },
-    {
-     "title": "AfD scheitert vor Verfassungsgerichtshof: Wahlausschüsse dürfen Bürgermeisterkandidaten ausschließen",
-     "url": "https://nius.de/politik/afd-scheitert-vor-verfassungsgerichtshof-wahlausschuesse-duerfen-buergermeisterkandidaten-ausschliessen",
-     "date": "2026-12-18T14:35:08.000Z",
-     "text": "Der Verfassungsgerichtshof Rheinland-Pfalz hat am Freitag eine Klage der AfD-Landtagsfraktion gegen die gesetzlichen Grundlagen für den Ausschluss von Bürgermeisterkandidaten abgewiesen"
-    },
-    {
-     "title": "Siegmund: Merz hat mir nicht die Hand gegeben",
-     "url": "https://nius.de/nius-live/siegmund-merz-nicht-hand-gegeben",
-     "date": "2026-12-18T14:33:46.000Z",
-     "text": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) hat in einem Interview bei NIUS Live mit Julian Reichelt und Pauline Voss eine erste Bilanz seiner ersten zehn Tage im Amt gezogen."
-    },
-    {
-     "title": "Als es um die Pressefreiheit von NIUS geht, entzieht der CDU-Ausschusschef dem AfD-Abgeordneten das Wort",
-     "url": "https://nius.de/politik/pressefreiheit-nius-cdu-ausschusschef-afd",
-     "date": "2026-12-18T14:26:11.000Z",
-     "text": "Der Druck der neuen Zeitung „NIUS – Die Wochenzeitung für Deutschland“ ist zu einem Politikum geworden, nachdem die beauftragte Druckerei der VRM-Verlagsgruppe allen voran durch die SPD und Gewerkschaften so sehr unter Druck gesetzt worden ist, dass sie den Auftrag storniert hat."
-    },
-    {
-     "title": "SPD, Grüne und FDP im EU-Parlament wollen Waren aus israelischen „Siedlungen” boykottieren",
-     "url": "https://nius.de/kommentar/eu-parlament-israel-import-stopp",
-     "date": "2026-12-18T13:24:56.000Z",
-     "text": "SPD-, FDP- und Grünen-Parlamentarier wollen Boykott israelischer Waren, wenn die Hersteller am „falschen“ Ort wohnen."
-    },
-    {
-     "title": "Ulrich Siegmund exklusiv – Sein erster Auftritt im Bundesrat",
-     "url": "https://nius.de/nius-live/ulrich-siegmund-exklusiv-erster-bundesratsauftritt",
-     "date": "2026-12-18T13:19:02.000Z",
-     "text": "Bei NIUS Live am Abend beleuchten wir immer das Wichtigste vom Tage. Am Freitag, den 18. Dezember, begrüßt NIUS-Moderator Andreas Dorfmann im NIUS-Radio-Studio folgende Gäste: Frank Hauke, Journalist bei der Jungen Freiheit, sowie Chris Hayn, Redaktionsleiter NIUS Live."
-    },
-    {
-     "title": "Forscher setzen 1,2 Millionen Tiere für Versuche ein – mehr Ratten und Kaninchen",
-     "url": "https://nius.de/gesellschaft/millionen-tierversuche-ratten-kaninchen",
-     "date": "2026-12-18T12:31:10.000Z",
-     "text": "In Deutschland ist die Zahl der Versuchstiere im vergangenen Jahr um rund acht Prozent gesunken."
     }
    ]
   },
@@ -861,6 +772,24 @@
    "name": "WELT Wirtschaft",
    "ok": true,
    "items": [
+    {
+     "title": "Weniger Züge, mehr Pünktlichkeit? Warum diese Bahn-Idee nach hinten losgehen könnte",
+     "url": "https://www.welt.de/wirtschaft/plus6b252bca27544939c2f0e369/deutsche-bahn-dieser-vorschlag-soll-verspaetungen-stoppen-und-koennte-neue-probleme-schaffen.html",
+     "date": "2026-12-20T11:48:05.000Z",
+     "text": "Nur 55 Prozent der Fernzüge waren im November pünktlich. Eine Expertenkommission der Bahn prüft nun, ob weniger Züge für mehr Pünktlichkeit sorgen könnten. Doch andere Ideen könnten vielversprechender sein."
+    },
+    {
+     "title": "Ökonom fordert andere Energiepolitik und Bau von zehn neuen Atomkraftwerken",
+     "url": "https://www.welt.de/wirtschaft/article6b27b40e0cf392f75acba2cb/fuer-geringere-stromkosten-oekonom-fordert-andere-energiepolitik-und-bau-von-zehn-neuen-atomkraftwerken.html",
+     "date": "2026-12-20T11:27:02.000Z",
+     "text": "Hohe Strompreise, schwächelnde Industrie und eine unsichere Energieversorgung: Hans-Werner Sinn sieht dringenden Handlungsbedarf. Der Ökonom setzt auf eine Lösung, die er sich vom Norden Europas abgeschaut hat."
+    },
+    {
+     "title": "Verkehrsminister Bilger will Ticketschranken testen",
+     "url": "https://www.welt.de/wirtschaft/video6b27ad038046f03a1d38e590/zugang-zum-bahnsteig-verkehrsminister-bilger-will-ticketschranken-testen.html",
+     "date": "2026-12-20T10:42:01.000Z",
+     "text": "Verkehrsminister Steffen Bilger will Zugangsbeschränkungen an deutschen Bahnhöfen testen. Der CDU-Politiker sagte zu „T-Online“, dass so geprüft werden solle, ob Ticketschranken die Lage an einzelnen Bahnhöfen verbessern können."
+    },
     {
      "title": "Hausärzte warnen vor „Formular-Wahnsinn“ durch Teilkrankschreibung",
      "url": "https://www.welt.de/wirtschaft/article6b2788d58046f03a1d38e263/neuregelung-hausaerzte-warnen-vor-formular-wahnsinn-durch-teilkrankschreibung.html",
@@ -964,6 +893,42 @@
    "ok": true,
    "items": [
     {
+     "title": "Trotz 325.000 Euro Umsatz braucht Siebdrucker Danny Zweitjob",
+     "url": "https://www.focus.de/finanzen/danny-32-verdient-als-selbststaendiger-siebdrucker-409-euro_355b1cad-1e81-457b-8621-904bc37f2e29.html",
+     "date": "2026-12-20T13:08:00.000Z",
+     "text": "Danny betreibt ein Siebdruckstudio in München, doch trotz 325.000 Euro Umsatz bleiben ihm nur 409 Euro im Monat. Doch im Jahr 2026 scheint es besser zu laufen."
+    },
+    {
+     "title": "Jahrzehntelang stand sie als Blumentopf im Haus - dann brachte die Vase bei Versteigerung 322.485 Euro ein",
+     "url": "https://www.focus.de/finanzen/jahrzehntelang-stand-sie-als-blumentopf-im-haus-dann-brachte-die-vase-bei-versteigerung-322-485-euro-ein_0af30f27-ba66-4a36-879a-abf7b4368354.html",
+     "date": "2026-12-20T11:40:00.000Z",
+     "text": "Als Blumentopf kaum beachtet, als koreanisches Kunstwerk heiß begehrt: Eine unauffällige Vase überraschte bei einer Auktion. Ein Bieterduell in den USA trieb ihren Verkaufspreis auf 322.485 Euro."
+    },
+    {
+     "title": "46 Millionen Euro wert: Milliardär verschenkt 3 schottische Anwesen",
+     "url": "https://www.focus.de/finanzen/46-millionen-euro-wert-milliardaer-verschenkt-3-schottische-anwesen_46ab1e84-9898-4411-a6f7-e9a9cdf8e52f.html",
+     "date": "2026-12-20T11:34:00.000Z",
+     "text": "Milliardär Alex Gerko überlässt dem Scottish Wildlife Trust eine riesige Fläche in den Highlands. Mit der Schenkung wächst deren Wildtierreservat auf das Dreifache."
+    },
+    {
+     "title": "In nur 7 Minuten: Diebe stehlen alleinerziehender Mutter 800-Euro-Akku vom E-Bike",
+     "url": "https://www.focus.de/finanzen/in-nur-7-minuten-diebe-stehlen-alleinerziehender-mutter-800-euro-akku-vom-e-bike_91ea0b46-3e04-4eaa-9827-b48d99b03a31.html",
+     "date": "2026-12-20T11:34:00.000Z",
+     "text": "Am helllichten Tag wird einer alleinerziehenden Mutter vor einem Bozner Ehttps://vibe.burda-forward.de/articlesinkaufszentrum die 800-Euro teuere E-Bike-Batterie gestohlen. Sie war nur wenige Minuten weg."
+    },
+    {
+     "title": "21 Krankenkassen senken 2027 ihre Beiträge: Versicherte sparen mit dieser Krankenkasse bis zu 413 Euro im Jahr",
+     "url": "https://www.focus.de/finanzen/21-krankenkassen-senken-2027-ihre-beitraege-versicherte-sparen-mit-dieser-krankenkasse-bis-zu-413-euro-im-jahr_4475e686-a238-4c61-abd1-ca5faa570a35.html",
+     "date": "2026-12-20T10:53:00.000Z",
+     "text": "21 Krankenkassen senken 2027 ihre Beiträge. Millionen Versicherte sparen Geld. Für Gutverdiener steigt die Belastung durch höhere Beitragsgrenzen."
+    },
+    {
+     "title": "„Solange ich einen Puffer habe“: Student verdient 2934 Euro im Monat",
+     "url": "https://www.focus.de/finanzen/solange-ich-einen-puffer-habe-student-verdient-2934-euro-im-monat_6a8b40f8-7ea0-4cee-89fe-9ef2fe72af77.html",
+     "date": "2026-12-20T10:39:00.000Z",
+     "text": "Bart van der Putte studiert, arbeitet sieben Tage pro Woche und verdient monatlich 2934 Euro. Sein Geld fließt in sein Zimmer, Bio-Lebensmittel, Fahrrad und Reisen – und auf die hohe Kante."
+    },
+    {
      "title": "Nachlasspfleger und Jurist: „Bei Erbstreitigkeiten geht es im Kern nie um Geld“",
      "url": "https://www.focus.de/finanzen/nachlasspfleger-und-jurist-bei-erbstreitigkeiten-geht-es-im-kern-nie-um-geld_887a7eab-7494-4adb-b2a4-07c53b2a6a47.html",
      "date": "2026-12-20T08:58:00.000Z",
@@ -994,12 +959,6 @@
      "text": "Nachdem Russland bereits die Exporte von Benzin und Diesel beschränkt hat, folgt nun LPG. Das Gasprodukt darf bis Frühjahr nicht mehr im selben Maße ausgefahren werden."
     },
     {
-     "title": "„Arbeite, um Geld ausgeben zu können“: Student Bart (21) jobbt jeden Tag",
-     "url": "https://www.focus.de/finanzen/arbeite-um-geld-ausgeben-zu-koennen-student-bart-21-jobbt-jeden-tag_6a8b40f8-7ea0-4cee-89fe-9ef2fe72af77.html",
-     "date": "2026-12-20T07:38:00.000Z",
-     "text": "Bart van der Putte studiert, arbeitet sieben Tage pro Woche und verdient monatlich 2934 Euro. Sein Geld fließt in sein Zimmer, Bio-Lebensmittel, Fahrrad und Reisen – und auf die hohe Kante."
-    },
-    {
      "title": "Victor (80) und Rita (74) gehen viermal pro Woche essen: „Wir haben keinen Grund zu sparen“",
      "url": "https://www.focus.de/finanzen/victor-80-und-rita-74-gehen-viermal-pro-woche-essen-wir-haben-keinen-grund-zu-sparen_a60d31c2-e06c-4bc6-a0e3-ff242bb3b9b2.html",
      "date": "2026-12-20T07:36:00.000Z",
@@ -1018,28 +977,10 @@
      "text": "Die private Krankenversicherung wird 2027 teurer: 53 Prozent der Versicherten sind betroffen. Die durchschnittliche Erhöhung liegt bei 13,4 Prozent."
     },
     {
-     "title": "Britischer Milliardär verschenkt drei schottische Anwesen im Wert von 46 Millionen Euro",
-     "url": "https://www.focus.de/finanzen/britischer-milliardaer-verschenkt-drei-schottische-anwesen-im-wert-von-46-millionen-euro_46ab1e84-9898-4411-a6f7-e9a9cdf8e52f.html",
-     "date": "2026-12-19T19:30:00.000Z",
-     "text": "Milliardär Alex Gerko überlässt dem Scottish Wildlife Trust eine riesige Fläche in den Highlands. Mit der Schenkung wächst deren Wildtierreservat auf das Dreifache."
-    },
-    {
-     "title": "Elisabeth wird 800 Euro teure Batterie in nur 7 Minuten direkt vor Einkaufszentrum aus E-Bike gestohlen",
-     "url": "https://www.focus.de/finanzen/elisabeth-wird-800-euro-teure-batterie-in-nur-7-minuten-direkt-vor-einkaufszentrum-aus-e-bike-gestohlen_91ea0b46-3e04-4eaa-9827-b48d99b03a31.html",
-     "date": "2026-12-19T19:29:00.000Z",
-     "text": "Am helllichten Tag wird einer alleinerziehenden Mutter vor einem Bozner Ehttps://vibe.burda-forward.de/articlesinkaufszentrum die 800-Euro teuere E-Bike-Batterie gestohlen. Sie war nur wenige Minuten weg."
-    },
-    {
      "title": "Abbe (26) baut Mercedes-Transportern zu Wohnmobilen um – und lebt davon",
      "url": "https://www.focus.de/finanzen/abbe-26-baut-mercedes-transportern-zu-wohnmobilen-um-und-lebt-davon_e73adaf3-dc4d-4c35-9479-c81b26f7fe4c.html",
      "date": "2026-12-19T18:43:00.000Z",
      "text": "Abbe Minor aus den USA verwandelt leere Sprinter in außergewöhnliche Wohnmobile und verkauft sie gewinnbringend. Ihr jüngstes Werk „Flow“ kostet 225.000 Dollar."
-    },
-    {
-     "title": "Jahrzehntelang stand sie als Blumentopf im Haus - dann brachte die Vase bei Versteigerung 322.485 Euro ein",
-     "url": "https://www.focus.de/finanzen/jahrzehntelang-stand-sie-als-blumentopf-im-haus-dann-brachte-die-vase-bei-versteigerung-322-485-euro-ein_0af30f27-ba66-4a36-879a-abf7b4368354.html",
-     "date": "2026-12-19T18:23:00.000Z",
-     "text": "Als Blumentopf kaum beachtet, als koreanisches Kunstwerk heiß begehrt: Eine unauffällige Vase überraschte bei einer Auktion. Ein Bieterduell in den USA trieb ihren Verkaufspreis auf 322.485 Euro."
     },
     {
      "title": "Italien, Spanien, Schweiz: Die Steuerfalle beim Wegzug",
@@ -1052,12 +993,6 @@
      "url": "https://www.focus.de/finanzen/moechte-ihre-freundlichkeit-erwidern-milliardaer-sucht-nach-einer-frau-aus-harvard-die-ihm-vor-50-jahren-geholfen-hat_3589492c-fb37-435c-bd9f-5484d2b1a675.html",
      "date": "2026-12-19T15:56:00.000Z",
      "text": "Eine Harvard-Mitarbeiterin nahm vor fast 50 Jahren Adebayo Ogunlesis verspätete Bewerbung an – und veränderte damit seinen Lebensweg. Heute ist er Milliardär und sucht die Frau."
-    },
-    {
-     "title": "21 Krankenkassen senken 2027 ihre Beiträge: Versicherte sparen bis zu 192 Euro im Jahr, doch Gutverdiener bleiben außen vor",
-     "url": "https://www.focus.de/finanzen/elf-krankenkassen-senken-2027-ihre-beitraege-versicherte-sparen-bis-zu-192-euro-im-jahr-doch-gutverdiener-bleiben-aussen-vor_4475e686-a238-4c61-abd1-ca5faa570a35.html",
-     "date": "2026-12-19T11:23:00.000Z",
-     "text": "21 Krankenkassen senken 2027 ihre Beiträge. Millionen Versicherte sparen Geld. Für Gutverdiener steigt die Belastung durch höhere Beitragsgrenzen."
     },
     {
      "title": "„Danach investieren wir in Deutschland nichts mehr. Nichts“",
@@ -1130,18 +1065,6 @@
      "url": "https://www.focus.de/finanzen/news/mit-1-18-millionen-dollar-am-tag-verdienen-reedereien-an-einem-einzigen-oeltanker_bde318be-53ad-4f0f-a45f-9c33197a5432.html",
      "date": "2026-12-18T13:46:00.000Z",
      "text": "Tankerreedereien verdienen am Iran-Krieg Rekordsummen. Doch sinkende Frachtraten zeigen bereits, wie schnell der Boom enden kann."
-    },
-    {
-     "title": "Der Bundesrat entscheidet heute über Spritpreis, Solarförderung, Zuckersteuer, Alkoholsteuer, Pflege und Rente",
-     "url": "https://www.focus.de/finanzen/der-bundesrat-entscheidet-heute-ueber-spritpreis-solarfoerderung-zuckersteuer-alkoholsteuer-pflege-und-rente_8846aa8f-873a-42c9-9501-f923f47c8084.html",
-     "date": "2026-12-18T13:34:00.000Z",
-     "text": "Stromsteuer, EEG, Pflege, Zuckersteuer, Alkoholsteuer, Rentenzuschuss und Spritpreisbremse: Der Bundesrat entscheidet über wichtige Änderungen."
-    },
-    {
-     "title": "3 Missernten in 5 Jahren und steigende Kosten: Deutschlands größter Hopfenhof gibt auf",
-     "url": "https://www.focus.de/finanzen/3-missernten-in-5-jahren-und-steigende-kosten-deutschlands-groesster-hopfenhof-gibt-auf_16379f1a-9d56-43a1-add5-d77846b1ba49.html",
-     "date": "2026-12-18T11:26:00.000Z",
-     "text": "Deutschlands größter Hopfenhof schließt. Missernten, steigende Kosten und sinkende Nachfrage machen den Betrieb von Stefan Schlagenhaufer unrentabel."
     }
    ]
   },
@@ -1150,28 +1073,76 @@
    "ok": true,
    "items": [
     {
+     "title": "Künftiger US-Präsident: Trumps Erben – kann noch mehr Populismus die Republikaner retten?",
+     "url": "https://www.wiwo.de/politik/ausland/us-wahl-2028-die-wirtschaftsstrategien-von-trumps-erben/100275656.html",
+     "date": "2026-12-20T12:28:31.000Z",
+     "text": "J.D. Vance, Marco Rubio und Ron DeSantis dürften 2028 ums Weiße Haus konkurrieren. Mit diesen überraschenden Wirtschaftsstrategien wollen sie sich profilieren."
+    },
+    {
+     "title": "Gesundheitsversorgung: Höhere Arznei-Zuzahlung nervt Kassenpatienten",
+     "url": "https://www.wiwo.de/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279197.html",
+     "date": "2026-12-20T11:20:00.000Z",
+     "text": "Für gesetzlich Versicherte kommt zum 1. Januar eine ziemlich unpopuläre Maßnahme um die Krankenkassenbeiträge stabil zu halten. Gleichzeitig werden etwa 20 Kassen wohl günstiger."
+    },
+    {
+     "title": "Russland-Sanktionen: Schiffsdaten zeigen Europas Torschlusspanik bei russischem LNG",
+     "url": "https://www.wiwo.de/unternehmen/energie/russland-sanktionen-schiffsdaten-zeigen-europas-torschlusspanik-bei-russischem-fluessigerdgas/100278078.html",
+     "date": "2026-12-20T11:12:00.000Z",
+     "text": "Ab Januar kauft die EU kein russisches Flüssiggas mehr. Eine Analyse von Bewegungsdaten der russischen LNG-Flotte zeigt: Folgen für den Kreml – und unseren Gaspreis."
+    },
+    {
+     "title": "Ressourcen: Tech für ein paar Euro? Der Preis der kurzen Lebensdauer",
+     "url": "https://www.wiwo.de/unternehmen/handel/ressourcen-tech-fuer-ein-paar-euro-der-preis-der-kurzen-lebensdauer/100279246.html",
+     "date": "2026-12-20T10:30:35.000Z",
+     "text": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Auch in diesem Jahr dürften sich viele solcher Gadgets unter dem Baum finden – mit einem unsichtbaren Preis."
+    },
+    {
+     "title": "Händlerumfrage: Händler unzufrieden mit schwachem Weihnachtsgeschäft",
+     "url": "https://www.wiwo.de/unternehmen/handel/haendlerumfrage-haendler-unzufrieden-mit-schwachem-weihnachtsgeschaeft/100279252.html",
+     "date": "2026-12-20T10:29:25.000Z",
+     "text": "Die Menschen kaufen in diesem Jahr in der Vorweihnachtszeit weniger ein – zumindest melden die deutschen Einzelhändler maue Geschäfte. Aber noch besteht Hoffnung für die Unternehmen."
+    },
+    {
+     "title": "Elektromobilität: Umweltminister erwartet 2027 weiterhin E-Auto-Boom",
+     "url": "https://www.wiwo.de/politik/deutschland/elektromobilitaet-umweltminister-erwartet-2027-weiterhin-e-auto-boom/100279242.html",
+     "date": "2026-12-20T09:59:35.000Z",
+     "text": "Die Nachfrage nach Elektroautos war in Deutschland zuletzt hoch. Bundesumweltminister Carsten Schneider zeigt sich auch mit Blick auf das kommende Jahr optimistisch."
+    },
+    {
+     "title": "Wirtschaft von oben: Von Russland befreit – jetzt abhängig von den USA",
+     "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/lng-in-der-eu-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html",
+     "date": "2026-12-20T09:22:00.000Z",
+     "text": "Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas."
+    },
+    {
+     "title": "Tauchsieder: Krise des Liberalismus – warum die Mitte von zwei Seiten wankt",
+     "url": "https://www.wiwo.de/politik/europa/krise-des-liberalismus-warum-die-mitte-von-zwei-seiten-wankt/100278552.html",
+     "date": "2026-12-20T09:05:00.000Z",
+     "text": "Die liberale Demokratie ist nicht nur von Rechtspopulisten bedroht. Sondern sie wird 2027 aufgrund mangelnder Selbstkritik in der Kritik stehen: von rechts wie links."
+    },
+    {
+     "title": "Explosion in Rüstungsfabrik: US-Bericht verdächtigt Moskau nach Explosion in Serbien",
+     "url": "https://www.wiwo.de/politik/ausland/explosion-in-ruestungsfabrik-us-bericht-moskau-nach-explosion-in-serbien-verdaechtigt/100279231.html",
+     "date": "2026-12-20T08:30:31.000Z",
+     "text": "Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringt ein Medienbericht Russland ins Spiel."
+    },
+    {
      "title": "Management-Moment: Diese fünf Faktoren entscheiden darüber, ob eine Doppelspitze durchhält",
      "url": "https://www.wiwo.de/erfolg/management/spd-doppelspitze-was-fuehrungskraefte-von-schwesig-und-heil-lernen/100278691.html",
      "date": "2026-12-20T07:43:52.000Z",
      "text": "Manuela Schwesig und Hubertus Heil wollen die SPD gemeinsam führen. Schon an der Genese lässt sich viel darüber lernen, was es für den Erfolg eines solchen Tandems braucht."
     },
     {
-     "title": "Tauchsieder: Wie liberal soll’s denn sein?",
-     "url": "https://www.wiwo.de/politik/europa/krise-des-liberalismus-warum-die-mitte-von-zwei-seiten-wankt/100278552.html",
-     "date": "2026-12-20T07:41:59.000Z",
-     "text": "Die liberale Demokratie ist nicht nur von Rechtspopulisten bedroht. Sondern sie wird 2027 aufgrund mangelnder Selbstkritik in der Kritik stehen: von rechts wie links."
+     "title": "Rüstungsprojekte: Rüstungschef will mehr von der Industrie – „das Äußerste tun“",
+     "url": "https://www.wiwo.de/politik/deutschland/ruestungsprojekte-ruestungschef-will-mehr-von-der-industrie-das-aeusserste-tun/100279215.html",
+     "date": "2026-12-20T05:15:06.000Z",
+     "text": "Die Kritik aus dem Verteidigungsministerium wird deutlicher: Bei einigen Rüstungsprojekten sind Verzögerungen mehr als ärgerlich. Der zuständige Direktor fordert, dass mehr gehen muss."
     },
     {
      "title": "Mega-Investition: Tesla plant Tausende neue Mitarbeiter für Werksausbau in Deutschland",
      "url": "https://www.wiwo.de/unternehmen/auto/mega-investition-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau/100279214.html",
      "date": "2026-12-20T05:00:11.000Z",
      "text": "20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der „Gigafactory“ in Grünheide mit Vorbereitungen zum Ausbau der Cybercab-Produktion beginnen."
-    },
-    {
-     "title": "Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
-     "url": "https://www.wiwo.de/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279197.html",
-     "date": "2026-12-20T02:00:07.000Z",
-     "text": "Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten. Damit kommt für gesetzlich Versicherte zum 1. Januar eine ziemlich unpopuläre Maßnahme."
     },
     {
      "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
@@ -1220,54 +1191,6 @@
      "url": "https://www.wiwo.de/unternehmen/industrie/walzengiesserei-coswig-schliesst-warum-die-rettung-scheiterte/100278522.html",
      "date": "2026-12-19T13:30:00.000Z",
      "text": "Die traditionsreiche Gießerei Coswig in Sachsen stellt ihren Betrieb ein. Ein weiterer Nachweis für den Niedergang der deutschen Industrie? Nur teilweise."
-    },
-    {
-     "title": "Wirtschaft von oben: Von Russland befreit – jetzt abhängig von den USA",
-     "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/lng-in-der-eu-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html",
-     "date": "2026-12-19T12:35:00.000Z",
-     "text": "Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas."
-    },
-    {
-     "title": "Gesetzesänderung: Wie sich arbeitende Rentner Krankengeldansprüche sichern",
-     "url": "https://www.wiwo.de/finanzen/vorsorge/gesetzesaenderung-wie-sich-arbeitende-rentner-krankengeldansprueche-sichern/100278879.html",
-     "date": "2026-12-19T12:26:24.000Z",
-     "text": "Zum Jahreswechsel ändert sich eine Regel: Rentner, die weiterarbeiten, können ihren Anspruch auf Krankengeld verlieren. Das aber lässt sich ändern."
-    },
-    {
-     "title": "Russland-Sanktionen: Schiffsdaten zeigen Europas Torschlusspanik bei russischem LNG",
-     "url": "https://www.wiwo.de/unternehmen/energie/russland-sanktionen-schiffsdaten-zeigen-europas-torschlusspanik-bei-russischem-lng/100278078.html",
-     "date": "2026-12-19T10:30:00.000Z",
-     "text": "Ab Januar kauft die EU kein russisches Flüssiggas mehr. Eine Analyse von Bewegungsdaten der russischen LNG-Flotte zeigt: Folgen für den Kreml – und unseren Gaspreis."
-    },
-    {
-     "title": "UhrenWoche: Die Uhr von Lange & Söhne mit der längsten Entstehungsgeschichte",
-     "url": "https://www.wiwo.de/leben/uhrenwoche-die-uhr-von-lange-soehne-mit-der-laengsten-entstehungsgeschichte/100274461.html",
-     "date": "2026-12-19T10:22:02.000Z",
-     "text": "A. Lange & Söhne wollte eigentlich nie eine Uhr aus Edelstahl bauen. Sieben Jahre nach deren Premiere erscheint sie jetzt sogar in Platin. Eine Kolumne."
-    },
-    {
-     "title": "Wohnungsbau: Nur 190.000 neue Wohnungen – warum es weiter abwärts geht",
-     "url": "https://www.wiwo.de/unternehmen/dienstleister/immobilien-nur-190.000-neue-wohnungen-warum-es-weiter-abwaerts-geht/100278021.html",
-     "date": "2026-12-19T10:22:00.000Z",
-     "text": "Es werden wieder mehr Bauprojekte beantragt und genehmigt. Doch die Zahl neuer Wohnungen sinkt weiter, sagen Experten. Warum ist das so?"
-    },
-    {
-     "title": "Neue Fed-Strategie: Das unhaltbare Zinsversprechen",
-     "url": "https://www.wiwo.de/politik/ausland/neue-fed-strategie-das-unhaltbare-zinsversprechen/100278242.html",
-     "date": "2026-12-19T10:18:01.000Z",
-     "text": "Fed-Chef Kevin Warsh ist auf dem richtigen Kurs, wenn er der Forward Guidance abschwört: Sie hat sich zu häufig als Fehler entpuppt. Ein Gastbeitrag."
-    },
-    {
-     "title": "KI-Halbleiter: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
-     "url": "https://www.wiwo.de/politik/ausland/nvidia-trump-will-kabinettsstreit-um-nvidia-chips-geschlichtet-haben/100279134.html",
-     "date": "2026-12-19T09:57:20.000Z",
-     "text": "Im Streit um Nvidia-Chips, Megaspeed und China wächst der Druck auf die US-Regierung. Senatoren verlangen Aufklärung und sichern Dokumente."
-    },
-    {
-     "title": "Künstliche Intelligenz: US-Luftfahrtbehörde will Aufgaben von Fluglotsen an KI übertragen",
-     "url": "https://www.wiwo.de/politik/ausland/kuenstliche-intelligenz-us-luftfahrtbehoerde-will-aufgaben-von-fluglotsen-an-ki-uebertragen/100279132.html",
-     "date": "2026-12-19T09:55:12.000Z",
-     "text": "In den USA soll KI womöglich Teile der Arbeit von Fluglotsen übernehmen. Demokratische Abgeordnete haben Sicherheitsbedenken."
     }
    ]
   },
@@ -1276,6 +1199,36 @@
    "focus": "Nur Wirtschaft, Energie, Steuern, Bürokratie",
    "ok": true,
    "items": [
+    {
+     "title": "In der Frage eines AfD-Verbots nähern sich Union und SPD weiter an",
+     "url": "https://apollo-news.net/in-der-frage-eines-afd-verbots-nhern-sich-union-und-spd-weiter-an/",
+     "date": "2026-12-20T13:28:36.000Z",
+     "text": "Die vom Bundesrat mehrheitlich geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbotsantrags ist bei Bundesinnenminister Alexander Dobrindt zwar zunächst auf Ablehnung ... The post In der Frage eines AfD-Verbots n&auml;hern sich Union und SPD weiter an appeared first on Apollo News ."
+    },
+    {
+     "title": "„Relativ irrsinnig“: NS-Historiker kritisiert Pläne für AfD-Verbot – und hält Linke für bedrohlicher",
+     "url": "https://apollo-news.net/relativ-irrsinnig-ns-historiker-kritisiert-plaene-fuer-afd-verbot-und-haelt-linke-fuer-bedrohlicher/",
+     "date": "2026-12-20T12:50:03.000Z",
+     "text": "Der Historiker und Antisemitismusforscher Götz Aly sieht in der Berliner Linkspartei ein größeres Antisemitismus-Problem als in der AfD. Im „ZEITREISE“-Podcast ... The post „Relativ irrsinnig“: NS-Historiker kritisiert Pläne für AfD-Verbot – und hält Linke für bedrohlicher appeared first on Apollo News ."
+    },
+    {
+     "title": "Morddrohungen und eingeschlagene Scheiben: Linksextremisten attackieren Berliner Schlüsseldienst",
+     "url": "https://apollo-news.net/morddrohungen-und-eingeschlagene-scheiben-linksextremisten-attackieren-berliner-schluesseldienst/",
+     "date": "2026-12-20T11:33:04.000Z",
+     "text": "Weil sein Inhaber nach der Teilräumung der linksextremen Hausbesetzerhochburg in der Rigaer Straße 94 Türschlösser austauschte, ist ein Berliner Schlüsseldienst ... The post Morddrohungen und eingeschlagene Scheiben: Linksextremisten attackieren Berliner Schlüsseldienst appeared first on Apollo News ."
+    },
+    {
+     "title": "„Wir lassen uns nicht einschüchtern“, sagt Steinmeier angesichts von Pollern auf Weihnachtsmärkten",
+     "url": "https://apollo-news.net/wir-lassen-uns-nicht-einschchtern-sagt-steinmeier-angesichts-von-pollern-auf-weihnachtsmrkten/",
+     "date": "2026-12-20T10:45:45.000Z",
+     "text": "Zehn Jahre nach dem Terroranschlag auf dem Berliner Breitscheidplatz hat Bundespräsident Frank-Walter Steinmeier im Rahmen einer Gedenkveranstaltung in der Kaiser-Wilhelm-Gedächtniskirche ... The post &bdquo;Wir lassen uns nicht einsch&uuml;chtern&ldquo;, sagt Steinmeier angesichts von Pollern auf Weihnachtsm&auml;rkten appeared first on Apollo News ."
+    },
+    {
+     "title": "„Opposition in der Regierung“: CSU-Landesgruppenchef warnt Schwesig vor Konfrontationskurs",
+     "url": "https://apollo-news.net/opposition-in-der-regierung-csu-landesgruppenchef-warnt-schwesig-vor-konfrontationskurs/",
+     "date": "2026-12-20T09:57:56.000Z",
+     "text": "CSU-Landesgruppenchef Alexander Hoffmann hat die designierte SPD-Doppelspitze aus Manuela Schwesig und Hubertus Heil zur Zusammenarbeit innerhalb der schwarz-roten Bundesregierung aufgefordert. ... The post &bdquo;Opposition in der Regierung&ldquo;: CSU-Landesgruppenchef warnt Schwesig vor Konfrontationskurs appeared first on Apollo News ."
+    },
     {
      "title": "„Ist doch wurscht“: Als Lanz hohe Strompreise erwähnt, bricht Lesch in höhnisches Gelächter aus",
      "url": "https://apollo-news.net/ist-doch-wurscht-als-lanz-die-hohen-strompreise-erwhnt-bricht-lesch-in-hhnisches-gelchter-aus/",
@@ -1305,36 +1258,6 @@
      "url": "https://apollo-news.net/ein-letztes-rodeo-mit-den-gebhrenfinanzierten-argeburten/",
      "date": "2026-12-20T05:03:00.000Z",
      "text": "Jan Böhmermann hat gehört, dass alle Florian Schroeder zum größten ZDF-Clown mit dem am schlechtesten sitzenden Anzug ernannt haben, und ... The post Ein letztes Rodeo mit den &bdquo;geb&uuml;hrenfinanzierten Ar***geburten&ldquo; appeared first on Apollo News ."
-    },
-    {
-     "title": "Banknoten, die uns brechen sollen",
-     "url": "https://apollo-news.net/banknoten-die-uns-brechen-sollen/",
-     "date": "2026-12-20T05:00:00.000Z",
-     "text": "Europa hat in den vergangenen Jahrhunderten einige bemerkenswerte Dinge hervorgebracht: die Mona Lisa, die Reformation, die Dampfmaschine, die Gewaltenteilung sowie ... The post Banknoten, die uns brechen sollen appeared first on Apollo News ."
-    },
-    {
-     "title": "Hinter verschlossenen Türen warnt Frederiksen vor einem islamistischen Glaubenskrieg in Europa",
-     "url": "https://apollo-news.net/hinter-verschlossenen-tren-warnt-frederiksen-vor-einem-islamistischen-glaubenskrieg-in-europa/",
-     "date": "2026-12-20T05:00:00.000Z",
-     "text": "Dänemarks sozialdemokratische Premierministerin Mette Frederiksen hat in den letzten Wochen durch ihre Aussagen zu einem „großen Bevölkerungsaustausch“ für weltweites Aufsehen gesorgt ... The post Hinter verschlossenen T&uuml;ren warnt Frederiksen vor einem islamistischen Glaubenskrieg in Europa appeared first on Apollo News ."
-    },
-    {
-     "title": "Merz-Sprecher beklagt fehlende Berichterstattung über vermeintliche Regierungserfolge",
-     "url": "https://apollo-news.net/merz-sprecher-beklagt-fehlende-berichterstattung-ber-vermeintliche-regierungserfolge/",
-     "date": "2026-12-19T20:44:31.000Z",
-     "text": "Der Sprecher der Bundesregierung, Stefan Kornelius, hat sich in einem Editorial für den wöchentlichen Newsletter Bundesregierung aktuell darüber beklagt, dass ... The post Merz-Sprecher beklagt fehlende Berichterstattung &uuml;ber vermeintliche Regierungserfolge appeared first on Apollo News ."
-    },
-    {
-     "title": "Grüne wollen Ausreisepflichtigen nach drei Jahren einen Weg zum Bleiberecht eröffnen",
-     "url": "https://apollo-news.net/grne-wollen-ausreisepflichtigen-nach-drei-jahren-einen-weg-zum-bleiberecht-erffnen/",
-     "date": "2026-12-19T19:18:09.000Z",
-     "text": "Die Grünen haben am Mittwoch den Antrag „Zeit zu bleiben – Chancen schaffen, Perspektive geben“ in den Bundestag eingebracht. Mit ... The post Gr&uuml;ne wollen Ausreisepflichtigen nach drei Jahren einen Weg zum Bleiberecht er&ouml;ffnen appeared first on Apollo News ."
-    },
-    {
-     "title": "Nach Siegmund-Wahl: AfD erreicht bei Verian neuen Umfrage-Rekordwert",
-     "url": "https://apollo-news.net/nach-siegmund-wahl-afd-erreicht-bei-verian-neuen-umfrage-rekordwert/",
-     "date": "2026-12-19T18:37:29.000Z",
-     "text": "Die AfD erreicht in einer am Mittwoch veröffentlichten Sonntagsfrage von Verian im Auftrag des Focus ihren höchsten jemals bei diesem ... The post Nach Siegmund-Wahl: AfD erreicht bei Verian neuen Umfrage-Rekordwert appeared first on Apollo News ."
     }
    ]
   },
@@ -1343,6 +1266,36 @@
    "focus": "Nur Wirtschaft, Energie, Steuern; keine Meinungsstücke",
    "ok": true,
    "items": [
+    {
+     "title": "Grüne Energie? Windkraft benötigt allein in Deutschland 19 Millionen Liter Öl",
+     "url": "https://www.tichyseinblick.de/wirtschaft/windkraft-allein-deutschland-19-millionen-liter-oel/",
+     "date": "2026-12-20T13:26:03.000Z",
+     "text": "100 bis 110 Litern pro Jahr verbraucht eine Zwei-Megawatt-Windkraftanlage, das ist ein wissenschaftlich belegter Orientierungswert. Bei modernen Windkraftanlagen mit 4 bis 7 MW Leistung können die Ölfüllmengen deutlich höher liegen. In sechs Jahren Betrieb kommt es somit zu der Verbrauchszahl von 600 Litern, die das Öl-Unternehmen Ecol nennt: In Deutschland drehen sich aktuell 29.500 Windenergieanlagen Der Beitrag Grüne Energie? Windkraft benötigt allein in Deutschland 19 Millionen Liter Öl ersc"
+    },
+    {
+     "title": "Die EU verachtet die Bürger: Der neue Euro ist der Beweis",
+     "url": "https://www.tichyseinblick.de/video/kommentar/lage-der-nation-eu-verachtet-buerger/",
+     "date": "2026-12-20T12:42:34.000Z",
+     "text": "Die Europäische Union präsentiert neue Banknoten: Mit Zugvögeln und gesichtslosen Bürokratenpalästen als Motiv. So radiert die Europäische Zentralbank Europas Kulturgeschichte aus und kündigt gleichzeitig das Versprechen auf dauerhaften Wert. Geld, so Roland Tichy, ist „geronnenes Vertrauen“. Deswegen bilden Kulturnationen normalerweise ihre großen Dichter und Denker ab. Die D-Mark schmückten noch Persönlichkeiten wie Clara Schumann, Carl Der Beitrag Die EU verachtet die Bürger: Der neue Euro is"
+    },
+    {
+     "title": "Selbstbedienung im Stuttgarter Landtag geht weiter – bis zu 15.000 Euro für Technik jedes Abgeordneten",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/landtag-baden-wuerttemberg-technikzuschuss-abgeordnete/",
+     "date": "2026-12-20T11:57:28.000Z",
+     "text": "In den Unterlagen zum Stuttgarter Doppelhaushalt 2026/27 findet sich unter den Sparmaßnahmen für die Schulen eine unscheinbare Position. Die Stadt streicht die Mittel für die Medienwerkstatt an der Jörg-Ratgeb-Schule. Es geht um 15.000 Euro im Jahr. Auch für die Reinigung der Stuttgarter Schulen sollen jährlich 600.000 Euro weniger zur Verfügung stehen. An der Grundschule Gablenberg Der Beitrag Selbstbedienung im Stuttgarter Landtag geht weiter – bis zu 15.000 Euro für Technik jedes Abgeordneten"
+    },
+    {
+     "title": "Hey, wir verarmen ein ehemals mittelreiches Land",
+     "url": "https://www.tichyseinblick.de/meinungen/hey-wir-verarmen-ein-ehemals-mittelreiches-land/",
+     "date": "2026-12-20T10:56:38.000Z",
+     "text": "Vor mehr als zehn Jahren besuchte der Autor dieses Textes – damals noch Redakteur für ein anderes Medium – das Porzellanwerk Kahla in dem gleichnamigen Thüringer Städtchen. In fast jedem Haushalt der Republik, sagte der Geschäftsführer Holger Raithel damals, würde mindestens ein Stück aus seinem Werk stehen, Tassen, Teller, eine Vase. Manche wüssten gar nicht, Der Beitrag Hey, wir verarmen ein ehemals mittelreiches Land erschien zuerst auf Tichys Einblick ."
+    },
+    {
+     "title": "AfD-Prozess: Wie ein Sonderzeichen zum Fall für den Geheimdienst wird",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/afd-prozess-wie-ein-sonderzeichen-zum-fall-fuer-den-geheimdienst-wird/",
+     "date": "2026-12-20T09:42:28.000Z",
+     "text": "Am 20. Juni 2025 stellt der AfD-Bundestagsabgeordnete Rainer Kraft eine Fotomontage ins Netz. Darauf zu sehen sind Friedrich Merz und Erich Honecker. Anderthalb Jahre später liegt die Fotomontage beim Verwaltungsgericht Köln: Auf Seite 589 des Schriftsatzes, mit dem das Bundesamt für Verfassungsschutz (BfV) erreichen will, dass das Gericht ihm erlaubt, die Alternative für Deutschland (AfD) Der Beitrag AfD-Prozess: Wie ein Sonderzeichen zum Fall für den Geheimdienst wird erschien zuerst auf Tichy"
+    },
     {
      "title": "Landtagswahl in Sachsen-Anhalt – die letzte freie Wahl in Deutschland?",
      "url": "https://www.tichyseinblick.de/tichys-einblick/landtagswahl-sachsen-anhalt-freie-wahl/",
@@ -1372,36 +1325,6 @@
      "url": "https://www.tichyseinblick.de/podcast/wecker-am-20-dezember-2026/",
      "date": "2026-12-20T02:00:29.000Z",
      "text": "Zwölf Bundesländer wollen eine Arbeitsgruppe einsetzen, die ein mögliches AfD-Verbotsverfahren prüfen soll – ausgerechnet in der Woche, in der mit Ulrich Siegmund erstmals ein AfD-Ministerpräsident im Bundesrat saß. „Wir kennen die Täter, aber wir wissen noch nicht, was für Taten sie begangen haben.“ Mit diesem historischen Vergleich beschreibt Hans-Georg Maaßen im TE-Interview das Vorgehen der Der Beitrag Was passiert nach AfD-Verbot? Maaßen warnt vor Staatskrise – TE-Wecker am 20. Dezember 202"
-    },
-    {
-     "title": "Poseidons Zorn: Die letzten Abenteuer der Wohlstandsgeneration",
-     "url": "https://www.tichyseinblick.de/feuilleton/buecher/poseidons-zorn-herles/",
-     "date": "2026-12-19T18:29:07.000Z",
-     "text": "Eine nicht mehr ganz junge Frau lädt vier verflossene Liebhaber zu einem Segeltörn durch die Ägäis ein. Klingt nach einem modernen Krimi von Agatha Christie, ist aber von Wolfgang Herles. Es ist auch eine ziemlich bescheuerte Idee, man ahnt: Das geht nicht gut aus. Es ist eine typische Boomer-Idee, die Schnappsidee der Generation der starken Der Beitrag Poseidons Zorn: Die letzten Abenteuer der Wohlstandsgeneration erschien zuerst auf Tichys Einblick ."
-    },
-    {
-     "title": "Zwei völlig konträre Reaktionen auf die neue Landesregierung Sachsen-Anhalts",
-     "url": "https://www.tichyseinblick.de/kolumnen/vorwort-zum-sonntag/zwei-kontraere-reaktionen/",
-     "date": "2026-12-19T18:20:26.000Z",
-     "text": "In der Landeshauptstadt von Sachsen-Anhalt, Magdeburg, sind noch 7 Prozent der Einwohner landeskirchlich-evangelisch. Ihre Magdeburger Regionalbischöfin Bettina Schlauraff ist ein freundliches, aber radikales Gesicht des kirchlichen Widerstandes gegen die AfD. Schlauraff betont, dass Kirche ganz klar politisch sei, nämlich immer auf der Seite der Menschenwürde. Das hört sich auf den ersten Blick prima an. Doch Der Beitrag Zwei völlig konträre Reaktionen auf die neue Landesregierung Sachsen-Anhal"
-    },
-    {
-     "title": "Kommunale Bankrotterklärung in Rotenburg: Ohne Rossmann keine neue Schulbeleuchtung",
-     "url": "https://www.tichyseinblick.de/daili-es-sentials/rotenburg-schulbeleuchtung-rossmann/",
-     "date": "2026-12-19T18:09:48.000Z",
-     "text": "Dass von den jährlich rund eine Billion Euro Steuereinnahmen in Deutschland genug übrig bleiben müsste, um Kindern in einer öffentlichen Schule vernünftige Lichtverhältnisse zum Lesen und Schreiben zu ermöglichen, dürfte zu den allerbescheideneren Erwartungen gehören, die ein Steuerzahler an seinen Staat stellt. Aber im niedersächsischen Rotenburg an der Wümme ist selbst diese Erwartung offenbar schon Der Beitrag Kommunale Bankrotterklärung in Rotenburg: Ohne Rossmann keine neue Schulbeleuchtung"
-    },
-    {
-     "title": "Arbeitgeberpräsident Dulger mit scharfer Kritik an Klingbeil: „Der Staat sollte seine Gier endlich zügeln“",
-     "url": "https://www.tichyseinblick.de/wirtschaft/dulger-klingbeil-steuerreform-abgabenlast/",
-     "date": "2026-12-19T17:16:01.000Z",
-     "text": "Wie viel den Deutschen von ihrer Arbeit bleibt, ist längst zu einer der entscheidenden Fragen für die Zukunft des Wirtschaftsstandorts geworden. Seit Jahren fordert die Politik von den Bürgern, mehr zu arbeiten und später in Rente zu gehen. Zugleich hat sie ein Steuer- und Abgabensystem geschaffen, das einen erheblichen Teil des zusätzlich Erwirtschafteten abschöpft. Bei Der Beitrag Arbeitgeberpräsident Dulger mit scharfer Kritik an Klingbeil: „Der Staat sollte seine Gier endlich zügeln“ erschie"
-    },
-    {
-     "title": "Politisch ruinierter Luftverkehr: Eurowings-Chef ruft nach dem Staat",
-     "url": "https://www.tichyseinblick.de/wirtschaft/eurowings-staatliche-zuschuesse-flugverbindungen-deutschland/",
-     "date": "2026-12-19T16:34:48.000Z",
-     "text": "Wer vor sieben Jahren vom Stuttgarter Flughafen aus zu einem Geschäftstermin nach Brüssel oder Lyon aufbrechen wollte, konnte noch einen Direktflug buchen. Beide Verbindungen sind aus dem Flugplan verschwunden, ebenso wie die nach Birmingham und Helsinki. Von den 122 Zielen, die Stuttgart 2019 noch anbot, sind 19 weggefallen; die Zahl der Flüge hat sich um Der Beitrag Politisch ruinierter Luftverkehr: Eurowings-Chef ruft nach dem Staat erschien zuerst auf Tichys Einblick ."
     }
    ]
   }

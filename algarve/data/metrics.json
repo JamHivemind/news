@@ -1,58 +1,58 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-20T09:07:36.431Z",
+   "stand": "2026-12-20T13:40:04.157Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-20T09:00",
-     "temp": 12.5,
-     "gefuehlt": 10.9,
-     "wind": 10.3,
-     "boeen": 25.6,
-     "code": 1,
+     "zeit": "2026-12-20T13:30",
+     "temp": 16,
+     "gefuehlt": 12.5,
+     "wind": 20.2,
+     "boeen": 42.5,
+     "code": 2,
      "meer": 17,
      "wellen": 1.38,
      "tage": [
       {
        "d": "2026-12-20",
        "code": 3,
-       "max": 16,
-       "min": 10.8,
+       "max": 16.1,
+       "min": 10.7,
        "regen": 0,
-       "boeen": 44.6
+       "boeen": 47.2
       },
       {
        "d": "2026-12-21",
        "code": 3,
        "max": 15.8,
-       "min": 8.1,
+       "min": 8.8,
        "regen": 0,
-       "boeen": 26.6
+       "boeen": 31
       },
       {
        "d": "2026-12-22",
        "code": 3,
-       "max": 18.5,
-       "min": 11.7,
+       "max": 18.7,
+       "min": 11.6,
        "regen": 0,
-       "boeen": 46.8
+       "boeen": 52.9
       },
       {
        "d": "2026-12-23",
-       "code": 3,
-       "max": 17.6,
-       "min": 11.1,
+       "code": 1,
+       "max": 17.4,
+       "min": 10.4,
        "regen": 0,
-       "boeen": 27
+       "boeen": 35.6
       },
       {
        "d": "2026-12-24",
-       "code": 3,
-       "max": 17.3,
-       "min": 11,
+       "code": 1,
+       "max": 17.2,
+       "min": 9.9,
        "regen": 0,
-       "boeen": 34.9
+       "boeen": 37.4
       },
       {
        "d": "2026-12-25",
@@ -74,54 +74,54 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-20T09:00",
-     "temp": 15.1,
-     "gefuehlt": 10,
-     "wind": 33.2,
-     "boeen": 53.6,
+     "zeit": "2026-12-20T13:30",
+     "temp": 16.3,
+     "gefuehlt": 11.3,
+     "wind": 31.7,
+     "boeen": 50.4,
      "code": 2,
      "meer": 16.8,
-     "wellen": 6.94,
+     "wellen": 6.46,
      "tage": [
       {
        "d": "2026-12-20",
        "code": 3,
-       "max": 16.2,
+       "max": 16.3,
        "min": 14.9,
        "regen": 0,
        "boeen": 62.6
       },
       {
        "d": "2026-12-21",
-       "code": 3,
-       "max": 16.3,
-       "min": 15,
-       "regen": 0.2,
+       "code": 61,
+       "max": 16.2,
+       "min": 14.9,
+       "regen": 1.1,
        "boeen": 41.8
       },
       {
        "d": "2026-12-22",
        "code": 3,
-       "max": 17.7,
-       "min": 15.2,
-       "regen": 0,
-       "boeen": 56.5
+       "max": 17.8,
+       "min": 15,
+       "regen": 0.2,
+       "boeen": 54.7
       },
       {
        "d": "2026-12-23",
        "code": 2,
-       "max": 17.7,
-       "min": 13.8,
+       "max": 17.2,
+       "min": 13.3,
        "regen": 0,
-       "boeen": 50.8
+       "boeen": 52.6
       },
       {
        "d": "2026-12-24",
-       "code": 1,
-       "max": 17,
-       "min": 12.2,
+       "code": 0,
+       "max": 16.9,
+       "min": 12.6,
        "regen": 0,
-       "boeen": 36
+       "boeen": 33.8
       },
       {
        "d": "2026-12-25",
@@ -144,12 +144,12 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-20T09:07:37.220Z",
+   "stand": "2026-12-20T13:40:04.821Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
      "level": "red",
-     "von": "2026-12-20T06:28:00",
+     "von": "2026-12-20T12:33:00",
      "bis": "2026-12-20T15:00:00",
      "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima. Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
     },
@@ -170,7 +170,7 @@
    ]
   },
   "risiko": {
-   "stand": "2026-12-20T09:07:37.484Z",
+   "stand": "2026-12-20T13:40:05.047Z",
    "d0": {
     "datum": "2026-12-20",
     "kreise": {
@@ -215,9 +215,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-20T09:07:38.455Z",
+   "stand": "2026-12-20T13:40:05.918Z",
    "liste": []
   }
  },
- "updated": "2026-12-20T09:07:38.455Z"
+ "updated": "2026-12-20T13:40:05.918Z"
 }
