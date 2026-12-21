@@ -1,121 +1,122 @@
 {
-  "date": "2026-12-20",
-  "intro": "Die Bundesbank erwartet für Deutschland einen anhaltenden, aber moderaten Aufschwung. Zugleich trüben hohe Preise die Kauflaune, und zum Jahreswechsel ändern sich Porto, Krankenkassenbeiträge und Steuerregeln.",
+  "date": "2026-12-21",
+  "intro": "Kurz vor Weihnachten sind die Händler unzufrieden, und viele Krankenkassen senken zum Jahreswechsel ihren Zusatzbeitrag. In der Industrie gibt es Sorgen um VW, bei Tesla in Grünheide dagegen Pläne für Tausende neue Stellen.",
   "top": [
     {
-      "title": "Bundesbank erwartet Wachstum bis 2029",
-      "text": "Die Bundesbank rechnet damit, dass die deutsche Wirtschaft in den kommenden Jahren moderat wächst. Treiber sind staatliche Investitionen und steigende Exporte. Strukturelle Probleme bleiben aber bestehen, und die Inflation ist weiter hoch. Für Beschäftigte heißt das: kein Boom, aber auch keine tiefe Krise.",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-      "source": "tagesschau Wirtschaft",
+      "title": "Viele Krankenkassen senken den Zusatzbeitrag",
+      "text": "Vor dem Jahreswechsel können Millionen Kassenmitglieder auf einen niedrigeren Beitragssatz hoffen. Der Zusatzbeitrag ist der Teil des Krankenkassenbeitrags, den jede Kasse selbst festlegt. Eine Expertin warnt aber: Wer senkt, ist deshalb nicht automatisch günstig. Ein Vergleich lohnt sich.",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/gesundheit-viele-krankenkassen-senken-zusatzbeitrag/100279256.html",
+      "source": "Handelsblatt",
+      "category": "Arbeit & Soziales",
+      "tipp": "Den Zusatzbeitrag der eigenen Kasse für 2027 prüfen und mit anderen Kassen vergleichen."
+    },
+    {
+      "title": "Weihnachtsgeschäft enttäuscht den Handel erneut",
+      "text": "Für den Einzelhandel ist die Vorweihnachtszeit die wichtigste des Jahres. Viele Händler sind laut Umfragen auch diesmal enttäuscht. Einige hoffen noch auf Käufe in letzter Minute.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+      "source": "tagesschau",
       "category": "Konjunktur"
     },
     {
-      "title": "Bundesrat beschließt Stromsteuersenkung und Bon-Änderung",
-      "text": "Der Bundesrat hat mehrere Gesetze gebilligt, die der Bundestag schon beschlossen hatte. Dazu gehören eine Senkung der Stromsteuer und eine Änderung bei der Bonpflicht. Laut Allgemeiner Zeitung gibt er außerdem grünes Licht für einen Spritpreisdeckel. Was davon wann gilt, lohnt sich im Überblick bei Spiegel nachzulesen.",
-      "url": "https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Politik & Handel"
-    },
-    {
-      "title": "Deutsche halten ihr Geld zusammen",
-      "text": "Die Kauflaune der Deutschen bleibt schlecht. Ein Konsumforscher spricht von einer „Notgroschen-Mentalität“ und nennt wirtschaftspolitische Ursachen. Nach Umfragen bleibt die Stimmung auch zu Jahresbeginn gedrückt. Wenn Verbraucher weniger ausgeben, fehlt der Wirtschaft ein wichtiger Wachstumsmotor.",
-      "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-2027-die-deutschen-entwickeln-eine-notgroschen-mentalitaet/100276026.html",
-      "source": "WirtschaftsWoche",
-      "category": "Konjunktur"
+      "title": "Aktivrente: Viel mehr Rentner arbeiten als geplant",
+      "text": "Die Aktivrente soll Rentner zum Weiterarbeiten bringen. Dafür gibt es einen Steuerbonus. Nun zeigt sich laut Handelsblatt: Es arbeiten deutlich mehr Rentner, als die Koalition eingeplant hatte. Die Frage ist, ob sich die Regierung verkalkuliert hat.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert/100279238.html",
+      "source": "Handelsblatt",
+      "category": "Arbeit & Soziales"
     }
   ],
   "entries": [
     {
-      "title": "Porto für Standardbrief steigt auf 1,15 Euro",
-      "summary": "Die Deutsche Post erhöht ab Januar das Porto für Standardbrief und Postkarte auf 1,15 Euro. Sie nennt sinkende Briefmengen und steigende Kosten; auch Pakete werden teurer.",
-      "url": "https://www.spiegel.de/wirtschaft/service/deutsche-post-porto-fuer-standardbriefe-steigt-auf-1-15-euro-a-e3647115-4f2d-49b8-91e8-aaa40fbf7c60#ref=rss",
+      "title": "Tesla plant in Grünheide Tausende neue Stellen",
+      "summary": "Tesla will bei Berlin eine neue Halle für die Produktion von Robotaxis bauen. Langfristig sollen dort bis zu eine Million autonome Taxis entstehen. Dafür sind Tausende zusätzliche Beschäftigte nötig.",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss",
       "source": "Spiegel Wirtschaft",
       "category": "Unternehmen"
     },
     {
-      "title": "EZB bleibt beim Zinsausblick vorsichtig",
-      "summary": "Die EZB rechnet weiter mit hartnäckiger Inflation und fährt auf Sicht. Im kommenden Jahr dürfte laut Marktbericht ein weiterer Zinsschritt anstehen.",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-      "source": "tagesschau Wirtschaft",
-      "category": "Zinsen & Geldpolitik"
-    },
-    {
-      "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-      "summary": "Deutschland und Frankreich halten künftig gleich viele Anteile an KNDS, dem Hersteller des Kampfpanzers Leopard 2.",
-      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-      "source": "tagesschau Wirtschaft",
+      "title": "Moody's senkt Ausblick für Volkswagen auf negativ",
+      "summary": "Die Ratingagentur sieht bei VW weniger Ertragskraft. Als Gründe nennt sie Wettbewerb in China, US-Zölle und das Geschäft mit Elektroautos. Ein schlechteres Rating kann Kredite für den Konzern verteuern.",
+      "url": "https://www.wiwo.de/unternehmen/auto/volkswagen-moodys-senkt-ausblick-fuer-volkswagen-auf-negativ/100279164.html",
+      "source": "WirtschaftsWoche",
       "category": "Unternehmen"
     },
     {
-      "title": "Moody's warnt Volkswagen vor Herabstufung",
-      "summary": "Die Ratingagentur Moody's sieht Volkswagen unter Druck: Verbessert sich die Finanzlage nicht bald, könnte das Rating sinken. Das würde den Konzern dauerhaft Milliarden kosten.",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ratingagentur-moodys-blickt-duester-in-die-zukunft-a-8219c603-8fa5-4f35-bc06-802c26eee86c#ref=rss",
-      "source": "Spiegel Wirtschaft",
+      "title": "Mercedes-Einigung löst die Probleme nicht",
+      "summary": "Unternehmen und Beschäftigte haben sich auf Kompromisse geeinigt, die beiden Seiten wehtun. Die FAZ meint, die Standortprobleme der Branche lösen sie damit nicht.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/mercedes-einigung-warum-der-deal-den-industriestandort-deutschland-nicht-rettet-201781768.html",
+      "source": "FAZ Wirtschaft",
       "category": "Unternehmen"
     },
     {
-      "title": "BMW will offenbar 6.000 Stellen in Deutschland abbauen",
-      "summary": "Der Stellenabbau bei BMW fällt laut einem Medienbericht größer aus als erwartet: Betroffen wären 6.000 Arbeitsplätze in Deutschland.",
-      "url": "https://apollo-news.net/6-000-deutsche-arbeitsplaetze-betroffen-stellenabbau-bei-bmw-offenbar-noch-drastischer-als-erwartet/",
-      "source": "Apollo News",
-      "category": "Arbeit & Soziales"
-    },
-    {
-      "title": "Teilkrankschreibung: Arbeiten mit 25, 50 oder 75 Prozent",
-      "summary": "Bei längeren Erkrankungen soll künftig eine Teilkrankschreibung möglich sein. Beschäftigte arbeiten dann 25, 50 oder 75 Prozent ihrer üblichen Wochenzeit.",
-      "url": "https://www.welt.de/wirtschaft/article6b241bbdc07b4235d0164bdc/krankschreibung-25-50-75-prozent-neue-regeln-fuer-teilkrankschreibung-stehen-fest.html",
-      "source": "WELT Wirtschaft",
-      "category": "Arbeit & Soziales"
-    },
-    {
-      "title": "Gas: Ministerin Reiche setzt aufs Sparen",
-      "summary": "Die Gaspreise sind hoch und die Speicher nur spärlich gefüllt. Wirtschaftsministerin Reiche verweist auf Sparmaßnahmen der Verbraucher und mahnt Unternehmen.",
-      "url": "https://www.spiegel.de/wirtschaft/gaspreise-katherina-reiche-vertraut-auf-energiesparen-und-mahnt-unternehmen-a-9dcf1d01-f510-4652-8608-f02e530b8fc0#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Energie"
-    },
-    {
-      "title": "Papierbon fällt ab 2028 weg",
-      "summary": "Der Bundesrat hat das Ende der Pflicht zur Ausgabe von Papierkassenbons beschlossen. Ab 2028 sollen Kunden ihre Quittung digital abrufen können, etwa per QR-Code.",
-      "url": "https://www.welt.de/wirtschaft/video6b2658dbb95cbfb855acbf9a/qr-code-statt-papierbeleg-bundesrat-stimmt-fuer-ende-der-bonpflicht-2028.html",
-      "source": "WELT Wirtschaft",
+      "title": "Bund steigt mit 50 Prozent bei KNDS ein",
+      "summary": "Der Bund übernimmt die Hälfte der Anteile am Panzerhersteller KNDS. Weitere Einzelheiten nennt der Teaser nicht.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0hnN2FQZFluUVdDNk9ZRnZ6MjJ6dnZEUGdxa1ZVR1Z2MmlQVlFOQjRRT2xhUFZtclR4aWVZZW1tMjAyOV9CTzdYQ2M2aGNxTms0N1NFY3ktMTh2YWtEVnFUemQzVXJaOTdhTXprNjAwSS02eHJmVlZPT001ZmlVRUNqUEFILVZaSDBOem9fZDFfVmhyY3JkM205bHdjbEJDbUt2QlRraWI3eEJ6bFM3N2NjbVFsMXlUWVJQbWVjNm5FemFGRHdPQW1B?oc=5",
+      "source": "Allgemeine Zeitung",
       "category": "Politik & Handel"
     },
     {
-      "title": "Tanken wird ab Januar wohl noch teurer",
-      "summary": "Nach dem Ende von Tankrabatt und 12-Uhr-Regel erwartet WELT für Autofahrer ab Januar eine neue, abermals teurere Realität. Der Artikel ist hinter der Bezahlschranke.",
-      "url": "https://www.welt.de/wirtschaft/plus6b254e418046f03a1d38c828/hohe-spritpreise-der-30-cent-schock-was-deutschlands-autofahrern-ab-januar-droht.html",
-      "source": "WELT Wirtschaft",
-      "category": "Energie"
+      "title": "Flugtickets ab Deutschland doppelt so teuer wie 2010",
+      "summary": "Hohe Energiekosten setzen Airlines und Flughäfen zu. Gleichzeitig buchen viele Reisende kurzfristiger und weichen auf nähere Ziele aus. Der Bericht erklärt, was im nächsten Jahr auf Fluggäste zukommt.",
+      "url": "https://www.spiegel.de/wirtschaft/service/flugpreise-preise-fuer-tickets-ab-deutschland-haben-sich-seit-2010-verdoppelt-a-fc50813f-c6c9-48ce-bab5-ec12b142fa88#ref=rss",
+      "source": "Spiegel Wirtschaft",
+      "category": "Konjunktur"
     },
     {
-      "title": "21 Krankenkassen senken 2027 ihre Beiträge",
-      "summary": "Versicherte sparen laut Focus bis zu 192 Euro im Jahr. Gutverdiener zahlen wegen höherer Beitragsgrenzen trotzdem mehr.",
-      "url": "https://www.focus.de/finanzen/elf-krankenkassen-senken-2027-ihre-beitraege-versicherte-sparen-bis-zu-192-euro-im-jahr-doch-gutverdiener-bleiben-aussen-vor_4475e686-a238-4c61-abd1-ca5faa570a35.html",
-      "source": "Focus Finanzen",
-      "category": "Arbeit & Soziales",
-      "tipp": "Wer gesetzlich versichert ist, kann prüfen, ob die eigene Kasse den Beitrag senkt oder ein Wechsel lohnt."
+      "title": "Bahn kauft den Leipziger Hauptbahnhof zurück",
+      "summary": "Vor rund 30 Jahren hatte die Bahn das Gebäude an einen Investor verkauft. Jetzt nutzt sie ein Rückkaufrecht und wird wieder Eigentümerin des größten Kopfbahnhofs Europas.",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759#ref=rss",
+      "source": "Spiegel Wirtschaft",
+      "category": "Unternehmen"
     },
     {
-      "title": "Private Krankenversicherung wird 2027 für 53 % der Versicherten teurer",
-      "summary": "Betroffen sind 53 Prozent der Privatversicherten. Die durchschnittliche Erhöhung liegt bei 13,4 Prozent.",
-      "url": "https://www.focus.de/finanzen/rund-53-der-privatversicherten-zahlen-ab-januar-2027-mehr_67d69cc9-f7f9-460f-a12a-798d9497ee19.html",
-      "source": "Focus Finanzen",
+      "title": "Verkehrsminister will Ticketschranken an Bahnhöfen testen",
+      "summary": "In Frankreich und Großbritannien kommt man nur mit Fahrkarte auf den Bahnsteig. In Deutschland wird meist erst im Zug kontrolliert. Minister Bilger ist offen für einen Test an einzelnen großen Bahnhöfen.",
+      "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-im-bahnverkehr-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279267.html",
+      "source": "Handelsblatt",
+      "category": "Politik & Handel"
+    },
+    {
+      "title": "Hausärzte kritisieren Teilkrankschreibung",
+      "summary": "Die neuen Regeln erlauben, dass Beschäftigte nur teilweise krankgeschrieben werden. Der Hausärzteverband spricht von „Formular-Wahnsinn“ und einem „Bürokratieturbo“. Die Praxen würden dadurch viel Zeit verlieren.",
+      "url": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
+      "source": "Spiegel Wirtschaft",
       "category": "Arbeit & Soziales"
     },
     {
-      "title": "Koalition erwägt höhere Mehrwertsteuer",
-      "summary": "Bis zu 45 Milliarden Euro könnte eine höhere Mehrwertsteuer einbringen. Die WirtschaftsWoche nennt aber riskante Nebenwirkungen.",
-      "url": "https://www.wiwo.de/politik/deutschland/haushalt-koalitionaere-wollen-mehrwertsteuer-erhoehen/100278594.html",
+      "title": "Regierung will Indexmieten deckeln",
+      "summary": "Bei Indexmieten steigt die Miete mit der Inflation. Die Bundesregierung will das begrenzen. Immobilienökonom Ralph Henger hält das für einen Fehler, der Mietern wie Vermietern schade.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/indexmieten-deckeln-immobilienoekonom-ralph-henger-haelt-das-fuer-einen-fehler-accg-201772551.html",
+      "source": "FAZ Wirtschaft",
+      "category": "Politik & Handel"
+    },
+    {
+      "title": "DGB-Chefin: Hohe Arbeitskosten sind keine Erklärung",
+      "summary": "Arbeitgeber nennen teure Arbeitsstunden als Grund für die schwache Wirtschaft. DGB-Chefin Yasmin Fahimi nennt das Argument „ausgedacht“.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/yasmin-fahimi-hohe-arbeitskosten-kein-grund-fuer-wirtschaftsschwaeche-accg-201791420.html",
+      "source": "FAZ Wirtschaft",
+      "category": "Arbeit & Soziales"
+    },
+    {
+      "title": "Gasversorgung: Hoffen auf einen milden Winter",
+      "summary": "Die Wirtschaftsministerin warnt vor Panikmache. Ein Bericht ihres Hauses klingt aber weniger beruhigend, und Fachleute warnen vor Engpässen im Süden Deutschlands.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/gasversorgung-das-grosse-hoffen-auf-einen-milden-winter-201784714.html",
+      "source": "FAZ Wirtschaft",
+      "category": "Energie"
+    },
+    {
+      "title": "Flüssiggas: Europa hängt wieder an einem Lieferland",
+      "summary": "Satellitenbilder zeigen laut WirtschaftsWoche den starken Ausbau der Flüssiggas-Industrie in Texas. Deutschland und Europa sind damit stark von den USA abhängig.",
+      "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/lng-in-der-eu-von-russland-befreit-und-jetzt-abhaengig-von-den-usa/100278063.html",
+      "source": "WirtschaftsWoche",
+      "category": "Energie"
+    },
+    {
+      "title": "Umweltminister erwartet 2027 weiter E-Auto-Boom",
+      "summary": "Die Nachfrage nach Elektroautos war zuletzt in Deutschland hoch. Bundesumweltminister Carsten Schneider ist auch für das kommende Jahr optimistisch.",
+      "url": "https://www.wiwo.de/politik/deutschland/elektromobilitaet-umweltminister-erwartet-2027-weiterhin-e-auto-boom/100279242.html",
       "source": "WirtschaftsWoche",
       "category": "Politik & Handel"
-    },
-    {
-      "title": "Neuer Metall-Manteltarifvertrag mit Lohnplus und Ausnahmen",
-      "summary": "Der Vertrag enthält Lohnzuwächse und Instrumente für Ausnahmen. Die Gewerkschafterinnen Benner und Fahimi sehen darin eine Chance, Jobs zu sichern.",
-      "url": "https://www.handelsblatt.com/politik/deutschland/benner-und-fahimi-gewerkschafterinnen-metalltarifvertrag-kann-jobs-retten/100279115.html",
-      "source": "Handelsblatt",
-      "category": "Arbeit & Soziales"
     }
-  ]
+  ],
+  "rueckblick": "In der vergangenen Woche stand die Geldpolitik im Mittelpunkt: Die EZB erhöhte den Leitzins auf 2,75 Prozent, nachdem die US-Notenbank Fed zuvor ebenfalls erhöht hatte. Der DAX gab vor der Entscheidung nach. Die Bundesbank erwartet Wachstum bis 2029, sieht aber weiter erhöhte Inflation, und das ifo-Institut senkte seine Wachstumsprognose. Gute Nachricht für den Winter: Der Gaspreis fiel unter 70 Euro."
 }
