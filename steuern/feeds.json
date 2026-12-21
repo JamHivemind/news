@@ -1,19 +1,12 @@
 {
- "fetched": "2026-12-21T05:28:34.887Z",
+ "fetched": "2026-12-21T07:46:05.367Z",
  "hours": 80,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Deutsches Finanzamt pfändet wegen französischer Erbschaftsteuer: Vollstreckung aussetzen lassen und die Forderung in Frankreich anfechten - Hassan KOHEN",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQV93eUIzc3dxREZ5Z25uTy0yY011VWlUMFIxQnVuRDViVnBKNmpkN2NKdHoxZWxyaGZQZlZyV0N5eG93aldmbzY5Z3JPS0JmYVNNNk52VGlpQ3VWclNyNjMxc3pkYlR0bGp3ZjlLY0J4alJWT3Y3MGJFUDN5OFFHa3FfT1EyTmU1V0M5Z0hNQkhpdU1fQ0pmRkYya0hXRnFRcWhPQ2l4QS1fTGVzbHpB?oc=5",
-     "date": "2026-12-20T14:20:00.000Z",
-     "text": "Deutsches Finanzamt pfändet wegen französischer Erbschaftsteuer: Vollstreckung aussetzen lassen und die Forderung in Frankreich anfechten Hassan KOHEN",
-     "via": "Hassan KOHEN"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -42,18 +35,18 @@
      "via": "Merkur.de"
     },
     {
-     "title": "Grundsteuer in Lorsch 2027 stabil, Senkung möglich - Bergsträsser Anzeiger",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT08zYVJPQTBDVXVrSFV1UER2LU5fdlFjb2RMSGsySHUwTDVTd3BHNXpUTG94NnVWcEpXRERHeEx4aDRNakk3Tm4takUyYTFZMzdRdERicldfX3ktV0VpNDdpSkpFb1dpLWtDTFprTVBLdjNSYzBPYTM4RThIM0IzMnZJWmRwbDJnSktGVmRPdm96TTJkQUxIbGxmYWpPb0k2SzhzUUJ5eFppTlZZcVpaMU8zZFZYeWpIbkVjTXhWTTNxZ18zekF1bC1B?oc=5",
-     "date": "2026-12-20T14:00:00.000Z",
-     "text": "Grundsteuer in Lorsch 2027 stabil, Senkung möglich Bergsträsser Anzeiger",
-     "via": "Bergsträsser Anzeiger"
-    },
-    {
      "title": "Grundsteuerbescheide werden im Januar verschickt: Das kostet die höhere Grundsteuer B die Dormagener ab 2027 - RP Online",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGpPRU15ZXB6bzh0cTJ3Z3pWX3hsV0xCN3E4WkVzdHgxSGM5YVA4bUhCV1U0NUNXTFcxSWlaLXVoZmFwcENqZzd0YVEtVVpQZVEySWpTNlYwLThEc3owSXZxY2p6REttTThJZmdzTnBfOXloZzZnUHZCQVFBalVOenhWY3doTk9FOGhOVWV1SGMyS1hodzZ1TUZELXNrSUFfZWNUdnJPdG00NFlRT2pzYi1VUF9taEY1REhZWkEyNG8?oc=5",
      "date": "2026-12-18T14:30:00.000Z",
      "text": "Grundsteuerbescheide werden im Januar verschickt: Das kostet die höhere Grundsteuer B die Dormagener ab 2027 RP Online",
      "via": "RP Online"
+    },
+    {
+     "title": "Grundsteuer in Lorsch 2027 stabil, Senkung möglich - Bergsträsser Anzeiger",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT08zYVJPQTBDVXVrSFV1UER2LU5fdlFjb2RMSGsySHUwTDVTd3BHNXpUTG94NnVWcEpXRERHeEx4aDRNakk3Tm4takUyYTFZMzdRdERicldfX3ktV0VpNDdpSkpFb1dpLWtDTFprTVBLdjNSYzBPYTM4RThIM0IzMnZJWmRwbDJnSktGVmRPdm96TTJkQUxIbGxmYWpPb0k2SzhzUUJ5eFppTlZZcVpaMU8zZFZYeWpIbkVjTXhWTTNxZ18zekF1bC1B?oc=5",
+     "date": "2026-12-20T14:00:00.000Z",
+     "text": "Grundsteuer in Lorsch 2027 stabil, Senkung möglich Bergsträsser Anzeiger",
+     "via": "Bergsträsser Anzeiger"
     },
     {
      "title": "Legden erwartet Millionenüberschuss: Verwaltung empfiehlt trotzdem höhere Grundsteuer - Münsterland Zeitung",
@@ -138,13 +131,6 @@
      "date": "2026-12-19T05:20:00.000Z",
      "text": "Grundsteuer in Zierenberg steigt um rund 40 Prozent – Stadtparlament stimmt zu HNA",
      "via": "HNA"
-    },
-    {
-     "title": "Grundsteuer & Radwegenetz: WAZ-Leser fordern Stadt zum Handeln auf - WAZ",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHZiMC1Xc2FoNXhzRnZpU2daRE9mYURCTEdlTFhETEtsMGpwc3RJM1RWR0FhaUVVYkZPNlEtODNyQjFiUWhTbzFfOElZQUlXLURiMjhEX2VQdGJMSy1oMlFMSXhhQ01VeWtzOXRfVS1VN29RaWpyeHR0UkRJekdNTGpWbFFzMW9uWjlyQXc3ZjFrRjlLU29VWGYzZU11NlhBV0hkd3lRWmktR25tTXpRMDRVOFYybkhRbEtpd3Zpbw?oc=5",
-     "date": "2026-12-18T06:00:00.000Z",
-     "text": "Grundsteuer & Radwegenetz: WAZ-Leser fordern Stadt zum Handeln auf WAZ",
-     "via": "WAZ"
     },
     {
      "title": "Haushaltsplan 2027 beschlossen: Hoffnung auf sinkende Grundsteuer in Bensheim - Bergsträsser Anzeiger",
@@ -269,6 +255,24 @@
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "„Zeit“-Journalistin filmt heimlich Sterilisation von Influencerin",
+     "url": "https://nius.de/medien/zeit-filmt-sterilisation-influencerin-heimlich",
+     "date": "2026-12-21T07:31:15.000Z",
+     "text": "Eine „Zeit“-Journalistin filmte Influencerin Cora Marleen ohne deren Einwilligung während ihrer Sterilisation mit einer Kamerabrille."
+    },
+    {
+     "title": "AfD-Landesregierung entsendet Staatskanzleichef Laurens Nothdurft in den MDR-Rundfunkrat",
+     "url": "https://nius.de/news/afd-staatskanzleichef-nothdurft-mdr-rundfunkrat",
+     "date": "2026-12-21T06:44:03.000Z",
+     "text": "Sachsen-Anhalts AfD-Landesregierung entsendet Staatskanzleichef Laurens Nothdurft in den MDR-Rundfunkrat."
+    },
+    {
+     "title": "Streit um AfD-Verbot: Hessens Ministerpräsident Rhein stellt sich hinter Dobrindt",
+     "url": "https://nius.de/politik/streit-um-afd-verbot-hessens-ministerpraesident-rhein-stellt-sich-hinter-dobrindt",
+     "date": "2026-12-21T06:25:41.000Z",
+     "text": "Hessens Ministerpräsident Boris Rhein unterstützt Dobrindts Richtermodell im Streit um ein mögliches AfD-Verbotsverfahren."
+    },
     {
      "title": "Das Mädchen, das nicht Nein sagte",
      "url": "https://nius.de/kriminalitaet/das-maedchen-das-nicht-nein-sagte",
@@ -430,24 +434,6 @@
      "url": "https://nius.de/kommentar/steinmeier-was-wichtig-bleibt-buchkritik",
      "date": "2026-12-19T05:54:15.000Z",
      "text": "Gibt es wirklich Menschen, die sich zu Weihnachten das neueste Buch von Frank-Walter Steinmeier unter den Tannenbaum legen? Der Staatspräsident scheint es zu glauben, der Suhrkamp-Verlag zu hoffen. Dort nämlich erschien pünktlich zum Fest ein rund 350 Seiten starkes Taschenbuch mit dem Titel „Was wichtig bleibt“. Es enthält „wichtige Reden aus rund zehn Jahren“. Als deren Autor wird Frank-Walter Steinmeier genannt."
-    },
-    {
-     "title": "Til Schweiger rechnet ab: „Die Medien waren wie von magischer Hand gleichgeschaltet“",
-     "url": "https://nius.de/medien/til-schweiger-ungescriptet-medien-gleichgeschaltet",
-     "date": "2026-12-19T05:43:58.000Z",
-     "text": "Er hat sein eigenes Canceln überlebt und kommt ungebrochen und mit Wumms zurück: 3 Stunden und 33 Minuten spricht Kinostar Til Schweiger im Podcast „Ungeskriptet“ von Ben Berndt über den Neid der Deutschen, „sogenannte Leitmedien“, langweilige Hollywood-Partys, sein Engagement für Soldaten, die Corona-Impfung und gleichgeschaltete Medien."
-    },
-    {
-     "title": "Lesen Sie noch oder posen Sie nur?",
-     "url": "https://nius.de/kommentar/lesen-sie-noch-oder-posen-sie-nur",
-     "date": "2026-12-19T05:00:03.000Z",
-     "text": "Man sieht Buchleser in Cafés und U-Bahnen (gab’s schon immer), aber auch auf Dating-Apps und Instagram-Fotos oder in TikTok-Videos. Die Message: Schaut her, ich lese Bücher, ich bin gebildet. Ist die Welt der Bücher mehr Schein als Sein geworden?"
-    },
-    {
-     "title": "Dobrindt lehnt Arbeitsgruppe zum AfD-Verbot ab – Vorstoß der Bundesländer steht vor dem Aus",
-     "url": "https://nius.de/politik/dobrindt-arbeitsgruppe-afd-verbot",
-     "date": "2026-12-18T17:31:22.000Z",
-     "text": "Die Bundesregierung will die vom Bundesrat geforderte Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens offenbar nicht einrichten."
     }
    ]
   }
