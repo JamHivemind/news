@@ -1,54 +1,26 @@
 {
- "fetched": "2026-12-21T17:04:01.365Z",
+ "fetched": "2026-12-21T18:58:26.485Z",
  "hours": 80,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": true,
-   "items": [
-    {
-     "title": "#Brandneu - 5 neue Startups: Flottenfuchs, Gratify, nordnung.ai, Adjuvanto, Zymbiox",
-     "url": "https://www.deutsche-startups.de/2026/12/21/5-neue-startups-flottenfuchs-gratify-nordnung-ai-adjuvanto-zymbiox/",
-     "date": "2026-12-21T12:55:00.000Z",
-     "text": "Es ist wieder soweit – neue Startups stehen in den Startlöchern! Hier sind einige spannende junge Unternehmen, die man kennen sollte. Heute werfen wir einen Blick auf diese Neugründungen: Flottenfuchs, Gratify, nordnung.ai, Adjuvanto und Zymbiox."
-    },
-    {
-     "title": "#Gastbeitrag - Warum nicht jede Gründerin dauerhaft auf Social Media sichtbar sein muss",
-     "url": "https://www.deutsche-startups.de/2026/12/21/warum-nicht-jede-gruenderin-dauerhaft-auf-social-media-sichtbar-sein-muss/",
-     "date": "2026-12-21T10:55:00.000Z",
-     "text": "Viele Gründerinnen und Gründer investieren viel Zeit in Social Media und vernachlässigen dabei ihre eigentliche Positionierung. Warum eine gute Website oft der nachhaltigere Sichtbarkeitshebel ist, zeigt dieser Gastbeitrag von Lea Rosenboom."
-    },
-    {
-     "title": "#StartupTicker - +++ Merlin +++ Logistik +++ Forto +++ InstaFreight +++ assemblean +++ Gigs +++ Masterplan +++ enmacc +++",
-     "url": "https://www.deutsche-startups.de/2026/12/21/merlin-logistik-forto-instafreight-assemblean-gigs-masterplan-enmacc/",
-     "date": "2026-12-21T06:55:00.000Z",
-     "text": "+++ #StartupTicker +++ Startup der Woche: Merlin +++ Forto, InstaFreight und Co.: Die geplatzten Logistik-Träume +++ assemblean: Eine Erfolgsgeschichte aus Paderborn +++ Gigs knackt die Marke von 100 Mio ARR +++ Masterplan: Vom ersten Mitarbeiter zum CEO +++ enmacc erhält 75 Mio +++"
-    },
-    {
-     "title": "#Wochenrückblick - +++ Forto +++ Auterion +++ The Quality Group +++ Beo Energy +++ Cloover +++ simpleclub +++",
-     "url": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/",
-     "date": "2026-12-19T09:00:00.000Z",
-     "text": "+++ Wochenrückblick +++ Forto schlittert in die Insolvenz +++ Auterion steigt zum Unicorn auf +++ The Quality Group stemmt Milliardenübernahme +++ Beo Energy sammelt 44 Millionen Euro ein +++ Cloover peilt die Umsatzmilliarde an +++ simpleclub bekommt neuen Mehrheitseigner +++"
-    },
-    {
-     "title": "#Interview - Fittaste – zwei Köpfe, eine Million Euro Monatsumsatz",
-     "url": "https://www.deutsche-startups.de/2026/12/18/fittaste-zwei-koepfe-eine-million-euro-monatsumsatz/",
-     "date": "2026-12-18T12:55:00.000Z",
-     "text": "Erst \"Die Höhle der Löwen\", dann die Insolvenz und schließlich ein bemerkenswertes Comeback: Das Food-Startup Fittaste erwirtschaftet inzwischen mehr als eine Million Euro Umsatz im Monat. Gründer Konstantin Ladwein setzt dabei insbesondere auf Menschen über 65."
-    },
-    {
-     "title": "#Gastbeitrag - Die Rechnung, die du zahlst, bevor du bezahlt wirst",
-     "url": "https://www.deutsche-startups.de/2026/12/18/die-rechnung-die-du-zahlst-bevor-du-bezahlt-wirst/",
-     "date": "2026-12-18T10:55:00.000Z",
-     "text": "Die Umsatzsteuer auf eine Rechnung wird fällig, sobald sie geschrieben ist. Das Geld dafür kommt im Schnitt 40 Tage später. Diese Lücke fällt im ersten Jahr kaum auf und wächst mit jedem Euro Umsatz. Ein Gastbeitrag von Steffen Thomas."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 520",
+   "items": []
   },
   {
    "name": "deutsche-startups.de (Google News)",
    "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Szene – Nachrichten aus der Startup-Szene und Politik im Ressort Szene - Seite 1712 - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMnlUN1FKUHVNX0FOM0JxVHFTTkc4cEVjcGp0eXFacy1LWld3Nkl1SmEyWGR4RXlUc3c1THRYSzJWRUpaNlhqWFRWR1p6UUtaTFJ0SEpQNEt3N0dTVGVBa1NJM3BnOTdo?oc=5",
+     "date": "2026-12-21T18:46:57.000Z",
+     "text": "Szene – Nachrichten aus der Startup-Szene und Politik im Ressort Szene - Seite 1712 deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    }
+   ]
   },
   {
    "name": "Gründerszene",
@@ -194,6 +166,20 @@
    "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
    "ok": true,
    "items": [
+    {
+     "title": "Energie: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2prcm56SVhVMHlJbFM2b1BxUm00SEk1ejJMM0VwbThMQ3VfWXdCSV9mV2h5dEtYMmhTZVNEMXJZX0Vtc0pzeVBQUVVrU2I2ZlZWc285MEhvWHRjdld5RWhMaW5pLTlMdVhxOW9adDNpbjRlS3ZybTVSd3JTVExLc1RrTlhpdmpUaVNDWUJwaDhZaHE5UXRNX1FjOHBvY3U2c2t2V2Z4aUw4NUtRa2I5enlxVnpDd0xzZGV2SXZkNjdUWnRZLXpHandTdGQzN3pKY2tacUNRd19MVjZjWU05bGxaZmE2Y3Z3S0pj?oc=5",
+     "date": "2026-12-18T08:00:00.000Z",
+     "text": "Energie: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Trotz Budni-Kooperation: Bei Hamburger Start-up gehen die Lichter aus - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelJJblpzbDJyMUE4eFdhM1ByREo5bzktRWM0QTh0X0R4WU91ZUoyYlV3STZtcWkxUWdIaHpvbGNVbzltMkFheVdFZy1vaU8wcG94MGs3MTVLbEtyUHdDb19ac1NGVlhORnVCcjVFaFROcEhfOGt1VlpqT04zRFo5RXV3NHF5b2tGMnBSYUl4cXBfUHpMVlVaYW01S2p0MTFYY2VjelZuYmd0dkxmbE9ISXBhcDBWbEM0N3Q1M1dneGVQazVIak5wWmM0MmM2QmFuTVVZemNOVk1FQQ?oc=5",
+     "date": "2026-12-16T13:00:00.000Z",
+     "text": "Trotz Budni-Kooperation: Bei Hamburger Start-up gehen die Lichter aus Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
+    },
     {
      "title": "Wir verlosen 2x1 Gutschein für je einen digitalen Jahres-Zugang bei \"Dear Noah\" - Hamburg Magazin",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUo2MFVuUUx0VVZ1dFVkZWszaDlfV1JXd21Gb240VUR2Y2tkeWpSYUdTRzNwNjdDb094SUlQcmlIRDBwcGdDelNDZTl5eUFoUHcyR3RIaWcya1FnSGJZZkVoZnd4T2tacGdVRE92QmZZdUFpNVBwcHF5T1IxT1hYYjRyc0FjbFdxWk9sWnhjbmxRcks2X3c?oc=5",
