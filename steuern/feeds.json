@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:23:46.790Z",
+ "fetched": "2026-12-21T05:25:57.439Z",
  "hours": 80,
  "sources": [
   {
@@ -201,7 +201,8 @@
   },
   {
    "name": "Google News: BFH und BVerfG",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
