@@ -1,265 +1,263 @@
 {
-  "date": "2026-12-20",
-  "intro": "Der Verdacht, dass Russland hinter der tödlichen Explosion in Serbien steckt, verschärft die Sorge um Sabotage in Europa. In Israel protestieren Anhänger von Ex-Premier Netanjahu zum zweiten Wochenende gegen die neue Regierung, und im Schwarzen Meer wurden wieder Frachter getroffen.",
+  "date": "2026-12-21",
+  "intro": "Im Nahen Osten spitzt sich die Lage zu: Iran greift in der Straße von Hormus so viele Schiffe an wie nie seit Kriegsbeginn, und in Beirut protestieren Zehntausende Anhänger der Hisbollah gegen die Regierung. Die Ukraine legt mit einem neuen Großangriff die Krimbrücke lahm, in den USA zerlegt sich die Republikanische Partei weiter.",
   "regionen": {
-    "Europa": "In Serbien stehen russische Geheimdienste im Verdacht, hinter der Explosion einer Sprengstofffabrik zu stecken. Rumänien macht Russland für Drohnenangriffe auf drei Frachter verantwortlich, und in Frankreich demonstrierten erneut zehntausende Menschen gegen hohe Preise.",
-    "Nahost": "In Tel Aviv kam es beim zweiten Protestwochenende gegen die Regierung Eisenkot erneut zu Gewalt. Die Huthis melden Angriffe auf Kraftwerke in Saudi-Arabien, und acht Staaten beraten in Berlin über den Iran-Krieg.",
-    "Asien": "US-Präsident Trump droht Südkorea mit einem Abzug der US-Truppen, wenn Seoul beim Handel und bei den Militärkosten nicht nachgibt. Bei einem Erdbeben in der Türkei waren laut GDACS rund 50.000 Menschen von starken Erschütterungen betroffen.",
-    "Amerika": "Die USA beraten offenbar über einen möglichen Einsatz auf Kuba, Havanna verstärkt seine Verteidigung. In Washington wächst nach dem überstimmten Veto der Druck in der Epstein-Affäre; in Peru starben bei einem Erdrutsch mindestens 19 Menschen."
+    "Europa": "Die Ukraine greift die Krimbrücke erneut massiv an. Nach der Explosion in Serbien verstärkt Polen den Schutz seiner TNT-Fabrik, und in Griechenland gibt es eine neue Wende im Abhörskandal.",
+    "Nahost": "Iran trifft Schiffe in der Straße von Hormus und steht selbst wegen Gasmangels still. In Beirut demonstrieren Zehntausende für die Hisbollah, und in Israel warnt der Polizeiminister vor einem Bürgerkrieg.",
+    "Asien": "In einer indischen Kohlemine bereiten sich Familien nach 42 Toten auf das Schlimmste vor. In Afghanistan kehren laut FAZ täglich rund 4.400 Menschen unfreiwillig zurück.",
+    "Amerika": "Präsident Trump greift in einem Beitrag auf Truth Social Parteikollegen an, und der Senat blockiert den 1,15 Billionen Dollar schweren Verteidigungshaushalt.",
+    "Afrika": "Ein Ebola-Ausbruch nähert sich im Kongo einer Millionenstadt, im Südsudan droht noch im Dezember eine Hungersnot, und die UN-Blauhelme sollen nach Süd-Kivu zurückkehren."
   },
   "top": [
     {
-      "title": "Explosion in Serbien: US-Dienste verdächtigen Russland",
-      "text": "Bei der Explosion einer Sprengstofffabrik in Serbien starben 16 Menschen, über 1.700 wurden verletzt. Laut „New York Times“ halten US-Geheimdienste einen von Moskau gesteuerten Sabotageakt für wahrscheinlich. Serbien schließt bisher keine Ursache aus und bittet um internationale Hilfe bei den Ermittlungen. Bestätigt ist die Täterschaft nicht. Sollte sich der Verdacht erhärten, wäre das laut NZZ eine neue Eskalationsstufe im Ukraine-Krieg.",
-      "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
+      "title": "Iran greift so viele Schiffe an wie nie zuvor",
+      "text": "Iran attackiert in der Straße von Hormus so viele Schiffe wie noch nie seit Kriegsbeginn, berichtet die NZZ. Gleichzeitig fehlt dem Land selbst Energie: Wegen Gasmangels schließen Schulen und Universitäten, am Dienstag stehen auch die Behörden still. Fox News meldet zudem ein Video, das Minenlegen zeigen soll, und dass die US-Marine 122 Hilfsschiffe durch ihre Blockade gelassen habe.",
+      "url": "https://www.nzz.ch/international/iran-die-energie-wird-knapp-und-das-regime-greift-heftiger-an-ld.10096471",
       "source": "NZZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Serbien",
-        "lat": 44.02,
-        "lon": 21.01
-      },
-      "hamburg": "Verdächtigte Sabotage durch Russland in Europa verschärft die Debatte über Sicherheit auch in Deutschland.",
-      "stimmen": [
-        {
-          "source": "Süddeutsche Zeitung",
-          "richtung": "links",
-          "url": "https://www.sueddeutsche.de/politik/explosion-serbien-russland-us-geheimdienste-waffenfabrik-li.3598974"
-        },
-        {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/article6b26dcb9b95cbfb855acc79e/serbien-us-geheimdienste-vermuten-laut-nyt-russischen-geheimdienst-hinter-explosion.html"
-        }
-      ]
-    },
-    {
-      "title": "Netanjahu ruft zum Sturz der neuen Regierung auf",
-      "text": "Zum zweiten Wochenende in Folge protestierten in Tel Aviv Anhänger des abgewählten Ex-Premiers Benjamin Netanjahu gegen die Regierung von Gadi Eisenkot. Sie blockierten eine Straße, es kam zu Zusammenstößen mit der Polizei; die Beamten setzten laut Fox News Wasserwerfer und Tränengas ein. Netanjahu selbst ruft laut Reuters zum Sturz der Regierung auf.",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "source": "Reuters",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Tel Aviv",
-        "lat": 32.09,
-        "lon": 34.78
-      },
-      "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss"
-        },
-        {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
-        },
-        {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
-        }
-      ]
-    },
-    {
-      "title": "Drei Frachter im Schwarzen Meer von Drohnen getroffen",
-      "text": "Vor der Küste Rumäniens sind drei Handelsschiffe von Drohnen getroffen worden. Ein Kapitän wird vermisst. Bukarest macht Russland verantwortlich und spricht von einer „unverantwortlichen Eskalation“. Rumäniens Präsident sieht darin Teil eines größeren Angriffs auf Europa. Russland wirft der Ukraine seinerseits eine Eskalation im Schwarzen Meer vor.",
-      "url": "https://www.welt.de/politik/ausland/article6b25fe8d8046f03a1d38d064/schwarzes-meer-unverantwortliche-eskalation-rumaenien-wirft-russland-drohnenattacke-auf-handelsschiffe-vor.html",
-      "source": "WELT",
       "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Schwarzes Meer vor Rumänien",
-        "lat": 44.17,
-        "lon": 28.64
-      },
-      "hamburg": "Der Hamburger Hafen lebt vom Seehandel; unsichere Seewege können Lieferketten stören.",
-      "stimmen": [
-        {
-          "source": "Süddeutsche Zeitung",
-          "richtung": "links",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-rumaenien-li.3597521"
-        },
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
-        }
-      ]
-    }
-  ],
-  "entries": [
-    {
-      "title": "Frankreich: 70.000 Polizisten, Hunderte Festnahmen bei Preisprotesten",
-      "summary": "73.000 Menschen demonstrierten gegen hohe Preise und soziale Ungleichheit, deutlich weniger als im Oktober. Nach Angaben des Innenministers gab es fast 700 Festnahmen.",
-      "url": "https://www.spiegel.de/ausland/frankreich-70-000-polizisten-im-einsatz-gegen-73-000-demonstranten-a-7fadba38-6a0f-4f7b-bdf0-2717bf899da6#ref=rss",
-      "source": "Spiegel",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Paris",
-        "lat": 48.86,
-        "lon": 2.35
-      }
-    },
-    {
-      "title": "USA beraten offenbar über Einsatz auf Kuba",
-      "summary": "Der Stabschef von Verteidigungsminister Hegseth soll laut Bericht Generäle zu einem Planungstreffen für eine mögliche Intervention versammelt haben. Havanna verstärkt seine Verteidigung.",
-      "url": "https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Havanna",
-        "lat": 23.11,
-        "lon": -82.37
-      }
-    },
-    {
-      "title": "Trump droht Südkorea mit Truppenabzug",
-      "summary": "Der US-Präsident kritisiert bei einem Treffen das Handelsdefizit und die Kosten der US-Militärpräsenz in Südkorea.",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-epstein-suedkorea-li.3593852",
-      "source": "Süddeutsche Zeitung",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Seoul",
-        "lat": 37.57,
-        "lon": 126.98
-      }
-    },
-    {
-      "title": "UN suchen Übergangschefin für Guterres-Nachfolge",
-      "summary": "Nach Monaten ohne Einigung im Sicherheitsrat soll erstmals eine Übergangschefin übernehmen. Eine Verwaltungsexpertin aus Guyana gilt als mögliche Lösung.",
-      "url": "https://www.berliner-zeitung.de/article/grossmaechte-blockieren-sich-un-ohne-fuehrung-10718692",
-      "source": "Berliner Zeitung",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "New York",
-        "lat": 40.71,
-        "lon": -74.01
-      }
-    },
-    {
-      "title": "Epstein-Akten: Oklahoma verklagt Justizministerium",
-      "summary": "Nach dem überstimmten Veto von Präsident Trump gegen das Epstein-Gesetz wächst der juristische Druck. Der republikanische Bundesstaat Oklahoma verlangt per Klage die Herausgabe weiterer Dokumente.",
-      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-      "source": "tagesschau",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Washington",
-        "lat": 38.91,
-        "lon": -77.04
-      }
-    },
-    {
-      "title": "Selenskyj sieht in Feuerpause eine Chance",
-      "summary": "Die über Weihnachten und den Jahreswechsel vereinbarten Feuerpausen könnten ein Weg zu einem dauerhaften Waffenstillstand sein, sagt der ukrainische Präsident. Voraussetzung sei, dass Russland ebenfalls bereit ist.",
-      "url": "https://www.welt.de/politik/ausland/video6b261f5827544939c2f0f200/ukraine-krieg-selenskyj-sieht-feuerpause-als-chance-fuer-einen-waffenstillstand.html",
-      "source": "WELT",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Kiew",
-        "lat": 50.45,
-        "lon": 30.52
-      }
-    },
-    {
-      "title": "Huthis melden Angriffe auf Kraftwerke in Saudi-Arabien",
-      "summary": "Die jemenitische Miliz erklärt, in der Region Jazan Kraftwerke getroffen zu haben. Das ist die Aussage der Huthis, unabhängig bestätigt ist sie hier nicht.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-      "source": "Reuters",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Jazan",
-        "lat": 16.89,
-        "lon": 42.55
-      }
-    },
-    {
-      "title": "Acht Staaten beraten in Berlin über den Iran-Krieg",
-      "summary": "Es geht um sichere Handelswege. Ein Nahostexperte sagt, der Krieg sei „nicht unser Krieg, aber definitiv unser Problem“. Die Regionalstaaten hätten mehr Einfluss als Europa.",
-      "url": "https://www.welt.de/politik/ausland/video6b2530f54a81c74d0900995d/aussenministertreffen-es-wurde-deutlich-gemacht-weiterhin-nicht-unser-krieg-aber-definitiv-unser-problem.html",
-      "source": "WELT",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      },
-      "hamburg": "Sichere Handelswege sind für den Hafen Hamburg und für die Energiepreise wichtig."
-    },
-    {
-      "title": "Unbewaffnete Seeleute fahren durch die Straße von Hormus",
-      "summary": "Der Telegraph beschreibt, wie Handelsschiffe ohne Schutz durch die Meerenge fahren, während Kriegsschiffe in Bereitschaft stehen. Im frei lesbaren Teil gibt es nur die Überschrift.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWDR5bWowSWxhcmlZLTJEU3Z1MkpKNEF1eG50V1V5V1hWM2tDbGYyeFZ2X0xEWVZxUXFMOTZZeFF6OFVQSXBURFFhRkt2XzdYRkl3aWJaeXVJOFU0aDRuczZvdWloeDRLZkZNNERmOXJJZW4tYTFBZ3ZfbWZGelNRRmpJN2JoV01SMGdZcUFpQkt5ZV85N3c2UFZIY3A?oc=5",
-      "source": "The Telegraph",
-      "category": "Hafen & Schifffahrt",
       "art": "konflikt",
       "ort": {
         "name": "Straße von Hormus",
         "lat": 26.57,
         "lon": 56.25
       },
-      "hamburg": "Durch die Meerenge laufen viele Öltransporte; Störungen können sich auf Preise an der Zapfsäule auswirken."
+      "hamburg": "Die Meerenge ist ein wichtiger Seeweg für Öl und Gas. Weitere Angriffe auf Tanker können Sprit- und Gaspreise in Deutschland nach oben treiben und Lieferketten für den Hamburger Hafen unsicherer machen.",
+      "stimmen": [
+        {
+          "source": "Spiegel",
+          "richtung": "links",
+          "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a#ref=rss"
+        },
+        {
+          "source": "Fox News",
+          "richtung": "rechts",
+          "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
+        }
+      ]
     },
     {
-      "title": "Orangenes Erdbeben in der Türkei, Stärke 5,8",
-      "summary": "Das Beben in nur 10 Kilometern Tiefe erschütterte laut GDACS rund 50.000 Menschen stark. Zu Schäden gibt es in dieser Warnung keine Angaben.",
-      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-      "source": "GDACS",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
+      "title": "Zehntausende Hisbollah-Anhänger protestieren in Beirut",
+      "text": "Anhänger der Hisbollah-Miliz sind zu Zehntausenden gegen die libanesische Regierung auf die Straße gegangen. Laut BBC ist es die schwerste Konfrontation zwischen der Miliz und dem Staat seit fast 20 Jahren. Nach der Kundgebung fielen Schüsse, mindestens ein Mensch starb. Hisbollah-Chef verlangt laut Fox News, dass der US-Gesandte das Land verlässt.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
       "ort": {
-        "name": "Türkei",
-        "lat": 38.96,
-        "lon": 35.24
+        "name": "Beirut, Libanon",
+        "lat": 33.89,
+        "lon": 35.5
+      },
+      "stimmen": [
+        {
+          "source": "Spiegel",
+          "richtung": "links",
+          "url": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss"
+        },
+        {
+          "source": "FAZ",
+          "richtung": "rechts",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-libanon-meldet-einen-toten-bei-hizbullah-protesten-faz-200583539.html"
+        },
+        {
+          "source": "tagesschau",
+          "richtung": "mitte",
+          "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+        }
+      ]
+    },
+    {
+      "title": "Neuer Großangriff auf die Krimbrücke",
+      "text": "Die Ukraine hat die Krimbrücke erneut mit Drohnen und Raketen angegriffen, laut WELT mit mehr als 200. Nach Angaben aus Kiew ist der Verkehr völlig lahmgelegt, der Zugverkehr ist ausgesetzt, Experten prüfen die Schäden. Die Straßenverbindung ist schon seit November unbefahrbar. Der Angriff fällt kurz vor eine von den USA vermittelte Waffenruhe über die Feiertage.",
+      "url": "https://www.welt.de/politik/ausland/article6b2783bc8046f03a1d38e1f4/ukraine-greift-krim-bruecke-mit-ueber-200-drohnen-und-raketen-an-verkehr-vollstaendig-lahmgelegt.html",
+      "source": "WELT",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Krimbrücke, Kertsch",
+        "lat": 45.31,
+        "lon": 36.51
+      },
+      "stimmen": [
+        {
+          "source": "BBC",
+          "richtung": "mitte",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Spiegel",
+          "richtung": "links",
+          "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss"
+        },
+        {
+          "source": "Reuters",
+          "richtung": "mitte",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "title": "Trump wünscht Gegner auf den „Trump-Friedhof“",
+      "summary": "Der US-Präsident rechnet auf Truth Social mit einer langen Liste von Parteikollegen ab. Spiegel schreibt, die Risse bei den Republikanern würden tiefer. Der Ärger geht auf einen Vorgang zurück, der Jahre zurückliegt.",
+      "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8#ref=rss",
+      "source": "Spiegel",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Washington",
+        "lat": 38.9,
+        "lon": -77.04
       }
     },
     {
-      "title": "Peru: Erdrutsch begräbt Häuser, mindestens 19 Tote",
-      "summary": "Nach schweren Regenfällen löste sich ein Hang. Unter den Toten sind viele Kinder, Rettungskräfte suchen weiter nach Verschütteten.",
-      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+      "title": "US-Senat blockiert den Verteidigungshaushalt",
+      "summary": "Der Präsident wollte 1,15 Billionen Dollar für das Militär. Im Kongress fand das Gesetz keine Mehrheit, auch weil eigene Abgeordnete nicht mitzogen.",
+      "url": "https://taz.de/US-Senat-blockiert/!6240056/",
+      "source": "taz",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Washington",
+        "lat": 38.9,
+        "lon": -77.04
+      }
+    },
+    {
+      "title": "Israels Polizeiminister warnt vor Bürgerkrieg",
+      "summary": "Die Proteste gegen die Regierung von Gadi Eisenkot eskalieren erneut. Viele nehmen Oppositionsführer Netanjahu seine Aufrufe zum Gewaltverzicht laut FAZ nicht ab.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/israels-polizeiminister-will-eine-netanjahu-intifada-verhindern-accg-201792647.html",
+      "source": "FAZ",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Tel Aviv",
+        "lat": 32.09,
+        "lon": 34.78
+      }
+    },
+    {
+      "title": "Houthis treffen saudische Gasfirma mit Drohne",
+      "summary": "Die jemenitischen Huthi-Rebellen haben laut Reuters ein saudisches Gasunternehmen mit einer Drohne getroffen. Näheres nennt die Überschrift nicht.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "source": "Reuters",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Saudi-Arabien",
+        "lat": 24.71,
+        "lon": 46.68
+      },
+      "hamburg": "Angriffe auf Energieanlagen am Golf können die Gaspreise und damit auch die Kosten für Verbraucher in Deutschland beeinflussen."
+    },
+    {
+      "title": "Polen schützt seine TNT-Fabrik",
+      "summary": "Die Fabrik Nitro-Chem in Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Nach der Explosion in Serbien hat Polen den Schutz der Anlage verstärkt.",
+      "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
       "source": "tagesschau",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
+      "category": "Europa",
+      "art": "konflikt",
       "ort": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.02
+        "name": "Bydgoszcz, Polen",
+        "lat": 53.12,
+        "lon": 18.01
       }
     },
     {
-      "title": "Lampedusa: Sieben Kinder unter den Toten bei Bootsunglück",
-      "summary": "Am Welttag der Migranten sind vor der Insel zahlreiche Flüchtende gestorben, vor allem Frauen und Minderjährige.",
-      "url": "https://www.spiegel.de/ausland/lampedusa-mindestens-17-tote-bei-bootsunglueck-im-mittelmeer-a-d8ad1e55-0dc9-4895-93c3-10fc94a293cb#ref=rss",
+      "title": "Deutschland will Tanker der russischen Schattenflotte entern",
+      "summary": "Die Bundesregierung will notfalls Öltanker beschlagnahmen, mit denen Russland die Sanktionen umgeht. Das könnte den Kreml zwingen, mehr Militär zum Schutz seines Ölgeschäfts einzusetzen.",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101584270/russlands-schattenflotte-jetzt-will-deutschland-putins-tanker-entern.html",
+      "source": "t-online",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "hamburg": "Der Plan kommt von der Bundesregierung, betrifft also direkt Deutschlands Rolle bei der Umsetzung der Sanktionen."
+    },
+    {
+      "title": "Griechenland: Neue Wende im Abhörskandal",
+      "summary": "Politiker, Journalisten und Militärs wurden mit der Spähsoftware Predator abgehört. Die Regierung bestritt stets eine staatliche Beteiligung. Nun gibt es laut tagesschau eine brisante Wende.",
+      "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+      "source": "tagesschau",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Athen",
+        "lat": 37.98,
+        "lon": 23.73
+      }
+    },
+    {
+      "title": "Italien will Migranten in Rückkehr-Zentren nach Ruanda schicken",
+      "summary": "Laut Telegraph plant Italien, Migranten in Rückkehr-Zentren in Ruanda abzuschieben, die Großbritannien mitfinanziert.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHA4cTdabk81aU9HaDE3c05VeGQ2Zzlkb1d6UUxEVGdzWk1DUDJ0aU41ckFWQ25lNEJsS2hoTmJldC03NlJvV2QxUkVHRUs1OFJhRUtoeS15ZnZkbktSdXJ4OC1jTlZzZ19NQW5mU2xhQTJ0TkI1S3pxWTVTY29LOHZUcVUzYXRqS2hPRGl2OXJKZC15VEhzcXFHQlpvZGNqOFVCdWRMT1VlMVE?oc=5",
+      "source": "The Telegraph",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Kigali, Ruanda",
+        "lat": -1.95,
+        "lon": 30.06
+      }
+    },
+    {
+      "title": "Ebola nähert sich Millionenstadt im Kongo",
+      "summary": "Laut t-online sind bereits fast 7.000 Menschen gestorben. Nun erreicht das Virus einen Hafen am Kongo-Fluss. Experten warnen vor Folgen für die ganze Welt.",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101586154/experten-warnen-ebola-ausbruch-naehert-sich-millionen-stadt-in-kongo.html",
+      "source": "t-online",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
+      "ort": {
+        "name": "DR Kongo",
+        "lat": -4.44,
+        "lon": 15.27
+      }
+    },
+    {
+      "title": "Südsudan: Hungersnot droht noch im Dezember",
+      "summary": "Teilen des Südsudans droht laut SZ noch in diesem Monat eine Hungersnot.",
+      "url": "https://www.sueddeutsche.de/politik/ostafrika-teilen-des-suedsudans-droht-noch-im-dezember-hungersnot-li.3599239",
+      "source": "Süddeutsche Zeitung",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
+      "ort": {
+        "name": "Südsudan",
+        "lat": 4.85,
+        "lon": 31.58
+      }
+    },
+    {
+      "title": "UN-Blauhelme sollen in den Ostkongo zurückkehren",
+      "summary": "Der UN-Sicherheitsrat stoppt den Abzug der Truppe. Soldaten sollen zurück nach Süd-Kivu, wo Rebellen erneut vorrücken.",
+      "url": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/",
+      "source": "taz",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Süd-Kivu, DR Kongo",
+        "lat": -2.5,
+        "lon": 28.85
+      }
+    },
+    {
+      "title": "Indien: Hoffen und Bangen in der Kohlemine",
+      "summary": "Die Rettung in der Kohlemine geht in die letzte Phase, die Familien bereiten sich laut Reuters auf das Schlimmste vor. Die Zahl der Toten liegt bei 42.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
+      "source": "Reuters",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe"
+    },
+    {
+      "title": "Sturm „Diane“ trifft Nordspanien",
+      "summary": "Im Baskenland stürzte ein Mann in einen Fluss und wird vermisst, ein weiterer wurde verletzt. Der Sturm hat die Nordküste Spaniens besonders getroffen.",
+      "url": "https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss",
       "source": "Spiegel",
       "category": "Katastrophen & Klima",
       "art": "katastrophe",
       "ort": {
-        "name": "Lampedusa",
-        "lat": 35.5,
-        "lon": 12.6
-      },
-      "hamburg": "Die Mittelmeerroute ist eine der Hauptrouten nach Europa und bestimmt auch die deutsche Flüchtlingsdebatte."
+        "name": "Baskenland",
+        "lat": 43.32,
+        "lon": -1.98
+      }
     }
-  ]
+  ],
+  "rueckblick": "Die vergangene Woche war vom Ukraine-Krieg und vom Nahen Osten geprägt. Nach der Explosion in einer serbischen Munitionsfabrik gerieten russische Dienste in Verdacht, im Schwarzen Meer wurden Handelsschiffe von Drohnen getroffen. In Israel wurde Netanjahu abgelöst, seither toben Proteste. In den USA stoppte Trump ein Gesetz zu weiteren Epstein-Akten. Dazu kamen Preisproteste in Frankreich mit Hunderten Festnahmen und ein Erdbeben in der Türkei."
 }
