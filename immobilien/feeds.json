@@ -1,17 +1,225 @@
 {
- "fetched": "2026-12-20T15:15:34.185Z",
- "hours": 48,
+ "fetched": "2026-12-21T05:17:38.934Z",
+ "hours": 80,
  "sources": [
   {
    "name": "Immobilien Zeitung",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Hafencity Hamburg startet Angebotsverfahren für den Stadtteil Grasbrook",
+     "url": "https://www.iz.de/transaktionen/news/-hafencity-hamburg-startet-angebotsverfahren-fuer-den-stadtteil-grasbrook-2000051756",
+     "date": "2026-12-18T15:14:00.000Z",
+     "text": "Die Stadtentwicklungsgesellschaft Hafencity Hamburg hat nun offiziell das Angebotsverfahren für zwei Grundstücke im neuen Stadtteil Grasbrook eröffnet. Vis-à-vis der Hafencity können bis zu 49.000 qm BGF für Wohnen und Gewerbe entstehen."
+    },
+    {
+     "title": "Octopus Energy mietet in ehemaligem Karstadt-Haus in Leipzig",
+     "url": "https://www.iz.de/transaktionen/news/-octopus-energy-mietet-in-ehemaligem-karstadt-haus-in-leipzig-2000051874",
+     "date": "2026-12-18T13:49:00.000Z",
+     "text": "Octopus Energy will in Deutschland weiter wachsen und nutzt dafür einen Standort am Leipziger Neumarkt: Auf zunächst rund 1.200 qm sollen künftig rund 250 Mitarbeiter arbeiten, es gibt eine Option für 2.100 qm."
+    },
+    {
+     "title": "Kaufpreise für Wohnungen geben weiter nach",
+     "url": "https://www.iz.de/maerkte/news/-kaufpreise-fuer-wohnungen-geben-weiter-nach-2000051872",
+     "date": "2026-12-18T13:10:00.000Z",
+     "text": "Die Preise für Eigentumswohnungen sind im November den dritten Monat in Folge gesunken, geht aus dem Europace-Hauspreisindex (EPX) hervor."
+    },
+    {
+     "title": "195.000 Wohnungen sollen 2027 fertig werden",
+     "url": "https://www.iz.de/maerkte/news/-195.000-wohnungen-sollen-2027-fertig-werden-2000051871",
+     "date": "2026-12-18T12:58:00.000Z",
+     "text": "Das Institut der deutschen Wirtschaft rechnet für dieses Jahr mit rund 190.000 Wohnungsfertigstellungen, für 2027 mit nur unwesentlich mehr. Dass der Bauüberhang immer mehr ältere Projekte umfasst, lässt jedoch auf zunehmende Umsetzungsprobleme schließen."
+    },
+    {
+     "title": "Wohngroup plant 65 Eigentumswohnungen in Erding",
+     "url": "https://www.iz.de/transaktionen/news/-wohngroup-plant-65-eigentumswohnungen-in-erding-2000051870",
+     "date": "2026-12-18T12:52:00.000Z",
+     "text": "Der Erfurter Bauträger Wohngroup will in Erding drei Wohngebäude mit 65 Eigentumswohnungen errichten."
+    },
+    {
+     "title": "Sana stellt Klinikbau in Coburg vor",
+     "url": "https://www.iz.de/projekte/news/-sana-stellt-klinikbau-in-coburg-vor-2000051868",
+     "date": "2026-12-18T12:34:00.000Z",
+     "text": "Der Klinikkonzern Sana treibt den Bau des Klinikums Coburg voran. Auf dem ehemaligen BGS-Gelände sollen rund 78.000 qm BGF entstehen. Der Baubeginn ist für Herbst 2028 vorgesehen."
+    },
+    {
+     "title": "LBS Süd beruft Arndt Gießer in den Vorstand",
+     "url": "https://www.iz.de/personen/news/-lbs-sued-beruft-arndt-giesser-in-den-vorstand-2000051867",
+     "date": "2026-12-18T12:22:00.000Z",
+     "text": "Die Bausparkasse LBS Süd hat Arndt Gießer in den Vorstand berufen. Er soll 2027 zunächst als Generalbevollmächtigter eintreten und später Erwin Bumberger als Vertriebsvorstand nachfolgen."
+    },
+    {
+     "title": "Coburger Gaudlitz-Areal soll zum Stadtquartier werden",
+     "url": "https://www.iz.de/projekte/news/-coburger-gaudlitz-areal-soll-zum-stadtquartier-werden-2000051864",
+     "date": "2026-12-18T12:19:00.000Z",
+     "text": "RRHH Projektentwicklung will das 2,5 ha große Gaudlitz-Areal in Coburg umnutzen. Geplant sind Wohnungen, Gewerbeflächen und öffentliche Grünräume. Dabei soll ein großer Teil der Industriegebäude erhalten bleiben."
+    },
+    {
+     "title": "M7 sichert Refinanzierung für paneuropäisches Logistikportfolio",
+     "url": "https://www.iz.de/finanzen/news/-m7-sichert-refinanzierung-fuer-paneuropaeisches-logistikportfolio-2000051869",
+     "date": "2026-12-18T12:19:00.000Z",
+     "text": "Für ein Portfolio aus 96 Logistikimmobilien in sechs Ländern, das von ESCIP gehalten wird, hat der Asset-Manager M7 Kredite im Gesamtvolumen von 700 Mio. Euro erhalten. Das ESCIP-Portfolio soll in den kommenden drei Jahren auf 4,5 Mrd. Euro wachsen."
+    },
+    {
+     "title": "Ditting kauft Projekt mit 426 Wohnungen in Hamburg-Bramfeld",
+     "url": "https://www.iz.de/transaktionen/news/-ditting-kauft-projekt-mit-426-wohnungen-in-hamburg-bramfeld-2000051865",
+     "date": "2026-12-18T12:17:00.000Z",
+     "text": "Das Bauunternehmen Richard Ditting hat vom Entwickler Evoreal ein gut 1 ha großes Grundstück im Moosrosenquartier in Hamburg-Bramfeld gekauft. Ab dem ersten Halbjahr 2028 will Ditting dort 350 Wohnungen und 76 Apartments für Studierende bauen."
+    },
+    {
+     "title": "Laut App sind in Baden-Württemberg über 50% der Mieten überhöht",
+     "url": "https://www.iz.de/maerkte/news/-laut-app-sind-in-baden-wuerttemberg-ueber-50-der-mieten-ueberhoeht-2000051863",
+     "date": "2026-12-18T12:15:00.000Z",
+     "text": "Laut einer für acht Groß- und Universitätsstädte in Baden-Württemberg verfügbaren Mietwucher-App der Linksfraktion ist über die Hälfte der überprüften Mieten überhöht. Haus & Grund Württemberg hält mit einer eigenen Vermieterbefragung dagegen."
+    },
+    {
+     "title": "Deka kauft Logistikimmobilie in Polen und verkauft zwei in Italien",
+     "url": "https://www.iz.de/transaktionen/news/-deka-kauft-logistikimmobilie-in-polen-und-verkauft-zwei-in-italien-2000051862",
+     "date": "2026-12-18T12:10:00.000Z",
+     "text": "Deka Immobilien hat ein Logistikzentrum bei Danzig erworben und zwei Logistikimmobilien im Großraum Mailand verkauft."
+    },
+    {
+     "title": "Bundesrat entscheidet über Gesetze für Energie, Bauen und Wohnen",
+     "url": "https://www.iz.de/politik/news/-bundesrat-entscheidet-ueber-gesetze-fuer-energie-bauen-und-wohnen-2000051860",
+     "date": "2026-12-18T11:59:00.000Z",
+     "text": "Den Bundesrat beschäftigen diesen Freitag Gesetzesvorhaben der Bundesregierung zur Reform des Baugesetzbuchs und zur Förderung erneuerbarer Energien."
+    },
+    {
+     "title": "Alstria hat Ankermieter für revitalisiertes Bürohaus in Mannheim",
+     "url": "https://www.iz.de/transaktionen/news/-alstria-hat-ankermieter-fuer-revitalisiertes-buerohaus-in-mannheim-2000051859",
+     "date": "2026-12-18T11:56:00.000Z",
+     "text": "Alstria Advisors hat einen Mietvertrag über 6.000 qm für das Bürohochhaus Carl Rise in Mannheim abgeschlossen, das damit nahezu voll vermietet ist."
+    },
+    {
+     "title": "Geiger baut Alte Akademie in München fertig",
+     "url": "https://www.iz.de/projekte/news/-geiger-baut-alte-akademie-in-muenchen-fertig-2000051854",
+     "date": "2026-12-18T11:38:00.000Z",
+     "text": "Nach dem Baustopp infolge der Insolvenz einer Gesellschaft von Signa übernimmt nun Geiger Schlüsselfertigbau Arbeiten am gemischten Quartier Alte Akademie in München. Porr stellt aber noch den Rohbau fertig. Das Gesamtprojekt soll Mitte 2029 abgeschlossen werden."
+    },
+    {
+     "title": "Bima beauftragt Goldbeck mit Wohnungsbau für das Heer",
+     "url": "https://www.iz.de/projekte/news/-bima-beauftragt-goldbeck-mit-wohnungsbau-fuer-das-heer-2000051857",
+     "date": "2026-12-18T11:37:00.000Z",
+     "text": "Der Bund startet mit seinem Wohnungsbauprogramm für die Bundeswehr. Der erste Großauftrag geht an Goldbeck."
+    },
+    {
+     "title": "Aedifica kauft Pflegecampus im ostwestfälischen Bünde",
+     "url": "https://www.iz.de/transaktionen/news/-aedifica-kauft-pflegecampus-im-ostwestfaelischen-buende-2000051855",
+     "date": "2026-12-18T11:25:00.000Z",
+     "text": "Ein Pflegecampus für 99 Bewohner in Bünde bei Bielefeld geht an Aedifica. Die belgische Immobiliengesellschaft investiert dazu rund 11 Mio. Euro."
+    },
+    {
+     "title": "Deutsche Konsum sucht das Gespräch mit den Banken",
+     "url": "https://www.iz.de/unternehmen/news/-deutsche-konsum-sucht-das-gespraech-mit-den-banken-2000051828",
+     "date": "2026-12-18T11:06:00.000Z",
+     "text": "Der hoch verschuldete Fachmarktinvestor Deutsche Konsum Reit (DKR) versucht eine Refinanzierung. Der Verkauf von Immobilien läuft zäher als geplant."
+    },
+    {
+     "title": "Sahle Wohnen will ehemaliges Galeria-Haus in Mannheim übernehmen",
+     "url": "https://www.iz.de/transaktionen/news/-sahle-wohnen-will-ehemaliges-galeria-haus-in-mannheim-uebernehmen-2000051856",
+     "date": "2026-12-18T11:06:00.000Z",
+     "text": "Sahle Wohnen übernimmt das Gebäude des ehemaligen Galeria-Kaufhauses in der Mannheimer Innenstadt. Der Kauf muss noch von den Gläubigern bestätigt werden."
+    },
+    {
+     "title": "Polis erwirbt Dresdner Annenhöfe",
+     "url": "https://www.iz.de/transaktionen/news/-polis-erwirbt-dresdner-annenhoefe-2000051853",
+     "date": "2026-12-18T10:50:00.000Z",
+     "text": "Der Dresdner Bürokomplex Annenhöfe mit mehr als 21.300 qm Mietfläche wurde von Polis Immobilien akquiriert. Zu den Mietern der vollständig vermieteten Immobilie gehören SAP, KPMG und die Landeshauptstadt Dresden."
+    },
+    {
+     "title": "S&P erhält Zuschlag für Planegger Bahnhofsareal",
+     "url": "https://www.iz.de/transaktionen/news/-sp-erhaelt-zuschlag-fuer-planegger-bahnhofsareal-2000051852",
+     "date": "2026-12-18T10:48:00.000Z",
+     "text": "S&P Commercial Development entwickelt den ersten Bauabschnitt des rund 30.000 qm großen Bahnhofsareals in Planegg bei München. Geplant sind Wohnungen, Einzelhandel und weitere gewerbliche Nutzungen."
+    },
+    {
+     "title": "Toom darf 21 Baumärkte von Hellweg übernehmen",
+     "url": "https://www.iz.de/transaktionen/news/-toom-darf-21-baumaerkte-von-hellweg-uebernehmen-2000051851",
+     "date": "2026-12-18T10:30:00.000Z",
+     "text": "Das Bundeskartellamt hat die Übernahme von 21 ehemaligen Hellweg-Märkten durch Toom freigegeben."
+    },
+    {
+     "title": "Donau-Einkaufszentrum in Regensburg bekommt neues Parkhaus",
+     "url": "https://www.iz.de/projekte/news/-donau-einkaufszentrum-in-regensburg-bekommt-neues-parkhaus-2000051839",
+     "date": "2026-12-18T10:29:00.000Z",
+     "text": "Die DV Immobilien-Gruppe ersetzt am Donau-Einkaufszentrum in Regensburg ein rund 40 Jahre altes Parkdeck. Der Neubau mit 1.400 Stellplätzen soll im Herbst 2028 fertig werden."
+    },
+    {
+     "title": "RWTH-Institute beziehen Cube 3 in Aachen",
+     "url": "https://www.iz.de/presseschau/news/-rwth-institute-beziehen-cube-3-in-aachen-2000051840",
+     "date": "2026-12-18T10:25:00.000Z",
+     "text": "Drei Institute der Rheinisch-Westfälischen Technischen Hochschule (RWTH) Aachen nutzen den Cube 3 auf dem Campus Hörn in Aachen. Das berichtet die Aachener Zeitung."
+    },
+    {
+     "title": "Therme Euskirchen soll Erweiterung erhalten",
+     "url": "https://www.iz.de/presseschau/news/-therme-euskirchen-soll-erweiterung-erhalten-2000051841",
+     "date": "2026-12-18T10:25:00.000Z",
+     "text": "Die Thermengruppe Josef Wund hat Anwohnern die geplante Erweiterung der Therme Euskirchen vorgestellt. Das berichtet der Kölner Stadt-Anzeiger."
+    }
+   ]
   },
   {
    "name": "Immobilien Zeitung (Google News)",
    "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Jury lässt vier Entwürfe für Tuchtinsel in Düsseldorf überarbeiten - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1lCbnZQd2UzMGZjTHZKLW5vdFNSVkxFbGNuRHBPck4zTVRaMVZMUC1McV95N0k4c0kwSGZXc1M3UGQwTzBxVjVsYmZRZzVnclQ3eFZjSjBiSEY0YTZFSGVMNDJtOVdqal9qUl9Hd3M4bTRBX2k5ay1xb0lGUDZxaWZldXR1eTJNSzJYNlZnZTBua3pxV29lY1RMLTgxRVM2dlJ2SWJBWGtCZU1ZQXllQ25RZ2JCcTdpMlE?oc=5",
+     "date": "2026-12-18T10:25:00.000Z",
+     "text": "Jury lässt vier Entwürfe für Tuchtinsel in Düsseldorf überarbeiten Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "LBS Süd beruft Arndt Gießer in den Vorstand - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmQyZm5LZ2xjei0tZWJwOURsOXlTQUFUSExackRyRHZ0WXBFaF9xRmFJSFpCd2I5RjIwSVowczBHbmc4Q3VVRFZ3TFc4cEN1WG5qOVoybzllR01PaTV1UWJXQl92cVZhRGdlRnd3ZzR2T2hfYUxQLUYxVTdGMHlpRWR3cE95RnlyRmFCbWdId2tKQUE?oc=5",
+     "date": "2026-12-18T12:22:00.000Z",
+     "text": "LBS Süd beruft Arndt Gießer in den Vorstand Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Bundesrat entscheidet über Gesetze für Energie, Bauen und Wohnen - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVGlxemZhS0FCanBET3ZPUzl0dEtYX05ud3pIQVp1NzNWZG5NZ09DV1RyaFN2Z1lLakhIUC1rTFE0S1U1TUN4RmpzT25BVUNkRnZETGdZQThtZTNTWDBCeGprcFlpb1N2VlJIb1Rwb2JyLW1BZ0dIcXlmTTR6ZGdmV0JoazN0ZkVSTDJfeVFLZ3hnYlVQbHVNT2ZPMG96aGQ5VnBPQXJ2NkZKLVgt?oc=5",
+     "date": "2026-12-18T11:59:00.000Z",
+     "text": "Bundesrat entscheidet über Gesetze für Energie, Bauen und Wohnen Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Gerhard Meitinger gibt bald Deutschlandvertrieb der PBB ab - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2xSZG5MSjdiM0FsZ0gzeXJiMDMzR28xeHVZSTh5WnZjWUE5cWQ0WTFmZjY5dTRGaU5jQUNOTnRQaGV5RE9pb0lvakJZTzV5N2JmUEw2UW9uUHFFT3ZBYmg2THBxRlNoTG43dUtZRUR2R2hWT1lDNjlHWlQ2YVB5MW5hWGZxa2dFd0Zrc0MwRGdoT0lrS1lxM0xrQU52VXBRa1F0eg?oc=5",
+     "date": "2026-12-18T08:11:00.000Z",
+     "text": "Gerhard Meitinger gibt bald Deutschlandvertrieb der PBB ab Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "195.000 Wohnungen sollen 2027 fertig werden - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTdVZHJRY1FmWXBVR3BvYmhYemN5bnNuUlhLclFmZDBtMTZLd0dEc0pvRVRkYjRPNVRzdTNFR3V0TjF6ZVUyNy1RQzlTNlo3Ymc2dlYzbl9TN0ZhUzZub3RqUUhpWEVsQTRwM2EzNnZjUWxiQWttWFdPSXMwcUs2NmptRzNJSzlIZTBiMWprZw?oc=5",
+     "date": "2026-12-18T12:58:00.000Z",
+     "text": "195.000 Wohnungen sollen 2027 fertig werden Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Die Zahl der Baugenehmigungen für Wohnungen steigt - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2tZWHM4WmpxdlhtTml5ZXA3VUU4Z3lrTU9ic0hJTFJxY1Nld2QtX0JYeUk4XzlEZFYwUXoyTU13ZURpSzhCZEoyRDdTLWVxZDJlWFpSX295MzNQNzVaNkFFRXVGRGMxeHZxTzFEOFZNeS15LXYwQ2xpRmVtTW43QWJBclktalRYTzhPUmFiSWdjWDlDdVZSYmtn?oc=5",
+     "date": "2026-12-18T09:28:00.000Z",
+     "text": "Die Zahl der Baugenehmigungen für Wohnungen steigt Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Toom darf 21 Baumärkte von Hellweg übernehmen - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkVya3dON0V1clFZT3V6MnBDODF3dFhRQzEzdlZoR1FMVHhsdUE5ZEpzU3JtcElfOEM4RmxlMGFRenVwZDBBS0RLcXIxeFBuaFR6eWg2Ym4zdkZvdU81RHVBcjBBUHdDdXhPUFJGS0szdXc1a1dTZmc1ZWJLU29GR3k2bFpwdkwzZUFjMUVsQkloWUFIX05VYkZldzY?oc=5",
+     "date": "2026-12-18T10:30:00.000Z",
+     "text": "Toom darf 21 Baumärkte von Hellweg übernehmen Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Aedifica kauft Pflegecampus im ostwestfälischen Bünde - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmtuMklrbkpFd3JhREVVOVNtZzJtR3htcHNVUVB6TjA2TzlCWGVBWHpyVnZnZ2xPWU5KR203eEY5OWQ5ZlNCNUZDUmxPMFBiQlNmTzZ5Q3IwV3ZoNDUtOXRMSkJtZ2lKV19pU3ZIYXRLWFlhQjkxZ0hrZGZWZ3dDOFBBZXpzcGhwbnlYZkZYZ0JGZ0Z6WHM4M2x1V1lKb2VLczZFcGROZw?oc=5",
+     "date": "2026-12-18T11:25:00.000Z",
+     "text": "Aedifica kauft Pflegecampus im ostwestfälischen Bünde Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    }
+   ]
   },
   {
    "name": "Immobilien Manager",
@@ -22,6 +230,36 @@
      "url": "https://www.immobilienmanager.de/gerhard-meitinger-verlaesst-pbb-18122026",
      "date": "2026-12-18T16:06:28.000Z",
      "text": "Der Deutschlandchef für Real Estate Finance gibt die Vertriebsleitung bei der pbb zum 30. Juni 2027 ab. Die Nachfolge ist offen."
+    },
+    {
+     "title": "Vom Bundesland zum Flächenbrand",
+     "url": "https://www.immobilienmanager.de/vom-bundesland-zum-flaechenbrand-18122026",
+     "date": "2026-12-18T13:48:27.000Z",
+     "text": "Ein Berliner Präzedenzfall zur Vergesellschaftung könnte die Immobilienfinanzierung bundesweit verteuern und den Wohnungsbau zusätzlich belasten."
+    },
+    {
+     "title": "Wohnungsbau: Über ein Drittel weniger als 2023",
+     "url": "https://www.immobilienmanager.de/iw-mehr-genehmigungen-weniger-fertige-wohnungen-18122026",
+     "date": "2026-12-18T10:38:53.000Z",
+     "text": "Das IW rechnet für 2026 mit rund 190.000 neuen Wohnungen. Lange Bauzeiten und hohe Kosten bremsen die Umsetzung genehmigter Projekte."
+    },
+    {
+     "title": "Glühwein, Lage, Rendite: Die Weihnachtsmarktökonomie",
+     "url": "https://www.immobilienmanager.de/weihnachtsmarkt-tracker-2026-preise-und-budenzauber-18122026",
+     "date": "2026-12-18T10:21:15.000Z",
+     "text": "Was kostet der Glühwein, was bringt die Lage? Der Weihnachtsmarkt-Tracker 2026 analysiert das Geschäft zwischen Budenzauber und Warteschlange."
+    },
+    {
+     "title": "Hemsö erwirbt Bildungsimmobilien in Duisburg und Wolfsburg",
+     "url": "https://www.immobilienmanager.de/hemsoe-erwirbt-bildungsimmobilien-in-duisburg-und-wolfsburg-18122026",
+     "date": "2026-12-18T09:55:35.000Z",
+     "text": "Hemsö erweitert sein Bildungsportfolio in Duisburg und Wolfsburg. In Duisburg liegt das Investment bei rund 35 Millionen Euro."
+    },
+    {
+     "title": "Sahle Wohnen plant Umbau des Mannheimer Galeria-Hauses",
+     "url": "https://www.immobilienmanager.de/mannheim-sahle-wohnen-plant-umbau-des-galeria-hauses-18122026",
+     "date": "2026-12-18T07:34:44.000Z",
+     "text": "Das Kaufhaus am Paradeplatz soll bis 2029 für mehrere Mieter umgebaut werden. Handelsflächen sind nur noch in den unteren Etagen vorgesehen."
     }
    ]
   },
@@ -71,6 +309,24 @@
      "url": "https://www.konii.de/news/goldbeck-baut-wohnungen-fuer-die-bundeswehr/",
      "date": "2026-12-18T15:58:29.000Z",
      "text": "Vertragsunterzeichnung für erste Unterkunftsgebäude für die Bundeswehr"
+    },
+    {
+     "title": "Sonae Sierra managt Stadtquartier Q 6 Q 7 in Mannheim",
+     "url": "https://www.konii.de/news/sonae-sierra-managt-stadtquartier-q-6-q-7-in-mannheim/",
+     "date": "2026-12-18T10:45:03.000Z",
+     "text": "Sonae Sierra expandiert und baut das Management Geschäft weiter aus — Innerstädtisches Mixed Use Quartier mit Einzelhandel, Gastronomie, Hotel, Büro, Gesundheit und Wohnen mit einer Gesamtmietfläche von rund 62.000 Quadratmetern"
+    },
+    {
+     "title": "Sahle Wohnen plant Übernahme des Galeria-Standorts in Mannheim",
+     "url": "https://www.konii.de/news/sahle-wohnen-plant-uebernahme-des-galeria-standorts-in-mannheim/",
+     "date": "2026-12-18T09:48:29.000Z",
+     "text": "Kaufvertrag unterzeichnet – Besitzübergang im Frühjahr geplant"
+    },
+    {
+     "title": "Angebotsknappheit prägt 2027 den globalen Immobilienmarkt",
+     "url": "https://www.konii.de/news/angebotsknappheit-praegt-2027-den-globalen-immobilienmarkt/",
+     "date": "2026-12-18T09:36:04.000Z",
+     "text": "Lies den ganzen Artikel Mit Deinem kostenlosen Konii-Account hast Du vollen Zugriff auf aktuelle Immobilien-News und unser komplettes Archiv – inklusive Hintergründen, Objektdaten und Kontakten. Jetzt kostenlos registrieren Schon dabei? Einloggen"
     }
    ]
   },
@@ -80,39 +336,45 @@
    "ok": true,
    "items": [
     {
-     "title": "Notfall-Informationspunkte in Hamburg: Fortschritte gefordert",
-     "url": "https://www.ndr.de/nachrichten/hamburg/notfall-informationspunkte-in-hamburg-fortschritte-gefordert,notfallsinformationspunkte-100.html",
-     "date": "2026-12-20T07:00:00.000Z",
-     "text": "Hamburg will Anlaufstellen für den Krisenfall einrichten. Doch noch gibt es keine konkreten Fortschritte. Jetzt kommt Druck aus Wandsbek."
+     "title": "Hamburg schafft 280 neue Elektro-Busse an",
+     "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-schafft-280-neue-elektro-busse-an,e-busse-120.html",
+     "date": "2026-12-21T05:13:32.000Z",
+     "text": "Hamburg investiert 255 Millionen Euro in neue Elektrobusse. Das Geld stammt aus dem sogenannten Sondervermögen des Bundes."
     },
     {
-     "title": "Bundesliga: HSV holt mit viel Glück Remis bei der SV Elversberg",
-     "url": "https://www.ndr.de/sport/fussball/mit-viel-dusel-hsv-holt-einen-punkt-bei-der-sv-elversberg,hsv-2554.html",
-     "date": "2026-12-19T17:32:45.000Z",
-     "text": "Die Hamburger hatten am Samstag beim 1:1 Glück, dass der Aufsteiger zahlreiche Topchancen nicht nutzte."
+     "title": "Tennisstar Alexander Zverev ist Sportler des Jahres 2026",
+     "url": "https://www.ndr.de/sport/mehr_sport/alexander-zverev-ist-sportler-des-jahres-2026,tennis-816.html",
+     "date": "2026-12-20T21:35:44.000Z",
+     "text": "Für den Hamburger endet ein sportlich phänomenales Jahr. Er gewinnt zwei Grand-Slam-Titel, wird die Nummer eins der Tennis-Welt - und wird nun besonders geehrt. Die Trophäe überreicht seine Mutter."
     },
     {
-     "title": "Jetzt live: HSV-Frauen gegen Meister Bayern ganz früh hinten",
-     "url": "https://www.ndr.de/sport/live",
-     "date": "2026-12-20T15:01:58.000Z",
-     "text": "In der Audio-Vollreportage und im Liveticker: Frauen-Bundesliga mit HSV gegen Bayern München. Außerdem: Dritte Liga mit Havelse und Handball-Bundsliga."
+     "title": "Wie Hamburgs \"Milk Chess Club\" junge Menschen ans Brett lockt",
+     "url": "https://www.ndr.de/nachrichten/hamburg/wie-hamburgs-milk-chess-club-junge-menschen-ans-brett-lockt,schach-182.html",
+     "date": "2026-12-20T18:59:05.000Z",
+     "text": "Schach ist zurück - vor allem bei jungen Menschen. Auch in Hamburg wächst eine neue Szene, die Schach mit Musik, Drinks und Community verbinden."
     },
     {
-     "title": "\"Ubasute\": Satire im Schauspielhaus dreht \"Hänsel und Gretel\" um",
-     "url": "https://www.ndr.de/kultur/buehne/theaterberichte/hamburg/ubasute-satire-im-schauspielhaus-dreht-haensel-und-gretel-um,ubasute-106.html",
-     "date": "2026-12-20T09:00:09.000Z",
-     "text": "Nicht Kinder, sondern die Eltern werden im Wald ausgesetzt: Satoko Ichiharas Stück erzählt vom Älterwerden - oft grotesk und am Ende mit Herz."
+     "title": "Gewerkschaft: Polizisten-Besoldung häufig unter Wert",
+     "url": "https://www.ndr.de/nachrichten/hamburg/gewerkschaft-polizisten-besoldung-haeufig-unter-wert,polizei-besoldung-100.html",
+     "date": "2026-12-21T05:00:26.000Z",
+     "text": "GdP-Landeschef Lars Osburg meint: Wer bei der Hamburger Polizei Verantwortung übernehme, bekomme dafür nicht unbedingt mehr Geld."
     },
     {
-     "title": "Hafenstraße in Hamburg: 12.000 Menschen demonstrieren 1986",
-     "url": "https://www.ndr.de/geschichte/schauplaetze/1981-erste-haeuser-der-hafenstrasse-in-hamburg-werden-besetzt,hafenstrasse155.html",
-     "date": "2026-12-20T04:00:00.000Z",
-     "text": "12.000 Menschen gehen am 20. Dezember 1986 in Hamburg auf die Straße. Sie demonstrieren für den Erhalt der besetzten Häuser an der Hafenstraße."
+     "title": "Niederlage gegen Bayern - HSV-Frauen überwintern auf Abstiegsplatz",
+     "url": "https://www.ndr.de/sport/fussball/Bundesliga-Frauen-HSV-Bayern-Muenchen,hsv-frauen-422.html",
+     "date": "2026-12-20T18:47:29.000Z",
+     "text": "Auch gegen eine Münchner B-Mannschaft konnten die Hamburgerinnen von Trainer Rodolfo Cardoso allenfalls kurz auf etwas Zählbares hoffen."
     },
     {
-     "title": "Hamburg-Lohbrügge: Leiche aus Boberger See geborgen",
-     "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-lohbruegge-leiche-aus-boberger-see-geborgen,kurzehh-5222.html",
-     "date": "2026-12-20T14:06:13.000Z",
+     "title": "Hamburg-Billstedt: Leiche mit Kran aus Wohnung geborgen",
+     "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-billstedt-leiche-mit-kran-aus-wohnung-geborgen,kurzehh-5226.html",
+     "date": "2026-12-20T18:55:49.000Z",
+     "text": "Da die verstorbene Person offenbar stark übergewichtig war, musste der Leichnam von Feuerwehrleuten über ein Fenster aus der Wohnung gebracht werden."
+    },
+    {
+     "title": "Schwimmunfall? Leiche aus Boberger See in Hamburg geborgen",
+     "url": "https://www.ndr.de/nachrichten/hamburg/schwimmunfall-leiche-aus-boberger-see-in-hamburg-geborgen,kurzehh-5222.html",
+     "date": "2026-12-20T17:23:45.000Z",
      "text": "Angler hatten nach Angaben der Feuerwehr am Sonntag Kleidung am Ufer gesehen und den Notruf gewählt."
     },
     {
@@ -122,40 +384,52 @@
      "text": "Ein Mann war auf die Gleise gestürzt. Er konnte sich selbst vor einem einfahrenden Zug retten und blieb unverletzt."
     },
     {
-     "title": "Vorweihnachtszeit zwischen Stress und Besinnlichkeit",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/vorweihnachtszeit-zwischen-stress-und-besinnlichkeit,hamj-17622.html",
-     "date": "2026-12-19T18:43:00.000Z",
-     "text": "In der Innenstadt wird es am letzten Wochenende vor Weihnachten noch einmal trubelig. Leonie Ring schafft eine Verschnaufpause."
+     "title": "\"Milk Chess Club\" will junge Leute für Schach begeistern",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/milk-chess-club-will-junge-leute-fuer-schach-begeistern,hamj-17646.html",
+     "date": "2026-12-20T20:15:38.000Z",
+     "text": "Gabriel Brunträger hat den Club gegründet. Das Schach spielen soll Anlass geben, um zusammenzukommen."
     },
     {
-     "title": "Rettungssportlerin Janka Krohn im Porträt",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/rettungssportlerin-janka-krohn-im-portraet,hamj-17626.html",
-     "date": "2026-12-20T13:32:47.000Z",
-     "text": "Die 22-Jährige hat Deutschland bei der Weltmeisterschaft in Südafrika vertreten. Ihre Lieblingsdisziplin: Board Rescue."
+     "title": "Eppendorf: 4. Advent in der St.-Johannis-Kirche",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/eppendorf-4-advent-in-der-st-johannis-kirche,hamj-17644.html",
+     "date": "2026-12-20T20:14:44.000Z",
+     "text": "Ohne den Austausch beim Kirchencafé nach dem Gottesdienst würde Pastor Martin Hoerschelmann etwas fehlen."
     },
     {
-     "title": "Mensch.Hamburg: Erzieherin Caroline Gröne",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/menschhamburg-erzieherin-caroline-groene,hamj-17628.html",
-     "date": "2026-12-20T09:10:19.000Z",
-     "text": "Mit ihrem Verein \"Never Give Up\" bietet sie Nachhilfeunterricht und Sprachförderung an und unterstützt Kinder in Afrika."
+     "title": "Der Stress vor dem Fest - Hamburg im Weihnachtsendspurt",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/der-stress-vor-dem-fest-hamburg-im-weihnachtsendspurt,hamj-17654.html",
+     "date": "2026-12-20T20:20:20.000Z",
+     "text": "Jeden Adventssamstag drängt sich eine Million Menschen durch die City. Die Branche macht rund 40 Prozent ihres Umsatzes zum Jahresende."
     },
     {
-     "title": "Gemeinsam Musik hören in \"Dimi Vesos High Fidelity\"",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/gemeinsam-musik-hoeren-in-dimi-vesos-high-fidelity,hamj-17632.html",
-     "date": "2026-12-19T19:04:51.000Z",
-     "text": "Bei Dimi Vesos \"Listening Sessions\" kommen mehr als zwanzig Musikbegeisterte zusammen und hören für eine Stunde lang bewusst zu."
+     "title": "Weihnachtsaktion \"Liebe in Schleifen\" im Schrødingers",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/weihnachtsaktion-liebe-in-schleifen-im-schrdingers,hamj-17650.html",
+     "date": "2026-12-20T20:18:58.000Z",
+     "text": "Das Team vom Schrødingers lädt an Heiligabend die ein, die es nicht so Dicke haben. 150 Freiwillige helfen mit."
     },
     {
-     "title": "\"The Spirit of Christmas\" - Gregory Porter in der Elphi",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/the-spirit-of-christmas-gregory-porter-in-der-elphi,hamj-17634.html",
-     "date": "2026-12-19T19:06:03.000Z",
-     "text": "Ein Mann wie ein Berg und eine Stimme wie eine Umarmung - Gregory Porter präsentiert sein Weihnachtsprogramm."
+     "title": "Jahresabschlusskonzert: \"Deine Cousine\" in der Sporthalle",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/jahresabschlusskonzert-deine-cousine-in-der-sporthalle,hamj-17656.html",
+     "date": "2026-12-20T20:22:51.000Z",
+     "text": "Ina Bredehorn ist mehr als die frühere Backgroundsängerin von Udo Lindenberg - sie singt wie eine Naturgewalt und füllt die Halle."
     },
     {
-     "title": "Ihr Thema der Woche aus Bramfeld",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/ihr-thema-der-woche-aus-bramfeld,hamj-17630.html",
-     "date": "2026-12-19T19:00:33.000Z",
-     "text": "Stadtreporterin Anne Adams war in dem Hamburger Stadtteil unterwegs. Was hat die Menschen dort diese Woche bewegt?"
+     "title": "Männer-Fußball: Keine Weihnachtsgeschenke bei HSV und St. Pauli",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/maenner-fussball-keine-weihnachtsgeschenke-bei-hsv-und-st-pauli,hamj-17648.html",
+     "date": "2026-12-20T23:00:29.000Z",
+     "text": "Die Kiezkicker verloren zuhause gegen Hertha BSC Berlin und der HSV holte nur mit Glück einen Punkt bei Aufsteiger Elversberg."
+    },
+    {
+     "title": "Hamburg damals: 180 Jahre Eisenbahnstrecke Hamburg - Berlin",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hamburg-damals-180-jahre-eisenbahnstrecke-hamburg-berlin,hamj-17652.html",
+     "date": "2026-12-20T20:22:57.000Z",
+     "text": "Im Dezember 1846 nahm die Eisenbahn auf der Strecke den Betrieb auf. Siebeneinhalb bis acht Thaler kostete die Neun-Stunden-Fahrt."
+    },
+    {
+     "title": "Bergung einer übergewichtigen Person in Billstedt",
+     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/bergung-einer-uebergewichtigen-person-in-billstedt,hamj-17658.html",
+     "date": "2026-12-20T20:16:40.000Z",
+     "text": "Familienangehörige hatten die Leiche am Sonntag entdeckt und die Polizei alarmiert."
     },
     {
      "title": "Votivschiffe: Schiffsmodelle in Hamburgs Kirchen und ihre Geschichten",
@@ -170,16 +444,40 @@
      "text": "Bi „Wi snackt Platt“ geiht dat dütmal üm Lüüd, de an Hilligavend för anner Minschen dor sünd. Fleeschermeester Andreas Bley un Pastorsch Carina Lohse Andreas Bley ut Hamborg-Hummelsbüddel steiht an'n 24. Dezember al Klock dree in de Nacht in sien Fleescheree. He sorgt dorför, dat Wust, Braden un Fonduefleesch rechttiedig op de Fierdagsdischen kaamt. Carina Lohse is Pastersch vun de Ev.-Luth. Karkengemeende Bugenhagen-Groot Flottbeek. Se vertellt, woans ehr Hilligavend aflöppt un vun en Krippensp"
     },
     {
-     "title": "2. Liga: Hertha BSC zu stark - FC St. Pauli verliert letztes Spiel des Jahres",
-     "url": "https://www.ndr.de/sport/fussball/Zweite-Bundesliga-FC-St-Pauli-Hertha-BSC-Spielbericht,pauli-740.html",
-     "date": "2026-12-19T14:04:29.000Z",
-     "text": "Die Hamburger sind in den entscheidenden Szenen nicht wach genug und verlieren verdient gegen den Spitzenreiter. Die Braun-Weißen überwintern im Tabellenmittelfeld."
+     "title": "Notfall-Informationspunkte in Hamburg: Fortschritte gefordert",
+     "url": "https://www.ndr.de/nachrichten/hamburg/notfall-informationspunkte-in-hamburg-fortschritte-gefordert,notfallsinformationspunkte-100.html",
+     "date": "2026-12-20T07:00:00.000Z",
+     "text": "Hamburg will Anlaufstellen für den Krisenfall einrichten. Doch noch gibt es keine konkreten Fortschritte. Jetzt kommt Druck aus Wandsbek."
+    },
+    {
+     "title": "\"Ubasute\": Satire im Schauspielhaus dreht \"Hänsel und Gretel\" um",
+     "url": "https://www.ndr.de/kultur/buehne/theaterberichte/hamburg/ubasute-satire-im-schauspielhaus-dreht-haensel-und-gretel-um,ubasute-106.html",
+     "date": "2026-12-20T09:00:09.000Z",
+     "text": "Nicht Kinder, sondern die Eltern werden im Wald ausgesetzt: Satoko Ichiharas Stück erzählt vom Älterwerden - oft grotesk und am Ende mit Herz."
     },
     {
      "title": "Hamburgs Imker mit Honigsaison 2026 mehr als zufrieden",
      "url": "https://www.ndr.de/nachrichten/hamburg/hamburgs-imker-mit-honigsaison-2026-mehr-als-zufrieden,imker-166.html",
      "date": "2026-12-19T12:16:33.000Z",
      "text": "Die Bienenhalter an der Elbe konnten so viel Honig ernten wie lange nicht. Das lag auch an den optimalen Wetterbedingungen."
+    },
+    {
+     "title": "Bundesliga: HSV holt mit viel Glück Remis bei der SV Elversberg",
+     "url": "https://www.ndr.de/sport/fussball/mit-viel-dusel-hsv-holt-einen-punkt-bei-der-sv-elversberg,hsv-2554.html",
+     "date": "2026-12-19T17:32:45.000Z",
+     "text": "Die Hamburger hatten am Samstag beim 1:1 Glück, dass der Aufsteiger zahlreiche Topchancen nicht nutzte."
+    },
+    {
+     "title": "2. Liga: Hertha BSC zu stark - FC St. Pauli verliert letztes Spiel des Jahres",
+     "url": "https://www.ndr.de/sport/fussball/Zweite-Bundesliga-FC-St-Pauli-Hertha-BSC-Spielbericht,pauli-740.html",
+     "date": "2026-12-19T14:04:29.000Z",
+     "text": "Die Hamburger sind in den entscheidenden Szenen nicht wach genug und verlieren verdient gegen den Spitzenreiter. Die Braun-Weißen überwintern im Tabellenmittelfeld."
+    },
+    {
+     "title": "HC Hamburg kämpft vergeblich: VfL Gummersbach zu stark",
+     "url": "https://www.ndr.de/sport/handball/Handball-HC-Hamburg,hc-hamburg-handball-150.html",
+     "date": "2026-12-20T10:59:04.000Z",
+     "text": "Die Handballer aus der Hansestadt hielten nur eine Hälfte lang mit dem Europapokal-Teilnehmer mit. Dann zog der Favorit davon."
     },
     {
      "title": "Buchtipps 2027: Die besten neuen Romane im Frühjahr",
@@ -198,18 +496,6 @@
      "url": "https://www.ndr.de/nachrichten/hamburg/hamburger-greifen-wieder-deutlich-oefter-zum-stadtrad,stadtrad-108.html",
      "date": "2026-12-18T19:58:30.000Z",
      "text": "Die roten Leihräder sind 2026 mehr als zwei Millionen Mal ausgeliehen worden. Das ist ein Plus von rund zehn Prozent."
-    },
-    {
-     "title": "HC Hamburg kämpft vergeblich: VfL Gummersbach zu stark",
-     "url": "https://www.ndr.de/sport/handball/Handball-HC-Hamburg,hc-hamburg-handball-150.html",
-     "date": "2026-12-20T10:59:04.000Z",
-     "text": "Die Handballer aus der Hansestadt hielten nur eine Hälfte lang mit dem Europapokal-Teilnehmer mit. Dann zog der Favorit davon."
-    },
-    {
-     "title": "HSV: Sportdirektor Claus Costa verlängert seinen Vertrag in Hamburg",
-     "url": "https://www.ndr.de/sport/fussball/Bundesliga-Hamburg-HSV-Claus-Costa,hsv-2552.html",
-     "date": "2026-12-19T17:17:09.000Z",
-     "text": "Wie der Club am Samstag mitteilte, wurde der ursprünglich bis 2027 laufende Vertrag vorzeitig verlängert. Der 42-Jährige ist seit 2019 bei den Norddeutschen."
     },
     {
      "title": "Klingt wie warme Milch mit Honig: Gregory Porter in Hamburg",
@@ -243,6 +529,114 @@
      "text": "Eigentümer möchte historischem Gebäude seit Jahren Leben einhauchen. Jetzt gibt es einen Fortschritt, jedoch ohne geplante Hobenköök."
     },
     {
+     "title": "Wie Sandy Mölling von den No Angels in Hamburg einst eine Casting-Absage bekam",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413584885/sandy-moelling-von-den-no-angels-bekam-in-hamburg-einst-eine-casting-absage.html",
+     "date": "2026-12-21T05:06:00.000Z",
+     "text": "Die Sängerin ist im Mai Stargast der Musical-Gala „This Is The Greatest Show“ in Hamburg. Dabei wollte sie hier in einem anderen Musical mitspielen."
+    },
+    {
+     "title": "Abrissbagger und Monsterbrücken: Wie Hamburg 2026 sein Gesicht verändert hat",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413893209/abrissbagger-und-monsterbruecken-wie-hamburg-2026-sein-gesicht-veraendert-hat.html",
+     "date": "2026-12-21T05:05:00.000Z",
+     "text": "Die Hansestadt bewegten in diesem Jahr einige Bauprojekte. Welche Pläne und Skandale die Redaktion besonders beschäftigt haben."
+    },
+    {
+     "title": "Hier isst der Atlantic-Sternekoch: Fokke Mick verrät seine fünf Lieblingslokale",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413920547/hier-isst-der-atlantic-sternekoch-fokke-mick-verraet-seine-5-hamburger-lieblingslokale.html",
+     "date": "2026-12-21T04:45:00.000Z",
+     "text": "Der Küchenchef schwärmt von Hamburger Restaurants mit „gemütlicher Atmosphäre“ und „exzellenter Speiseauswahl“. Seine Gastro-Tipps."
+    },
+    {
+     "title": "Streit um Höhe an der Kieler Straße: Investor legt neue Pläne für Gebäude vor",
+     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article413951238/streit-um-hoehe-an-kieler-strasse-in-hamburg-investor-hat-neue-plaene-fuer-immobilie.html",
+     "date": "2026-12-21T04:37:00.000Z",
+     "text": "Wo jetzt Glaskasten-Ruinen stehen, plant Köhler & von Bargen einen Neubau mit Wohnungen. Wie der Kompromiss-Vorschlag aussieht."
+    },
+    {
+     "title": "„Ein kleines Familienprojekt“: Pastorenehepaar feiert ersten Radiogottesdienst",
+     "url": "https://www.abendblatt.de/hamburg/bergedorf/article413957837/ein-kleines-familienprojekt-pastorenehepaar-feiert-ersten-radiogottesdienst.html",
+     "date": "2026-12-21T04:30:00.000Z",
+     "text": "Am 27. Dezember gestalten Hanna und Moritz von Lingen die Feier in der St.-Johanniskirche – und nehmen danach Hörer-Anrufe entgegen."
+    },
+    {
+     "title": "Krimiautorin mit Kettensägenschein: Das ist die Kämpferin Claudia Wuttke",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413980121/krimi-autorin-mit-kettensaegenschein-das-ist-die-kaempferin-claudia-wuttke.html",
+     "date": "2026-12-21T04:30:00.000Z",
+     "text": "Die „Spiegel“-Bestsellerautorin aus Hamburg gibt nicht auf. Nach Jahren mutmaßlicher Vergewaltigung fordert sie vehement Gerechtigkeit ein."
+    },
+    {
+     "title": "Wie Wissenschaft und Forschung der Welt Frieden bringen können",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413995982/wie-wissenschaft-und-forschung-der-welt-frieden-bringen-koennen.html",
+     "date": "2026-12-21T04:25:00.000Z",
+     "text": "Dr. Dunja Sabra vom Carl Friedrich von Weizsäcker Zentrum untersucht, wie Fortschritt und Sicherheit gemeinsam möglich werden."
+    },
+    {
+     "title": "Zu nasser Schotter: Freigabe des Moorfleeter Deichs verzögert sich",
+     "url": "https://www.abendblatt.de/hamburg/bergedorf/article413985791/zu-nasser-schotter-freigabe-des-moorfleeter-deichs-verzoegert-sich.html",
+     "date": "2026-12-21T04:00:00.000Z",
+     "text": "Viel Regen verhindert den Abschluss der Arbeiten. Der neue Asphalt soll je nach Witterung im ersten Quartal 2027 eingebaut werden."
+    },
+    {
+     "title": "Nach 40 Jahren ist Schluss: Inhaber schließt Laden in der Waitze wegen Baustelle",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413981029/nach-40-jahren-ist-schluss-inhaber-schliesst-laden-in-der-waitze-wegen-baustelle.html",
+     "date": "2026-12-20T18:50:00.000Z",
+     "text": "Umsätze brachen aufgrund jahrelanger Sperrung ein. Davon hat sich das Biofachgeschäft Sass nicht mehr erholt. Wie es weitergeht."
+    },
+    {
+     "title": "Vermisster 63-Jähriger aus Barmbek-Süd wohlbehalten aufgefunden",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413995170/63-jaehriger-aus-barmbek-sued-vermisst-polizei-sucht-mit-spuerhund-1.html",
+     "date": "2026-12-20T18:24:00.000Z",
+     "text": "Seit Sonnabend war ein Hamburger verschwunden. Seine Spur verlor sich an der Wohnungstür. Jetzt konnte die Polizei Entwarnung geben."
+    },
+    {
+     "title": "Zugführer gibt Bahnübergänge selbst frei und bringt so Fahrgäste nachts ans Ziel",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article413998186/zugfuehrer-gibt-bahnuebergaenge-selber-frei-und-schafft-es-in-der-nacht-ans-ziel.html",
+     "date": "2026-12-20T16:47:18.000Z",
+     "text": "S5 fährt in der Nacht ab Neu Wulmstorf nur noch Schritttempo. Als Grund nennt der Lokführer Nebel – doch dahinter steckte ein anderer Grund."
+    },
+    {
+     "title": "17,3 Hektar Wald in Hamburg gerodet – meist für Verkehrsflächen",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413955414/u5-in-hamburg-790-baeume-muessen-weichen-nur-380-sollen-nachgepflanzt-werden2.html",
+     "date": "2026-12-20T16:19:00.000Z",
+     "text": "Als Ersatz wurden andere Flächen aufgeforstet, zum Teil außerhalb Hamburgs, etwa im Kreis Segeberg. 790 mussten allein für die U5 Ost weichen"
+    },
+    {
+     "title": "Heben, tragen, Zeitdruck: Zusteller in Hamburg 31 Tage im Jahr krankgeschrieben",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413950715/grosser-berufsvergleich-diese-hamburger-sind-die-meisten-tage-krankgeschrieben3.html",
+     "date": "2026-12-20T15:38:00.000Z",
+     "text": "Weihnachtszeit besonders belastend. In zwei anderen Branchen gibt es sogar noch mehr Krankheitstage. Andere Beschäftigte fehlen deutlich seltener."
+    },
+    {
+     "title": "Für Hamburgs Autofahrer wird es 2027 teurer: Stadt erhöht Park-and-Ride-Gebühren",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413956487/parken-wird-bis-zu-150-prozent-teurer-hamburg-erhoeht-park-and-ride-gebuehren2.html",
+     "date": "2026-12-20T15:27:00.000Z",
+     "text": "Erste Tarifanpassung seit 2014. Preise steigen um bis zu 150 Prozent. Plätze sollen von Pendlern genutzt werden. CDU für Abschaffung der Gebühr."
+    },
+    {
+     "title": "Ärger um Zora Klipps Blattgold geht vor Gericht – Verhandlungstermin steht",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413918358/aerger-um-restaurant-blattgold-in-schanze-eskaliert-zora-klipp-zieht-vor-gericht1.html",
+     "date": "2026-12-20T15:26:00.000Z",
+     "text": "Gebäude eingerüstet, die Fenster undicht. TV-Köchin leidet unter den Bedingungen in der Schanze. Nun geht sie gegen die Vermieterin vor."
+    },
+    {
+     "title": "Riesenglück im Unglück: Mann stürzt an Horner Rennbahn auf U-Bahn-Gleise",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413997386/riesenglueck-im-unglueck-mann-stuerzt-an-horner-rennbahn-auf-u-bahngleise.html",
+     "date": "2026-12-20T15:20:00.000Z",
+     "text": "Ein Mann stürzt an der Horner Rennbahn auf die U-Bahn-Gleise. Blitzschnelle Reaktionen aller Beteiligten verhindern eine Tragödie."
+    },
+    {
+     "title": "Nach Parkhaus-Abriss: Fielmann plant modernen Neubau mit viel Holz und Glas",
+     "url": "https://www.abendblatt.de/hamburg/wandsbek/article413923019/nach-parkhaus-abriss-das-sind-fielmanns-plaene-fuer-den-ortskern-von-volksdorf1.html",
+     "date": "2026-12-20T15:17:00.000Z",
+     "text": "Die Arbeiten am vermoosten 1970er-Jahre-Bau im Nordosten Hamburgs haben begonnen. Mitten in Volksdorf entstehen 18 neue Mietwohnungen."
+    },
+    {
+     "title": "Denkmalschutzamt verbietet Balkon-Solaranlage: Hamburger wehrt sich dagegen",
+     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article413923003/hamburger-betreibt-balkon-solaranlage-jetzt-gibtE28098s-verbot-vom-denkmalschutzamt1.html",
+     "date": "2026-12-20T15:16:00.000Z",
+     "text": "Wohnungseigentümer hält Energiewende für wichtig und legt Widerspruch ein. Eigentümerverband appelliert an Behörden, sich abzustimmen."
+    },
+    {
      "title": "Boberger See: Schwimmerin leblos aus dem Wasser geborgen",
      "url": "https://www.abendblatt.de/hamburg/bergedorf/article413997121/boberger-see-schwimmer-leblos-aus-dem-wasser-geborgen.html",
      "date": "2026-12-20T15:03:00.000Z",
@@ -253,18 +647,6 @@
      "url": "https://www.abendblatt.de/hamburg/kultur/article413967046/viva-la-vida-a-tribute-to-frida-kahlo-eine-dramatisch-farbenpraechtige-show.html",
      "date": "2026-12-20T14:25:00.000Z",
      "text": "Die bunte Show über das Leben der mexikanischen Malerin Frida Kahlo kommt mit verblüffend wenig Effekten aus. Die ausführliche Kritik."
-    },
-    {
-     "title": "Geheimtipp mit Panorama-Elbblick: Diese Behördenkantine steht allen offen",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413950621/guenstiges-mittagessen-mit-traumblick-la-cantina-serviert-nun-an-den-landungsbruecken1.html",
-     "date": "2026-12-20T14:02:00.000Z",
-     "text": "Stadtteilküche aus Ottensen ist umgezogen. Wo das Küchenteam jetzt günstige Mahlzeiten auf den Tisch bringt und welche Hürden es gibt."
-    },
-    {
-     "title": "23 Tage vor Weihnachten: Mieter in Hoheluft erhalten Kündigung wegen Bauplänen",
-     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article413922718/abrissplaene-mieter-in-hoheluft-erhalten-die-kuendigung-23-tage-vor-weihnachten1.html",
-     "date": "2026-12-20T12:43:00.000Z",
-     "text": "In Hoheluft-West sollen Mieter ihr Zuhause verlieren, weil ein Abriss vorgesehen ist. Doch noch hat die Angelegenheit einen Haken."
     },
     {
      "title": "„Nation of Strangers“: Werden die meisten von uns bald heimatlos sein?",
@@ -315,106 +697,10 @@
      "text": "Asklepios-Chefarzt erklärt, warum die Erkrankung erst spät behandelt wird. Auch Prominente wie a-ha-Sänger Morten Harket sind betroffen."
     },
     {
-     "title": "63-Jähriger aus Barmbek-Süd vermisst – Polizei sucht mit Spürhund",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413995170/63-jaehriger-aus-barmbek-sued-vermisst-polizei-sucht-mit-spuerhund.html",
-     "date": "2026-12-20T11:03:00.000Z",
-     "text": "Seit Sonnabend ist ein Hamburger verschwunden. Seine Spur verliert sich an der Wohnungstür. Polizei schließt Eigengefährdung nicht aus."
-    },
-    {
      "title": "Obdachloser hört Hilferufe aus Wasser – und rettet 34-Jährigem das Leben",
      "url": "https://www.abendblatt.de/hamburg/harburg/article413995176/obdachloser-hoert-hilferufe-aus-wasser-und-rettet-34-jaehrigem-das-leben.html",
      "date": "2026-12-20T10:43:23.000Z",
      "text": "Ein Wohnungsloser ist der einzige, der am frühen Morgen an der menschenleeren Straße unterwegs ist. Als er die Notrufe hört, handelt er sofort."
-    },
-    {
-     "title": "Blankenese feierte 725 Jahre: Veranstalter zieht teils ernüchternde Bilanz",
-     "url": "https://www.abendblatt.de/hamburg/altona/article413945579/veranstalter-ueber-stadtteilparty-in-blankenese-wuerde-ich-so-nie-wieder-machen1.html",
-     "date": "2026-12-20T10:05:00.000Z",
-     "text": "„Das würde ich so nie wieder machen“, sagt Organisator Oliver Diezmann über die Stadtteilparty im Elbvorort. Woran das liegt."
-    },
-    {
-     "title": "„Echte Delikatesse“: Dieser Salat im Restaurant Jing Jing überzeugt den Kritiker",
-     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article413942838/echte-delikatesse-dieser-salat-im-hamburger-restaurant-jing-jing-ueberzeugt-den-kritiker-02.html",
-     "date": "2026-12-20T09:52:00.000Z",
-     "text": "Die authentische Thai-Küche begeistert Gerd Rindchen. Kurz nach der Eröffnung des Lokals in Eimsbüttel war er noch anderer Meinung."
-    },
-    {
-     "title": "Mehr Asbest als gedacht: Eröffnung des Holthusenbads verzögert sich um Monate",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413969725/oeffnung-des-holthusenbads-in-hamburg-verzoegert-sich-um-monate-unerwarteter-fund1.html",
-     "date": "2026-12-20T09:17:00.000Z",
-     "text": "Im Januar 2027 sollte das Eppendorfer Bad wiedereröffnen. Doch es gibt Verzögerungen und ein neuer Zeitplan steht im Raum."
-    },
-    {
-     "title": "Elbphilharmonie: Da war so viel Menschlichkeit, Wärme, Hoffnung und Schönheit",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413993942/elbphilharmonie-da-war-so-viel-menschlichkeit-waerme-hoffnung-und-schoenheit.html",
-     "date": "2026-12-20T08:08:00.000Z",
-     "text": "Das NDR Vokalensemble und das Chamber Orchestra Of Europe sorgten für einen vorweihnachtlichen Höhepunkt im Großen Saal."
-    },
-    {
-     "title": "Mit Äpfeln, Punsch und frischen Scones: In diesen sechs Hofläden weihnachtet es",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article413698369/jetzt-wirds-gemuetlich-auf-zu-den-schoensten-hoflaeden-im-hamburger-sueden-1.html",
-     "date": "2026-12-20T07:26:09.000Z",
-     "text": "Wer am 4. Advent der Hektik entkommen möchte, ist auf diesen Bauernhöfen in Hamburgs Süden bestens aufgehoben. Sechs Glücksorte für Sinnsucher."
-    },
-    {
-     "title": "Zeit schenken, Brücken bauen: So helfen Sie älteren Menschen in der Region",
-     "url": "https://www.abendblatt.de/hamburg/bergedorf/article413987962/zeit-schenken-bruecken-bauen-so-helfen-sie-aelteren-menschen-in-der-region.html",
-     "date": "2026-12-20T06:00:00.000Z",
-     "text": "Ein Spaziergang, eine Tasse Kaffee, Hilfe bei einem Antrag: Oft sind es kleine Dinge, die älteren Menschen fehlen. Wer helfen möchte, hat viele Möglichkeiten."
-    },
-    {
-     "title": "Mehr Streit um Evangelisches Gesangbuch: Kulturkampf und „psychischer Druck“?",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413984073/mehr-streit-um-evangelisches-gesangbuch-kulturkampf-und-psychischer-druck.html",
-     "date": "2026-12-20T05:55:00.000Z",
-     "text": "Auf der vorläufigen Liste für die Neuausgabe finden sich Kirchenlieder, die harmlos klingen. Kritik gibt es aus anderen Gründen."
-    },
-    {
-     "title": "Feuer vernichtet Heidehotel: Nun öffnet es wieder – mit Pool, Sauna und Hamam",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article413922877/feuer-vernichtet-heidehotel-nun-oeffnet-es-wieder-mit-pool-sauna-und-hamam.html",
-     "date": "2026-12-20T05:26:00.000Z",
-     "text": "Nach der Brand-Katastrophe im Frühjahr kann das beliebte Hotel-Restaurant Zur Heidschnucke wieder Gäste empfangen. Was sich alles verändert hat."
-    },
-    {
-     "title": "Stollen, Plätzchen, Braune Kuchen: Hier backen Hamburgs Bäcker sie noch von Hand",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article413990667/stollen-plaetzchen-braune-kuchen-hier-backen-hamburgs-baecker-sie-noch-von-hand.html",
-     "date": "2026-12-20T05:01:00.000Z",
-     "text": "Weihnachtsgebäck auf traditionelle Art und handgemachtes Marzipan: Ja, das gibt es noch – in diesen Backstuben südlich der Elbe. Unser Herzenstipp."
-    },
-    {
-     "title": "Die Vergangenheit kommt ins Kino: „Hamburg. In bunt“ ab jetzt im Zeise",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413786140/die-vergangenheit-kommt-ins-kino-hamburg-in-bunt-ab-jetzt-im-zeise.html",
-     "date": "2026-12-19T17:15:00.000Z",
-     "text": "Hermann Pölking ist ein Schatzsucher in Filmarchiven. Nach seinem Ostpreußen-Erfolg widmet er sich nun der Hamburger Geschichte."
-    },
-    {
-     "title": "Nach Krise bei Konzertveranstalter: Ein Plädoyer für Hamburger Club-Konzerte",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article408090676/nach-krise-bei-konzertveranstalter-ein-plaedoyer-fuer-hamburger-club-konzerte.html",
-     "date": "2026-12-19T17:10:00.000Z",
-     "text": "10 praktische Vorschläge gegen das Clubsterben: von günstigeren Konzerten bis zur Chance, Stars ganz nah zu erleben. Oder neue Bekanntschaften."
-    },
-    {
-     "title": "O du fröhliche Bierdusche bei der „Bagaluten-Wiehnacht“ in der Sporthalle",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413885341/torfrock-konzert-sporthalle-hamburg-bagaluten-wiehnacht-2026-kritik.html",
-     "date": "2026-12-19T13:00:23.000Z",
-     "text": "Ein bisschen Wacken im Dezember: Zum 35. Mal feiert die Kultband Torfrock in Hamburg ein Fest nach Wikingergeschmack. Die Kritik."
-    },
-    {
-     "title": "AfD plant Feier im Hamburger Rathaus: Bündnis ruft zu Protest-Demo auf",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413990500/afd-hamburg-plant-feier-im-rathaus-buendnis-ruft-zu-protest-demo-auf.html",
-     "date": "2026-12-19T12:31:12.000Z",
-     "text": "Bündnis gegen rechts will am Montag „lautstarkes und solidarisches Zeichen gegen Rassismus, Faschismus und rechte Machtansprüche“ setzen."
-    },
-    {
-     "title": "Hamburgs rote Räder wieder auf Erfolgskurs: Wichtige Marke geknackt",
-     "url": "https://www.abendblatt.de/hamburg/article413989768/stadtrad-hamburg-bilanz-nutzung-zahlen-2026-bikesharing.html",
-     "date": "2026-12-19T09:44:38.000Z",
-     "text": "StadtRäder der neuesten Generation lassen sich besonders einfach ausleihen. Neue Stationen und mehr Räder im Angebot, aber Preise wurden erhöht."
-    },
-    {
-     "title": "Harburger Weihnachtsmarkt – warum ihm auch dieses Jahr ein Zauber innewohnt",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article413981996/harburger-weihnachtsmarkt-warum-ihm-auch-dieses-jahr-ein-zauber-innewohnt.html",
-     "date": "2026-12-19T09:34:58.000Z",
-     "text": "Vor 25 Jahren kamen Anne und Thomas Rehberg erstmals auf den Harburger Weihnachtsmarkt. Wie daraus am Ende ein kleines Weihnachtsmärchen wurde."
     }
    ]
   },
@@ -424,184 +710,184 @@
    "ok": true,
    "items": [
     {
-     "title": "Protest gegen Trump-Regierung: Trumps langer Schatten: Buhrufe für JD Vance",
-     "url": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-trumps-langer-schatten-buhrufe-fuer-jd-vance/100279190.html",
-     "date": "2026-12-20T15:02:06.000Z",
-     "text": "Für US-Präsident Donald Trump läuft es seit den verlorenen Midterms nicht gut. Das färbt auf seinen Vize ab. Was bedeutet das für eine mögliche Präsidentschaftskandidatur?"
+     "title": "Morning Briefing Podcast: Öl und Gas: Fast ein Drittel billiger / Koalition: Streit über AfD-Verbot",
+     "url": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-oel-und-gas-fast-ein-drittel-billiger---koalition-streit-ueber-afd-verbot/100279332.html",
+     "date": "2026-12-21T05:09:23.000Z",
+     "text": "Monatelang herrschte Sorge mit Blick auf die Versorgungslage in diesem Winter. Jetzt sind Öl und Gas fast um ein Drittel billiger."
     },
     {
-     "title": "USA: Vance wird ausgebuht: US-Republikaner wirken zerrissen",
-     "url": "https://www.handelsblatt.com/politik/international/usa-vance-wird-ausgebuht-us-republikaner-wirken-zerrissen/100279249.html",
-     "date": "2026-12-20T13:46:09.000Z",
-     "text": "Der Vizepräsident geht auf einer Konferenz konservativer Jugendlicher mit der eigenen Partei ins Gericht. Doch weder die Teilnehmer noch die US-Bürger kann er für sich einnehmen."
+     "title": "Künstliche Intelligenz: Microsoft-Chef fordert mehr KI-Forschung zum Schutz vor Hackern",
+     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-microsoft-chef-fordert-mehr-ki-forschung-zum-schutz-vor-hackern/100279331.html",
+     "date": "2026-12-21T04:36:32.000Z",
+     "text": "Bei Angriffen auf US-Behörden wurde eine Schwachstelle in Microsoft-Software ausgenutzt. Konzernchef Satya Nadella findet, IT-Sicherheitsteams sollten früher Zugang zu den leistungsfähigsten KI-Modellen bekommen."
     },
     {
-     "title": "Märkte Insight: Anleger können sich über das Klumpenrisiko im MSCI World freuen",
-     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-anleger-koennen-sich-ueber-das-klumpenrisiko-im-msci-world-freuen/100277500.html",
-     "date": "2026-12-20T13:43:55.000Z",
-     "text": "Der beliebteste ETF der deutschen Anleger hat Schwächen. Handelsblatt-Redakteur Andreas Neuhaus erklärt, warum er darin kein Problem sieht."
+     "title": "Nikkei, Yen, Hang Seng: Asiens Börsen folgen Wall Street ins Plus – Zinssorgen bleiben",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html",
+     "date": "2026-12-21T04:07:12.000Z",
+     "text": "Asiens Börsen ziehen nach der Wall-Street-Erholung an. Doch US-Inflationsdaten könnten die Zinssorgen neu anfachen, und auch die neuen Exportbeschränkungen für KI-Chips beschäftigen die Anleger."
     },
     {
-     "title": "Rente: Aktivrente kommt gut an: Hat sich Schwarz-Rot beim Steuerbonus für arbeitende Rentner verkalkuliert?",
-     "url": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert/100279238.html",
-     "date": "2026-12-20T13:42:21.000Z",
-     "text": "Mit der Aktivrente wollte die Bundesregierung Ruheständler zum Weiterarbeiten motivieren. Nur: Es arbeiten viel mehr Rentner, als Schwarz-Rot in den Planungen veranschlagt hatte."
+     "title": "Versorgung: Kassenärzte für Fokus auf zügige dringende Termine",
+     "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-kassenaerzte-fuer-fokus-auf-zuegige-dringende-termine/100279328.html",
+     "date": "2026-12-21T04:03:05.000Z",
+     "text": "Die Politik will das Problem angehen, dass viele Versicherte teils wochenlang auf Behandlungen warten. Die Praxisärzte werben für das Prinzip der Dringlichkeit - und appellieren auch an die Patienten."
     },
     {
-     "title": "+++ Bundespolitik +++: „Nicht bewusst missverstehen“ – Wüst wirbt für Kompromiss bei AfD-Verbotsprüfung",
-     "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-wuest-wirbt-fuer-kompromiss-bei-afd-verbotspruefung/100137034.html",
-     "date": "2026-12-20T13:35:48.000Z",
-     "text": "Kretschmer fordert stärkeres Wirtschaftsprofil der CDU +++ CDU Sachsen-Anhalt will über neuen Kurs beraten +++ Rüstungsdirektor kritisiert Industrie scharf +++ Der Newsblog."
+     "title": "Druck der Trump-Regierung: „Hölle auf Erden“: Spannung zwischen USA und Kuba nimmt zu",
+     "url": "https://www.handelsblatt.com/politik/international/druck-der-trump-regierung-hoelle-auf-erden-spannung-zwischen-usa-und-kuba-nimmt-zu/100279327.html",
+     "date": "2026-12-21T04:00:09.000Z",
+     "text": "Trump droht, Kuba kündigt erbitterten Widerstand an. Die Gerüchte über einen möglichen US-Militärschlag nehmen zu. Wie realistisch ist eine Intervention?"
+    },
+    {
+     "title": "Weihnachtsbäume: Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
+     "url": "https://www.handelsblatt.com/technik/forschung-innovation/weihnachtsbaeume-kleiner-und-teurer-deutschlands-lieblingstanne-unter-druck/100279323.html",
+     "date": "2026-12-21T03:30:05.000Z",
+     "text": "Die Nordmanntanne stammt aus feuchten Gebirgslagen im Kaukasus. In Deutschland ist sie sehr beliebt – doch die häufigere Trockenheit setzt den Bäumen zu. Ist es Zeit für einen Abschied?"
+    },
+    {
+     "title": "Gastkommentar: Nur 87 000 Vermittlungen, 14 Milliarden für die Verwaltung",
+     "url": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-nur-87-000-vermittlungen-14-milliarden-fuer-die-verwaltung/100277883.html",
+     "date": "2026-12-21T03:19:02.000Z",
+     "text": "Die Verwaltungskosten der Bundesagentur für Arbeit steigen rasant. Ob die Vermittlungsprämien der Jobcenter wirken, wertet niemand systematisch aus, moniert Investor Carsten Maschmeyer."
+    },
+    {
+     "title": "Fragen aus dem Arbeitsrecht: Mittagspause: Darf ich durcharbeiten und früher gehen?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/fragen-aus-dem-arbeitsrecht-mittagspause-darf-ich-durcharbeiten-und-frueher-gehen/100279320.html",
+     "date": "2026-12-21T03:05:05.000Z",
+     "text": "Eigentlich ist eine halbe Stunde Mittagspause im Betrieb angesetzt. Nun muss ich aber früher weg – kann ich dafür meine Pause ausfallen lassen?"
+    },
+    {
+     "title": "Digitalisierung: Milliarden-Investment für Berlin: Emiratis wollen großes Rechenzentrum in Deutschland bauen",
+     "url": "https://www.handelsblatt.com/technik/it-internet/digitalisierung-emiratis-wollen-milliarden-rechenzentrum-in-berlin-bauen/100278672.html",
+     "date": "2026-12-21T03:02:32.000Z",
+     "text": "Nach Handelsblatt-Informationen plant ein Unternehmen aus den Vereinigten Arabischen Emiraten den Bau eines großen Rechenzentrums. Ein großer deutscher Konzern könnte unterstützen."
+    },
+    {
+     "title": "Energie: Preisverfall bei Öl und Gas – Kommt Deutschland durch den Winter?",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-preisverfall-bei-oel-und-gas-kommt-deutschland-durch-den-winter/100278393.html",
+     "date": "2026-12-21T02:59:28.000Z",
+     "text": "Die Energiepreise haben seit Oktober um rund ein Drittel nachgegeben. Drei wichtige Faktoren bedingen die Trendwende – und könnten auch deutsche Unternehmen entlasten."
+    },
+    {
+     "title": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
+     "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/100279319.html",
+     "date": "2026-12-21T02:56:31.000Z",
+     "text": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher."
+    },
+    {
+     "title": "Innerparteilicher Streit: Trump wünscht Parteikollegen auf den „TRUMP FRIEDHOF“",
+     "url": "https://www.handelsblatt.com/politik/international/innerparteilicher-streit-trump-wuenscht-parteikollegen-auf-den-trump-friedhof/100279307.html",
+     "date": "2026-12-21T02:42:08.000Z",
+     "text": "Donald Trump ist wütend - auf eigene Parteikollegen. Er veröffentlicht seine persönliche Giftliste."
+    },
+    {
+     "title": "Vereinte Nationen: Ringen um Guterres-Nachfolge – UN sucht Übergangslösung",
+     "url": "https://www.handelsblatt.com/politik/international/vereinte-nationen-ringen-um-guterres-nachfolge-un-sucht-uebergangsloesung/100279315.html",
+     "date": "2026-12-21T02:00:13.000Z",
+     "text": "Zum Jahresende scheidet UN-Chefdiplomat Guterres aus dem Amt aus. Über seine Nachfolge herrscht Uneinigkeit unter den Großmächten. Der nun diskutierte Vorgang ist einmalig in der UN-Geschichte."
+    },
+    {
+     "title": "+++ Iran-Krieg +++: Zwei Schiffe in der Straße von Hormus von Geschoss getroffen",
+     "url": "https://www.handelsblatt.com/politik/international/iran-krieg-zwei-schiffe-in-der-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+     "date": "2026-12-21T01:25:36.000Z",
+     "text": "Koalition: Huthis greifen Hafen im Süden Saudi-Arabiens an +++ Frankreich stellt Israel bessere Beziehungen in Aussicht +++ USA verhängen weitere Sanktionen gegen Iran-Handel +++ Der Newsblog."
+    },
+    {
+     "title": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
+     "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html",
+     "date": "2026-12-21T01:14:25.000Z",
+     "text": "Trotz US-Ausfuhrbeschränkungen gelangten besonders leistungsfähige Chips von Nvidia nach China. Der Senat will solche Lieferungen aufgrund von Sicherheitsbedenken künftig erschweren."
+    },
+    {
+     "title": "Künstliche Intelligenz: Nach ungewöhnlichem Verhalten – OpenAI schaltet KI‑Modell ab",
+     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nach-ungewoehnlichem-verhalten-openai-schaltet-kimodell-ab/100279310.html",
+     "date": "2026-12-21T01:00:49.000Z",
+     "text": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Der ChatGPT-Entwickler musste das interne KI-Modell beenden."
+    },
+    {
+     "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+     "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279300.html",
+     "date": "2026-12-21T00:01:36.000Z",
+     "text": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt."
+    },
+    {
+     "title": "Handelsblatt-Adventskalender: Wie hoch wird die Inflationsrate in Deutschland 2027 im Jahresdurchschnitt liegen?",
+     "url": "https://www.handelsblatt.com/wie-hoch-wird-die-inflationsrate-in-deutschland-2027-im-jahresdurchschnitt-liegen/100090976.html",
+     "date": "2026-12-20T23:45:00.000Z",
+     "text": "Geben Sie Ihre Prognose ab und vergleichen Sie sich mit anderen Leserinnen und Lesern. Heute haben Sie die Chance, eines von fünf Handelsblatt-Jahresabos zu gewinnen."
+    },
+    {
+     "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+     "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279301.html",
+     "date": "2026-12-20T21:53:25.000Z",
+     "text": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt – am Montag soll es einen neuen Versuch geben."
+    },
+    {
+     "title": "Alphabet: Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
+     "url": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html",
+     "date": "2026-12-20T20:56:52.000Z",
+     "text": "Erstmals legt Alphabet offen, wo der Konzern in der EU Steuern zahlt. Der Großteil fließt nach Irland, im Rest der EU sind es nur 362 Millionen Dollar. Kritiker sprechen von Gewinnverschiebung."
+    },
+    {
+     "title": "Extremismusverdacht: Angriff auf Israelladen - „Katastrophe entgangen“",
+     "url": "https://www.handelsblatt.com/politik/deutschland/extremismusverdacht-angriff-auf-israelladen-katastrophe-entgangen/100279296.html",
+     "date": "2026-12-20T19:55:55.000Z",
+     "text": "Nach dem Angriff auf ein Geschäft mit israelischen Produkten in der Nähe von Stuttgart ermittelt der Staatsschutz unter anderem wegen versuchten Mordes. Was bisher bekannt ist."
+    },
+    {
+     "title": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
+     "url": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
+     "date": "2026-12-20T17:53:27.000Z",
+     "text": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert."
+    },
+    {
+     "title": "Explosion in Rüstungsfabrik: US-Berichte: Moskau nach Explosion in Serbien verdächtigt",
+     "url": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-berichte-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html",
+     "date": "2026-12-20T17:27:23.000Z",
+     "text": "Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringen Medienberichte Russland ins Spiel."
+    },
+    {
+     "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
+     "date": "2026-12-20T17:11:21.000Z",
+     "text": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“."
+    },
+    {
+     "title": "Geldanlage: Die neue Zinswelt und ihre Folgen für Anleger",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-die-neue-zinswelt-und-ihre-folgen/100278521.html",
+     "date": "2026-12-20T16:56:06.000Z",
+     "text": "Die Realzinsen in den USA sind auf dem höchsten Stand seit 20 Jahren. Experten rechnen damit, dass sie dauerhaft auf höherem Niveau bleiben werden. Das verändert die Dynamik an der Börse."
     },
     {
      "title": "Konflikt im Libanon: Machtkampf im Libanon: Wofür die Hisbollah protestiert",
      "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-machtkampf-im-libanon-wofuer-die-hisbollah-protestiert/100279250.html",
-     "date": "2026-12-20T13:23:13.000Z",
+     "date": "2026-12-20T16:51:04.000Z",
      "text": "Seit Anfang Dezember ruft die Hisbollah zu Protesten auf. Erneut kommt es zu einer Großkundgebung. Was steht auf dem Spiel?"
     },
     {
-     "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
-     "url": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten/100279152.html",
-     "date": "2026-12-20T13:06:01.000Z",
-     "text": "Bundesinnenminister Dobrindt stößt mit seinen Vorbehalten gegen die Prüfung eines AfD-Verbots auf heftige Kritik. In Sachsen-Anhalt lockert die AfD bereits die Extremismusprüfungen."
+     "title": "PDF: Handelsblatt vom 21. Dezember 2026",
+     "url": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-21.-dezember-2026/100279283.html",
+     "date": "2026-12-20T15:50:54.000Z",
+     "text": ""
     },
     {
-     "title": "Autoindustrie: Wie immer mehr China-Technik in die Autos von Opel und VW kommt",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/autoindustrie-wie-immer-mehr-china-technik-in-die-autos-von-opel-und-vw-kommt/100278544.html",
-     "date": "2026-12-20T12:55:08.000Z",
-     "text": "Europas Autobauer arbeiten auf dem Heimatkontinent immer enger mit chinesischen Partnern zusammen. Kurzfristig sparen sie damit Zeit und Geld. Doch die Strategie birgt Risiken."
+     "title": "Geldanlage: Wie Anleger auf den weltweiten Stromboom setzen können",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-wie-anleger-auf-den-weltweiten-stromboom-setzen-koennen/100275575.html",
+     "date": "2026-12-20T15:34:33.000Z",
+     "text": "Rechenzentren, Elektroautos und die Elektrifizierung der Industrie treiben den Strombedarf in die Höhe. Mit welchen Investments Anleger an dem Wachstumstrend partizipieren können."
     },
     {
-     "title": "Sportartikel: Eigentümer der Skimarke Blizzard: „Wenn es schneit, hätten die Händler die Ware am liebsten schon gestern“",
-     "url": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmer/sportartikel-fuer-skifabrikant-blizzard-ist-der-fruehe-schnee-der-wertvollste/100269069.html",
-     "date": "2026-12-20T12:50:22.000Z",
-     "text": "Familienunternehmer Alberto Zanatta weiß jetzt schon, dass es eine ertragreiche Wintersaison wird. In den nächsten Jahren möchte er sich aber nicht mehr auf das Wetter verlassen."
+     "title": "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-selenskyj-russen-treffen-180-energieanlagen/100279280.html",
+     "date": "2026-12-20T15:20:12.000Z",
+     "text": "Das russische Militär nimmt verstärkt Trafostationen und Anlagen für Fernwärme in der Ukraine ins Visier. Die Reparaturtrupps kommen nicht zur Ruhe."
     },
     {
-     "title": "Sicherheit im Bahnverkehr: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-     "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-im-bahnverkehr-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279267.html",
-     "date": "2026-12-20T12:34:41.000Z",
-     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen."
-    },
-    {
-     "title": "Nach Bundesratsbeschluss: Wird ein AfD-Verbot geprüft? Wüst dringt auf Einigung",
-     "url": "https://www.handelsblatt.com/politik/deutschland/nach-bundesratsbeschluss-wird-ein-afd-verbot-geprueft-wuest-dringt-auf-einigung/100279207.html",
-     "date": "2026-12-20T12:32:43.000Z",
-     "text": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe, um die Erfolgschancen eines Verbotsverfahrens auszuloten. Der Bundesinnenminister hält dagegen. Wo liegt die Lösung?"
-    },
-    {
-     "title": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
-     "url": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
-     "date": "2026-12-20T12:03:07.000Z",
-     "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht."
-    },
-    {
-     "title": "Kolumne „Inside America“: Warum der CEO von Anthropic mit seinem Pferd Calypso spricht",
-     "url": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-inside-america-warum-der-ceo-von-anthropic-mit-seinem-pferd-calypso-spricht/100278791.html",
-     "date": "2026-12-20T11:43:42.000Z",
-     "text": "Die Künstliche Intelligenz ist im US-Mainstream angekommen. Die Rollen von Schurke und Held sind dabei meisterlich verteilt. Mit offenem Ende."
-    },
-    {
-     "title": "Israel vor neuer Zerreißprobe: Eisenkot warnt nach Gewaltprotesten vor weiterer Eskalation",
-     "url": "https://www.handelsblatt.com/politik/international/israel-vor-neuer-zerreissprobe-eisenkot-warnt-nach-gewaltprotesten-vor-weiterer-eskalation/100279198.html",
-     "date": "2026-12-20T11:23:04.000Z",
-     "text": "Bei Protesten der rechten Opposition kommt es in Tel Aviv erneut zu schweren Ausschreitungen. Netanjahu heizt die Proteste an. Experten warnen vor einer Gefahr für die Stabilität des Landes."
-    },
-    {
-     "title": "Gesundheit: Viele Krankenkassen senken Zusatzbeitrag",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/gesundheit-viele-krankenkassen-senken-zusatzbeitrag/100279256.html",
-     "date": "2026-12-20T11:15:05.000Z",
-     "text": "Vor dem Jahreswechsel können Millionen Kassenmitglieder auf eine Senkung des Beitragssatzes hoffen. Damit sind die Anbieter aber nicht zwangsläufig preiswert, warnt eine Expertin."
-    },
-    {
-     "title": "Konsum: Händler unzufrieden mit schwachem Weihnachtsgeschäft",
-     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/konsum-haendler-unzufrieden-mit-schwachem-weihnachtsgeschaeft/100279254.html",
-     "date": "2026-12-20T10:53:16.000Z",
-     "text": "Die Menschen kaufen in diesem Jahr in der Vorweihnachtszeit weniger ein – zumindest melden die deutschen Einzelhändler maue Geschäfte. Aber noch besteht Hoffnung für die Unternehmen."
-    },
-    {
-     "title": "US-Militär: Erneuter Angriff auf mutmaßliches Drogenschiff im Pazifik",
-     "url": "https://www.handelsblatt.com/politik/international/us-militaer-erneuter-angriff-auf-mutmassliches-drogenschiff-im-pazifik/100279244.html",
-     "date": "2026-12-20T10:33:20.000Z",
-     "text": "Drei Menschen überleben den Angriff und gelangen auf ein Schiff der US-Küstenwache. Seit September 2025 geht das US-Militär verstärkt gegen mutmaßliche Schmugglerboote vor."
-    },
-    {
-     "title": "Die Welt in Bildern: Blickfang",
-     "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-     "date": "2026-12-20T10:30:00.000Z",
-     "text": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
-    },
-    {
-     "title": "Händlerumfrage: Händler unzufrieden mit schwachem Weihnachtsgeschäft",
-     "url": "https://www.handelsblatt.com/politik/deutschland/haendlerumfrage-haendler-unzufrieden-mit-schwachem-weihnachtsgeschaeft/100279251.html",
-     "date": "2026-12-20T10:29:25.000Z",
-     "text": "Die Menschen kaufen in diesem Jahr in der Vorweihnachtszeit weniger ein - zumindest melden die deutschen Einzelhändler maue Geschäfte. Aber noch besteht Hoffnung für die Unternehmen."
-    },
-    {
-     "title": "Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland",
-     "url": "https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html",
-     "date": "2026-12-20T09:48:31.000Z",
-     "text": "Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026. Auf sich persönlich und das Land blicken sie dabei unterschiedlich."
-    },
-    {
-     "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html",
-     "date": "2026-12-20T09:19:53.000Z",
-     "text": "Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke. Zu viel, sagt der Chef. Der Deal zahlt sich langfristig aber aus – auch wegen Toilettentechnik aus Japan."
-    },
-    {
-     "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
-     "date": "2026-12-20T09:15:18.000Z",
-     "text": "Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes. Die Bundesregierung helfe nicht weiter, vor allem an der SPD übt Nicola Leibinger-Kammüller Kritik."
-    },
-    {
-     "title": "Ebola im Kongo: WHO-Chef in Ebola-Region: Frieden ist die beste Medizin",
-     "url": "https://www.handelsblatt.com/technik/forschung-innovation/ebola-im-kongo-who-chef-in-ebola-region-frieden-ist-die-beste-medizin/100279229.html",
-     "date": "2026-12-20T08:36:04.000Z",
-     "text": "Anhaltende Unsicherheit und bewaffnete Konflikte erschweren im Kongo die Bekämpfung des Ebola-Ausbruchs. Das hat auch WHO-Chef Tedros bei seinem Besuch in der Region festgestellt."
-    },
-    {
-     "title": "Explosion in Rüstungsfabrik: US-Bericht: Moskau nach Explosion in Serbien verdächtigt",
-     "url": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-bericht-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html",
-     "date": "2026-12-20T08:30:31.000Z",
-     "text": "Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringt ein Medienbericht Russland ins Spiel."
-    },
-    {
-     "title": "E-Autos: Tesla braucht Tausende neue Mitarbeiter für Werksausbau in Grünheide",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html",
-     "date": "2026-12-20T08:13:31.000Z",
-     "text": "Für den Bau von einer Million autonomen Taxis braucht der E-Autobauer nach Angaben des Werksleiters zahlreiche neue Beschäftigte. Die Werksfläche in Brandenburg wächst deutlich."
-    },
-    {
-     "title": "+++ Newsblog USA +++: US-Vizepräsident Vance auf konservativer Konferenz ausgebuht",
-     "url": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-auf-konservativer-konferenz-ausgebuht/29669594.html",
-     "date": "2026-12-20T07:50:20.000Z",
-     "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ US-Senat blockiert Verteidigungsgesetz +++ Der Newsblog."
-    },
-    {
-     "title": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-     "url": "https://www.handelsblatt.com/politik/deutschland/bahn-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279222.html",
-     "date": "2026-12-20T07:27:51.000Z",
-     "text": "In anderen Ländern sind Schranken an großen Bahnhöfen üblich, in Deutschland gibt es sie nicht. Einige Bahnhofshallen hält der Verkehrsminister aber für einen Test geeignet."
-    },
-    {
-     "title": "Beyond the obvious: Was für ein Jahr 2026 (1)",
-     "url": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-was-fuer-ein-jahr-2026-1/100279217.html",
-     "date": "2026-12-20T05:30:00.000Z",
-     "text": "Der bto-Jahresrückblick: Januar bis Juni."
-    },
-    {
-     "title": "Rüstungsprojekte: Rüstungschef will mehr von der Industrie: das Äußerste tun",
-     "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsprojekte-ruestungschef-will-mehr-von-der-industrie-das-aeusserste-tun/100279216.html",
-     "date": "2026-12-20T05:15:06.000Z",
-     "text": "Die Kritik aus dem Verteidigungsministerium wird deutlicher: Bei einigen Rüstungsprojekten sind Verzögerungen mehr als ärgerlich. Der zuständige Direktor fordert, dass mehr gehen muss."
-    },
-    {
-     "title": "Mega-Investition: Tesla plant Tausende neue Mitarbeiter für Werksausbau",
-     "url": "https://www.handelsblatt.com/politik/deutschland/mega-investition-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau/100279213.html",
-     "date": "2026-12-20T05:00:11.000Z",
-     "text": "20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der „Gigafactory“ mit Vorbereitungen zum Ausbau der Cybercab-Produktion beginnen. Das sind noch nicht alle Pläne für 2027."
+     "title": "Protest gegen Trump-Regierung: Trumps langer Schatten: Buhrufe für JD Vance",
+     "url": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-trumps-langer-schatten-buhrufe-fuer-jd-vance/100279190.html",
+     "date": "2026-12-20T15:02:06.000Z",
+     "text": "Für US-Präsident Donald Trump läuft es seit den verlorenen Midterms nicht gut. Das färbt auf seinen Vize ab. Was bedeutet das für eine mögliche Präsidentschaftskandidatur?"
     }
    ]
   },
@@ -610,10 +896,10 @@
    "ok": true,
    "items": [
     {
-     "title": "350 neue Wohnungen in Hamburg gegenüber von Otto: Welche Mieten zu erwarten sind - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOblFFZDVQSG9iU2NUaWtRQkdoTTZXRHRZV2NERXBObVM3cEtOdXBKYzBPTzA5Zk10Q0wwc0hubG9JUUNDN19RWF9Od19vYWJ4Zms0R0pRRE9NU1BIRk8tdGY2bnkzeVdkNUNfajRSa0ZKTUh2YVdxLW1hUUx2ZTBFWUNaSUVLQm1nSTJuTnNaWm14bjNNYnl5cFRpdEdOVHhDb1FUS1hzR3ctMDF1YlVua1FWb29jS2huelZGNF9YaE5sZk95cHBad1NHY3JjX0FNckpqaDQ2QUo0eWpCblFB?oc=5",
-     "date": "2026-12-19T04:43:00.000Z",
-     "text": "350 neue Wohnungen in Hamburg gegenüber von Otto: Welche Mieten zu erwarten sind Hamburger Abendblatt",
+     "title": "Nach Parkhaus-Abriss: Fielmann plant modernen Neubau mit viel Holz und Glas - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMGNQWi1VMjRZQ01Gb0Y3Y2tvenE0V3B6UXBqODY3T3hNdDZaMnhrU1hpbVlhVDBRWUFrajM0emtfc2p4T1ExR0NEbTRYVDJCVm44TWdIc2pIT2dxSTlMRHF3OW1aVi01ZFg2em1pd19pdlZhN0JhYld1Um9TejVOc2VqbW12aURndnotZUZWU2tjcFR2cTd3Z2tWdjhNeFZsSTRuVEVobUFIUjNSUW9lZG5HN3kzZS11a2lQYnlXZG43V3hENmFrSktnUjBuclNaRWI0V1lSdVQxYkU0?oc=5",
+     "date": "2026-12-20T15:17:00.000Z",
+     "text": "Nach Parkhaus-Abriss: Fielmann plant modernen Neubau mit viel Holz und Glas Hamburger Abendblatt",
      "via": "Hamburger Abendblatt"
     },
     {
@@ -622,6 +908,13 @@
      "date": "2026-12-19T20:39:31.000Z",
      "text": "Mitten in Hamburg: Warum entstehen hier keine Wohnungen? MOPO",
      "via": "MOPO"
+    },
+    {
+     "title": "350 neue Wohnungen in Hamburg gegenüber von Otto: Welche Mieten zu erwarten sind - Hamburger Abendblatt",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOblFFZDVQSG9iU2NUaWtRQkdoTTZXRHRZV2NERXBObVM3cEtOdXBKYzBPTzA5Zk10Q0wwc0hubG9JUUNDN19RWF9Od19vYWJ4Zms0R0pRRE9NU1BIRk8tdGY2bnkzeVdkNUNfajRSa0ZKTUh2YVdxLW1hUUx2ZTBFWUNaSUVLQm1nSTJuTnNaWm14bjNNYnl5cFRpdEdOVHhDb1FUS1hzR3ctMDF1YlVua1FWb29jS2huelZGNF9YaE5sZk95cHBad1NHY3JjX0FNckpqaDQ2QUo0eWpCblFB?oc=5",
+     "date": "2026-12-19T04:43:00.000Z",
+     "text": "350 neue Wohnungen in Hamburg gegenüber von Otto: Welche Mieten zu erwarten sind Hamburger Abendblatt",
+     "via": "Hamburger Abendblatt"
     }
    ]
   },
@@ -649,7 +942,22 @@
   {
    "name": "Google News: Immobilienmarkt Deutschland",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Wohnungsbau in Deutschland: Zahl der Genehmigungen zieht an - Spiegel",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3UyTndQZ1Raa2dISTZxZEZxWGliM2ExSGRjcWJuT1ZpS05TSG9pbjExUUFtWjJrdGYyUWdKLUZBUzRUY1JiVXJ3NEpJdkxxdFVpTE5lTEZNTlo5VkU1VU4yTGxZNXEyYU1DTllYNHBudnNLZm5ZRWwyN3poY3lhaTF3dGl6c2w1QVlrb0w5RmtVd0xvdFIxemc2dFcwdzhKOFBlZE9TLUp1U3pKU0k1ai1RU3VEWjMxbDZINno0aDhXclN2YlZCNTN3SQ?oc=5",
+     "date": "2026-12-18T10:25:00.000Z",
+     "text": "Wohnungsbau in Deutschland: Zahl der Genehmigungen zieht an Spiegel",
+     "via": "Spiegel"
+    },
+    {
+     "title": "Kredit-Zinsen aktuell: Was der EZB-Entscheid für Bauzinsen 2027 bedeutet - Berliner Morgenpost",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS3BIREc4SDlKYnY3VWxyM1hZNmFrVWE5OHkwNDFsY0NpUEJZRTFvcW9Ldk02RVp1bHBENS1iU1N5Q2trR0cwaVhQODN1YzRrRUJFRXdfb2I5djItQi1oM2lOY0tQdnQ4MTl1VzRDYk8zU1NLN0EtU0d2RUpfSThnbGdWSmIwSU8zZ3VxRDZrTFJBT1Z3b2tCejlfSjFiVHM2eVMtZERtZmlNR19HYVZvd0pDYmNuWlBjeks1YXN4YTEzT1pHZHM0eHUyUkZOTUlh?oc=5",
+     "date": "2026-12-18T12:20:00.000Z",
+     "text": "Kredit-Zinsen aktuell: Was der EZB-Entscheid für Bauzinsen 2027 bedeutet Berliner Morgenpost",
+     "via": "Berliner Morgenpost"
+    }
+   ]
   },
   {
    "name": "Google News: Makler-Berichte Hamburg",
