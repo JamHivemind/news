@@ -1,23 +1,23 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-21T07:46:27.008Z",
+   "stand": "2026-12-21T10:15:06.910Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-21T07:45",
-     "temp": 10.3,
-     "gefuehlt": 9.4,
-     "wind": 3.3,
-     "boeen": 7.6,
-     "code": 2,
+     "zeit": "2026-12-21T10:15",
+     "temp": 12.7,
+     "gefuehlt": 12.2,
+     "wind": 2.4,
+     "boeen": 17.6,
+     "code": 3,
      "meer": 16.9,
-     "wellen": 0.78,
+     "wellen": 0.74,
      "tage": [
       {
        "d": "2026-12-21",
        "code": 3,
-       "max": 15.6,
+       "max": 15.7,
        "min": 10.1,
        "regen": 0,
        "boeen": 40.3
@@ -26,33 +26,33 @@
        "d": "2026-12-22",
        "code": 3,
        "max": 18.7,
-       "min": 11.7,
+       "min": 11.9,
        "regen": 0,
-       "boeen": 49.3
+       "boeen": 47.5
       },
       {
        "d": "2026-12-23",
        "code": 2,
-       "max": 18.7,
-       "min": 11.4,
+       "max": 18,
+       "min": 10.9,
        "regen": 0,
-       "boeen": 30.6
+       "boeen": 24.8
       },
       {
        "d": "2026-12-24",
        "code": 1,
-       "max": 17.6,
-       "min": 11.2,
+       "max": 17.4,
+       "min": 11,
        "regen": 0,
-       "boeen": 32.8
+       "boeen": 36
       },
       {
        "d": "2026-12-25",
        "code": 0,
-       "max": 19.6,
-       "min": 8.7,
+       "max": 18.7,
+       "min": 9.4,
        "regen": 0,
-       "boeen": 27
+       "boeen": 41
       },
       {
        "d": "2026-12-26",
@@ -74,60 +74,60 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-21T07:45",
-     "temp": 14.9,
-     "gefuehlt": 11.6,
-     "wind": 19.5,
-     "boeen": 33.5,
-     "code": 2,
+     "zeit": "2026-12-21T10:15",
+     "temp": 15.8,
+     "gefuehlt": 13.2,
+     "wind": 15.5,
+     "boeen": 33.1,
+     "code": 3,
      "meer": 16.7,
-     "wellen": 4.08,
+     "wellen": 3.8,
      "tage": [
       {
        "d": "2026-12-21",
        "code": 3,
-       "max": 16,
-       "min": 14.7,
-       "regen": 0,
-       "boeen": 43.2
+       "max": 15.8,
+       "min": 14.5,
+       "regen": 0.1,
+       "boeen": 41.4
       },
       {
        "d": "2026-12-22",
        "code": 3,
-       "max": 17.6,
-       "min": 14.9,
+       "max": 17.5,
+       "min": 14.8,
        "regen": 0.1,
-       "boeen": 49.7
+       "boeen": 50.4
       },
       {
        "d": "2026-12-23",
        "code": 2,
-       "max": 17.7,
-       "min": 13.7,
+       "max": 16.9,
+       "min": 12.9,
        "regen": 0,
-       "boeen": 48.6
+       "boeen": 49
       },
       {
        "d": "2026-12-24",
-       "code": 1,
-       "max": 16.7,
-       "min": 13.3,
+       "code": 3,
+       "max": 17.1,
+       "min": 12.6,
        "regen": 0,
-       "boeen": 32.4
+       "boeen": 33.5
       },
       {
        "d": "2026-12-25",
-       "code": 0,
-       "max": 17.7,
-       "min": 11.4,
+       "code": 1,
+       "max": 16.8,
+       "min": 14.1,
        "regen": 0,
-       "boeen": 28.8
+       "boeen": 44.6
       },
       {
        "d": "2026-12-26",
        "code": 3,
        "max": 19.5,
-       "min": 7.7,
+       "min": 8,
        "regen": 0,
        "boeen": 38.5
       },
@@ -144,19 +144,19 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-21T07:46:27.552Z",
+   "stand": "2026-12-21T10:15:07.807Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
      "level": "yellow",
-     "von": "2026-12-21T00:12:00",
+     "von": "2026-12-21T07:15:00",
      "bis": "2026-12-21T12:00:00",
      "text": "Na costa ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     }
    ]
   },
   "risiko": {
-   "stand": "2026-12-21T07:46:27.733Z",
+   "stand": "2026-12-21T10:15:08.073Z",
    "d0": {
     "datum": "2026-12-21",
     "kreise": {
@@ -201,9 +201,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-21T05:29:05.229Z",
+   "stand": "2026-12-21T10:15:09.049Z",
    "liste": []
   }
  },
- "updated": "2026-12-21T07:46:27.788Z"
+ "updated": "2026-12-21T10:15:09.049Z"
 }

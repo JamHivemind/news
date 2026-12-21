@@ -1,12 +1,42 @@
 {
- "fetched": "2026-12-21T07:46:03.486Z",
+ "fetched": "2026-12-21T10:14:21.733Z",
  "hours": 80,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": false,
-   "error": "HTTP 520",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "#StartupTicker - +++ Merlin +++ Logistik +++ Forto +++ InstaFreight +++ assemblean +++ Gigs +++ Masterplan +++ enmacc +++",
+     "url": "https://www.deutsche-startups.de/2026/12/21/merlin-logistik-forto-instafreight-assemblean-gigs-masterplan-enmacc/",
+     "date": "2026-12-21T06:55:00.000Z",
+     "text": "+++ #StartupTicker +++ Startup der Woche: Merlin +++ Forto, InstaFreight und Co.: Die geplatzten Logistik-Träume +++ assemblean: Eine Erfolgsgeschichte aus Paderborn +++ Gigs knackt die Marke von 100 Mio ARR +++ Masterplan: Vom ersten Mitarbeiter zum CEO +++ enmacc erhält 75 Mio +++"
+    },
+    {
+     "title": "#Wochenrückblick - +++ Forto +++ Auterion +++ The Quality Group +++ Beo Energy +++ Cloover +++ simpleclub +++",
+     "url": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/",
+     "date": "2026-12-19T09:00:00.000Z",
+     "text": "+++ Wochenrückblick +++ Forto schlittert in die Insolvenz +++ Auterion steigt zum Unicorn auf +++ The Quality Group stemmt Milliardenübernahme +++ Beo Energy sammelt 44 Millionen Euro ein +++ Cloover peilt die Umsatzmilliarde an +++ simpleclub bekommt neuen Mehrheitseigner +++"
+    },
+    {
+     "title": "#Interview - Fittaste – zwei Köpfe, eine Million Euro Monatsumsatz",
+     "url": "https://www.deutsche-startups.de/2026/12/18/fittaste-zwei-koepfe-eine-million-euro-monatsumsatz/",
+     "date": "2026-12-18T12:55:00.000Z",
+     "text": "Erst \"Die Höhle der Löwen\", dann die Insolvenz und schließlich ein bemerkenswertes Comeback: Das Food-Startup Fittaste erwirtschaftet inzwischen mehr als eine Million Euro Umsatz im Monat. Gründer Konstantin Ladwein setzt dabei insbesondere auf Menschen über 65."
+    },
+    {
+     "title": "#Gastbeitrag - Die Rechnung, die du zahlst, bevor du bezahlt wirst",
+     "url": "https://www.deutsche-startups.de/2026/12/18/die-rechnung-die-du-zahlst-bevor-du-bezahlt-wirst/",
+     "date": "2026-12-18T10:55:00.000Z",
+     "text": "Die Umsatzsteuer auf eine Rechnung wird fällig, sobald sie geschrieben ist. Das Geld dafür kommt im Schnitt 40 Tage später. Diese Lücke fällt im ersten Jahr kaum auf und wächst mit jedem Euro Umsatz. Ein Gastbeitrag von Steffen Thomas."
+    },
+    {
+     "title": "#StartupTicker - +++ Bergfürst +++ Crowdinvesting +++ Cloover +++ better ventures +++ Solar Materials +++ simpleclub +++",
+     "url": "https://www.deutsche-startups.de/2026/12/18/bergfuerst-crowdinvesting-cloover-better-ventures-nina-kani-solar-materials/",
+     "date": "2026-12-18T06:55:00.000Z",
+     "text": "+++ #StartupTicker +++ Bergfürst: Aufstieg und Niedergang eines Crowdinvesting-Pioniers +++ Cloover peilt die Umsatzmilliarde an +++ better ventures holt Ex-Salesforce-Managerin Nina Kani an Bord +++ Solar Materials sammelt weitere 10 Millionen ein +++"
+    }
+   ]
   },
   {
    "name": "deutsche-startups.de (Google News)",
@@ -36,6 +66,12 @@
    "name": "EU-Startups",
    "ok": true,
    "items": [
+    {
+     "title": "OPINION: Token maxxing is the new vanity metric in AI",
+     "url": "https://www.eu-startups.com/2026/12/opinion-token-maxxing-is-the-new-vanity-metric-in-ai/",
+     "date": "2026-12-21T10:00:09.000Z",
+     "text": "Token maxxing is having a moment in Tech. Teams compare how many AI tokens they burn through each week, and some leaders treat a high number as proof their company is winning at AI. There is a lot of pressure on business leaders to stay ahead and demonstrate their AI credentials. A recent report found that […] The post OPINION: Token maxxing is the new vanity metric in AI appeared first on EU-Startups ."
+    },
     {
      "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
      "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
@@ -97,6 +133,12 @@
    "ok": true,
    "items": [
     {
+     "title": "Inside Zurich's robotics revolution",
+     "url": "https://sifted.eu/articles/inside-zurichs-robotics-revolution/",
+     "date": "2026-12-21T08:48:28.000Z",
+     "text": ""
+    },
+    {
      "title": "European tech policy in 2027: What to expect",
      "url": "https://sifted.eu/articles/european-tech-policy-2027/",
      "date": "2026-12-21T05:00:48.000Z",
@@ -144,12 +186,6 @@
      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
      "date": "2026-12-18T19:29:10.000Z",
      "text": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
-    },
-    {
-     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-     "date": "2026-12-18T01:02:00.000Z",
-     "text": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     }
    ]
   },
@@ -158,6 +194,13 @@
    "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
    "ok": true,
    "items": [
+    {
+     "title": "Energie: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2prcm56SVhVMHlJbFM2b1BxUm00SEk1ejJMM0VwbThMQ3VfWXdCSV9mV2h5dEtYMmhTZVNEMXJZX0Vtc0pzeVBQUVVrU2I2ZlZWc285MEhvWHRjdld5RWhMaW5pLTlMdVhxOW9adDNpbjRlS3ZybTVSd3JTVExLc1RrTlhpdmpUaVNDWUJwaDhZaHE5UXRNX1FjOHBvY3U2c2t2V2Z4aUw4NUtRa2I5enlxVnpDd0xzZGV2SXZkNjdUWnRZLXpHandTdGQzN3pKY2tacUNRd19MVjZjWU05bGxaZmE2Y3Z3S0pj?oc=5",
+     "date": "2026-12-18T08:00:00.000Z",
+     "text": "Energie: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr WELT",
+     "via": "WELT"
+    },
     {
      "title": "Wir verlosen 2x1 Gutschein für je einen digitalen Jahres-Zugang bei \"Dear Noah\" - Hamburg Magazin",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUo2MFVuUUx0VVZ1dFVkZWszaDlfV1JXd21Gb240VUR2Y2tkeWpSYUdTRzNwNjdDb094SUlQcmlIRDBwcGdDelNDZTl5eUFoUHcyR3RIaWcya1FnSGJZZkVoZnd4T2tacGdVRE92QmZZdUFpNVBwcHF5T1IxT1hYYjRyc0FjbFdxWk9sWnhjbmxRcks2X3c?oc=5",
