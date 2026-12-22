@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T15:14:56.764Z",
+ "fetched": "2026-12-22T16:47:38.875Z",
  "hours": 48,
  "sources": [
   {
@@ -211,10 +211,10 @@
      "text": "Hohe Bauzinsen, wenig Neubau, steigende Mieten: In der Stadt ist es eng. Wer eine Wohnung oder ein Haus kaufen will, kann über den Preis verhandeln."
     },
     {
-     "title": "Business-Ticker: Bericht: Deutsche Bahn muss sich neuen Aufsichtratschef suchen",
-     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bericht-deutsche-bahn-muss-sich-neuen-aufsichtratschef-suchen-faz-200452404.html",
+     "title": "Business-Ticker: BayWa-Gläubiger geben grünes Licht für Sanierung",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung-faz-200452404.html",
      "date": "2026-12-22T08:18:59.000Z",
-     "text": "E-Autos in der EU gefragt – BYD und Tesla legen stark zu +++ Anthropic verschärft Sicherheitsregeln für KI-Modelle +++ Quantum Systems springt auf Bewertung von elf Milliarden Dollar +++ alle Neuigkeiten im Unternehmen-Liveblog"
+     "text": "Audi und Cariad dürfen autonome Systeme auf Autobahn testen +++ E-Autos in der EU gefragt – BYD und Tesla legen stark zu +++ Anthropic verschärft Sicherheitsregeln für KI-Modelle +++ alle Neuigkeiten im Unternehmen-Liveblog"
     },
     {
      "title": "Neues Gesetz: Amerika verärgert EU mit neuen Chipkontrollen",
@@ -263,12 +263,6 @@
      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/diese-rechnungsaffaere-ist-fuer-pwc-doppelt-peinlich-201775305.html",
      "date": "2026-12-21T08:11:41.000Z",
      "text": "Die Berater haben staatlichen Auftraggebern zu viel berechnet. Schwerer als der finanzielle Schaden wiegt der Reputationsverlust. Dabei wäre es einfach, das intransparente Stundenmodell zu durchbrechen."
-    },
-    {
-     "title": "Steffen Bilger: Die verflixte Sache mit den Zugangskontrollen fürs Gleis",
-     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/steffen-bilger-will-zugangskontrollen-an-bahnhoefen-eine-gute-idee-mit-tuecken-201793251.html",
-     "date": "2026-12-20T15:17:48.000Z",
-     "text": "Verkehrsminister Bilger liebäugelt mit Ticketschranken an den Bahnhöfen. Grundsätzlich ist das eine gute Idee. Aber sie hat auch ihre Tücken."
     },
     {
      "title": "Trumpf: An diesem deutschen Unternehmen hängt die KI-Welt",
@@ -371,6 +365,12 @@
      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/klimaschaeden-in-billionenhoehe-gravierende-fehler-in-prominenten-studien-201774072.html",
      "date": "2026-12-20T20:02:27.000Z",
      "text": "Prominente Studien beziffern die Schäden der Erderwärmung auf Billionen Dollar. Nachrechnungen offenbaren gravierende Fehler. Ist die Wissenschaft überfordert?"
+    },
+    {
+     "title": "Alarm in der Werkshalle: Notruf aus der Fabrik",
+     "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/produktionsausfall-notruf-aus-der-fabrik-accg-201777609.html",
+     "date": "2026-12-22T10:56:00.000Z",
+     "text": "Fällt die Produktion wegen einer defekten Maschine aus, geht der Schaden weit über die Kosten für das meist rasch zu beschaffende Ersatzteil hinaus. Wie lässt er sich berechnen und vermeiden?"
     }
    ]
   },
@@ -379,22 +379,100 @@
    "ok": true,
    "items": [
     {
-     "title": "Dax aktuell: Dax setzt Gewinnserie fort – und kämpft um 26.000-Punkte-Marke",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-kaempft-um-26.000-punkte-marke/100279658.html",
-     "date": "2026-12-22T15:04:43.000Z",
-     "text": "Der Dax kann den vierten Tag in Folge Gewinne einfahren. Eine Jahresendrally wird damit wahrscheinlicher. Doch einige Unsicherheiten bleiben auch zum Jahresende bestehen."
+     "title": "Agrar: BayWa-Gläubiger geben grünes Licht für Sanierung",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html",
+     "date": "2026-12-22T16:36:50.000Z",
+     "text": "Die BayWa kommt bei der Sanierung voran: Fast alle Gläubiger stimmen dem Rettungspaket zu. Dafür verzichten sie auf rund 1,5 Milliarden Euro."
+    },
+    {
+     "title": "Migration: Ab Januar weniger feste Kontrollen an deutschen Grenzen",
+     "url": "https://www.handelsblatt.com/politik/deutschland/migration-ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen/100279813.html",
+     "date": "2026-12-22T16:34:10.000Z",
+     "text": "Weniger stationäre Kontrollen, mehr mobile Fahndungen: Ab Januar soll sich der Alltag an deutschen Grenzen ändern. Wie das Bundesinnenministerium den Schritt begründet."
+    },
+    {
+     "title": "Märkte Insight: Zwei Trends, die das kommende Börsenjahr prägen werden",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktienmarkt-zwei-trends-die-das-kommende-boersenjahr-praegen-werden/100279072.html",
+     "date": "2026-12-22T16:33:12.000Z",
+     "text": "Droht der KI-Crash? Wie kommen die Märkte mit deutlich höheren Zinsen zurecht? Die Antworten auf diese Fragen werden über die Kursentwicklung 2027 entscheiden, meint Michael Maisch."
+    },
+    {
+     "title": "Dow, S&P 500, Nasdaq: US-Börsen öffnen im Minus – Gewinnserie bei Chipwerten unterbrochen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-gewinnserie-bei-chipwerten-endet/100279719.html",
+     "date": "2026-12-22T16:26:00.000Z",
+     "text": "Investoren wägen ab, ob sich die jüngste Erholung bei Technologieaktien weiter festigen kann. Der Weg zu einer Jahresendrally scheint vorerst beendet zu sein."
+    },
+    {
+     "title": "Hängepartie um Amt: Krise der UN? Was eine Generalsekretärin auf Zeit bedeutet",
+     "url": "https://www.handelsblatt.com/politik/international/haengepartie-um-amt-krise-der-un-was-eine-generalsekretaerin-auf-zeit-bedeutet/100279603.html",
+     "date": "2026-12-22T16:21:56.000Z",
+     "text": "Der Sicherheitsrat der Vereinten Nationen hat sich auf eine Übergangslösung an der UN-Spitze verständigt. Der eigentliche Personalstreit ist damit nicht beigelegt - und offenbart größere Probleme."
+    },
+    {
+     "title": "Handelsblatt Live: US-Börsenexperte Koch: Weihnachtswoche könnte für den Tech-Sektor ungewöhnlich verlaufen",
+     "url": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-weihnachtswoche-koennte-fuer-den-tech-sektor-ungewoehnlich-verlaufen/100279809.html",
+     "date": "2026-12-22T16:21:55.000Z",
+     "text": "„Normalerweise ist die Weihnachtswoche geprägt durch dünnes Handelsvolumen und eine gute Markbreite – die Börse plätschert so langsam nach oben“, sagt Markus Koch. Restriktionen aus Washington belasten jedoch einige Chip- und KI-Werte."
+    },
+    {
+     "title": "Today: USA wollen Export von KI-Chips nach China verbieten – was das für Europa heißt",
+     "url": "https://www.handelsblatt.com/audio/today/today-usa-beschraenken-chip-exporte-was-das-fuer-europa-heisst/100279800.html",
+     "date": "2026-12-22T16:16:46.000Z",
+     "text": "Wer bei Washingtons Vorhaben nicht mitzieht, riskiert Handelssperren. Chip-Experte Martin Geißler erklärt, welche Folgen das für ASML, Zeiss und Trumpf hat."
+    },
+    {
+     "title": "PDF: Handelsblatt vom 23. Dezember 2026",
+     "url": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-23.-dezember-2026/100279805.html",
+     "date": "2026-12-22T16:07:02.000Z",
+     "text": ""
+    },
+    {
+     "title": "Wall Street: Chip-Schock aus Washington – Nvidia, AMD und Micron unter Druck",
+     "url": "https://www.handelsblatt.com/audio/wall-street/wall-street-chip-schock-aus-washington-nvidia-amd-und-micron-unter-druck/100279801.html",
+     "date": "2026-12-22T15:58:00.000Z",
+     "text": "Eine politische Entscheidung lässt die Wall Street kurz vor Weihnachten nicht zur Ruhe kommen. Warum jetzt schon wieder KI-Aktien im Fokus stehen, erläutert Börsenexperte Markus Koch."
+    },
+    {
+     "title": "+++ Nahost-Konflikt +++: Israelischer Premier trifft zu Gespräch mit Trump in Florida ein",
+     "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israelischer-premier-trifft-zu-gespraech-mit-trump-in-florida-ein/100136895.html",
+     "date": "2026-12-22T15:50:00.000Z",
+     "text": "Offenbar mindestens 17 Tote bei Angriff auf Lager im Jemen +++ Israels Verteidigungsminister besucht Truppen im Gazastreifen +++ Bürgermeister von Serbiens Hauptstadt Belgrad festgenommen +++ Der Newsblog."
+    },
+    {
+     "title": "+++ Ukraine-Krieg +++: Selenskyj erwartet nach Telefonat mit Trump Luftabwehr-Munition",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-erwartet-nach-telefonat-mit-trump-luftabwehr-munition/27982126.html",
+     "date": "2026-12-22T15:45:09.000Z",
+     "text": "Selenskyj ernennt neuen ukrainischen Botschafter in den USA +++ EU zahlt der Ukraine fast zehn Milliarden Euro aus +++ Sechs Tote bei russischen Angriffen in Donezk +++ Der Newsblog."
+    },
+    {
+     "title": "Konsum: US-Verbraucherstimmung trübt sich im Dezember wieder ein",
+     "url": "https://www.handelsblatt.com/politik/konjunktur/konsum-us-verbraucherstimmung-truebt-sich-im-dezember-wieder-ein/100279795.html",
+     "date": "2026-12-22T15:34:18.000Z",
+     "text": "Nach einer leichten Entspannung infolge der Zwischenwahlen in den USA fällt das Verbrauchervertrauen im Dezember wieder. Viele Marktteilnehmer rechnen mit einer Zinserhöhung der US-Notenbank."
+    },
+    {
+     "title": "PDF: Handelsblatt vom 23. Dezember 2026 - Beilage 2",
+     "url": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-23.-dezember-2026-beilage-2/100278084.html",
+     "date": "2026-12-22T15:31:00.000Z",
+     "text": ""
+    },
+    {
+     "title": "PDF: Handelsblatt vom 23. Dezember 2026 - Beilage 1",
+     "url": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-23.-dezember-2026-beilage-1/100278082.html",
+     "date": "2026-12-22T15:30:00.000Z",
+     "text": ""
+    },
+    {
+     "title": "Industrie-Roboter: Das planen die drei deutschen Robotik-Einhörner für 2027",
+     "url": "https://www.handelsblatt.com/technik/ki/roboter-das-planen-die-drei-deutschen-robotik-einhoerner-fuer-2027/100274881.html",
+     "date": "2026-12-22T15:29:22.000Z",
+     "text": "Mehr Auslieferungen, mehr Kunden, mehr USA: Agile Robots, Neura Robotics und Robco wollen sich im Markt bewähren. Das Potenzial ist einer neuen Umfrage zufolge riesig."
     },
     {
      "title": "Catherine Pollard: Eine Südamerikanerin soll die Vereinten Nationen stabilisieren",
      "url": "https://www.handelsblatt.com/politik/international/catherine-pollard-suedamerikanerin-soll-vereinte-nationen-stabilisieren/100279666.html",
      "date": "2026-12-22T15:01:12.000Z",
      "text": "Der UN-Sicherheitsrat hat sich auf Catherine Pollard aus Guyana als kommissarische Generalsekretärin geeinigt. Sie soll den Vereinten Nationen eine Atempause in der Führungskrise verschaffen."
-    },
-    {
-     "title": "Dow, S&P 500, Nasdaq: US-Börsen öffnen im Minus – Gewinnserie bei Chipwerten unterbrochen",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-gewinnserie-bei-chipwerten-endet/100279719.html",
-     "date": "2026-12-22T14:42:26.000Z",
-     "text": "Investoren wägen ab, ob sich die jüngste Erholung bei Technologieaktien weiter festigen kann. Der Weg zu einer Jahresendrally scheint vorerst beendet zu sein."
     },
     {
      "title": "Sachsen-Anhalt: Siegmund plant Gesetz zur Kündigung der Rundfunkverträge",
@@ -439,12 +517,6 @@
      "text": "Die Mehrwertsteuer ist die wichtigste Einnahmequelle des deutschen Staates. Seit ihrer Einführung hat sie sich vervielfacht. Der Regelsatz ist im EU-Vergleich jedoch gering. Ein Überblick."
     },
     {
-     "title": "+++ Nahost-Konflikt +++: Palästinenser melden Festnahmen bei Einsatz nahe Nablus",
-     "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-palaestinenser-melden-festnahmen-bei-einsatz-nahe-nablus/100136895.html",
-     "date": "2026-12-22T13:48:00.000Z",
-     "text": "Iran macht USA für Drohnenangriff im Irak verantwortlich +++ Netanjahu wollte wohl am letzten Amtstag Angriff auf Iran +++ Israel: Polizei appelliert wegen Ausschreitungen an Eltern +++ Der Newsblog."
-    },
-    {
      "title": "Parteien: Widerstand gegen Merz' Absage an AfD-Vorprüfung",
      "url": "https://www.handelsblatt.com/politik/deutschland/parteien-widerstand-gegen-merz-absage-an-afd-vorpruefung/100279601.html",
      "date": "2026-12-22T13:47:31.000Z",
@@ -455,12 +527,6 @@
      "url": "https://www.handelsblatt.com/politik/deutschland/debatte-ueber-afd-verbot-hamburger-senat-merz-soll-afd-frage-mit-laendern-klaeren/100279779.html",
      "date": "2026-12-22T13:43:18.000Z",
      "text": "Behörden stufen die AfD in mehreren Bundesländern als rechtsextrem ein. Soll und kann die Partei verboten werden? Diese Fragen soll eine Bund-Länder-Arbeitsgruppe klären."
-    },
-    {
-     "title": "+++ Ukraine-Krieg +++: Selenskyj ernennt neuen ukrainischen Botschafter in den USA",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
-     "date": "2026-12-22T13:35:00.000Z",
-     "text": "EU zahlt der Ukraine fast zehn Milliarden Euro aus +++ Sechs Tote bei russischen Angriffen in Donezk +++ Russland: Verdächtigung wegen Explosionen in serbischer Sprengstofffabrik haltlos +++ Der Newsblog."
     },
     {
      "title": "Cybersicherheit: Ikea, Flaconi, Patagonia: Datenleck bei Dienstleister legt Kundendaten offen",
@@ -491,72 +557,6 @@
      "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-fda-prueft-ersten-personalisierten-mrna-krebsimpfstoff-in-beschleunigtem-verfahren/100279754.html",
      "date": "2026-12-22T12:24:04.000Z",
      "text": "Bei einer Zulassung wäre das Mittel die erste personalisierte mRNA-Krebstherapie überhaupt. Die FDA gewährt dieses Verfahren bei Medikamenten mit Potenzial für deutliche Fortschritte."
-    },
-    {
-     "title": "Baden-Württembergs Finanzminister: „Ich würde nicht ausschließen, dass in Europa in einigen Jahren wieder über einen Schuldenschnitt geredet wird“",
-     "url": "https://www.handelsblatt.com/politik/deutschland/finanzpolitik-die-entwicklung-der-vergangenen-wochen-ist-eine-bankrotterklaerung/100277619.html",
-     "date": "2026-12-22T12:22:18.000Z",
-     "text": "Baden-Württembergs Finanzminister Bayal über Haushaltstricks der Bundesregierung, die Schieflage der deutschen Staatsfinanzen und die Gefahr einer neuen Schuldenkrise in Europa."
-    },
-    {
-     "title": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-     "date": "2026-12-22T12:05:35.000Z",
-     "text": "Der mutmaßlich geplante Anschlag folgt auf eine Serie anderer Angriffe auf Rüstungsunternehmen. Zwei lettische Staatsbürger wurden wegen Terrorverdachts festgenommen."
-    },
-    {
-     "title": "Merz-Absage an Bundesrat: Ist der Weg zu einem AfD-Verbotsantrag jetzt blockiert?",
-     "url": "https://www.handelsblatt.com/politik/deutschland/merz-absage-an-bundesrat-ist-der-weg-zu-einem-afd-verbotsantrag-jetzt-blockiert/100279595.html",
-     "date": "2026-12-22T12:03:50.000Z",
-     "text": "Kanzler und Innenminister stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Der Bundesrat könnte in der Sache auch allein handeln – doch fände sich dafür die nötige Mehrheit?"
-    },
-    {
-     "title": "Die Welt in Bildern: Blickfang",
-     "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-     "date": "2026-12-22T11:42:00.000Z",
-     "text": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
-    },
-    {
-     "title": "Ranking: Nur wenige Unternehmen aus Europa: Das sind die größten Rüstungskonzerne der Welt",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-das-sind-die-zehn-groessten-ruestungskonzerne-der-welt/100116218.html",
-     "date": "2026-12-22T11:40:00.000Z",
-     "text": "Weltweit wächst die Nachfrage nach Panzern, Kampfjets und Raketen. Welche Rüstungsunternehmen sind dabei die größten der Welt? Und in welchem Land befinden sich die größten Waffenkonzerne?"
-    },
-    {
-     "title": "Rüstungsfirma im Visier: Anschlagsversuch: Zwei Letten in Haft wegen Terrorverdachts",
-     "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-im-visier-anschlagsversuch-zwei-letten-in-haft-wegen-terrorverdachts/100279707.html",
-     "date": "2026-12-22T11:38:53.000Z",
-     "text": "In Südbaden sollen zwei Männer Material für Molotowcocktails nahe einem Rüstungsunternehmen deponiert haben. Was war ihr Motiv? Wer steckt hinter der Tat?"
-    },
-    {
-     "title": "Kommentar: Chinas Unternehmer nennen ihre Märkte „ziemlich kaputt“",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-chinas-unternehmer-nennen-ihre-maerkte-ziemlich-kaputt/100279139.html",
-     "date": "2026-12-22T11:31:44.000Z",
-     "text": "Westliche Manager loben Pekings Modell als Vorbild. Warum die chinesische Führung aber ihre eigenen Appelle nicht durchsetzt und was das für 2027 bedeutet."
-    },
-    {
-     "title": "Golden Visa: Griechenland lockt Immobilienkäufer aus der Türkei mit Reisefreiheit im Schengenraum",
-     "url": "https://www.handelsblatt.com/politik/international/golden-visa-griechenland-lockt-immobilienkaeufer-aus-der-tuerkei/100277182.html",
-     "date": "2026-12-22T11:18:57.000Z",
-     "text": "Immer mehr wohlhabende Türken investieren in griechische Immobilien und sichern sich eine Hintertür nach Europa. Der Boom eröffnet Griechenland Chancen – und weckt zugleich Ängste."
-    },
-    {
-     "title": "Ranking: Die zehn kleinsten Länder der Welt nach Fläche",
-     "url": "https://www.handelsblatt.com/politik/international/ranking-die-zehn-kleinsten-laender-der-welt-nach-flaeche/24448774.html",
-     "date": "2026-12-22T11:16:00.000Z",
-     "text": "Welches Land ist flächenmäßig das kleinste Land der Welt? Ein Ranking zeigt, welche zehn Länder das kleinste Territorium haben."
-    },
-    {
-     "title": "Auto: Audi A1 bis VW Touran – Diese Automodelle wurden 2026 eingestellt",
-     "url": "https://www.handelsblatt.com/mobilitaet/motor/auto-audi-a2-bis-vw-touran-diese-automodelle-wurden-2026-eingestellt/100279732.html",
-     "date": "2026-12-22T11:10:52.000Z",
-     "text": "Vom Kompaktvan bis zur Luxuslimousine: Auch 2026 mussten zahlreiche Automodelle ihren Platz räumen. Dabei hat es auch vergleichsweise unkonventionelle Fahrzeuge erwischt."
-    },
-    {
-     "title": "Private Equity: Finanzinvestor DBAG verkauft Verpackungsspezialisten Cartonplast",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/private-equity-dbag-verkauft-verpackungsspezialisten-cartonplast/100278616.html",
-     "date": "2026-12-22T11:00:00.000Z",
-     "text": "Die Deutsche Beteiligungs AG veräußert Cartonplast an den britischen Pensionsfonds USS und den US-Infrastrukturinvestor Astatine. Zuvor hat sich die Verpackungsfirma refinanziert."
     }
    ]
   },
@@ -623,15 +623,237 @@
   },
   {
    "name": "Google News: Konjunktur",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Deutschlands Wirtschaft in der Krise: Sind die Löhne zu hoch? „Das ist blanker Unsinn“ - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRS1wZGcyRi1VSXU1VWRJdlVNQ2JJclJ6ZW5JdnBwc3djVzdiWDZoSFFyVGZZbGh0SmE5LVVZVFJKd2oweElfOUtYTlRSOG80dnNtYW0zN0g0Y21jZHQ0NFQyTUdvQWphdGNBdFFYMC0yZFdjQWk0RTgxX0VuTjJoZDlwMGNqZHpFMWUyLWxoOV9XVmk3WFlLVHRNSEdrbXk1cXZSY1VEbXVBTjBBYlNqTTFqdWFheHU3NzNMaG0yODhwa2FFMEpHd1lUQUktMXNuaXBxZmlQZFlHMGZ6MHRwZzM3RW9FMzg0d01aNlZn?oc=5",
+     "date": "2026-12-22T16:38:17.000Z",
+     "text": "Deutschlands Wirtschaft in der Krise: Sind die Löhne zu hoch? „Das ist blanker Unsinn“ WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Trotz Autokrise: 5 deutsche Branchen von KI-Robotik bis Raumfahrt wachsen - NZZ",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdDVLcGtKcEg1VTItdF93TFBvVXZFSkFRdkdLSmJ2Vkc4RTlEQnVreWZMTUpKMGZqUVRWdWxzcHFfQ0gxNkN2bWZHVC1RS0NxcnZoOVRTNkN6TjVyMnFRamRZSU9vNnd2Vl9jd2E0YkVVX2F5T3BiQ1hWcmRyUHh0di1Ta3o5RUo2cmk4U0NCckFXNDhyNHV4akExbmx4SGlQTGNQWk15bDI4TDktQWx3SVJOdnVSOG9uZEFmdUJ4TzY5UEhLODhwajI5d1JwRDFUaEh6eXNPX042STl6R2c?oc=5",
+     "date": "2026-12-22T04:56:00.000Z",
+     "text": "Trotz Autokrise: 5 deutsche Branchen von KI-Robotik bis Raumfahrt wachsen NZZ",
+     "via": "NZZ"
+    },
+    {
+     "title": "Tschechien schafft Spritpreisdeckel zum Jahresende ab - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTFEczFxNWVYajU0TmJNYmxJUUMxSXM5NlJCb25IaWFaQWlrMnNYSllvaGhFZE9KZm16V0ZPRHZudU9ta2p5R05PNzI0QVN2M1hJXzR3bVhjcEFCbWtKV0ViMnNPU0ExVy1PNWV1S3ZTcjBqVG1ZMzNwZEtBamxWMjJDS2FZQ0JQSTVtc0FKX3RDTURzZDRDdk5ybFJPSTYwdTk1UTBvQlQ1WFJ2Vmc3NThPVmlYTkkwRm5aZFRya2N2aHlYSC01Vg?oc=5",
+     "date": "2026-12-22T10:47:00.000Z",
+     "text": "Tschechien schafft Spritpreisdeckel zum Jahresende ab Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "LNG-Importe aus den USA: Wie abhängig ist Deutschland? - WirtschaftsWoche",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDdHR09hSE13RGFuREtpTlBFZ2U0aUVicHhxeG9meWxVTmN6YnNtMWwydjJEaXlOaHhmUlg2OHgtQ3R0WGdlaVY2UzJwOU9HNGJxUG5aMW1EMld4cjMyd0RBVEhfYWJHNFRpam9NblRYUGhMZUZ0czh5M3pGUUxxQXNya21kcWtuNUFxSWZFbnFIUHBOREdKMzYwMV9GUEtQU1I4UXZiT3c2Sjc1STVUZUZTNm9ZM2d1WGNQcw?oc=5",
+     "date": "2026-12-22T16:18:52.000Z",
+     "text": "LNG-Importe aus den USA: Wie abhängig ist Deutschland? WirtschaftsWoche",
+     "via": "WirtschaftsWoche"
+    },
+    {
+     "title": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPakh4d25ta3h5S2lTX3Z4SGl0d2tqeS0tdTcwODJIdEx3Z0VvbnU5SGI5dVBqd2ZSNUdMUk13WUFmeXd4QzZLUjFLa2lUYkpsVkZ2czFoQ1d1WU5mN0xNVWpUckd1RE90OVRYNmRtN1lveEFwblUtZktrLVlfLWk4aUVFSlBndnJBWFBtcDFONGM3aWd3V3JaeE5YT3VDeXkxeDRlQi1KYXVwa2ZqSUNiMFZoOXh6QnFTbnJIZjdPSDNNNEx6UUdJNFRkZTFyMVZyaGxCYVlrYkNpSTAtRnhwZlhSTE52MThjZndHUWpR?oc=5",
+     "date": "2026-12-22T10:06:00.000Z",
+     "text": "Galeria macht Gutscheine wieder gültig – warum Kunden sie vor Weihnachten bald einlösen sollten Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Ifo-Beschäftigungsbarometer: Deutsche Unternehmen wollen laut ifo-Umfrage mehr Stellen abbauen - DIE ZEIT",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzhwY05Sam1iRHcxcXdoUmNoVDdCR19ZZVZQTXY2dmpTY3NKckYtVFhqOXhfUzNGaFd4ZWJ4Si1UaC01RXg2R1FIR2RCT28teEpmUHpfYklOakJ6eXA5Wkg1ZGRVVmRhM1dZV2VraS1rbXNNclkzV0hvVmt4Tlo3V3BuMDZwb2Fwc1VWTEc2MDdXR0Z3eEJrc2JUTVpGZklLYkJOM2ZR?oc=5",
+     "date": "2026-12-21T17:04:53.000Z",
+     "text": "Ifo-Beschäftigungsbarometer: Deutsche Unternehmen wollen laut ifo-Umfrage mehr Stellen abbauen DIE ZEIT",
+     "via": "DIE ZEIT"
+    },
+    {
+     "title": "Bund verlängert Jobgarantie für PCK Schwedt - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORFFWcS12U3FIQms2cDJEY1ZYMEttU1FOMDNIMzhELXNxbHRnOE9jOWEtbXZEMC1KTTYxRE03Uk5xNzZRaXBjQW5oeEw0bTlrdjRTc0tqckotM2l6RXBGUXdMc3FnbUZINi14by1QQy0xMmg2Y1lhcUJMeTNzTFBLU01OY3RMbDVJUWswX1ExMHNXV2dKbHVCdHUtdkI3QnpJVHFaNUIxMkYzNEIxVzZRN0EtT09XSnNNcXB3WE5n?oc=5",
+     "date": "2026-12-22T10:17:00.000Z",
+     "text": "Bund verlängert Jobgarantie für PCK Schwedt Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Wirtschaftsranking 2026: The Economist kürt Überraschungssieger – Deutschland nur auf Platz 29 - Berliner Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU251amZMOGF3VXdOSE1JWDlVbXJhanlPcDZudUUyYklVRTFTWEJkWVVvS2xXWFo0c1c2TWo1Z0ZaWGdRSElhNVZVZUNMS1dqczItcjhsaDVxcGtzTnBYMW92NUt3ckVuOFpwV01sNU5OdGtBSEc2cGdxZGdDcFdyQUR3aF8zVC1Kd1BhVFgyUUFadjFSOHo2Y2hFbjZQcmw5c3BCTTZKOGc3ZDlfTjJ6aE5RbTBpMHBRN24tbkdjaHZyNVdjYjYwYlR4eDJJY09FZHBveEltOWhrQQ?oc=5",
+     "date": "2026-12-21T10:24:17.000Z",
+     "text": "Wirtschaftsranking 2026: The Economist kürt Überraschungssieger – Deutschland nur auf Platz 29 Berliner Zeitung",
+     "via": "Berliner Zeitung"
+    },
+    {
+     "title": "„Kleinste Schranke Deutschlands“ und weitere Geschichten: Darüber schmunzelte Deutschland 2026 - Logistik Heute",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXgwVTd4eXd3ZjlOWXE4dHR2VmFYamZpTmswbkM5bkdjMzYtRmJUUDljSjBrQnNjcTVVSnpZbFJ4MDkwQV81VVdDX1U4aFladWVRVFRNZ0RCTlVFUl8ya2M3YUJ0ZTdTal92WWVSUVdoTXZjcWVDUzU0Sk13Wjc4OThTWkJoQjIyWnk5N29SZ09rcUZMRW9xazFYcGFEckxJN0dhOU5vcVE5VkIwLU5zOUM5ME1VUnBaZVJqZXhRQjFMWFZBdlMtY3JkczhoZ2Ix?oc=5",
+     "date": "2026-12-21T09:19:00.000Z",
+     "text": "„Kleinste Schranke Deutschlands“ und weitere Geschichten: Darüber schmunzelte Deutschland 2026 Logistik Heute",
+     "via": "Logistik Heute"
+    },
+    {
+     "title": "News, Wirtschaft: Studie: Deutschland kommt bei Digitalisierung kaum voran - tixio - Nachrichten",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXFkdU5EM0djMGljWVU3LUNTa2NwdVdRakJQZXdrNzBVdDRjbDZCdHdUQzBwZ21JVExnZlJKNVJPMXhCdE5MeDkwSjJWTkFVNFpwRTI4M2xQcWZreXZsbTZuYklMQ3NBUTdzMW5YOGpRTzVGdVplWC04ZVpmTnBMQi1lU1RyajBLbkJxcXJ0cnJKSDg?oc=5",
+     "date": "2026-12-22T08:22:25.000Z",
+     "text": "News, Wirtschaft: Studie: Deutschland kommt bei Digitalisierung kaum voran tixio - Nachrichten",
+     "via": "tixio - Nachrichten"
+    },
+    {
+     "title": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze« - Spiegel",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbG1KVnZpekN5UzRaVV9ia3J3MWRUbFQzQTA4dTYxcU9YbmFzWl9uUzNzXzJCekdibkU5N2VNTGNCTC1DWERHUU5IR3NJZTE2REw0Zmtial9CcDc0RmNZVFc3S00xUGJOSllsZHQ4ZHZjQ1Z4Z2VOWmRfWWxLcmstODNXbFFTakJCTnlJdjNQbGJzSERYbzFIbkwxbUlEMnBNNXY5aEg0d05FMkxhUUpzZ0h5dUk3WjlWOEVQdUVhWlNRVTVEc0JLMmJTWjJ5RTh5NTg1ZWFjbk1YdXd0dldXb1Jzc0pUdzVL?oc=5",
+     "date": "2026-12-21T06:50:00.000Z",
+     "text": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze« Spiegel",
+     "via": "Spiegel"
+    },
+    {
+     "title": "Netzagentur sieht bei Gasversorgung keinen Grund zur Sorge - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZVRYdkR6ZExMSWJ5SVhjQ041MDAzTTE4OFFPdERHOFNBbjVfU0hjQVVZMVk5VDl4dmxQVGo5bjNhNjNObVpiS1pvdElqYWxuOXRUbnZxQWsxMmpvTnNPMWl3dmpwZXEtTlJGRkYyb19rdzZzU1BWX1N1cjZMVEdZQ0xsNzRqbU95bFVuYUhKb29tOERHTzgxX1V6MDVMb3dhY0VvcDFnU2FvNTQ3ZE5HdFZId1VWVTRIU3BQYmVOZTdyY0pNOG5OQmp0MDVad28?oc=5",
+     "date": "2026-12-21T13:28:00.000Z",
+     "text": "Netzagentur sieht bei Gasversorgung keinen Grund zur Sorge Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Scharfe Kritik an Reiche: Windenergie-Managerin: \"Ganz Europa lacht über Deutschland\" - n-tv.de",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEhZbHRpVTI5UjlGSUlKUGFUQnlVVTAydTItR2cxd3RxV2VaTmNZbGRmZS1YREVpZ0NxX1VHdWxvOW1ZdzdPREYzUGRxTUVFZUNrbi1uRGdzY29MX1hGdnZxVmpiRHl0RWdnYnp3ZFdJSmZMUmNuWXd6dnpmNUtzemRkR1VCOWh5ck1jdzNYTHZwTHlid21zX3VZSVVHS3N1RDZ3SmZHNA?oc=5",
+     "date": "2026-12-21T04:28:56.000Z",
+     "text": "Scharfe Kritik an Reiche: Windenergie-Managerin: \"Ganz Europa lacht über Deutschland\" n-tv.de",
+     "via": "n-tv.de"
+    },
+    {
+     "title": "„Ein Warnsignal“: 91 Prozent sehen Deutschland schlecht gerüstet für Krisenzeiten – Mittelstand schlägt Alarm - Merkur.de",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHk0ZmZLeFlqV0dDRVNLdW0wRWxBa0xDTjZNel9iSW51U0lCMWw5ZVlPN1lyZUh2eF9USER2aHQyYWxUTTR5MHFiYlowbFFVT2gzRURPbzgxSVFLdi0tR2lBT3BuRHlTUkZvM3Y0clJWT0t0amh3NkVFNTZQc2tRZVNoR0txTzBTUGcwX1dOUl9uNlRkazhpNHcwbUNkVktsajhvTWI0QUU0X0FRZlhwRDJKeDlBNldMZ0ZBS1oxQ19ZWGRjNllFU1NXNnZ3Zw?oc=5",
+     "date": "2026-12-21T12:13:40.000Z",
+     "text": "„Ein Warnsignal“: 91 Prozent sehen Deutschland schlecht gerüstet für Krisenzeiten – Mittelstand schlägt Alarm Merkur.de",
+     "via": "Merkur.de"
+    },
+    {
+     "title": "Mieten steigen 2027 weiter, Käufer haben mehr Spielraum - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1ZYbG5BS2tMMHhnQWZJMzZ4Mmdha0N4WWFUcElWZzVFRU4zUS1pTzV6X1dNbFJCTjJnSFd1Njc3WjJ1cWlWd0xLMER1NXN4a2t3ckcyR0hmQmd2dHBzTEFVY2RyRVgtWFQtcG9lVGE1bHhoRDdFdmRuWEJfQWQtNUMtRkdzcmhMQmVZb2lJZGdvYUtITElkVUpRaW14TVVhSmIzYmcyMW5rOGtfTXhaQlNoX0ZELVpYcU1FN1RpZGxNMkxzc2RubmE4bw?oc=5",
+     "date": "2026-12-21T19:30:00.000Z",
+     "text": "Mieten steigen 2027 weiter, Käufer haben mehr Spielraum Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Preise für Gold und Silber - worauf es 2027 ankommen dürfte - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNelZkUEc2TFZaRktrQXBsSFpmamxVM0s1SlZQT2lQWGFBVW0xNXprQ3ZhTEp2bk5fcXFFeEZMdE5QZXN1VTlPX21zZTN3LTFra0M3RDduNGlIZFlsc3dFQkU2bzNmVFhZY1o1em50LTA3V2FQQ29uVmRSYVpRbzhFR2xia1Ayd09udWhTRGJ0b2lINWRETmlnd2IwN1Y1WlJ3V3VFSGdVZ2QwZV84T2t6dGxxQjEwcnc5V1JBbTFoZkVna242RmZyZUhYOWdvYklY?oc=5",
+     "date": "2026-12-21T18:00:00.000Z",
+     "text": "Preise für Gold und Silber - worauf es 2027 ankommen dürfte Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Ifo-Barometer sinkt - Stellenabbau droht - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVhWRkF1OC0wUUlPT0tFY09Camp6ZlFKMl9oUnNGSTMxazMwX1l2UVptS2p6eG1XU0JrbjhNOUotcFVBWmN3Q3pzNm5vdFJWaUEzY0NDN05NOWgyWU9NbFUwQ0NpRXpZMTV4MURjNTRRSkRHZVpJeVpocEl2STVRWHBpbXdFbTdFd0xnSVBfdzB6dTRNMTFJRk5FQ0d4U2M0TGtTbVFIYWtXZHMzOHJIX0VDaHI?oc=5",
+     "date": "2026-12-20T22:40:00.000Z",
+     "text": "Ifo-Barometer sinkt - Stellenabbau droht Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Branche: Handwerksleistungen dürfen kein „Luxusgut“ werden - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWNXMHFNdmlKTWEzMkEzamYyeDdiZ09SZ2F4ekdGdnAyeHFSTFNYbXFXZlo4T2lLWkRsTzcyTkpGc1ZuQUw0aW9EdzRuWFVsQ1NvZ1lrU2ZRZmVEazRJVjRQS1Q0RnF3cUVnM2EzN1ZxY2o1Z2l6UHdPYzRPNXA5WWVxRlZ1amltSERRbTRCaVgzcExTalJ0V3QwWW1VMjBjSWRSQlY2ZmpUX18xNGpnMHlUSzNlUWdsLUU1b2I1YWhBaWpVLVdKYU1uejc?oc=5",
+     "date": "2026-12-21T18:00:00.000Z",
+     "text": "Branche: Handwerksleistungen dürfen kein „Luxusgut“ werden Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Kiel Institut: Mietbelastung ist stabil oder geht zurück - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1VoNnFUdUhDWEV6cktidnI1eWVGVGpqa3NrdEhwRjVwU25LRmlXS0lOdlBrMXkzX2xRS1VlWFpBeFlMdjVjOTRuVmZtTnRMMFNxNnQwTXNENXdJRld3UVFsOWhuXzJSQUtOMnEtUWNZclNBRXRnMHdvUE91QVE4ajJIX0ppenVMZlhaekVrMkxDQ09ldWhfUWFhcUtYUEZlWnZiRkk5eDBLN1hpZ1Exb3hmZkFMTTdfY1BJTkhqMW9XSVhqVWNkUHR3bWk?oc=5",
+     "date": "2026-12-21T18:15:00.000Z",
+     "text": "Kiel Institut: Mietbelastung ist stabil oder geht zurück Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Rettet ausgerechnet Atomkraft die Wirtschaft? - wallstreetONLINE",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnBsVDZmbFFscWRpMU1Jdm9vQ0drZmVXTTBUZkpEUWhvZnpuRFNqbHgxWGUtWXY1X1JoTnRiUUdZWDdCMFZYMDlUcWxvN1NZSkJGbVp0c0E4R3kzemYyM0hpaHhNUHd5RGxDYnk4TzZBNy1sUWhtWXMwQ0E5Q05iME1ucTVMUHdHV2s5cTd6RU1UbWVjbUJwajJzYlNPUExvR3pqTTFBSngyZjlWeTdOam5n?oc=5",
+     "date": "2026-12-22T16:00:00.000Z",
+     "text": "Rettet ausgerechnet Atomkraft die Wirtschaft? wallstreetONLINE",
+     "via": "wallstreetONLINE"
+    },
+    {
+     "title": "Studie: Parken in Städten häufig noch für einen Euro möglich - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcEwzZzVDWHc4dDV6SHAxdGJMQ1lLWklETTNqUDQ0QXNabGhxQXNEeDlzbmxlLUk4c0hqUy13YXpaQVRKWWR1Q3dBNGRHX2RMbWh0a21Bdzh3UmRLM2daRWpHSGNjZVl6cGlSWHZxTXhNd3NfdE1CeWV5RDhBLUd0MmtWdGFrNWlDMzhWWEU4MUZCelE3TEs3bVd5SGVqUUJESzJKU1UzaW9iYVd6aDAzRHYxd3BmU1VhOVlNOWx6ZHRWdUtWMmR1eUNHdTlha1djc0lrNjN3?oc=5",
+     "date": "2026-12-21T18:30:00.000Z",
+     "text": "Studie: Parken in Städten häufig noch für einen Euro möglich Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Roche investiert Millionen in bayerisches Werk - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmNyY0NtUE1zYXcyR0xrZndHc1VabDl2eXM3RXJvSWlnUE9Zd21TdXBqODEtX0FFcVhUUnRlUDNGb3dicGpySzA2YkRqUkZfTXVLLVBOQUdSaklKdjM0aUR0aWtfOUhLSm8weUtyMnl1Z1JJMzlxZzdjMlIxSUFTNndjQld0bkxsRnk1Q1F5ZlUyMXNXd1VlYTkySk41NlQ0c19TUHE0YWxETTNfZkRmaHlkcUNXdFNaWTVaQUJmMA?oc=5",
+     "date": "2026-12-21T12:38:00.000Z",
+     "text": "Roche investiert Millionen in bayerisches Werk Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Was wird aus Galeria? - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2dNcFdaYXlZUnZ0bUZZQWhmMFAwZmIyLWt6czl4cGNZTDZjaEptM3BXc2x0TWtUYW1iaFByR1NIc29GbmZwcEZOQ1ktN09LbERWaWREX2lMS3ZyX3hJU2dtMEJGRnZfemZCZ2RjUW9iWW5VQ3ZPTDZNVUdEdlkxN1h3OEhVRWhXNE1YT2lWWW5wN0x2YnFkZ19uQzQ?oc=5",
+     "date": "2026-12-21T14:37:00.000Z",
+     "text": "Was wird aus Galeria? Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Bericht: Emiratische Firma plant Rechenzentrum in Berlin - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDNmY3lheDREeGsyUXlkRzhUUkx0TXpoZTVGQmZDOWZkNEtqeXdHYWRVREJLVzJkaHY0SDR5M0dGcEZJTmg0NmtpczcwVjhLR1VEQk5UQ195VHBBU1B4OXJlTm5OaUJpNVBMUmlfWnRFN1FIUzZwaDR1SnVtNzZTcXdoSGxWVk85Wkx1RzRoMzAxczZ0ZHh6T0xHcFg0bEM2clkwNE9YSW9oUkY5MTN4RWNxd2NnbWgzX2lqYVBfRjFYV3lPRXQtTVItMA?oc=5",
+     "date": "2026-12-21T12:06:12.000Z",
+     "text": "Bericht: Emiratische Firma plant Rechenzentrum in Berlin Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Netzagentur wegen Gasversorgung „nicht in Sorge“ - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGZIQjR4UDlJbDgwSDVfY2ZwcTVyZWxSZDR1SXVDUzJkdnBEaFYzQVF4M2Y1c0pZY2VLQmtMTXphZV9HUnFnSWhOLUI1azA4MDhPdUl6Yk0tUWtWYjNJQzMwQVZ0QkhWV25ldnp4c2tPRk1PdHhMYXRWSXhONVBlRGdHU3BpZU1jSUpDbWJCUWxWU3hVb242YU5tbXd4N2xuRWoyekRJcEpJVFhvaEVHeGJXLTJMT0VTUXMzWUFKQQ?oc=5",
+     "date": "2026-12-20T21:33:00.000Z",
+     "text": "Netzagentur wegen Gasversorgung „nicht in Sorge“ Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Telekom plant großes KI-Rechenzentrum in Bayern - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakpLbTdUZC1aUFZKVFY3dFpXeHFPT0F6dHIwdWczTWZueFJ4TlprR3A3ZE1hZUJnbm51T3lPSWZfa3hkTzgyTXJPZ29XR0hnU0JVbm1pU29ucDdCbXg2NG1wYmFtTGxiRERmYndiQ282RmxvYmdLZUtBQ080Ykp3WUpxeEhwa2NPRTBoTS1NNFZhLVBYMVRsTnFxU0JSa0pCbTNnTjl5V0FQaUlaV1JqRnI1REx6X3NMVlp0T0E3bU5fUQ?oc=5",
+     "date": "2026-12-21T09:06:00.000Z",
+     "text": "Telekom plant großes KI-Rechenzentrum in Bayern Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWW43MnJCZEplTE9xenlOSFBaMm1CQ2JDWElMa2hNdFF5NXpSS09yOHhacXFkXzZScWNHQ1VBaE5oTHF4X1F3TGhVbXQ3Y1lma0g2TU5FMUhiZVJBWXcxTXBiazJOVy02b1RvS1VaRFZZS3RiYlVtUzAtNWtFbXBJN19EN0o1SjBDWW9tTW13ZXRyRGNyZWJXODlKdjIyc29wQ0p2RW5kWU5tS0dwTmdQOF93aFpWYmo3eWNGc2xJVUxNM1EzbVJCMlJQSUM?oc=5",
+     "date": "2026-12-21T12:38:00.000Z",
+     "text": "Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Datenleck bei Ikea-Dienstleister - Umfang unklar - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2xqd05BVm5lYUUtSTFQOUtHZlkwYzVKNjZ5OFRzX1FXYUpCcGd4VURxOGtZZmpHM0FvZDN5cHdPRVhvc1hoMTRBcUZ3djhfY2RINUVvVkphYW9QMWxFblVqVHFmSXZ4Wno0VjBaaTNHZTcxWHdVOEFpYWhQc29RaXZObFhmeXFVZXdzbnM4VzdFc19pdVZkSzFReUsyUDNybVBoSnoxMzZZSm43OVR5VFFSY2lMNC1VUmN6MFZWbw?oc=5",
+     "date": "2026-12-21T14:53:00.000Z",
+     "text": "Datenleck bei Ikea-Dienstleister - Umfang unklar Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Brüssel erlaubt Toyota-Einstieg bei Cellcentric - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdzJkLXFhcElyYXBjeHZ3RXJ4d0xHOWJ1Skx5U1RVczBoWHllNUVzank5dW04bHpFU05VMVltYmpDdWNhTk80RFZyWFNOUTBzbFJxcGdXU2NMRVFJUDNHbHg4T0pxcURsRTFyc3R3b04yX2hKeGJra3JodFFCV05LbEhDMHJhOUVDYi1tb3NuNU41ZWFVSmo0YnhkSU1yU09mNGV5WFplb2R1SVZWSjZxMkJVM3JZcGdZcHk5ZUF4bHI4Zw?oc=5",
+     "date": "2026-12-21T16:40:00.000Z",
+     "text": "Brüssel erlaubt Toyota-Einstieg bei Cellcentric Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Eierlikör bleibt von Alkopopsteuer verschont - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2hHTk5JclpTTXh2WGtwTVcweFY2STZHN3ZJcFR5RVFzZWJFLXBnOVpCZDI4eHV2R2RPWmt1VTh5QTRVSURrQU9hZ3hyYjQ3NzRndWF2LVpib1FlZVozUXRDVzQwQ2J3VUZLeFRINlpNYXVqS3VEWFJ2cTcwdHZCUTVZSVpDNE5Jb3ZXYmo1aWg3a3JWbWJLVWNQOTI4UGNROVBtYUh2RnpaOVJXaUpoWmlyWlNoa1hxTGZzX2Jn?oc=5",
+     "date": "2026-12-21T10:00:00.000Z",
+     "text": "Eierlikör bleibt von Alkopopsteuer verschont Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    }
+   ]
   },
   {
    "name": "NIUS",
    "focus": "Nur Wirtschaft, Arbeitsmarkt, Energie- und Strompreise, Haushalt. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Früherer Personenschützer Haseloffs wird persönlicher Siegmund-Referent",
+     "url": "https://nius.de/politik/frueherer-personenschuetzer-haseloff-siegmund-referent",
+     "date": "2026-12-22T15:55:58.000Z",
+     "text": "Ein Beamter des Landeskriminalamts wechselt ins engste Umfeld der neuen AfD-geführten Landesregierung in Sachsen-Anhalt."
+    },
+    {
+     "title": "Seit dem Sturz von Assad wurden nur acht Menschen nach Syrien abgeschoben!",
+     "url": "https://nius.de/politik/acht-menschen-syrien-abschiebung",
+     "date": "2026-12-22T15:24:33.000Z",
+     "text": "Zwei Jahre nach dem Sturz des Diktators al-Assad hat Deutschland gerade einmal acht Menschen nach Syrien abgeschoben."
+    },
     {
      "title": "Zoll stoppt Welpen-Schmuggel am Flughafen Stuttgart",
      "url": "https://nius.de/kriminalitaet/stuttgarter-zoll-hundewelpen-schmuggel-flughafen",
@@ -799,18 +1021,6 @@
      "url": "https://nius.de/politik/afd-vorbereitung-vorgezogene-bundestagswahlen-2027",
      "date": "2026-12-21T19:48:46.000Z",
      "text": "Die AfD-Spitze hat einem Medienbericht zufolge beschlossen, sich systematisch auf ein mögliches vorzeitiges Ende der schwarz-roten Bundesregierung und vorgezogene Neuwahlen zum Bundestag ab Herbst 2027 vorzubereiten."
-    },
-    {
-     "title": "Studie zu Parteiverboten zeigt: Ein AfD-Verbot wäre beispiellos",
-     "url": "https://nius.de/politik/studie-parteiverbote-afd-verbot-beispiellos",
-     "date": "2026-12-21T18:19:55.000Z",
-     "text": "Studie zu weltweiten Parteiverboten zeigt: Verbote schwächen extremistische Kräfte in Demokratien im Durchschnitt nicht."
-    },
-    {
-     "title": "Musik-Legende Frankie Valli ist tot",
-     "url": "https://nius.de/kommentar/musik-legende-frankie-valli-tot",
-     "date": "2026-12-21T14:52:57.000Z",
-     "text": "Dagegen hatten die Bee Gees fast eine Bass-Stimme: Frankie Valli, Sänger und Schauspieler, starb mit 92 Jahre in seinem Haus in Los Angeles. Er hatte ein einmalig schönes Falsett über drei Oktaven. Er hat hundert Millionen Platten verkauft. Seine Songs begeisterten mehrere Generationen. Zum Beispiel mich."
     }
    ]
   },
@@ -987,6 +1197,18 @@
    "ok": true,
    "items": [
     {
+     "title": "Importwert 54.000 Euro: Zollbeamten gehen 70.608 gefährliche Schleim-Spielzeuge aus China ins Netz",
+     "url": "https://www.focus.de/finanzen/importwert-54-000-euro-zollbeamten-gehen-70-608-gefaehrliche-schleim-spielzeuge-aus-china-ins-netz_91edbacb-aaf6-4f5a-a7f2-cb09ffd08516.html",
+     "date": "2026-12-22T16:14:00.000Z",
+     "text": "Italienische Behörden haben im Hafen Genua mehr als 70.000 unsichere Spielzeuge beschlagnahmt. Betroffen sind Schleim-Spielzeuge mit zu viel Bor und Spielzeuggewehre mit Quetschgefahr."
+    },
+    {
+     "title": "Aldi, Lidl, Rewe, Edeka: Der Öffnungszeiten-Fahrplan für Weihnachten 2026",
+     "url": "https://www.focus.de/finanzen/aldi-lidl-rewe-edeka-der-oeffnungszeiten-fahrplan-fuer-weihnachten-2026_da222a88-e606-4f4a-af6d-2463db208e0b.html",
+     "date": "2026-12-22T15:21:00.000Z",
+     "text": "Heiligabend 2026 schließen Supermärkte bis spätestens 14 Uhr – danach ist drei Tage zu. Öffnungszeiten von Aldi, Lidl & Rewe sowie wichtige Ausnahmen."
+    },
+    {
      "title": "Überschuldung in Deutschland – auch Mittelschicht gefährdet",
      "url": "https://www.focus.de/finanzen/ueberschuldung-in-deutschland-auch-mittelschicht-gefaehrdet_804c57ee-a5a1-4548-a72c-996cc42d05ef.html",
      "date": "2026-12-22T14:25:00.000Z",
@@ -1009,12 +1231,6 @@
      "url": "https://www.focus.de/finanzen/reagieren-sie-auf-das-schreiben-der-krankenkasse-und-sparen_5dd42e33-c6cb-45bf-b08d-780b011af772.html",
      "date": "2026-12-22T11:36:00.000Z",
      "text": "Krankenkassen ändern 2027 ihre Zusatzbeiträge. Viele Versicherte zahlen mehr oder weniger – und können unter Umständen wechseln."
-    },
-    {
-     "title": "Aldi, Lidl, Rewe, Edeka: Der Öffnungszeiten-Fahrplan für Weihnachten 2026",
-     "url": "https://www.focus.de/finanzen/aldi-lidl-rewe-edeka-der-oeffnungszeiten-fahrplan-fuer-weihnachten-2026_da222a88-e606-4f4a-af6d-2463db208e0b.html",
-     "date": "2026-12-22T10:44:00.000Z",
-     "text": "Heiligabend 2026 schließen Supermärkte bis spätestens 14 Uhr – danach ist drei Tage zu. Öffnungszeiten von Aldi, Lidl & Rewe sowie wichtige Ausnahmen."
     },
     {
      "title": "100.000-Euro-Grenze bei Elternunterhalt bleibt bestehen",
@@ -1149,6 +1365,30 @@
      "text": "Der gefallene Politpopstar aus Österreich hat in Israel eine Firma für Cybersicherheit gegründet. Sie ist drei Milliarden Dollar wert – und passt zu ihm."
     },
     {
+     "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
+     "url": "https://www.wiwo.de/technologie/digitale-welt/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279597.html",
+     "date": "2026-12-22T16:18:00.000Z",
+     "text": "Nach der Kontroverse um Nvidia-Chef Jensen Huang greift der US-Kongress durch. Das könnte sich auch auf europäische Firmen auswirken."
+    },
+    {
+     "title": "KI-Spezialist Pigment: SAP könnte das selbst programmieren – und will trotzdem Milliarden zahlen",
+     "url": "https://www.wiwo.de/unternehmen/it/sap-will-pigment-kaufen-was-steckt-hinter-dem-milliarden-deal/100279743.html",
+     "date": "2026-12-22T16:13:00.000Z",
+     "text": "SAP greift nach der KI-Planungssoftware von Pigment. Der Zukauf wäre die größte Übernahme seit 2019. Er soll eine Lücke schließen – und birgt Reibungspotenzial."
+    },
+    {
+     "title": "Ifo Institut warnt: Deutschland fällt bei der Digitalisierung weiter zurück",
+     "url": "https://www.wiwo.de/technologie/digitale-welt/ifo-institut-warnt-deutschland-faellt-bei-der-digitalisierung-weiter-zurueck/100279798.html",
+     "date": "2026-12-22T16:12:49.000Z",
+     "text": "Es mangelt an digitalen Kompetenzen, einem starken IT-Sektor und einer modernen Verwaltung, sagt das ifo Institut. Der Bund sieht dennoch Fortschritte."
+    },
+    {
+     "title": "Level-4-Fahrsystems: Audi und Cariad dürfen autonome Systeme auf Autobahn testen",
+     "url": "https://www.wiwo.de/unternehmen/auto/level-4-fahrsystems-audi-und-cariad-duerfen-autonome-systeme-auf-autobahn-testen/100279790.html",
+     "date": "2026-12-22T15:27:56.000Z",
+     "text": "Level-4-Fahrten bis zu 130 km/h sind bald möglich. Das Kraftfahrt-Bundesamt hat sie Audi und Cariad genehmigt. Was das bedeutet."
+    },
+    {
      "title": "KI-Taskforce: Trumps KI‑Taskforce verspricht, Amerikaner zu schützen",
      "url": "https://www.wiwo.de/politik/ausland/ki-taskforce-wie-donald-trumps-kitaskforce-amerikaner-schuetzen-will/100279787.html",
      "date": "2026-12-22T15:02:48.000Z",
@@ -1161,22 +1401,10 @@
      "text": "Die Sommerpause hätte zur Arbeit an einem Gesetzesentwurf genutzt werden müssen, sagt der Bundeskanzler. Jetzt kommt die kapitalgedeckte Altersvorsorge später."
     },
     {
-     "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
-     "url": "https://www.wiwo.de/technologie/digitale-welt/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279597.html",
-     "date": "2026-12-22T14:35:00.000Z",
-     "text": "Nach der Kontroverse um Nvidia-Chef Jensen Huang greift der US-Kongress durch. Das könnte sich auch auf europäische Firmen auswirken."
-    },
-    {
      "title": "BörsenTag: Drei heimliche Weihnachtsgewinner der Börse",
      "url": "https://www.wiwo.de/finanzen/boerse/aktien-im-weihnachtsgeschaeft-drei-profiteure-abseits-von-amazon/100279684.html",
      "date": "2026-12-22T14:34:29.000Z",
      "text": "Kurz vor Weihnachten sitzt bei vielen Menschen das Geld lockerer. Davon dürften auch diese drei Weihnachtsaktien profitieren."
-    },
-    {
-     "title": "KI-Spezialist Pigment: Diese Milliardenwette soll verhindern, dass SAP wichtige Budgets verliert",
-     "url": "https://www.wiwo.de/unternehmen/it/sap-will-pigment-kaufen-was-steckt-hinter-dem-milliarden-deal/100279743.html",
-     "date": "2026-12-22T14:27:57.000Z",
-     "text": "SAP greift nach der KI-Planungssoftware von Pigment. Der Zukauf wäre die größte Übernahme seit 2019. Er soll eine Lücke schließen – und birgt Reibungspotenzial."
     },
     {
      "title": "Altersvorsorgedepot: Wer den großen Kampf um Anleger gewinnen wird – und wer nicht",
@@ -1237,18 +1465,6 @@
      "url": "https://www.wiwo.de/unternehmen/energie/energieversorgung-bund-verlaengert-jobgarantie-fuer-pck-schwedt/100279724.html",
      "date": "2026-12-22T12:51:00.000Z",
      "text": "Russisches Öl fließt nicht mehr zur PCK-Raffinerie, Ersatzlieferungen sichern den Betrieb. Für die Beschäftigten soll es trotz aller Schwierigkeiten erst mal weitergehen."
-    },
-    {
-     "title": "Schulden: Öffentliche Schulden steigen auch wegen Sondervermögen weiter",
-     "url": "https://www.wiwo.de/politik/deutschland/haushalt-oeffentliche-schulden-steigen-auch-wegen-sondervermoegen-weiter/100279671.html",
-     "date": "2026-12-22T12:46:00.000Z",
-     "text": "Bund, Länder und Kommunen machen neue Schulden. Besonders die Sondervermögen für Infrastruktur und Bundeswehr erhöhen die Belastung."
-    },
-    {
-     "title": "Immobilien: Warum sich Immobilienanleger auf 2027 freuen können",
-     "url": "https://www.wiwo.de/finanzen/immobilien/immobilien-als-kapitalanlage-warum-2027-die-renditen-steigen/100279669.html",
-     "date": "2026-12-22T12:19:22.000Z",
-     "text": "Die Mieten steigen schneller als die Kaufpreise für Wohnungen – gut für die Mietrendite. Und es gibt weitere Argumente für ein Immobilieninvestment."
     }
    ]
   },
@@ -1257,6 +1473,18 @@
    "focus": "Nur Wirtschaft, Energie, Steuern, Bürokratie",
    "ok": true,
    "items": [
+    {
+     "title": "Siegmund Innenminister Büttner will Verfahren zum Waffenentzug bei AfD-Mitgliedern aussetzen",
+     "url": "https://apollo-news.net/bttner-will-verfahren-zum-waffenentzug-bei-afd-mitgliedern-aussetzen/",
+     "date": "2026-12-22T16:23:45.000Z",
+     "text": "Sachsen-Anhalts Innenminister Matthias Büttner will die laufenden Verfahren zum Entzug von Waffenbesitzkarten von Mitgliedern seiner Partei vorerst aussetzen. Noch während ... The post Siegmund Innenminister Büttner will Verfahren zum Waffenentzug bei AfD-Mitgliedern aussetzen appeared first on Apollo News ."
+    },
+    {
+     "title": "Aufregung um Verfassungstreue: Was Sachsen-Anhalts AfD tatsächlich geändert hat",
+     "url": "https://apollo-news.net/aufregung-um-verfassungstreue-was-sachsen-anhalts-afd-tatschlich-gendert-hat/",
+     "date": "2026-12-22T15:43:59.000Z",
+     "text": "Die neue Landesregierung hat sich bereits in ihrer ersten Sitzung vom 8. Dezember unter Punkt 6.1 der Tagesordnung mit der ... The post Aufregung um Verfassungstreue: Was Sachsen-Anhalts AfD tats&auml;chlich ge&auml;ndert hat appeared first on Apollo News ."
+    },
     {
      "title": "Wie Strack-Zimmermanns Forderung nach einer TikTok-Regulierung die AfD treffen könnte",
      "url": "https://apollo-news.net/wie-strack-zimmermanns-forderung-nach-einer-tiktok-regulierung-die-afd-treffen-knnte/",
@@ -1267,7 +1495,7 @@
      "title": "„Ethnische Säuberungen“: Dieser Auftritt war selbst für Merz-Verhältnisse unterirdisch",
      "url": "https://apollo-news.net/ethnische-saeuberungen-dieser-auftritt-war-selbst-fuer-merz-verhaeltnisse-unterirdisch/",
      "date": "2026-12-22T15:00:00.000Z",
-     "text": "The post „Ethnische Säuberungen“: Dieser Auftritt war selbst für Merz-Verhältnisse unterirdisch appeared first on Apollo News ."
+     "text": "The post &bdquo;Ethnische S&auml;uberungen&ldquo;: Dieser Auftritt war selbst f&uuml;r Merz-Verh&auml;ltnisse unterirdisch appeared first on Apollo News ."
     },
     {
      "title": "„Dass ein Industrieland dauernd abseitssteht, ist nicht gut“: Reiche rechnet mit dem Atomausstieg ab",
@@ -1304,18 +1532,6 @@
      "url": "https://apollo-news.net/linke-weihnachtspanik-wer-hat-angst-vorm-rechten-onkel/",
      "date": "2026-12-22T11:06:45.000Z",
      "text": "The post Linke Weihnachtspanik: Wer hat Angst vorm rechten Onkel? appeared first on Apollo News ."
-    },
-    {
-     "title": "Ulrich Siegmund gewinnt an Beliebtheit – Mehrheit glaubt, dass Merz bald nicht mehr Bundeskanzler ist",
-     "url": "https://apollo-news.net/ulrich-siegmund-gewinnt-an-beliebtheit-mehrheit-glaubt-dass-merz-bald-nicht-mehr-bundeskanzler-ist/",
-     "date": "2026-12-22T10:58:28.000Z",
-     "text": "Beim Insa-Politikerranking für die Bild und bei der dazugehörigen Sonntagsfrage gibt es zwei Besonderheiten: Ulrich Siegmund ist im Beliebtheitsranking mehrere ... The post Ulrich Siegmund gewinnt an Beliebtheit &ndash; Mehrheit glaubt, dass Merz bald nicht mehr Bundeskanzler ist appeared first on Apollo News ."
-    },
-    {
-     "title": "Marcant bei AfD-Demo angegriffen – jetzt erhebt der Influencer schwere Vorwürfe gegen die Partei",
-     "url": "https://apollo-news.net/marcant-bei-afd-demo-angegriffen-jetzt-erhebt-der-influencer-schwere-vorwrfe-gegen-die-partei/",
-     "date": "2026-12-22T10:22:02.000Z",
-     "text": "Der linke YouTuber und Influencer Marcant ist Anfang Oktober bei einer AfD-Demonstration in Brandenburg angegriffen worden. Marcant veröffentlichte am Montag ... The post Marcant bei AfD-Demo angegriffen &ndash; jetzt erhebt der Influencer schwere Vorw&uuml;rfe gegen die Partei appeared first on Apollo News ."
     }
    ]
   },
@@ -1324,6 +1540,24 @@
    "focus": "Nur Wirtschaft, Energie, Steuern; keine Meinungsstücke",
    "ok": true,
    "items": [
+    {
+     "title": "AfD-Verbot: Wurde über mögliche Folgen nachgedacht?",
+     "url": "https://www.tichyseinblick.de/meinungen/afd-verbot-wurde-ueber-moegliche-folgen-nachgedacht/",
+     "date": "2026-12-22T16:25:48.000Z",
+     "text": "Handlungen haben Folgen. Gut beraten ist, wer, bevor er etwas unternimmt, die möglichen Folgen seiner Handlungen bedenkt – und zwar alle, so wenig wahrscheinlich sie auch momentan erscheinen mögen. Wer nur die bedenkt, die er erhofft, kann böse Überraschungen erleben. Die deutsche Geschichte ist voll von solch verhängnisvollen Entscheidungen, die alle nicht die gewünschten Ergebnisse Der Beitrag AfD-Verbot: Wurde über mögliche Folgen nachgedacht? erschien zuerst auf Tichys Einblick ."
+    },
+    {
+     "title": "Geht also doch: Frankfurt-Gewalttäter wird abgeschoben",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/gewalttaeter-wird-abgeschoben/",
+     "date": "2026-12-22T15:51:04.000Z",
+     "text": "Der 33-jährige Algerier wurde am Montag in die Schweiz abgeschoben, wie das Hessische Innenministerium mitteilte. Dem Mann werden gefährliche Körperverletzung und Körperverletzung im Zusammenhang mit der Krawallnacht Ende Oktober vorgeworfen. Die Exekutive hatte den Algerier vier Wochen nach den Ereignissen in der Frankfurter Innenstadt aufgespürt und festgenommen. Nach Angaben des Ministeriums lief gegen ihn in Der Beitrag Geht also doch: Frankfurt-Gewalttäter wird abgeschoben erschien zuerst a"
+    },
+    {
+     "title": "Zu Weihnachten neu im Sortiment bei OBI: Der Mensch",
+     "url": "https://www.tichyseinblick.de/meinungen/weihnachten-neu-im-sortiment-obi-mensch/",
+     "date": "2026-12-22T15:23:57.000Z",
+     "text": "Exakt 78 Sekunden lang ist der Weihnachtsfilm, mit dem die Baumarktkette OBI derzeit die Werbeblöcke im TV und in den Streamingdiensten bespielt. Titel: „Der fast perfekte Weihnachtsbaum“. Inhalt: Der OBI-Biber, das Wappentier des Unternehmens, stapft zusammen mit einem Igel, einem Eichhörnchen und einem Dachs durch den Winterwald. Der Trupp sucht einen Weihnachtsbaum. Er findet eine Der Beitrag Zu Weihnachten neu im Sortiment bei OBI: Der Mensch erschien zuerst auf Tichys Einblick ."
+    },
     {
      "title": "Selfie-Diplomatie statt Staatsräson: Giorgia Meloni auf Brüsseler Kurs?",
      "url": "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/selfie-statt-staatsraison-giorgia-meloni-bruessel/",
@@ -1365,24 +1599,6 @@
      "url": "https://www.tichyseinblick.de/daili-es-sentials/ezb-aufsicht-bargeld-reserve-zuhause/",
      "date": "2026-12-22T10:37:18.000Z",
      "text": "Die Zahl der gemeldeten Cybervorfälle bei Banken hat sich binnen eines Jahres von 45 auf 90 verdoppelt, sagt Anneli Tuominen im aktuellen Interview mit dem Handelsblatt. Die EZB-Aufsichtsrätin sieht eine gefährliche Entwicklung: Die Bevölkerung soll für den Fall schwerer Cyberangriffe ausreichend Bargeld zu Hause aufbewahren, weil Bankkunden künftig häufiger mit zeitweisen kompletten Ausfällen des E-Bankings Der Beitrag EZB-Aufsicht: Bürger sollen Bargeld-Reserve daheim haben erschien zuerst auf"
-    },
-    {
-     "title": "Nach den Maßstäben des Verfassungsschutzes für die AfD ist auch der Innenminister ein Extremist",
-     "url": "https://www.tichyseinblick.de/daili-es-sentials/afd-prozess-verfassungsschutz-schriftsatz-teil-4/",
-     "date": "2026-12-22T09:44:23.000Z",
-     "text": "Mittlerweile dürfte es bekannt sein: Volle 682 Seiten hat der Schriftsatz, mit dem das Bundesamt für Verfassungsschutz (BfV) vor dem Verwaltungsgericht Köln die Einstufung der Alternative für Deutschland (AfD) als „gesichert rechtsextremistische Bestrebung“ verteidigen will. Es sind erbärmliche 682 Seiten. Sechs „Diffamierungsmuster“ nennt das Papier, an denen Deutschlands Inlandsgeheimdienst die angebliche Demokratiefeindlichkeit der AfD festmachen Der Beitrag Nach den Maßstäben des Verfassungs"
-    },
-    {
-     "title": "Sparkassen-Präsident warnt: Immer mehr Deutsche verarmen",
-     "url": "https://www.tichyseinblick.de/wirtschaft/sparkassen-praesident-warnt-immer-mehr-deutsche-verarmen/",
-     "date": "2026-12-22T08:23:58.000Z",
-     "text": "Mit Schulden ist es eine üble Sache. Läuft die Ökonomie gut, verfällt mancher in einen regelrechten Schuldenrausch – die Zinsen sind niedrig, der Job sicher. Da kann man schon einmal in die Vollen gehen und sich manches auf Pump leisten. Eine Hypothek, ein neues Auto, vielleicht sogar eine Kreuzfahrt. Was soll schon schiefgehen? Dann dreht Der Beitrag Sparkassen-Präsident warnt: Immer mehr Deutsche verarmen erschien zuerst auf Tichys Einblick ."
-    },
-    {
-     "title": "AfD-Verbot: Ehemalige Bundesverfassungsrichter raten von Verfahren ab",
-     "url": "https://www.tichyseinblick.de/daili-es-sentials/afd-verbot-bundesverfassungsrichter-kritik-vorpruefung-bundesrat/",
-     "date": "2026-12-22T07:56:52.000Z",
-     "text": "Mehr als 1.000 Seiten Gutachten des Bundesamtes für Verfassungsschutz, weitere 700 Seiten Schriftsatz derselben Behörde vor dem Verwaltungsgericht Köln und noch einmal 1.500 Seiten Gutachten der Gesellschaft für Freiheitsrechte. Und nun braucht es offenbar erst einmal eine Arbeitsgruppe, die prüfen soll, welche Aussicht auf Erfolg ein Verbotsverfahren gegen die AfD hätte. Peter Müller, ehemaliger Bundesverfassungsrichter Der Beitrag AfD-Verbot: Ehemalige Bundesverfassungsrichter raten von Verfah"
     }
    ]
   }
