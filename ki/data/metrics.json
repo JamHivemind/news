@@ -159,6 +159,11 @@
    "cs.AI": 105,
    "cs.LG": 143,
    "cs.CL": 67
+  },
+  "2026-12-22": {
+   "cs.AI": 220,
+   "cs.LG": 322,
+   "cs.CL": 146
   }
  },
  "stocks": {
@@ -418,6 +423,10 @@
    [
     "2026-12-21",
     141.44
+   ],
+   [
+    "2026-12-22",
+    135.52
    ]
   ],
   "MSFT": [
@@ -676,6 +685,10 @@
    [
     "2026-12-21",
     458.76
+   ],
+   [
+    "2026-12-22",
+    461.72
    ]
   ],
   "GOOGL": [
@@ -934,6 +947,10 @@
    [
     "2026-12-21",
     290.16
+   ],
+   [
+    "2026-12-22",
+    288.24
    ]
   ],
   "META": [
@@ -1192,6 +1209,10 @@
    [
     "2026-12-21",
     722.49
+   ],
+   [
+    "2026-12-22",
+    727.97
    ]
   ]
  },
@@ -1204,41 +1225,41 @@
  "hf": [
   {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "likes": 2279,
-   "downloads": 24547,
+   "likes": 2324,
+   "downloads": 29753,
    "task": "image-text-to-text"
   },
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 4598,
-   "downloads": 134345,
+   "likes": 4634,
+   "downloads": 152991,
    "task": "image-text-to-text"
   },
   {
    "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "likes": 1379,
-   "downloads": 24309,
+   "likes": 1416,
+   "downloads": 36579,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 11164,
-   "downloads": 455790,
-   "task": "image-text-to-text"
-  },
-  {
-   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "likes": 831,
-   "downloads": 6537,
+   "likes": 11210,
+   "downloads": 475674,
    "task": "image-text-to-text"
   },
   {
    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "likes": 772,
-   "downloads": 7907,
+   "likes": 792,
+   "downloads": 11344,
    "task": "text-generation"
+  },
+  {
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "likes": 842,
+   "downloads": 7771,
+   "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-22T09:57:01.258Z",
+ "updated": "2026-12-22T15:16:06.607Z",
  "updatedDay": "2026-11-06"
 }
