@@ -1,122 +1,21 @@
 {
-  "date": "2026-12-21",
-  "intro": "Kurz vor Weihnachten sind die Händler unzufrieden, und viele Krankenkassen senken zum Jahreswechsel ihren Zusatzbeitrag. In der Industrie gibt es Sorgen um VW, bei Tesla in Grünheide dagegen Pläne für Tausende neue Stellen.",
+  "date": "2026-12-22",
+  "intro": "Der DAX startet mit dem dritten Gewinntag in Folge in die Weihnachtswoche. Am Arbeitsmarkt bleibt die Lage dagegen schwierig: Firmen planen weiteren Stellenabbau, und bei VW drohen ab Januar Warnstreiks.",
   "top": [
-    {
-      "title": "Viele Krankenkassen senken den Zusatzbeitrag",
-      "text": "Vor dem Jahreswechsel können Millionen Kassenmitglieder auf einen niedrigeren Beitragssatz hoffen. Der Zusatzbeitrag ist der Teil des Krankenkassenbeitrags, den jede Kasse selbst festlegt. Eine Expertin warnt aber: Wer senkt, ist deshalb nicht automatisch günstig. Ein Vergleich lohnt sich.",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/gesundheit-viele-krankenkassen-senken-zusatzbeitrag/100279256.html",
-      "source": "Handelsblatt",
-      "category": "Arbeit & Soziales",
-      "tipp": "Den Zusatzbeitrag der eigenen Kasse für 2027 prüfen und mit anderen Kassen vergleichen."
-    },
-    {
-      "title": "Weihnachtsgeschäft enttäuscht den Handel erneut",
-      "text": "Für den Einzelhandel ist die Vorweihnachtszeit die wichtigste des Jahres. Viele Händler sind laut Umfragen auch diesmal enttäuscht. Einige hoffen noch auf Käufe in letzter Minute.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
-      "source": "tagesschau",
-      "category": "Konjunktur"
-    },
-    {
-      "title": "Aktivrente: Viel mehr Rentner arbeiten als geplant",
-      "text": "Die Aktivrente soll Rentner zum Weiterarbeiten bringen. Dafür gibt es einen Steuerbonus. Nun zeigt sich laut Handelsblatt: Es arbeiten deutlich mehr Rentner, als die Koalition eingeplant hatte. Die Frage ist, ob sich die Regierung verkalkuliert hat.",
-      "url": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert/100279238.html",
-      "source": "Handelsblatt",
-      "category": "Arbeit & Soziales"
-    }
+    {"title": "VW: Warnstreiks ab Januar möglich", "text": "Im Tarifstreit bei Volkswagen sind die Fronten verhärtet. Die Tarifkommission der IG Metall hat einstimmig den Weg für Warnstreiks frei gemacht, sie wären ab Januar möglich. Der Konzern plant deutliche Einschnitte, die Gewerkschaft will mehr Gehalt. Für Beschäftigte und Zulieferer heißt das: Ab dem neuen Jahr kann die Produktion zeitweise stillstehen.", "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html", "source": "tagesschau Wirtschaft", "category": "Arbeit & Soziales"},
+    {"title": "ifo: Firmen planen weiteren Stellenabbau", "text": "Die Aussichten für die deutsche Wirtschaft haben sich zuletzt verbessert, trotzdem sinkt die Einstellungsbereitschaft der Unternehmen. Besonders betroffen ist laut ifo-Institut die Autoindustrie. Wer in der Branche arbeitet, muss also weiter mit unsicheren Jobs rechnen.", "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html", "source": "tagesschau Wirtschaft", "category": "Konjunktur"},
+    {"title": "EZB-Aufseherin rät zu etwas Bargeld im Haushalt", "text": "Cyberangriffe auf Banken nehmen zu. Deshalb rät Anneli Tuominen von der Bankenaufsicht der Europäischen Zentralbank, vorsichtshalber genug Bargeld zu Hause zu haben. Es geht um den Notfall, falls Karten und Online-Banking ausfallen.", "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html", "source": "tagesschau Wirtschaft", "category": "Börse & Märkte", "tipp": "Eine kleine Bargeldreserve für ein paar Tage zu Hause zu haben, kostet nichts und hilft bei einem Ausfall von Karten- und Online-Zahlung."}
   ],
   "entries": [
-    {
-      "title": "Tesla plant in Grünheide Tausende neue Stellen",
-      "summary": "Tesla will bei Berlin eine neue Halle für die Produktion von Robotaxis bauen. Langfristig sollen dort bis zu eine Million autonome Taxis entstehen. Dafür sind Tausende zusätzliche Beschäftigte nötig.",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Unternehmen"
-    },
-    {
-      "title": "Moody's senkt Ausblick für Volkswagen auf negativ",
-      "summary": "Die Ratingagentur sieht bei VW weniger Ertragskraft. Als Gründe nennt sie Wettbewerb in China, US-Zölle und das Geschäft mit Elektroautos. Ein schlechteres Rating kann Kredite für den Konzern verteuern.",
-      "url": "https://www.wiwo.de/unternehmen/auto/volkswagen-moodys-senkt-ausblick-fuer-volkswagen-auf-negativ/100279164.html",
-      "source": "WirtschaftsWoche",
-      "category": "Unternehmen"
-    },
-    {
-      "title": "Mercedes-Einigung löst die Probleme nicht",
-      "summary": "Unternehmen und Beschäftigte haben sich auf Kompromisse geeinigt, die beiden Seiten wehtun. Die FAZ meint, die Standortprobleme der Branche lösen sie damit nicht.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/mercedes-einigung-warum-der-deal-den-industriestandort-deutschland-nicht-rettet-201781768.html",
-      "source": "FAZ Wirtschaft",
-      "category": "Unternehmen"
-    },
-    {
-      "title": "Bund steigt mit 50 Prozent bei KNDS ein",
-      "summary": "Der Bund übernimmt die Hälfte der Anteile am Panzerhersteller KNDS. Weitere Einzelheiten nennt der Teaser nicht.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0hnN2FQZFluUVdDNk9ZRnZ6MjJ6dnZEUGdxa1ZVR1Z2MmlQVlFOQjRRT2xhUFZtclR4aWVZZW1tMjAyOV9CTzdYQ2M2aGNxTms0N1NFY3ktMTh2YWtEVnFUemQzVXJaOTdhTXprNjAwSS02eHJmVlZPT001ZmlVRUNqUEFILVZaSDBOem9fZDFfVmhyY3JkM205bHdjbEJDbUt2QlRraWI3eEJ6bFM3N2NjbVFsMXlUWVJQbWVjNm5FemFGRHdPQW1B?oc=5",
-      "source": "Allgemeine Zeitung",
-      "category": "Politik & Handel"
-    },
-    {
-      "title": "Flugtickets ab Deutschland doppelt so teuer wie 2010",
-      "summary": "Hohe Energiekosten setzen Airlines und Flughäfen zu. Gleichzeitig buchen viele Reisende kurzfristiger und weichen auf nähere Ziele aus. Der Bericht erklärt, was im nächsten Jahr auf Fluggäste zukommt.",
-      "url": "https://www.spiegel.de/wirtschaft/service/flugpreise-preise-fuer-tickets-ab-deutschland-haben-sich-seit-2010-verdoppelt-a-fc50813f-c6c9-48ce-bab5-ec12b142fa88#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Konjunktur"
-    },
-    {
-      "title": "Bahn kauft den Leipziger Hauptbahnhof zurück",
-      "summary": "Vor rund 30 Jahren hatte die Bahn das Gebäude an einen Investor verkauft. Jetzt nutzt sie ein Rückkaufrecht und wird wieder Eigentümerin des größten Kopfbahnhofs Europas.",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Unternehmen"
-    },
-    {
-      "title": "Verkehrsminister will Ticketschranken an Bahnhöfen testen",
-      "summary": "In Frankreich und Großbritannien kommt man nur mit Fahrkarte auf den Bahnsteig. In Deutschland wird meist erst im Zug kontrolliert. Minister Bilger ist offen für einen Test an einzelnen großen Bahnhöfen.",
-      "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-im-bahnverkehr-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279267.html",
-      "source": "Handelsblatt",
-      "category": "Politik & Handel"
-    },
-    {
-      "title": "Hausärzte kritisieren Teilkrankschreibung",
-      "summary": "Die neuen Regeln erlauben, dass Beschäftigte nur teilweise krankgeschrieben werden. Der Hausärzteverband spricht von „Formular-Wahnsinn“ und einem „Bürokratieturbo“. Die Praxen würden dadurch viel Zeit verlieren.",
-      "url": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
-      "source": "Spiegel Wirtschaft",
-      "category": "Arbeit & Soziales"
-    },
-    {
-      "title": "Regierung will Indexmieten deckeln",
-      "summary": "Bei Indexmieten steigt die Miete mit der Inflation. Die Bundesregierung will das begrenzen. Immobilienökonom Ralph Henger hält das für einen Fehler, der Mietern wie Vermietern schade.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/indexmieten-deckeln-immobilienoekonom-ralph-henger-haelt-das-fuer-einen-fehler-accg-201772551.html",
-      "source": "FAZ Wirtschaft",
-      "category": "Politik & Handel"
-    },
-    {
-      "title": "DGB-Chefin: Hohe Arbeitskosten sind keine Erklärung",
-      "summary": "Arbeitgeber nennen teure Arbeitsstunden als Grund für die schwache Wirtschaft. DGB-Chefin Yasmin Fahimi nennt das Argument „ausgedacht“.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/yasmin-fahimi-hohe-arbeitskosten-kein-grund-fuer-wirtschaftsschwaeche-accg-201791420.html",
-      "source": "FAZ Wirtschaft",
-      "category": "Arbeit & Soziales"
-    },
-    {
-      "title": "Gasversorgung: Hoffen auf einen milden Winter",
-      "summary": "Die Wirtschaftsministerin warnt vor Panikmache. Ein Bericht ihres Hauses klingt aber weniger beruhigend, und Fachleute warnen vor Engpässen im Süden Deutschlands.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/gasversorgung-das-grosse-hoffen-auf-einen-milden-winter-201784714.html",
-      "source": "FAZ Wirtschaft",
-      "category": "Energie"
-    },
-    {
-      "title": "Flüssiggas: Europa hängt wieder an einem Lieferland",
-      "summary": "Satellitenbilder zeigen laut WirtschaftsWoche den starken Ausbau der Flüssiggas-Industrie in Texas. Deutschland und Europa sind damit stark von den USA abhängig.",
-      "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/lng-in-der-eu-von-russland-befreit-und-jetzt-abhaengig-von-den-usa/100278063.html",
-      "source": "WirtschaftsWoche",
-      "category": "Energie"
-    },
-    {
-      "title": "Umweltminister erwartet 2027 weiter E-Auto-Boom",
-      "summary": "Die Nachfrage nach Elektroautos war zuletzt in Deutschland hoch. Bundesumweltminister Carsten Schneider ist auch für das kommende Jahr optimistisch.",
-      "url": "https://www.wiwo.de/politik/deutschland/elektromobilitaet-umweltminister-erwartet-2027-weiterhin-e-auto-boom/100279242.html",
-      "source": "WirtschaftsWoche",
-      "category": "Politik & Handel"
-    }
-  ],
-  "rueckblick": "In der vergangenen Woche stand die Geldpolitik im Mittelpunkt: Die EZB erhöhte den Leitzins auf 2,75 Prozent, nachdem die US-Notenbank Fed zuvor ebenfalls erhöht hatte. Der DAX gab vor der Entscheidung nach. Die Bundesbank erwartet Wachstum bis 2029, sieht aber weiter erhöhte Inflation, und das ifo-Institut senkte seine Wachstumsprognose. Gute Nachricht für den Winter: Der Gaspreis fiel unter 70 Euro."
+    {"title": "DAX: dritter Gewinntag in Folge", "summary": "Zum Start der Weihnachtswoche drehte der Wind an der Börse wieder. Der DAX legte klar zu.", "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html", "source": "tagesschau Wirtschaft", "category": "Börse & Märkte"},
+    {"title": "Meyer Werft: Milliardenauftrag von MSC Cruises", "summary": "Die angeschlagene Werft soll vier neue Kreuzfahrtschiffe für MSC bauen. Womöglich steigt MSC später auch als Eigentümer ein.", "url": "https://www.spiegel.de/wirtschaft/unternehmen/meyer-werft-milliardendeal-mit-msc-cruises-komplett-a-d78c7775-60ff-48eb-84f4-9e24461093d4#ref=rss", "source": "Spiegel Wirtschaft", "category": "Unternehmen"},
+    {"title": "Flughafen Rostock-Laage ist insolvent", "summary": "Der zivile Flugbetrieb ruht seit Anfang Dezember. Nun muss der Flughafen durch ein vorläufiges Insolvenzverfahren.", "url": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss", "source": "Spiegel Wirtschaft", "category": "Unternehmen"},
+    {"title": "Pflegeheim: Eigenanteil liegt im Mittel bei 3.361 Euro im Monat", "summary": "So viel musste ein Heimbewohner im vergangenen Jahr durchschnittlich selbst zahlen. Für viele ältere Menschen ist das zu viel, die Kosten steigen weiter.", "url": "https://www.faz.net/aktuell/wirtschaft/pflegeatlas-des-iw-ein-heimplatz-kostet-16-prozent-mehr-als-vor-zwei-jahren-accg-201781294.html", "source": "FAZ Wirtschaft", "category": "Arbeit & Soziales"},
+    {"title": "Alkopopsteuer: Aperol und Eierlikör bleiben ausgenommen", "summary": "Branchenvertreter hatten befürchtet, dass manche Getränke doppelt besteuert würden. Das Finanzministerium stellt nun klar, dass diese Produkte nicht betroffen sind.", "url": "https://www.spiegel.de/wirtschaft/service/alkopopsteuer-aperol-und-eierlikoer-bleiben-ausgenommen-a-20d01af8-8b48-4af5-b593-4a40bae67a73#ref=rss", "source": "Spiegel Wirtschaft", "category": "Politik & Handel"},
+    {"title": "US-Konzern Thor will Wohnmobilhersteller Carthago übernehmen", "summary": "Nach der Erwin-Hymer-Gruppe geht damit ein weiterer schwäbischer Hersteller an einen US-Konzern.", "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/carthago-soll-zu-thor-karl-heinz-schuler-verkauft-seinen-wohnmobilhersteller-an-us-konzern-201795662.html", "source": "FAZ Wirtschaft", "category": "Unternehmen"},
+    {"title": "Neue Steuerfalle bei Wegzug nach Italien, Spanien oder Schweiz", "summary": "Laut Focus Finanzen gibt es einen BMF-Erlass vom 15.12.2026, nach dem der deutsche Fiskus bei einem Wegzug dorthin bis zu zehn Jahre mitkassieren kann.", "url": "https://www.focus.de/finanzen/italien-spanien-oder-die-schweiz-neue-steuerfalle-fuer-auswanderer_535a5350-90df-4a2c-92ab-9cb6adb03bc5.html", "source": "Focus Finanzen", "category": "Politik & Handel"},
+    {"title": "Chinesische Autobauer rücken in Europa vor", "summary": "Zölle, Importgrenzen und neue EU-Regeln bremsen sie laut Focus kaum. Europa werde zu ihrer Werkbank.", "url": "https://www.focus.de/finanzen/chinesen-bauen-in-deutschland-zwar-ihre-autos-doch-nun-wird-europa-zu-ihrer-werkbank_18701765-2f43-4699-9d13-759eebc0b70c.html", "source": "Focus Finanzen", "category": "Politik & Handel"},
+    {"title": "Geheimer Treuhandvertrag zum Flughafen Rostock aufgetaucht", "summary": "Rund um den Kauf des Flughafens gibt es weiter viele offene Fragen. Ein Treuhandvertrag zeigt laut WELT eine bislang unbekannte Verbindung.", "url": "https://www.welt.de/wirtschaft/plus6b28e8484c3d2fc72f796492/hendrik-holts-ehefrau-geheimer-treuhandvertrag-offenbart-verbindung-zum-flughafen-rostock.html", "source": "WELT Wirtschaft", "category": "Unternehmen"},
+    {"title": "Bundesnetzagentur: Versorgungssicherheit bei Strom ab 2032 offen", "summary": "Tichys Einblick berichtet über den Bericht der Behörde, nach dem ab 2032 keine gesicherte Stromversorgung mehr zugesagt werden kann. Die Meldung ist eine Einordnung von Tichys Einblick, nicht die Behörde selbst.", "url": "https://www.tichyseinblick.de/daili-es-sentials/bundesnetzagentur-keine-gesicherte-stromversorgung/", "source": "Tichys Einblick", "category": "Energie"}
+  ]
 }
