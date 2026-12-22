@@ -1,263 +1,31 @@
 {
-  "date": "2026-12-21",
-  "intro": "Im Nahen Osten spitzt sich die Lage zu: Iran greift in der Straße von Hormus so viele Schiffe an wie nie seit Kriegsbeginn, und in Beirut protestieren Zehntausende Anhänger der Hisbollah gegen die Regierung. Die Ukraine legt mit einem neuen Großangriff die Krimbrücke lahm, in den USA zerlegt sich die Republikanische Partei weiter.",
+  "date": "2026-12-22",
+  "intro": "Nach der Explosion in einer serbischen Sprengstofffabrik richtet sich der Blick auf mögliche russische Sabotage in Europa. Im Nahen Osten bleibt die Lage nach dem Regierungswechsel in Israel angespannt, und in der Ukraine ist der Zugverkehr über die Krim-Brücke unterbrochen.",
   "regionen": {
-    "Europa": "Die Ukraine greift die Krimbrücke erneut massiv an. Nach der Explosion in Serbien verstärkt Polen den Schutz seiner TNT-Fabrik, und in Griechenland gibt es eine neue Wende im Abhörskandal.",
-    "Nahost": "Iran trifft Schiffe in der Straße von Hormus und steht selbst wegen Gasmangels still. In Beirut demonstrieren Zehntausende für die Hisbollah, und in Israel warnt der Polizeiminister vor einem Bürgerkrieg.",
-    "Asien": "In einer indischen Kohlemine bereiten sich Familien nach 42 Toten auf das Schlimmste vor. In Afghanistan kehren laut FAZ täglich rund 4.400 Menschen unfreiwillig zurück.",
-    "Amerika": "Präsident Trump greift in einem Beitrag auf Truth Social Parteikollegen an, und der Senat blockiert den 1,15 Billionen Dollar schweren Verteidigungshaushalt.",
-    "Afrika": "Ein Ebola-Ausbruch nähert sich im Kongo einer Millionenstadt, im Südsudan droht noch im Dezember eine Hungersnot, und die UN-Blauhelme sollen nach Süd-Kivu zurückkehren."
+    "Europa": "Serbien erlebt nach dem Machtwechsel einen Umbruch: Ein Ex-Regierungschef sitzt in Untersuchungshaft, und nach der Explosion in der Sprengstofffabrik ermitteln auch europäische Fahnder. Polen meldet vier festgenommene mutmaßliche Agenten.",
+    "Nahost": "Nach dem Regierungswechsel in Israel streiten Netanjahu und die neue Regierung über einen angeblich abgesagten Iran-Angriff. In Beirut gab es nach einer Hisbollah-Kundgebung einen Toten.",
+    "Asien": "China kündigt Gegenmaßnahmen gegen US-Gesetze zu Exportbeschränkungen für KI-Chips an.",
+    "Amerika": "Grönlands Regierungschef sagt, er habe sich wegen der US-Übernahmepläne auf eine mögliche Entführung vorbereitet. Die US-Armee nennt Zahlen zu humanitären Schiffen, die ihre Iran-Blockade passieren durften.",
+    "Afrika": "In Mali unterstützt die Ukraine laut t-online Rebellen mit islamistischem Hintergrund gegen russische Söldner, was in der EU für Verstimmung sorgt."
   },
   "top": [
-    {
-      "title": "Iran greift so viele Schiffe an wie nie zuvor",
-      "text": "Iran attackiert in der Straße von Hormus so viele Schiffe wie noch nie seit Kriegsbeginn, berichtet die NZZ. Gleichzeitig fehlt dem Land selbst Energie: Wegen Gasmangels schließen Schulen und Universitäten, am Dienstag stehen auch die Behörden still. Fox News meldet zudem ein Video, das Minenlegen zeigen soll, und dass die US-Marine 122 Hilfsschiffe durch ihre Blockade gelassen habe.",
-      "url": "https://www.nzz.ch/international/iran-die-energie-wird-knapp-und-das-regime-greift-heftiger-an-ld.10096471",
-      "source": "NZZ",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Straße von Hormus",
-        "lat": 26.57,
-        "lon": 56.25
-      },
-      "hamburg": "Die Meerenge ist ein wichtiger Seeweg für Öl und Gas. Weitere Angriffe auf Tanker können Sprit- und Gaspreise in Deutschland nach oben treiben und Lieferketten für den Hamburger Hafen unsicherer machen.",
-      "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a#ref=rss"
-        },
-        {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
-        }
-      ]
-    },
-    {
-      "title": "Zehntausende Hisbollah-Anhänger protestieren in Beirut",
-      "text": "Anhänger der Hisbollah-Miliz sind zu Zehntausenden gegen die libanesische Regierung auf die Straße gegangen. Laut BBC ist es die schwerste Konfrontation zwischen der Miliz und dem Staat seit fast 20 Jahren. Nach der Kundgebung fielen Schüsse, mindestens ein Mensch starb. Hisbollah-Chef verlangt laut Fox News, dass der US-Gesandte das Land verlässt.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Beirut, Libanon",
-        "lat": 33.89,
-        "lon": 35.5
-      },
-      "stimmen": [
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-libanon-meldet-einen-toten-bei-hizbullah-protesten-faz-200583539.html"
-        },
-        {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
-        }
-      ]
-    },
-    {
-      "title": "Neuer Großangriff auf die Krimbrücke",
-      "text": "Die Ukraine hat die Krimbrücke erneut mit Drohnen und Raketen angegriffen, laut WELT mit mehr als 200. Nach Angaben aus Kiew ist der Verkehr völlig lahmgelegt, der Zugverkehr ist ausgesetzt, Experten prüfen die Schäden. Die Straßenverbindung ist schon seit November unbefahrbar. Der Angriff fällt kurz vor eine von den USA vermittelte Waffenruhe über die Feiertage.",
-      "url": "https://www.welt.de/politik/ausland/article6b2783bc8046f03a1d38e1f4/ukraine-greift-krim-bruecke-mit-ueber-200-drohnen-und-raketen-an-verkehr-vollstaendig-lahmgelegt.html",
-      "source": "WELT",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Krimbrücke, Kertsch",
-        "lat": 45.31,
-        "lon": 36.51
-      },
-      "stimmen": [
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Spiegel",
-          "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss"
-        },
-        {
-          "source": "Reuters",
-          "richtung": "mitte",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5"
-        }
-      ]
-    }
+    {"title": "Serbien: Explosion in Sprengstofffabrik, Sabotage-Verdacht", "text": "In einer Sprengstofffabrik bei Belgrad kam es zu einer schweren Explosion. US-Medien sagen laut Spiegel, Russland habe die Fabrik zerstört. Serbien reagiert bisher auffällig vorsichtig. Die EU-Justizbehörde Eurojust schickt ein Team, das die Ermittler mit Erkenntnissen zu mutmaßlicher Sabotage und Drohnenangriffen aus anderen europäischen Ländern unterstützt. Polen will die Sicherheit seiner Munitionsfabriken verschärfen.", "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Serbien", "lat": 44.79, "lon": 20.45}, "hamburg": "Eine Verteidigungsexpertin warnt laut WELT vor russischen Angriffen auf Rüstungsfirmen in Europa und nennt dabei auch Deutschland.", "stimmen": [{"source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/serbien-steckt-der-kreml-hinter-dem-inferno-viele-serben-halten-russland-fuer-einen-freund-noch-immer-a-b51e9f76-4da1-46f0-afd2-586d631a827c#ref=rss"}, {"source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/video6b29424ff553008fdbbe07f2/serbien-ein-grosser-coup-fuer-russland-dass-diese-tnt-fabrik-zerstoert-worden-ist.html"}]},
+    {"title": "Ukraine: Zugverkehr über die Krim-Brücke gestoppt", "text": "Die Ukraine meldet Angriffe auf die Krim-Brücke, den Verkehrsweg zur von Russland besetzten Halbinsel. Der Zugverkehr ist ausgesetzt, Fachleute prüfen die Brücke auf Schäden. Laut Focus haben ukrainische Ingenieure im Sommer Teile des Bauwerks nachgebaut, um Angriffsmöglichkeiten zu testen.", "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Krim-Brücke", "lat": 45.31, "lon": 36.51}, "stimmen": [{"source": "Focus", "richtung": "mitte", "url": "https://www.focus.de/politik/ausland/ukrainer-bauten-fuer-drohnentests-teile-der-krim-bruecke-nach_8204a690-0539-4636-ad69-37dd29b5f046.html"}]},
+    {"title": "Israel: Streit um angeblich abgesagten Iran-Angriff", "text": "Ministerpräsident Netanjahu sagt in der Knesset, die neue Regierung habe einen großen Schlag gegen den Iran verhindert. Die Partei von Gadi Eisenkot nennt das eine Lüge. In Beirut gab es nach einer Hisbollah-Kundgebung einen Toten. Die Bundesregierung fordert laut FAZ, Netanjahu müsse das Wahlergebnis akzeptieren.", "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-bundesregierung-netanjahu-muss-das-wahlergebnis-akzeptieren-faz-200583539.html", "source": "FAZ", "category": "Krieg & Konflikte", "art": "politik", "ort": {"name": "Israel", "lat": 31.77, "lon": 35.21}, "hamburg": "Eine Eskalation im Nahen Osten würde auch die Öl- und Spritpreise in Deutschland beeinflussen.", "stimmen": [{"source": "Fox News", "richtung": "rechts", "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting"}, {"source": "Fox News", "richtung": "rechts", "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"}]}
   ],
   "entries": [
-    {
-      "title": "Trump wünscht Gegner auf den „Trump-Friedhof“",
-      "summary": "Der US-Präsident rechnet auf Truth Social mit einer langen Liste von Parteikollegen ab. Spiegel schreibt, die Risse bei den Republikanern würden tiefer. Der Ärger geht auf einen Vorgang zurück, der Jahre zurückliegt.",
-      "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8#ref=rss",
-      "source": "Spiegel",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Washington",
-        "lat": 38.9,
-        "lon": -77.04
-      }
-    },
-    {
-      "title": "US-Senat blockiert den Verteidigungshaushalt",
-      "summary": "Der Präsident wollte 1,15 Billionen Dollar für das Militär. Im Kongress fand das Gesetz keine Mehrheit, auch weil eigene Abgeordnete nicht mitzogen.",
-      "url": "https://taz.de/US-Senat-blockiert/!6240056/",
-      "source": "taz",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Washington",
-        "lat": 38.9,
-        "lon": -77.04
-      }
-    },
-    {
-      "title": "Israels Polizeiminister warnt vor Bürgerkrieg",
-      "summary": "Die Proteste gegen die Regierung von Gadi Eisenkot eskalieren erneut. Viele nehmen Oppositionsführer Netanjahu seine Aufrufe zum Gewaltverzicht laut FAZ nicht ab.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/israels-polizeiminister-will-eine-netanjahu-intifada-verhindern-accg-201792647.html",
-      "source": "FAZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Tel Aviv",
-        "lat": 32.09,
-        "lon": 34.78
-      }
-    },
-    {
-      "title": "Houthis treffen saudische Gasfirma mit Drohne",
-      "summary": "Die jemenitischen Huthi-Rebellen haben laut Reuters ein saudisches Gasunternehmen mit einer Drohne getroffen. Näheres nennt die Überschrift nicht.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-      "source": "Reuters",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Saudi-Arabien",
-        "lat": 24.71,
-        "lon": 46.68
-      },
-      "hamburg": "Angriffe auf Energieanlagen am Golf können die Gaspreise und damit auch die Kosten für Verbraucher in Deutschland beeinflussen."
-    },
-    {
-      "title": "Polen schützt seine TNT-Fabrik",
-      "summary": "Die Fabrik Nitro-Chem in Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Nach der Explosion in Serbien hat Polen den Schutz der Anlage verstärkt.",
-      "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "konflikt",
-      "ort": {
-        "name": "Bydgoszcz, Polen",
-        "lat": 53.12,
-        "lon": 18.01
-      }
-    },
-    {
-      "title": "Deutschland will Tanker der russischen Schattenflotte entern",
-      "summary": "Die Bundesregierung will notfalls Öltanker beschlagnahmen, mit denen Russland die Sanktionen umgeht. Das könnte den Kreml zwingen, mehr Militär zum Schutz seines Ölgeschäfts einzusetzen.",
-      "url": "https://www.t-online.de/nachrichten/ukraine/id_101584270/russlands-schattenflotte-jetzt-will-deutschland-putins-tanker-entern.html",
-      "source": "t-online",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "hamburg": "Der Plan kommt von der Bundesregierung, betrifft also direkt Deutschlands Rolle bei der Umsetzung der Sanktionen."
-    },
-    {
-      "title": "Griechenland: Neue Wende im Abhörskandal",
-      "summary": "Politiker, Journalisten und Militärs wurden mit der Spähsoftware Predator abgehört. Die Regierung bestritt stets eine staatliche Beteiligung. Nun gibt es laut tagesschau eine brisante Wende.",
-      "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Athen",
-        "lat": 37.98,
-        "lon": 23.73
-      }
-    },
-    {
-      "title": "Italien will Migranten in Rückkehr-Zentren nach Ruanda schicken",
-      "summary": "Laut Telegraph plant Italien, Migranten in Rückkehr-Zentren in Ruanda abzuschieben, die Großbritannien mitfinanziert.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHA4cTdabk81aU9HaDE3c05VeGQ2Zzlkb1d6UUxEVGdzWk1DUDJ0aU41ckFWQ25lNEJsS2hoTmJldC03NlJvV2QxUkVHRUs1OFJhRUtoeS15ZnZkbktSdXJ4OC1jTlZzZ19NQW5mU2xhQTJ0TkI1S3pxWTVTY29LOHZUcVUzYXRqS2hPRGl2OXJKZC15VEhzcXFHQlpvZGNqOFVCdWRMT1VlMVE?oc=5",
-      "source": "The Telegraph",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Kigali, Ruanda",
-        "lat": -1.95,
-        "lon": 30.06
-      }
-    },
-    {
-      "title": "Ebola nähert sich Millionenstadt im Kongo",
-      "summary": "Laut t-online sind bereits fast 7.000 Menschen gestorben. Nun erreicht das Virus einen Hafen am Kongo-Fluss. Experten warnen vor Folgen für die ganze Welt.",
-      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101586154/experten-warnen-ebola-ausbruch-naehert-sich-millionen-stadt-in-kongo.html",
-      "source": "t-online",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "DR Kongo",
-        "lat": -4.44,
-        "lon": 15.27
-      }
-    },
-    {
-      "title": "Südsudan: Hungersnot droht noch im Dezember",
-      "summary": "Teilen des Südsudans droht laut SZ noch in diesem Monat eine Hungersnot.",
-      "url": "https://www.sueddeutsche.de/politik/ostafrika-teilen-des-suedsudans-droht-noch-im-dezember-hungersnot-li.3599239",
-      "source": "Süddeutsche Zeitung",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Südsudan",
-        "lat": 4.85,
-        "lon": 31.58
-      }
-    },
-    {
-      "title": "UN-Blauhelme sollen in den Ostkongo zurückkehren",
-      "summary": "Der UN-Sicherheitsrat stoppt den Abzug der Truppe. Soldaten sollen zurück nach Süd-Kivu, wo Rebellen erneut vorrücken.",
-      "url": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/",
-      "source": "taz",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Süd-Kivu, DR Kongo",
-        "lat": -2.5,
-        "lon": 28.85
-      }
-    },
-    {
-      "title": "Indien: Hoffen und Bangen in der Kohlemine",
-      "summary": "Die Rettung in der Kohlemine geht in die letzte Phase, die Familien bereiten sich laut Reuters auf das Schlimmste vor. Die Zahl der Toten liegt bei 42.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-      "source": "Reuters",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe"
-    },
-    {
-      "title": "Sturm „Diane“ trifft Nordspanien",
-      "summary": "Im Baskenland stürzte ein Mann in einen Fluss und wird vermisst, ein weiterer wurde verletzt. Der Sturm hat die Nordküste Spaniens besonders getroffen.",
-      "url": "https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss",
-      "source": "Spiegel",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Baskenland",
-        "lat": 43.32,
-        "lon": -1.98
-      }
-    }
-  ],
-  "rueckblick": "Die vergangene Woche war vom Ukraine-Krieg und vom Nahen Osten geprägt. Nach der Explosion in einer serbischen Munitionsfabrik gerieten russische Dienste in Verdacht, im Schwarzen Meer wurden Handelsschiffe von Drohnen getroffen. In Israel wurde Netanjahu abgelöst, seither toben Proteste. In den USA stoppte Trump ein Gesetz zu weiteren Epstein-Akten. Dazu kamen Preisproteste in Frankreich mit Hunderten Festnahmen und ein Erdbeben in der Türkei."
+    {"title": "Serbien: Ex-Regierungschef Vučević festgenommen", "summary": "Nach dem Machtwechsel sitzt der frühere Ministerpräsident wegen Korruptionsvorwürfen in U-Haft. Ihm werden unter anderem Amtsmissbrauch und Geldwäsche vorgeworfen.", "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html", "source": "tagesschau", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Serbien", "lat": 44.79, "lon": 20.45}},
+    {"title": "Polen nimmt vier mutmaßliche russische Agenten fest", "summary": "Die vier polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war laut Innenminister beteiligt.", "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html", "source": "tagesschau", "category": "Europa", "art": "konflikt", "ort": {"name": "Polen", "lat": 52.23, "lon": 21.01}, "hamburg": "Auch Deutschland gilt als mögliches Ziel von Sabotage, das macht Sicherheit zum Thema."},
+    {"title": "China droht mit Gegenmaßnahmen bei KI-Chip-Exportregeln", "summary": "Peking reagiert auf US-Gesetze, die den Export von KI-Chips beschränken sollen. Vorausgegangen war eine Anhörung des Nvidia-Chefs im US-Kongress zu geschmuggelten Chips.", "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "China", "lat": 39.9, "lon": 116.41}},
+    {"title": "US-Exportverschärfung für Chips könnte auch die EU treffen", "summary": "Laut Epoch Times würden von einem der geplanten Gesetze auch niederländische und deutsche Firmen betroffen sein. Die EU hatte Bedenken angemeldet.", "url": "https://www.epochtimes.de/keine-wall/nvidia-skandal-geplante-us-exportverschaerfung-wuerde-china-und-eu-treffen-a5696296.html", "source": "Epoch Times", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "USA", "lat": 38.91, "lon": -77.04}, "hamburg": "Betroffen wären auch deutsche Firmen."},
+    {"title": "Grönland: Regierungschef fürchtete Entführung durch die USA", "summary": "Jens-Frederik Nielsen sagt, er habe sich auf eine mögliche Entführung vorbereitet, als die USA mit einer Übernahme der Insel drohten.", "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-groenland-jens-frederik-nielsen-entfuehrung-li.3593852", "source": "Süddeutsche Zeitung", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Grönland", "lat": 64.18, "lon": -51.72}},
+    {"title": "US-Armee: 122 humanitäre Schiffe passierten Iran-Blockade", "summary": "Das US-Zentralkommando nennt die Zahl und widerspricht damit Teherans Vorwurf, Hilfslieferungen würden blockiert. Beide Seiten streiten über Zugang zu Nahrung und Medizin.", "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims", "source": "Fox News", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Iran", "lat": 35.69, "lon": 51.39}, "hamburg": "Schifffahrtsrouten und Ölpreise können davon berührt werden, auch für den Hamburger Hafen."},
+    {"title": "Israel: Erster Botschafter in Marokko ernannt", "summary": "Meir Cohen wird erster israelischer Botschafter in Marokko. Der Regierungswechsel in Jerusalem verbessert laut Spiegel das Verhältnis.", "url": "https://www.spiegel.de/ausland/israel-meir-cohen-wird-erster-israelischer-botschafter-in-marokko-a-28053966-c29c-4159-ad82-983cb6ca5a9c#ref=rss", "source": "Spiegel", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Marokko", "lat": 34.02, "lon": -6.84}},
+    {"title": "Kanada gibt der Ukraine 3,15 Milliarden Dollar für 2027", "summary": "Selenskyj sagt, die Ukraine habe die Summe für ihren Haushalt 2027 gesichert.", "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5", "source": "Reuters", "category": "Krieg & Konflikte", "art": "politik", "ort": {"name": "Ukraine", "lat": 50.45, "lon": 30.52}},
+    {"title": "Spanien: Sánchez begnadigt früheren Generalstaatsanwalt", "summary": "Kurz vor dem Ende der Amtszeit beschließt das Kabinett eine Strafmilderung. Wahlsieger Feijóo ist empört.", "url": "https://www.faz.net/aktuell/politik/ausland/spanien-sanchez-begnadigt-ex-generalstaatsanwalt-alvaro-garcia-ortiz-teilweise-201795409.html", "source": "FAZ", "category": "Europa", "art": "politik", "ort": {"name": "Spanien", "lat": 40.42, "lon": -3.7}},
+    {"title": "Großbritannien: Nettozuwanderung auf tiefstem Stand seit 1997", "summary": "Auch die Asylanträge gehen laut Regierung drastisch zurück.", "url": "https://www.epochtimes.de/politik/ausland/nettozuwanderung-auf-tiefstand-rueckt-grossbritannien-richtung-netto-null-migration-a5695831.html", "source": "Epoch Times", "category": "Europa", "art": "politik", "ort": {"name": "Großbritannien", "lat": 51.51, "lon": -0.13}, "hamburg": "Auch in Deutschland ist Migration ein großes politisches Thema."},
+    {"title": "Gasvorräte: Streit um Berlins Winterstrategie", "summary": "Wirtschaftsministerin Reiche hatte sich im Sommer gegen den Kauf zusätzlicher Gasvorräte entschieden. Laut Focus sorgt das auch im Ausland für Unmut. Wie teuer der Winter wird, ist offen.", "url": "https://www.focus.de/politik/deutschland/deutsche-gas-knappheit-bringt-auch-das-ausland-auf-die-palme_b09e9ab2-6739-4d29-bc6a-e187fee118b7.html", "source": "Focus", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Deutschland", "lat": 52.52, "lon": 13.4}, "hamburg": "Die Gaspreise im Winter betreffen auch Hamburger Haushalte und Betriebe."},
+    {"title": "Neues Gaskraftwerk im Hamburger Hafen liefert erstmals Wärme", "summary": "Das 860-Millionen-Euro-Projekt speist erstmals Strom und Fernwärme ins Hamburger Netz ein.", "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTVfWGRwdEI2QWFXUkpQc0ZiWktnZWtxaDJ2c0gwQkdmTnFTdmE4bFA3S05kMW5DZ21hYmFfMG40OVBJS0NwSEVCLXFEU2RnUzVneTFQVzR1aGloTUpLWFlaVkVGRTRiZXFXVDdHRHZ0Q1dJR2JBMWdTYzFmSDRValltZkllT05aYUVfUk9SclRrY2RtQzFnM1ZQNk5fZXVsUWR1Rk5kalAzZldIVjQ5Z21zb0VKTG0yeHQxdmRR?oc=5", "source": "t-online Hamburg", "category": "Hafen & Schifffahrt", "art": "wirtschaft", "ort": {"name": "Hamburg", "lat": 53.55, "lon": 9.99}, "hamburg": "Das Kraftwerk steht in Hamburg selbst und stärkt die Wärmeversorgung der Stadt."},
+    {"title": "Mali: Ukraine unterstützt Rebellen gegen russische Söldner", "summary": "Laut t-online hilft Kiew auch Gruppen mit islamistischem Hintergrund. Das sorgt in EU-Kreisen für Verstimmung.", "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101587772/mali-ukraine-hilft-kaempfern-gegen-russland-darunter-al-qaida.html", "source": "t-online", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Mali", "lat": 12.64, "lon": -8.0}}
+  ]
 }
