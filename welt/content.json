@@ -1,31 +1,255 @@
 {
-  "date": "2026-12-22",
-  "intro": "Nach der Explosion in einer serbischen Sprengstofffabrik richtet sich der Blick auf mögliche russische Sabotage in Europa. Im Nahen Osten bleibt die Lage nach dem Regierungswechsel in Israel angespannt, und in der Ukraine ist der Zugverkehr über die Krim-Brücke unterbrochen.",
-  "regionen": {
-    "Europa": "Serbien erlebt nach dem Machtwechsel einen Umbruch: Ein Ex-Regierungschef sitzt in Untersuchungshaft, und nach der Explosion in der Sprengstofffabrik ermitteln auch europäische Fahnder. Polen meldet vier festgenommene mutmaßliche Agenten.",
-    "Nahost": "Nach dem Regierungswechsel in Israel streiten Netanjahu und die neue Regierung über einen angeblich abgesagten Iran-Angriff. In Beirut gab es nach einer Hisbollah-Kundgebung einen Toten.",
-    "Asien": "China kündigt Gegenmaßnahmen gegen US-Gesetze zu Exportbeschränkungen für KI-Chips an.",
-    "Amerika": "Grönlands Regierungschef sagt, er habe sich wegen der US-Übernahmepläne auf eine mögliche Entführung vorbereitet. Die US-Armee nennt Zahlen zu humanitären Schiffen, die ihre Iran-Blockade passieren durften.",
-    "Afrika": "In Mali unterstützt die Ukraine laut t-online Rebellen mit islamistischem Hintergrund gegen russische Söldner, was in der EU für Verstimmung sorgt."
+ "date": "2026-12-23",
+ "intro": "Israels neuer Premier Gadi Eisenkot trifft Donald Trump, in der Ukraine laufen vor der ersten Weihnachts-Waffenruhe die Angriffe auf Brücken weiter, und im Iran drohen wegen Gasmangels Stromausfälle.",
+ "top": [
+  {
+   "title": "Eisenkot trifft Trump: Iran und Gaza im Mittelpunkt",
+   "text": "Israels neuer Ministerpräsident Gadi Eisenkot besucht Donald Trump in Mar-a-Lago. Nach Berichten setzt seine Regierung Trump beim Gaza-Friedensplan eine Frist von 90 Tagen. Eisenkot nennt den Iran das wichtigste Thema. Er will die Hamas innerhalb von 18 Monaten zerschlagen.",
+   "url": "https://www.focus.de/politik/ausland/neue-israel-regierung-setzt-trump-eine-90-tage-frist_1b53e023-36d8-4a89-938d-171d51b5150b.html",
+   "source": "Focus",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Mar-a-Lago, USA",
+    "lat": 26.68,
+    "lon": -80.04
+   },
+   "stimmen": [
+    {
+     "source": "tagesschau",
+     "richtung": "mitte",
+     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
+    },
+    {
+     "source": "Spiegel",
+     "richtung": "links",
+     "url": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss"
+    },
+    {
+     "source": "NZZ",
+     "richtung": "rechts",
+     "url": "https://www.nzz.ch/international/ein-neustart-was-vom-treffen-zwischen-us-praesident-trump-und-israels-premier-eisenkot-zu-erwarten-ist-ld.10098730"
+    }
+   ]
   },
-  "top": [
-    {"title": "Serbien: Explosion in Sprengstofffabrik, Sabotage-Verdacht", "text": "In einer Sprengstofffabrik bei Belgrad kam es zu einer schweren Explosion. US-Medien sagen laut Spiegel, Russland habe die Fabrik zerstört. Serbien reagiert bisher auffällig vorsichtig. Die EU-Justizbehörde Eurojust schickt ein Team, das die Ermittler mit Erkenntnissen zu mutmaßlicher Sabotage und Drohnenangriffen aus anderen europäischen Ländern unterstützt. Polen will die Sicherheit seiner Munitionsfabriken verschärfen.", "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Serbien", "lat": 44.79, "lon": 20.45}, "hamburg": "Eine Verteidigungsexpertin warnt laut WELT vor russischen Angriffen auf Rüstungsfirmen in Europa und nennt dabei auch Deutschland.", "stimmen": [{"source": "Spiegel", "richtung": "links", "url": "https://www.spiegel.de/ausland/serbien-steckt-der-kreml-hinter-dem-inferno-viele-serben-halten-russland-fuer-einen-freund-noch-immer-a-b51e9f76-4da1-46f0-afd2-586d631a827c#ref=rss"}, {"source": "WELT", "richtung": "rechts", "url": "https://www.welt.de/politik/ausland/video6b29424ff553008fdbbe07f2/serbien-ein-grosser-coup-fuer-russland-dass-diese-tnt-fabrik-zerstoert-worden-ist.html"}]},
-    {"title": "Ukraine: Zugverkehr über die Krim-Brücke gestoppt", "text": "Die Ukraine meldet Angriffe auf die Krim-Brücke, den Verkehrsweg zur von Russland besetzten Halbinsel. Der Zugverkehr ist ausgesetzt, Fachleute prüfen die Brücke auf Schäden. Laut Focus haben ukrainische Ingenieure im Sommer Teile des Bauwerks nachgebaut, um Angriffsmöglichkeiten zu testen.", "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Krim-Brücke", "lat": 45.31, "lon": 36.51}, "stimmen": [{"source": "Focus", "richtung": "mitte", "url": "https://www.focus.de/politik/ausland/ukrainer-bauten-fuer-drohnentests-teile-der-krim-bruecke-nach_8204a690-0539-4636-ad69-37dd29b5f046.html"}]},
-    {"title": "Israel: Streit um angeblich abgesagten Iran-Angriff", "text": "Ministerpräsident Netanjahu sagt in der Knesset, die neue Regierung habe einen großen Schlag gegen den Iran verhindert. Die Partei von Gadi Eisenkot nennt das eine Lüge. In Beirut gab es nach einer Hisbollah-Kundgebung einen Toten. Die Bundesregierung fordert laut FAZ, Netanjahu müsse das Wahlergebnis akzeptieren.", "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-bundesregierung-netanjahu-muss-das-wahlergebnis-akzeptieren-faz-200583539.html", "source": "FAZ", "category": "Krieg & Konflikte", "art": "politik", "ort": {"name": "Israel", "lat": 31.77, "lon": 35.21}, "hamburg": "Eine Eskalation im Nahen Osten würde auch die Öl- und Spritpreise in Deutschland beeinflussen.", "stimmen": [{"source": "Fox News", "richtung": "rechts", "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting"}, {"source": "Fox News", "richtung": "rechts", "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"}]}
-  ],
-  "entries": [
-    {"title": "Serbien: Ex-Regierungschef Vučević festgenommen", "summary": "Nach dem Machtwechsel sitzt der frühere Ministerpräsident wegen Korruptionsvorwürfen in U-Haft. Ihm werden unter anderem Amtsmissbrauch und Geldwäsche vorgeworfen.", "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html", "source": "tagesschau", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Serbien", "lat": 44.79, "lon": 20.45}},
-    {"title": "Polen nimmt vier mutmaßliche russische Agenten fest", "summary": "Die vier polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war laut Innenminister beteiligt.", "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html", "source": "tagesschau", "category": "Europa", "art": "konflikt", "ort": {"name": "Polen", "lat": 52.23, "lon": 21.01}, "hamburg": "Auch Deutschland gilt als mögliches Ziel von Sabotage, das macht Sicherheit zum Thema."},
-    {"title": "China droht mit Gegenmaßnahmen bei KI-Chip-Exportregeln", "summary": "Peking reagiert auf US-Gesetze, die den Export von KI-Chips beschränken sollen. Vorausgegangen war eine Anhörung des Nvidia-Chefs im US-Kongress zu geschmuggelten Chips.", "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss", "source": "BBC", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "China", "lat": 39.9, "lon": 116.41}},
-    {"title": "US-Exportverschärfung für Chips könnte auch die EU treffen", "summary": "Laut Epoch Times würden von einem der geplanten Gesetze auch niederländische und deutsche Firmen betroffen sein. Die EU hatte Bedenken angemeldet.", "url": "https://www.epochtimes.de/keine-wall/nvidia-skandal-geplante-us-exportverschaerfung-wuerde-china-und-eu-treffen-a5696296.html", "source": "Epoch Times", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "USA", "lat": 38.91, "lon": -77.04}, "hamburg": "Betroffen wären auch deutsche Firmen."},
-    {"title": "Grönland: Regierungschef fürchtete Entführung durch die USA", "summary": "Jens-Frederik Nielsen sagt, er habe sich auf eine mögliche Entführung vorbereitet, als die USA mit einer Übernahme der Insel drohten.", "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-groenland-jens-frederik-nielsen-entfuehrung-li.3593852", "source": "Süddeutsche Zeitung", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Grönland", "lat": 64.18, "lon": -51.72}},
-    {"title": "US-Armee: 122 humanitäre Schiffe passierten Iran-Blockade", "summary": "Das US-Zentralkommando nennt die Zahl und widerspricht damit Teherans Vorwurf, Hilfslieferungen würden blockiert. Beide Seiten streiten über Zugang zu Nahrung und Medizin.", "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims", "source": "Fox News", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Iran", "lat": 35.69, "lon": 51.39}, "hamburg": "Schifffahrtsrouten und Ölpreise können davon berührt werden, auch für den Hamburger Hafen."},
-    {"title": "Israel: Erster Botschafter in Marokko ernannt", "summary": "Meir Cohen wird erster israelischer Botschafter in Marokko. Der Regierungswechsel in Jerusalem verbessert laut Spiegel das Verhältnis.", "url": "https://www.spiegel.de/ausland/israel-meir-cohen-wird-erster-israelischer-botschafter-in-marokko-a-28053966-c29c-4159-ad82-983cb6ca5a9c#ref=rss", "source": "Spiegel", "category": "Weltpolitik", "art": "politik", "ort": {"name": "Marokko", "lat": 34.02, "lon": -6.84}},
-    {"title": "Kanada gibt der Ukraine 3,15 Milliarden Dollar für 2027", "summary": "Selenskyj sagt, die Ukraine habe die Summe für ihren Haushalt 2027 gesichert.", "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5", "source": "Reuters", "category": "Krieg & Konflikte", "art": "politik", "ort": {"name": "Ukraine", "lat": 50.45, "lon": 30.52}},
-    {"title": "Spanien: Sánchez begnadigt früheren Generalstaatsanwalt", "summary": "Kurz vor dem Ende der Amtszeit beschließt das Kabinett eine Strafmilderung. Wahlsieger Feijóo ist empört.", "url": "https://www.faz.net/aktuell/politik/ausland/spanien-sanchez-begnadigt-ex-generalstaatsanwalt-alvaro-garcia-ortiz-teilweise-201795409.html", "source": "FAZ", "category": "Europa", "art": "politik", "ort": {"name": "Spanien", "lat": 40.42, "lon": -3.7}},
-    {"title": "Großbritannien: Nettozuwanderung auf tiefstem Stand seit 1997", "summary": "Auch die Asylanträge gehen laut Regierung drastisch zurück.", "url": "https://www.epochtimes.de/politik/ausland/nettozuwanderung-auf-tiefstand-rueckt-grossbritannien-richtung-netto-null-migration-a5695831.html", "source": "Epoch Times", "category": "Europa", "art": "politik", "ort": {"name": "Großbritannien", "lat": 51.51, "lon": -0.13}, "hamburg": "Auch in Deutschland ist Migration ein großes politisches Thema."},
-    {"title": "Gasvorräte: Streit um Berlins Winterstrategie", "summary": "Wirtschaftsministerin Reiche hatte sich im Sommer gegen den Kauf zusätzlicher Gasvorräte entschieden. Laut Focus sorgt das auch im Ausland für Unmut. Wie teuer der Winter wird, ist offen.", "url": "https://www.focus.de/politik/deutschland/deutsche-gas-knappheit-bringt-auch-das-ausland-auf-die-palme_b09e9ab2-6739-4d29-bc6a-e187fee118b7.html", "source": "Focus", "category": "Wirtschaft & Handel", "art": "wirtschaft", "ort": {"name": "Deutschland", "lat": 52.52, "lon": 13.4}, "hamburg": "Die Gaspreise im Winter betreffen auch Hamburger Haushalte und Betriebe."},
-    {"title": "Neues Gaskraftwerk im Hamburger Hafen liefert erstmals Wärme", "summary": "Das 860-Millionen-Euro-Projekt speist erstmals Strom und Fernwärme ins Hamburger Netz ein.", "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTVfWGRwdEI2QWFXUkpQc0ZiWktnZWtxaDJ2c0gwQkdmTnFTdmE4bFA3S05kMW5DZ21hYmFfMG40OVBJS0NwSEVCLXFEU2RnUzVneTFQVzR1aGloTUpLWFlaVkVGRTRiZXFXVDdHRHZ0Q1dJR2JBMWdTYzFmSDRValltZkllT05aYUVfUk9SclRrY2RtQzFnM1ZQNk5fZXVsUWR1Rk5kalAzZldIVjQ5Z21zb0VKTG0yeHQxdmRR?oc=5", "source": "t-online Hamburg", "category": "Hafen & Schifffahrt", "art": "wirtschaft", "ort": {"name": "Hamburg", "lat": 53.55, "lon": 9.99}, "hamburg": "Das Kraftwerk steht in Hamburg selbst und stärkt die Wärmeversorgung der Stadt."},
-    {"title": "Mali: Ukraine unterstützt Rebellen gegen russische Söldner", "summary": "Laut t-online hilft Kiew auch Gruppen mit islamistischem Hintergrund. Das sorgt in EU-Kreisen für Verstimmung.", "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101587772/mali-ukraine-hilft-kaempfern-gegen-russland-darunter-al-qaida.html", "source": "t-online", "category": "Krieg & Konflikte", "art": "konflikt", "ort": {"name": "Mali", "lat": 12.64, "lon": -8.0}}
-  ]
+  {
+   "title": "Ukraine: Angriffe auf Brücken vor der ersten Weihnachts-Waffenruhe",
+   "text": "Russland und die Ukraine greifen vor der ersten Waffenruhe zu Weihnachten verstärkt Brücken an. Der Kreml stellt neue Gespräche mit der Ukraine und den USA nach Neujahr in Aussicht. US-Gesandter Kushner will laut Berliner Zeitung zuerst ein europäisches Sicherheitsabkommen mit Russland, Brüssel verlangt dagegen erst einen Waffenstillstand.",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "hamburg": "Ein Ende der Kämpfe wäre auch für Hamburg wichtig, weil hier viele Geflüchtete aus der Ukraine leben.",
+   "stimmen": [
+    {
+     "source": "WELT",
+     "richtung": "rechts",
+     "url": "https://www.welt.de/politik/ausland/video6b2a7d965a25007e0a367ade/nico-lange-ueber-wladimir-putins-friedenssignale-im-ukraine-krieg-und-die-rolle-von-donald-trump-bei-moeglichen-verhandlungen.html"
+    },
+    {
+     "source": "Berliner Zeitung",
+     "richtung": "mitte",
+     "url": "https://www.berliner-zeitung.de/article/kushner-ukraine-sicherheitsgarantie-russland-europa-10729003"
+    },
+    {
+     "source": "taz",
+     "richtung": "links",
+     "url": "https://taz.de/Weihnachtskonzerte-in-der-Ukraine/!6240622/"
+    }
+   ]
+  },
+  {
+   "title": "Iran: dritter landesweiter Shutdown wegen Gasmangels",
+   "text": "Teheran hat zum dritten Mal ein landesweites Herunterfahren angeordnet. Gasmangel und wechselnde Stromausfälle belasten das Land. Zugleich wurde laut FAZ bei einem Anschlag ein Chemiker getötet, der angeblich ein Chemiewaffenprojekt leitete. Das könnte auf einen israelischen Einsatz hindeuten, bestätigt ist das nicht.",
+   "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+   "source": "Fox News",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Iran",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "stimmen": [
+    {
+     "source": "FAZ",
+     "richtung": "rechts",
+     "url": "https://www.faz.net/aktuell/politik/ausland/bei-einem-attentat-in-iran-wurde-ein-chemiker-getoetet-201798507.html"
+    }
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "title": "Serbien: Zahl der Toten nach Explosion auf 20 gestiegen",
+   "summary": "Die Behörden schließen Sabotage nicht aus. Der Kreml weist den Vorwurf einer russischen Beteiligung zurück.",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Serbien",
+    "lat": 44.79,
+    "lon": 20.45
+   }
+  },
+  {
+   "title": "China und EU kritisieren US-Beschränkungen für KI-Chips",
+   "summary": "Peking droht mit Gegenmaßnahmen, falls die USA das Gesetz umsetzen. Das Repräsentantenhaus hat die Exportkontrollen beschlossen und an Trump geschickt.",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Washington, USA",
+    "lat": 38.91,
+    "lon": -77.04
+   }
+  },
+  {
+   "title": "Türkei: Hunderte Jahre Haft für İmamoğlu gefordert",
+   "summary": "Der frühere Oberbürgermeister von Istanbul sitzt seit März 2025 in Haft. Im Prozess fordert die Anklage extrem hohe Strafen.",
+   "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
+   "source": "tagesschau",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Istanbul, Türkei",
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
+   "title": "Brasilien: Büro von Flávio Bolsonaro durchsucht",
+   "summary": "Die Justiz geht gegen den Präsidentschaftskandidaten wegen Korruptions- und Geldwäscheverdachts vor.",
+   "url": "https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss",
+   "source": "Spiegel",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Brasília, Brasilien",
+    "lat": -15.79,
+    "lon": -47.88
+   }
+  },
+  {
+   "title": "Kuba: Furcht vor einem US-Militärschlag",
+   "summary": "Laut Medienberichten soll Washington einen Coup wie in Venezuela geplant haben. Die NZZ ordnet ein, was dafür spricht und was fehlt.",
+   "url": "https://www.nzz.ch/international/ein-staatsstreich-ueber-die-feiertage-trump-soll-vor-einer-militaerischen-intervention-in-kuba-stehen-ld.10098757",
+   "source": "NZZ",
+   "category": "Weltpolitik",
+   "art": "konflikt",
+   "ort": {
+    "name": "Havanna, Kuba",
+    "lat": 23.11,
+    "lon": -82.37
+   }
+  },
+  {
+   "title": "Rumänien fordert Gold von Russland zurück",
+   "summary": "Bukarest verlangt 91,5 Tonnen Gold im Wert von rund zehn Milliarden Euro, die in Russland lagern.",
+   "url": "https://www.focus.de/politik/ausland/die-rumaenien-fordern-ueber-90-tonnen-goldreserve-von-putin-zurueck_70a44019-83c7-4720-919f-36588210a44d.html",
+   "source": "Focus",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Bukarest, Rumänien",
+    "lat": 44.43,
+    "lon": 26.1
+   }
+  },
+  {
+   "title": "EU kauft deutlich mehr russisches Flüssiggas",
+   "summary": "Im November kaufte die EU 84 Prozent mehr als im Oktober, um die Speicher zu füllen. Bei Kälte fürchtet sie laut WELT einen Preissprung.",
+   "url": "https://www.welt.de/politik/ausland/article6b2a64c75d22e006c25ded6d/gasspeicher-versorger-kaufen-84-prozent-mehr-russisches-gas-bruessel-fuerchtet-drastischen-preissprung-bei-kaelte.html",
+   "source": "WELT",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Brüssel, Belgien",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "hamburg": "Steigende Gaspreise würden auch Heizkosten in Deutschland treffen."
+  },
+  {
+   "title": "Italien verlangt Abgaben von Big Tech",
+   "summary": "Die Behörden werten Daten als Einnahmen und fordern von großen Tech-Konzernen wie Spotify und Google Zahlungen.",
+   "url": "https://taz.de/Abgaben-fuer-Spotify-und-Google/!6240693/",
+   "source": "taz",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Rom, Italien",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "title": "Senegal braucht 6,55 Milliarden Dollar Schuldenerleichterung",
+   "summary": "Laut IWF braucht das Land bis 2029 Entlastung durch Gläubiger.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
+   "source": "Reuters",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Senegal",
+    "lat": 14.72,
+    "lon": -17.47
+   }
+  },
+  {
+   "title": "EU leitet Verfahren gegen deutsches Heizungsgesetz ein",
+   "summary": "Gegen das seit Ende Juli geltende Gebäudemodernisierungsgesetz, das das alte Heizungsgesetz ersetzt, startet Brüssel ein Verfahren.",
+   "url": "https://www.t-online.de/finanzen/energie/id_101587086/aerger-fuer-neues-heizungsgesetz-in-bruessel-eu-leitet-verfahren-ein.html",
+   "source": "t-online",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Brüssel, Belgien",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "hamburg": "Das Gesetz betrifft auch Hausbesitzer und Vermieter in Hamburg."
+  },
+  {
+   "title": "Italien: Fünf Sterne und Linke gemeinsam gegen Meloni",
+   "summary": "Vor der Wahl 2027 schließen sich die Fünf Sterne und andere Mitte-links-Parteien zu einem Oppositionsbündnis zusammen.",
+   "url": "https://www.faz.net/aktuell/politik/ausland/italien-linksparteien-und-fuenf-sterne-einigen-sich-auf-buendnis-gegen-giorgia-meloni-201799867.html",
+   "source": "FAZ",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Rom, Italien",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "title": "Neues Gaskraftwerk im Hafen speist erstmals Wärme ein",
+   "summary": "Das neue Kraftwerk im Hamburger Hafen liefert erstmals Fernwärme ins Hamburger Netz.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU5NZWtqSTJZc0xwbVJoZlN4bW8zNGN6Ylg2a0o4bU1fcm1NeTEtSjktZENaVHRqQnFwTk4zRVhoaXE5akNVMnVJcjE5TWFyd0JfRi1IS0F1bFNDMi1icDJpbHhDSkFyeUJJS1lpNF9PZW5OWEVyd0xabHRGdHplVm5sbU95OUxrNGNxcDMtMXNudmxaNmpRX1RnU2hSNW1jN1hhVTRFQzc2NHlNbEVWNXliUUhIdmQyU1Y5em91NlQ?oc=5",
+   "source": "NDR.de",
+   "category": "Hafen & Schifffahrt",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Hamburg",
+    "lat": 53.55,
+    "lon": 9.99
+   },
+   "hamburg": "Das Kraftwerk versorgt Haushalte in Hamburg mit Fernwärme."
+  }
+ ],
+ "regionen": {
+  "Europa": "In der Ukraine gehen Angriffe auf Brücken weiter, während eine Weihnachts-Waffenruhe näher rückt. In Serbien sind nach einer Explosion 20 Menschen gestorben.",
+  "Nahost": "Israels Premier Eisenkot trifft Trump, im Iran verschärft der Gasmangel die Lage.",
+  "Asien": "China droht mit Gegenmaßnahmen gegen die neuen US-Exportregeln für KI-Chips.",
+  "Amerika": "In Brasilien wird das Büro von Flávio Bolsonaro durchsucht, und in Kuba wächst die Sorge vor einem US-Schlag.",
+  "Afrika": "Der Senegal braucht laut IWF Schuldenerleichterungen in Milliardenhöhe."
+ }
 }
