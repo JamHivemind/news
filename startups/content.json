@@ -1,14 +1,85 @@
 {
-  "date": "2026-12-22",
-  "intro": "Ruhiger Start in die Weihnachtswoche: Aus Europa kommen eine mittelgroße Seed-Runde für KI auf dem Handy, ein Zukauf im Bereich Rechts-KI und Zahlen zur schwachen Mobilitäts-Finanzierung.",
-  "top": [
-    {"title": "Desert Ant Labs sammelt 21 Millionen Euro ein", "text": "Das niederländische KI-Labor will KI direkt auf Handys und anderen persönlichen Geräten laufen lassen, statt in großen Rechenzentren. Dafür hat es 21 Millionen Euro in einer Seed-Runde, also der frühen Finanzierungsphase, erhalten. Das Geld soll in neue Modelle fließen. Investoren nennt die Meldung im vorliegenden Auszug nicht.", "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/", "source": "EU-Startups", "category": "Finanzierungen"},
-    {"title": "Wolters Kluwer kauft Rechts-KI-Startup Zeno", "text": "Der Informationskonzern Wolters Kluwer übernimmt das Rotterdamer Startup Zeno, das Recherche- und Analysesoftware für Kanzleien entwickelt. Der Kaufpreis liegt bei bis zu 30 Millionen Euro. Ein Beispiel dafür, dass etablierte Anbieter junge KI-Firmen zukaufen.", "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/", "source": "EU-Startups", "category": "Exits & Übernahmen"},
-    {"title": "Europas Mobilitäts-Startups: Wagniskapital auf Sieben-Jahres-Tief", "text": "Die Investitionen in europäische Mobilitäts-Startups sind laut EU-Startups um 27 Prozent gegenüber dem Vorjahr gesunken. EIT Urban Mobility will deshalb bis zu 16 Millionen Euro an Förderung vergeben. Für Gründer in dem Bereich lohnt sich ein Blick auf das Programm.", "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/", "source": "EU-Startups", "category": "Förderung & Politik", "tipp": "Mobilitäts-Gründer können bei EIT Urban Mobility prüfen, ob sie für die Förderung von bis zu 16 Millionen Euro infrage kommen."}
-  ],
-  "entries": [
-    {"title": "TekSiC aus Schweden holt rund 1 Million Euro", "summary": "Das Unternehmen entwickelt Anlagen und Wafer aus Siliziumkarbid, ein Halbleitermaterial. Ziel ist eine europäische Versorgung mit speziellen Wafern.", "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/", "source": "EU-Startups", "category": "Deep Tech & Forschung"},
-    {"title": "Britisches Verteidigungsministerium beauftragt Startup Valarian", "summary": "Das DefenceTech-Startup soll ein sicheres System für den Austausch militärischer Daten mit der Ukraine entwickeln. Es ist der erste Auftrag des Ministeriums an die Firma.", "url": "https://www.eu-startups.com/2026/12/uk-gov-taps-defencetech-startup-valarian-to-unlock-secure-military-data-sharing-with-ukraine/", "source": "EU-Startups", "category": "Europa & Welt"},
-    {"title": "Gründerszene blickt auf 2026 zurück", "summary": "Der Jahresrückblick fragt, was aus Gründern, Unternehmen und großen Plänen des Jahres geworden ist.", "url": "https://www.businessinsider.de/gruenderszene/business/jahresrueckblick-das-war-2026-in-der-startup-szene-los/p0q65h0/", "source": "Gründerszene", "category": "Gründungen & Produkte"}
-  ]
+ "date": "2026-12-23",
+ "intro": "Der Drohnenhersteller Quantum Systems steigt auf eine Bewertung von rund 10 Milliarden Euro, und SAP will den französischen KI-Anbieter Pigment übernehmen. Dazu kommen mehrere kleinere Runden aus Europa.",
+ "top": [
+  {
+   "title": "Quantum Systems erreicht 10 Milliarden Euro Bewertung",
+   "text": "Das deutsche Verteidigungs-Startup für KI-gesteuerte Drohnen hat eine Erweiterung seiner Series-D-Runde (eine späte Finanzierungsrunde) angekündigt. Es wird damit laut EU-Startups Deutschlands vierter Dekacorn, also ein Startup mit mehr als 10 Milliarden Bewertung. Sifted nennt rund 11 Milliarden Dollar.",
+   "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+   "source": "EU-Startups",
+   "category": "Finanzierungen"
+  },
+  {
+   "title": "SAP will KI-Firma Pigment übernehmen",
+   "text": "Das französische Startup Pigment (Software für Geschäftsplanung und Prognosen) bestätigt exklusive Gespräche mit SAP über eine Übernahme. Zuvor hatte Pigment 233 Millionen Euro in einer Series-E-Runde eingesammelt. Sifted berichtet von einem Preis von etwa 3 Milliarden Dollar, den es als gemeldet kennzeichnet.",
+   "url": "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/",
+   "source": "EU-Startups",
+   "category": "Exits & Übernahmen"
+  },
+  {
+   "title": "Earendil sammelt 23 Millionen Euro für offene KI-Agenten",
+   "text": "Das österreichische Startup baut Open-Source-Software, mit der KI-Agenten komplexe Aufgaben erledigen. Es hat 23 Millionen Euro Seed-Kapital (Startfinanzierung) erhalten und ein Produkt namens Pi Roam gestartet.",
+   "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+   "source": "EU-Startups",
+   "category": "Finanzierungen"
+  }
+ ],
+ "entries": [
+  {
+   "title": "Petrichor holt 2,6 Millionen Euro: Rekord für Westbalkan",
+   "summary": "Das Startup aus Belgrad baut eine KI-Gedächtnisebene für Vertriebsdaten. Laut EU-Startups ist es die größte Pre-Seed-Runde der Region.",
+   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "source": "EU-Startups",
+   "category": "Finanzierungen"
+  },
+  {
+   "title": "OASYS NOW: 3 Millionen Euro für Klinikdaten ohne Namen",
+   "summary": "Das Startup aus Delft hilft Krankenhäusern, Erkenntnisse aus Patientendaten zu gewinnen, ohne dass identifizierbare Daten das Haus verlassen.",
+   "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+   "source": "EU-Startups",
+   "category": "Finanzierungen"
+  },
+  {
+   "title": "CytaCoat sammelt 6,23 Millionen Euro",
+   "summary": "Das Stockholmer MedTech-Startup entwickelt Beschichtungen gegen Infektionen durch Medizinprodukte im Krankenhaus.",
+   "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+   "source": "EU-Startups",
+   "category": "Deep Tech & Forschung"
+  },
+  {
+   "title": "Quantencomputer: Können deutsche Startups mithalten?",
+   "summary": "Gründerszene schaut nach Ulm, wo eine neue Rechnergeneration entsteht. Technologisch seien deutsche Startups vorn dabei, offen ist, ob das reicht.",
+   "url": "https://www.businessinsider.de/gruenderszene/deutschland-ist-bei-quantencomputern-vorne-dabei-doch-die-startups-haben-ein-problem/0c2et7b/",
+   "source": "Gründerszene",
+   "category": "Deep Tech & Forschung"
+  },
+  {
+   "title": "Startup-Ticker: Factorial greift Personio an, Peec AI wächst",
+   "summary": "Das spanische HR-Startup Factorial fordert das Münchner Unicorn Personio heraus. Das KI-Startup Peec AI knackt laut Ticker 25 Millionen ARR (wiederkehrenden Jahresumsatz).",
+   "url": "https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/",
+   "source": "deutsche-startups.de",
+   "category": "Gründungen & Produkte"
+  },
+  {
+   "title": "Neue Startups: Flottenfuchs, nordnung.ai und mehr",
+   "summary": "deutsche-startups.de stellt fünf neue Jungfirmen vor, darunter Flottenfuchs, Gratify, nordnung.ai, Adjuvanto und Zymbiox.",
+   "url": "https://www.deutsche-startups.de/2026/12/21/5-neue-startups-flottenfuchs-gratify-nordnung-ai-adjuvanto-zymbiox/",
+   "source": "deutsche-startups.de",
+   "category": "Gründungen & Produkte"
+  },
+  {
+   "title": "Alle Dekacorns Europas im Überblick",
+   "summary": "Sifted listet die europäischen Startups mit einer Bewertung über 10 Milliarden auf.",
+   "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/",
+   "source": "Sifted",
+   "category": "Europa & Welt"
+  },
+  {
+   "title": "Food Innovation Camp 2027 in Hamburg",
+   "summary": "Gründerfreunde nennt Termin und Aussteller des Foodtech-Events in Hamburg.",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lSmY2N3BOeDNHV0s0UHlRc0NSeTZkWEdEWE9KdmM3ZUEzT2FOc0x6b3ZxNXhybGRDUnpPZU5qal9KN0RXX2IzZFN5QWYtQWxPZ3RLSWdoMDg5MF9JWS1KWjhqWWJnT2MxWmZn?oc=5",
+   "source": "Gründerfreunde",
+   "category": "Hamburg & Norddeutschland"
+  }
+ ]
 }
