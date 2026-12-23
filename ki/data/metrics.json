@@ -169,10 +169,6 @@
  "stocks": {
   "NVDA": [
    [
-    "2026-09-22",
-    228.87
-   ],
-   [
     "2026-09-23",
     225.51
    ],
@@ -423,17 +419,9 @@
    [
     "2026-12-21",
     141.44
-   ],
-   [
-    "2026-12-22",
-    135.4
    ]
   ],
   "MSFT": [
-   [
-    "2026-09-22",
-    498
-   ],
    [
     "2026-09-23",
     500.59
@@ -685,17 +673,9 @@
    [
     "2026-12-21",
     458.76
-   ],
-   [
-    "2026-12-22",
-    456.74
    ]
   ],
   "GOOGL": [
-   [
-    "2026-09-22",
-    351.16
-   ],
    [
     "2026-09-23",
     337.83
@@ -947,17 +927,9 @@
    [
     "2026-12-21",
     290.16
-   ],
-   [
-    "2026-12-22",
-    288.4
    ]
   ],
   "META": [
-   [
-    "2026-09-22",
-    736.6
-   ],
    [
     "2026-09-23",
     744.1
@@ -1209,10 +1181,6 @@
    [
     "2026-12-21",
     722.49
-   ],
-   [
-    "2026-12-22",
-    733.14
    ]
   ]
  },
@@ -1225,41 +1193,41 @@
  "hf": [
   {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "likes": 2335,
+   "likes": 2424,
    "downloads": 29753,
    "task": "image-text-to-text"
   },
   {
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 4647,
-   "downloads": 152991,
-   "task": "image-text-to-text"
-  },
-  {
    "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "likes": 1433,
+   "likes": 1532,
    "downloads": 36579,
    "task": "image-text-to-text"
   },
   {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "likes": 4748,
+   "downloads": 152991,
+   "task": "image-text-to-text"
+  },
+  {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 11220,
+   "likes": 11333,
    "downloads": 475674,
    "task": "image-text-to-text"
   },
   {
    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "likes": 806,
+   "likes": 865,
    "downloads": 11344,
    "task": "text-generation"
   },
   {
    "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "likes": 844,
+   "likes": 886,
    "downloads": 7771,
    "task": "image-text-to-text"
   }
  ],
- "updated": "2026-12-22T16:48:45.724Z",
+ "updated": "2026-12-23T05:18:59.749Z",
  "updatedDay": "2026-11-06"
 }

@@ -1,19 +1,12 @@
 {
- "fetched": "2026-12-22T16:47:18.079Z",
+ "fetched": "2026-12-23T05:17:56.982Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Nach einer Erwachsenenadoption 60 % Erbschaftsteuer in Frankreich gefordert: Wie Sie Freibetrag und Steuersatz für Kinder durchsetzen - Hassan KOHEN",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDZZYXZ3NjRaWWc3OTlQcUc1eDdILThQREZ6MGNDMEFaS3ZjT09tcW9semdoVHprVFc1WFhicUt0WlJEZ09wUTdvUmRjbmNKOUlQM3pMS295TTdoQS1ROWVXX1JiXzFHRmpHTXBUSGtoUXhBTWhKUXU0QlhTZndiY2E0VWl4RVJ4TlVIaFN4OWF0bjBTaGxseFdWTUZIMXRyQnVsVlBIcw?oc=5",
-     "date": "2026-12-22T05:14:00.000Z",
-     "text": "Nach einer Erwachsenenadoption 60 % Erbschaftsteuer in Frankreich gefordert: Wie Sie Freibetrag und Steuersatz für Kinder durchsetzen Hassan KOHEN",
-     "via": "Hassan KOHEN"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -21,18 +14,25 @@
    "ok": true,
    "items": [
     {
+     "title": "Landwirt zahlt doppelt so hohe Grundsteuer - für leere Ställe: Gemeinde kassiert ab - agrarheute.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNXgyU0NBZmRFSHJQME1nNDljeWhhVGt6LXZWNUxkZl9iVTRhdXUyNlhiRUVFYUdYTkwxb1lQeXljb2Fyb3pQcXZMRTM4SmoxMHY0TjhKNnVBd0puN2dBNWVKQlBUaHlTd3owY2JuVC1CXzdmVDZjUVRNMUpZNk4wN0FpVDdWZXpsYkNialgyUm9oclBkcmRyd2czU2hYaVBTSFQ5TXNqRnhtcGJLT3V2MHVxUF84QS1jZGhGekpDSGowSTItWXhYUHRyd2J5QQ?oc=5",
+     "date": "2026-12-23T03:00:00.000Z",
+     "text": "Landwirt zahlt doppelt so hohe Grundsteuer - für leere Ställe: Gemeinde kassiert ab agrarheute.com",
+     "via": "agrarheute.com"
+    },
+    {
+     "title": "Steuererhöhung in Eschweiler nicht vom Tisch - Aachener Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGpJS1RDQVR2UnFDV3poN0NFTjdPT1VqUzhZT0lSc2RlSVJhNEp4QloyUlRYVDZLYzRJWDhuMXJOOFRzOHJkMU1fVkM4YjAxaXpXeko4ZzlfM0RFdGctNVhrVjBub3Z0bVE0YmZ2cGN0R25PcEYtVkxCYnRObjdmNDZFUGI2Y2pKR1dMZW1RZXZKTXFkWnM3Qzg1Q3NnLXJUVC1ZNHdXMk40ZDgtYXJVZ0pnU3NvT3plLTdVMXM1a19fX0k?oc=5",
+     "date": "2026-12-23T05:06:58.000Z",
+     "text": "Steuererhöhung in Eschweiler nicht vom Tisch Aachener Zeitung",
+     "via": "Aachener Zeitung"
+    },
+    {
      "title": "Grundsteuer B in Gießen steigt um 70 Prozent: 26.000 Eigentümer zahlen mehr - Gießener Allgemeine",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPczJwUTN0blRqTDFKSjFZaURKbEdhSmVBdWdpOGdzenFFZmJjWTNtdnZibGQzZ1F2ZVdaVlRQMnJSS2hzd0NhbkVjQm5NX1E3NkVGdkdxYXdwcklIc2luNERfQkJPalhHQmtYY3o2bDVXTXp6dnE1S0xPMDhqS2kwSi0zaEhjZ05MZlZZdy1YT1JHZjdreG9qcEVmaUFVTmpwdzRXaEFpRmZTQ1piUkpnbnlrSmdfaVFGNm1PalpDMk5RaTljdEV2WkJWcHg?oc=5",
      "date": "2026-12-22T12:30:00.000Z",
      "text": "Grundsteuer B in Gießen steigt um 70 Prozent: 26.000 Eigentümer zahlen mehr Gießener Allgemeine",
      "via": "Gießener Allgemeine"
-    },
-    {
-     "title": "Grundsteuer B steigt in Heek: Gemeinde rechnet mit 128.000 Euro Mehreinnahmen - Münsterland Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzhnaGlDQmI0NGxFZHVqakpZRk02YS1TdUdEcmFfS0RocFhyWDBDRGJMSmlTb2pGejFJVl9QU2tNbUZaQ3Y0NXhPTElTazF3MUQ0RGlWMkd1VGNRRmEwQ09NVXJzVWxhYmxLbzI3Tk5Oc3RhWU9qR0FkLUQ4STlVcUQxV2d3X1c5SXJNMmFwSmZTbFFLMVNCajNmVGdNZ1NDOEEzTWhDNU9hSGZIME9nYkRPekpvU0ZzLW9xaWZSTlo?oc=5",
-     "date": "2026-12-22T05:00:00.000Z",
-     "text": "Grundsteuer B steigt in Heek: Gemeinde rechnet mit 128.000 Euro Mehreinnahmen Münsterland Zeitung",
-     "via": "Münsterland Zeitung"
     },
     {
      "title": "Grundsteuer B in Sundern: Rat kippt differenzierte Hebesätze - Westfalenpost",
@@ -49,11 +49,18 @@
      "via": "General-Anzeiger Bonn"
     },
     {
-     "title": "Dank Fördergeld: Schauenburg erhöht vorerst Grundsteuer nicht noch weiter - HNA",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNnlFNW9ZZ3ZDeFdFQi12WGo5MXhVejVCN3B4eGlOeHRKcWI5MHM5OGNzaE1Zclh5QVhaQWNIVFBwSEtyRTlPemxaZk9PVDZkd0pJRmRtcUpOb3NCZ0RFLTNGRzVRVkVmVGtRWlNQWEJrdDlyLUZEWXRTaGlDYVlMSmU2V21zVEljOG5xWEc5LUxBRS1sWUdyUkdSTWpDVWV1NGFfa0YyY0NKTXJCcU56RDRWNU90bi0tUnJtN28xTHlDb0I4cEo1cEtlSQ?oc=5",
-     "date": "2026-12-22T08:44:29.000Z",
-     "text": "Dank Fördergeld: Schauenburg erhöht vorerst Grundsteuer nicht noch weiter HNA",
-     "via": "HNA"
+     "title": "Grundsteuer B steigt in Heek: Gemeinde rechnet mit 128.000 Euro Mehreinnahmen - Münsterland Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzhnaGlDQmI0NGxFZHVqakpZRk02YS1TdUdEcmFfS0RocFhyWDBDRGJMSmlTb2pGejFJVl9QU2tNbUZaQ3Y0NXhPTElTazF3MUQ0RGlWMkd1VGNRRmEwQ09NVXJzVWxhYmxLbzI3Tk5Oc3RhWU9qR0FkLUQ4STlVcUQxV2d3X1c5SXJNMmFwSmZTbFFLMVNCajNmVGdNZ1NDOEEzTWhDNU9hSGZIME9nYkRPekpvU0ZzLW9xaWZSTlo?oc=5",
+     "date": "2026-12-22T05:00:00.000Z",
+     "text": "Grundsteuer B steigt in Heek: Gemeinde rechnet mit 128.000 Euro Mehreinnahmen Münsterland Zeitung",
+     "via": "Münsterland Zeitung"
+    },
+    {
+     "title": "Quierschied: Haushalt 2027 und höhere Grundsteuer - saarnews",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmVYSjVBYllmMnY5RTFxeUstNDNEdGNzNnFhc3pCU0VRd3BKb1FueUhMQTBwTkRpb0NDUm5vT3pQd1RpRDcybkRndU00b2FuQXJtdGZhMmMyeFZHTUd4TDJFRFV0ZGFGSUFIRFRYZEpKMHYtcVlWeU95TWhyR3FNQWhHZDJLYTl0dHEwQUozamFiR3JtZl9oYnVCS1RrYlY3MUJtc2NmQi1UQUpFVWxUX240X0c2ajDSAbwBQVVfeXFMTnQ4Z0JQTF9aNGpfQUdSOGpIcHpJakZ1WUlHY0t4T0RidXJKZ0xwTzQtQVRWd0pWb203UW5HUzRYelVIUVF3RW1pZ3gza2tXN0REcktvZzhibzFVaXFhUTNUNzVOY2EzdjlKYVE1WGl3Y2RYNGpEZFB4WHpOS1EyY1NidVA0aldQMW5BdkxFdVhRRmNLVHFOX3I3aFA3MC0zc3RiRWJDQjdueFZfeGtpVERudFBIUThfbHdiTzk?oc=5",
+     "date": "2026-12-22T21:47:03.000Z",
+     "text": "Quierschied: Haushalt 2027 und höhere Grundsteuer saarnews",
+     "via": "saarnews"
     },
     {
      "title": "Grundsteuer B 2026: Rottweil 440, Schramberg 470, Oberndorf 400 Prozent - NRWZ.de",
@@ -63,11 +70,11 @@
      "via": "NRWZ.de"
     },
     {
-     "title": "Kampf gegen große Finanzlöcher: Grundsteuer und Gewerbesteuer in Espelkamp erhöht - Neue Westfälische",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdlgwVWpNZ3VOVkREblN6ZGhpZVRDam95c2Uzd0ZrVGtEbGc1empGM3dpc2dNNmNQLUk5Wm1Bc2ZqVXhIOW9Ta1hiSVVZRUY2dW15RXZxblZ2SFB0Q1lqUC1sVGZMZC1SWk5YTjVQZ296MHI0Z1ktTkRzWW1abHJEaWdPd1NTUXRjampSUGxZdHV5VHFXUVlPcnhac1BFaDk4bEJiZnhSYnRLWkhHenhRd2dwZVRGcVdIYWpzX2tnZXExeUx2QTlyUGVkZ19OYlB2enNXM25XNFJvVnFiNjdDWTZJaXFBbktUR3c?oc=5",
-     "date": "2026-12-22T08:58:53.000Z",
-     "text": "Kampf gegen große Finanzlöcher: Grundsteuer und Gewerbesteuer in Espelkamp erhöht Neue Westfälische",
-     "via": "Neue Westfälische"
+     "title": "Dank Fördergeld: Schauenburg erhöht vorerst Grundsteuer nicht noch weiter - HNA",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNnlFNW9ZZ3ZDeFdFQi12WGo5MXhVejVCN3B4eGlOeHRKcWI5MHM5OGNzaE1Zclh5QVhaQWNIVFBwSEtyRTlPemxaZk9PVDZkd0pJRmRtcUpOb3NCZ0RFLTNGRzVRVkVmVGtRWlNQWEJrdDlyLUZEWXRTaGlDYVlMSmU2V21zVEljOG5xWEc5LUxBRS1sWUdyUkdSTWpDVWV1NGFfa0YyY0NKTXJCcU56RDRWNU90bi0tUnJtN28xTHlDb0I4cEo1cEtlSQ?oc=5",
+     "date": "2026-12-22T08:44:29.000Z",
+     "text": "Dank Fördergeld: Schauenburg erhöht vorerst Grundsteuer nicht noch weiter HNA",
+     "via": "HNA"
     },
     {
      "title": "Hofmann zur Erhöhung der Grundsteuer B: \"Ich verstehe Ihren Ärger\" - Osthessen|News",
@@ -84,18 +91,11 @@
      "via": "General-Anzeiger Bonn"
     },
     {
-     "title": "So lief das Jahr 2026 in Alsdorf - Aachener Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVpWDNQRGs3a0RraEYzY0xka3pVOVVsYWVXZ00ycl9VdEF4WlpVb1NGOFNpTlg4R3ItbEVSbVFPX24ybGIzX1I2bG5ZdXIyYllScHNXQzNYWGJLemNFUEVabDNKYnZPSlpwaGVCdXV2OUl1aXNkZnQxQU1xSFQ1ZzlQdThFSEUyVHFTbXlTb3VpaGdGZ29rLUdIMTJUQ3I3dEhUWVFtWUQ1aTJmMkE?oc=5",
-     "date": "2026-12-20T19:00:00.000Z",
-     "text": "So lief das Jahr 2026 in Alsdorf Aachener Zeitung",
-     "via": "Aachener Zeitung"
-    },
-    {
-     "title": "A20: Segeberger sollen enteignet werden + 219 Weihnachtswünsche erfüllt + Grundsteuer steigt deutlich - Lübecker Nachrichten",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMnJ1c1lLc01XN2VWS0w3STM3Nm9OMWdUNEp3OGZqUlp0U0Nyc2JWTF9WcUkwM2RjdmJZWnlaRHpQWTktV3RnaGFxZXZBUXNiYkVaY0RtMjFxaGlCX1BXNHFKNS1sNHhremRvLVNqbEZfMi1IbDhJQldFZkdvX1ZGNlEzblR1SmlDTk9tNkphQVM5TnNmMnV3SXdSUHB0bkNFcnhoWFRfVVg1UDJHZURUdGF4Z3pnWU05aUdJR1l5X2R0V3VMNTdLVk5pWW5Pd1EtMTFXQjN1OGR6UUswdFFORXFhUXJMXzA2LTI5aVR3N0VKNDF3Mk5vNnl0OXJGU280aXfSAZ4CQVVfeXFMTldWUU15c2d6WVpqdEtWVXdZdWZIQW95QmZCNlVuTUU4Qk1jYS1BTUZGdTY1UG9rTVlRNGJqSUpQcUdYcVV3REhmaHpLNXBRaVkwMzI2cGZqQnFEd0dPWnNqSV9qY2d6ZFRvcENaZmMtTjZNVlNta2F5UTQ0RGdZMFd3aWY0NGJQRzAzcE91d2hrTlQzTHNlVUZKVFFrOHlSMnVKbGpFZnJZa3hONjJJNlBnd0o0d0g2NUdlZU9VU210NXlGeDd5QWhRcG9VTWpOS1o1b21UbGdYYndBTHJ5Q0w0WUZ5bUNyY004a1JtaklMSXh6NGhPZUdzMF9RT0Vaa28xOEtSZFdxd2xVckRQZHNXWkFMZEUtZFRDY0FHUQ?oc=5",
-     "date": "2026-12-21T03:55:10.000Z",
-     "text": "A20: Segeberger sollen enteignet werden + 219 Weihnachtswünsche erfüllt + Grundsteuer steigt deutlich Lübecker Nachrichten",
-     "via": "Lübecker Nachrichten"
+     "title": "Kampf gegen große Finanzlöcher: Grundsteuer und Gewerbesteuer in Espelkamp erhöht - Neue Westfälische",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdlgwVWpNZ3VOVkREblN6ZGhpZVRDam95c2Uzd0ZrVGtEbGc1empGM3dpc2dNNmNQLUk5Wm1Bc2ZqVXhIOW9Ta1hiSVVZRUY2dW15RXZxblZ2SFB0Q1lqUC1sVGZMZC1SWk5YTjVQZ296MHI0Z1ktTkRzWW1abHJEaWdPd1NTUXRjampSUGxZdHV5VHFXUVlPcnhac1BFaDk4bEJiZnhSYnRLWkhHenhRd2dwZVRGcVdIYWpzX2tnZXExeUx2QTlyUGVkZ19OYlB2enNXM25XNFJvVnFiNjdDWTZJaXFBbktUR3c?oc=5",
+     "date": "2026-12-22T08:58:53.000Z",
+     "text": "Kampf gegen große Finanzlöcher: Grundsteuer und Gewerbesteuer in Espelkamp erhöht Neue Westfälische",
+     "via": "Neue Westfälische"
     }
    ]
   },
@@ -104,11 +104,25 @@
    "ok": true,
    "items": [
     {
+     "title": "Grunderwerbsteuer: Familien zahlen, Konzerne profitieren - FOCUS online",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMENXcHlsQlp1VjZBU2NLMDJVeHB3N3RCR2s2SGtaQ0FHQ29KRDVVUXNzeDNtSVhyZXdzWkFzV19KN1c4bzVXNmZ3VS1QeFFDWkVNR25lNkJWWEhURFRCaUdKSzZCVXdBbjlwVVhLdkhNdkltR1RVUGlLa0lBbzBidFFUbGpqV1YtN2k1aW9iRFMwVjZldXhnSHU0NTNIX1ZKcFZWTWlzUEowNk9Jd3BraVpQQ3RIaHVjS1VtYjZWbGtta3VqZjRkQTljUlBnWnI0?oc=5",
+     "date": "2026-12-22T17:15:44.000Z",
+     "text": "Grunderwerbsteuer: Familien zahlen, Konzerne profitieren FOCUS online",
+     "via": "FOCUS online"
+    },
+    {
      "title": "Grunderwerbsteuer auf dem Prüfstand des Europäischen Gerichtshofs (EuGH) - Taylor Wessing",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2VTWi1iQjdDV2tSZkZIeTNidFRnMXhJMEpwV3ZUbDFjekRLUDR3WUhqM2R0WjNwb09GTGt0SDdFSDhCMTN1X1JNcDc4WjlMOHJYVlBxaktGVUxYdUo5ZXNPNnBLbUdhM0ZvdTdUSlFmTlZBVm04MFVPNVNBZzdUZXNqekhidVBEc211SmhxQ3lWY1V3R2ZuY0pmMzA4MzJ5cFJuejA0c2hzZw?oc=5",
      "date": "2026-12-21T15:47:22.000Z",
      "text": "Grunderwerbsteuer auf dem Prüfstand des Europäischen Gerichtshofs (EuGH) Taylor Wessing",
      "via": "Taylor Wessing"
+    },
+    {
+     "title": "VdW saar fordert niedrigere Grunderwerbsteuer - saarnews",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2JNQzVxdFRwWjc3M0xWZ1FEMnFha08xTmhITFBPeGI2LWJnUy1xaWtzaHV4ZHZLUkNrOTFZMGNvbzlGREdqeU1icTJmS0FoMVVfN2tmcjhxNU9RTHNZUHEtMFZjSV8tdnhodk1iUXgwRFdiRW1pNjRVVHFEcWVSakJSMVUyLW9obnJaak1R0gGTAUFVX3lxTE9JREUwNzY1NU5lWjhBRDJLaGVNWW9lS243dl9EdGNEbzI0WWEyQkd2OHZZT1NhdmhRM09KSmZJVGxiQS1rZGJEU09rVy1KUXQwMlZWQm93U1RXS0ZFRG40M2VBTVUzR1lNbHdUd0FYQnNEMFp6bDEyNDQ1XzQwX0tlX1VyNW5qU2R4bWRGam10OFBDaw?oc=5",
+     "date": "2026-12-22T21:47:03.000Z",
+     "text": "VdW saar fordert niedrigere Grunderwerbsteuer saarnews",
+     "via": "saarnews"
     }
    ]
   },
@@ -137,6 +151,20 @@
    "ok": true,
    "items": [
     {
+     "title": "KI - Seite 996 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EeEc2UXB1SFQ0clNVb0ptRFlZNEcwS3p5R1lUYk9qTGZKQ3M4bDBTc1BIbFo4Y1JEQ0YwTFNwbkxzM1oyVWJxVG1OdlBoQUNUSHJpNjQ0cjMtVEhLSHlOUWJqaw?oc=5",
+     "date": "2026-12-22T08:05:36.000Z",
+     "text": "KI - Seite 996 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
+     "via": "LTO.de"
+    },
+    {
+     "title": "KI - Seite 1198 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZWJJcHFuVGl5YVJQR1BlVFBqdHloTXdRczBSLUU0bGdOMk5ObTFJUzg5UUk3bk5iVExIVE9odEw5dFhrYjBZZWtaMm56RFZNTWdWZDhtRDdsYnF6ekRLUlBtd2s?oc=5",
+     "date": "2026-12-21T17:11:22.000Z",
+     "text": "KI - Seite 1198 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online",
+     "via": "Legal Tribune Online"
+    },
+    {
      "title": "Steuerfachangestellte / Steuerfachwirt (m/w/d) - LTO.de",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSmhCOTFVcnBocUkyeFA0TWFmd2FrQXNqYTNYVDZBNGU3aDRnMDRvcjB0SmRubW9FMnBxdTZaX3paLXBvUDFGNDVUMDc5bUJwMDZIbXUza2hDS091bGRtTUtGVk9tRnFWZEhRXzZVSU1QZ1Jjc3kzbjB3ZXJWWjkxeXpUN2gxd21tZ18xRmVXU1BSQlNtS0ZDMUJ3M0k4b0pEMlNsYjlUQmxhOXFYQmtoaFhYc05lMjBodzBReVItc1UwZzl5Y3FqUFZhRDN0c21VdWhqR1NiYm14ZFlSMzhaTlVjZ0RvRXlSSGZaYktB?oc=5",
      "date": "2026-12-22T05:10:35.000Z",
@@ -151,17 +179,24 @@
      "via": "LTO.de"
     },
     {
-     "title": "Bundestag - Seite 4096 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fU3RLYnlxM0hyTWJtN2NRQ1hUaFNicF9SUzEydFNYMk9Ga291Vm5PekNQLVlmOHZoOGFfaFE0NEFMcHVKdl9jMWNnclVYTjFaRi02MDJVdXhLU3c2TmkwQ1hCcUp1NnhZd1Jr?oc=5",
-     "date": "2026-12-21T13:53:44.000Z",
-     "text": "Bundestag - Seite 4096 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online",
+     "title": "Umsatzsteuer-Rundschau Intensiv 2027 - Legal Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnZpSFJHX1JVenl0NU13bDdyMDRabVEwVm1SSUZWNFJxeC1Ed3RzTmNDT3FDblhJMlVJYy1iQzRsVGNRX0Y0eVpSeUZxZmJKd2F6ZElwSTJGRFZsckJtQXFEQk5TaTkwTFhzRWVUUmJCd09CZjZQV3hNeDhXUmxDQk84NFMxVVVPVTJMVEtvcko?oc=5",
+     "date": "2026-12-21T16:09:02.000Z",
+     "text": "Umsatzsteuer-Rundschau Intensiv 2027 Legal Tribune Online",
      "via": "Legal Tribune Online"
     },
     {
-     "title": "BGH - Seite 4076 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEVDVxdlZCUWZaM2pZQUd0ZzByU1dtR3hUVVNKenR2SlVGU1Bvanp2QTBNX1Y3WEVxTTFvampsc3dUVmx6VDdtVlN1b0RtdC0zbDB1UFhiTjRqLU9WeDB5am9IYw?oc=5",
-     "date": "2026-12-20T17:59:02.000Z",
-     "text": "BGH - Seite 4076 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
+     "title": "KI - Seite 890 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CRllWUGN1NEdUM3dxblJkbFV2RVpUV2tYd084WEdXS2YycVBFSGp1QzZ3Z05ZMlBKdHJrS0V4b2NEbTgzczdEYWdoSFZVTzRjampwME5oLVdWbDdWXzdqT0czNA?oc=5",
+     "date": "2026-12-22T18:44:39.000Z",
+     "text": "KI - Seite 890 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
+     "via": "LTO.de"
+    },
+    {
+     "title": "KI - Seite 1228 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqLVhPQWZZOG5BSnk5QVM4T2VQU3ZHQkxheUhlcGtQNXBVTnRYejd2cEFYX2FIWHJUdlpISHJIQ1QtcHM5dGRjWHpKM2IzckE5eXY2amx3VHFEWjlkeF96aW5CVEg?oc=5",
+     "date": "2026-12-21T12:04:38.000Z",
+     "text": "KI - Seite 1228 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
      "via": "LTO.de"
     },
     {
@@ -183,21 +218,61 @@
   {
    "name": "Haufe Steuern (Google News)",
    "ok": true,
-   "items": [
-    {
-     "title": "Disquotale Einlage in eine KGaA als freigebige Zuwendung | Steuern - Haufe. Intelligenz, die bewegt.",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUIyX1gwVTVkQlA4UXJDUERFejVMaU5zbDZjcGNxM2ltYjBDa29acUpTaEE1enp4cU5pNWRpWDRXRXZMT3Q4WW0wd2paaHdQVjhXSVE5ZmdTcDgxTVRqY2IzQzVpeThNTVZWV2dReGxjTlFDSVNSLWtZQUpyUFBOZXNlQ2duMTdCS245Q3J2dDdXcW5RUVpacE5CeGdvbkNLWnRhY09icC1Ba0ozUDgwOEpBNHFrZk0?oc=5",
-     "date": "2026-12-21T08:56:18.000Z",
-     "text": "Disquotale Einlage in eine KGaA als freigebige Zuwendung | Steuern Haufe. Intelligenz, die bewegt.",
-     "via": "Haufe. Intelligenz, die bewegt."
-    }
-   ]
+   "items": []
   },
   {
    "name": "NIUS",
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "685 Seiten gegen die Opposition: Wie der Verfassungsschutz mit seinem neuen AfD-Gutachten die Grundrechte angreift",
+     "url": "https://nius.de/politik/verfassungsschutz-afd-gutachten-grundrechte-angriff",
+     "date": "2026-12-23T04:00:33.000Z",
+     "text": "Auch seine Angst um die Meinungsfreiheit auszudrücken, ist laut Verfassungsschutz ein Beleg für Rechtsextremismus."
+    },
+    {
+     "title": "Der antiwestliche Vandalismus der Palästina-Anhänger",
+     "url": "https://nius.de/analyse/antiwestlicher-vandalismus-palaestina-anhaenger",
+     "date": "2026-12-23T02:59:41.000Z",
+     "text": "Wieder einmal hat ein radikaler „Pro-Palästina“-Aktivist westliche Kulturgüter attackiert. Was treibt die Bewegung an?"
+    },
+    {
+     "title": "Weil sie Mitglied der AfD-Jugend ist: Handballmannschaft will 20-Jährige nicht mehr aufnehmen",
+     "url": "https://nius.de/gesellschaft/handballmannschaft-afd-jugend-aufnahme-verweigert",
+     "date": "2026-12-23T02:00:31.000Z",
+     "text": "Als die anderen Frauen von ihrem Engagement bei der AfD erfahren, ist sie plötzlich nicht mehr erwünscht."
+    },
+    {
+     "title": "„An Weihnachten soll es keinen Stress geben“",
+     "url": "https://nius.de/gesellschaft/umfrage-politik-weihnachten-keinen-stress",
+     "date": "2026-12-23T01:00:00.000Z",
+     "text": "Spielt Politik am Weihnachtstisch der Deutschen eine Rolle? NIUS hörte sich um und erhielt überraschende Antworten."
+    },
+    {
+     "title": "Schulen reagieren mit Warnbriefen und Halbmastbeflaggung auf Siegmund-Wahl",
+     "url": "https://nius.de/gesellschaft/warnbriefe-halbmastbeflaggung-schulen-siegmund-wahl",
+     "date": "2026-12-23T00:00:50.000Z",
+     "text": "Eltern kritisieren, dass Schulleitungen offizielle Elternbriefe für politische Stellungnahmen nutzen."
+    },
+    {
+     "title": "Die große NIUS-Weihnachts-Show mit Andreas Dorfmann bei NIUS Radio",
+     "url": "https://nius.de/nius-live/nius-radio-weihnachtsshow-mit-andreas-dorfmann",
+     "date": "2026-12-23T00:00:00.000Z",
+     "text": "Einschalten und weitersagen: die große NIUS-Weihnachts-Show mit Andreas Dorfmann am 24.12.2026 ab 8 Uhr, nur bei NIUS Radio!"
+    },
+    {
+     "title": "Von der Schönheit des Schenkens",
+     "url": "https://nius.de/guten-morgen-deutschland/von-der-schoenheit-des-schenkens",
+     "date": "2026-12-22T23:21:13.000Z",
+     "text": "Das Schenken zu Weihnachten ist in Verruf geraten – und zum Politikum geworden. Es hat leider seine Unschuld verloren."
+    },
+    {
+     "title": "Merz zündet AfD-Bombe",
+     "url": "https://nius.de/nius-live/merz-zuendet-afd-bombe",
+     "date": "2026-12-22T23:01:57.000Z",
+     "text": "NIUS-Moderator Norbert Dobeleit begrüßt am 23. Dezember 2026 seine Gäste: NIUS-Chefredakteur Julian Reichelt, NIUS-Kolumnist Alexander Kissler sowie Journalist und Schriftsteller Wolfgang Herles."
+    },
     {
      "title": "Früherer Personenschützer Haseloffs wird persönlicher Siegmund-Referent",
      "url": "https://nius.de/politik/frueherer-personenschuetzer-haseloff-siegmund-referent",
@@ -329,54 +404,6 @@
      "url": "https://nius.de/gesellschaft/erzbischof-warnt-christenverfolgung-deutschland",
      "date": "2026-12-22T06:56:22.000Z",
      "text": "Berlins Erzbischof Heiner Koch warnt vor wachsender Christenfeindlichkeit und hält eine künftige Verfolgung von Gläubigen für möglich."
-    },
-    {
-     "title": "Streit um AfD-Verbotsprüfung: Schwesig drängt Bundesregierung zu Gesprächen",
-     "url": "https://nius.de/politik/afd-verbotspruefung-schwesig-draengt-bundesregierung",
-     "date": "2026-12-22T05:43:10.000Z",
-     "text": "Manuela Schwesig fordert trotz der Absage von Merz und Dobrindt weitere Gespräche mit der Bundesregierung über eine AfD-Verbotsprüfung."
-    },
-    {
-     "title": "Merz stoppt Bund-Länder-Kommission zum AfD-Verbot: „Es wird eine solche Arbeitsgruppe nicht geben“",
-     "url": "https://nius.de/politik/merz-stoppt-bund-laender-kommission-zum-afd-verbot-es-wird-eine-solche-arbeitsgruppe-nicht-geben",
-     "date": "2026-12-22T05:22:12.000Z",
-     "text": "Friedrich Merz erteilt der AfD-Verbotskommission eine Absage, äußert sich zur Brandmauer und schließt eine höhere Mehrwertsteuer nicht aus."
-    },
-    {
-     "title": "Schulleiterin kritisiert Wahlergebnis in Sachsen-Anhalt in offiziellem Elternbrief",
-     "url": "https://nius.de/gesellschaft/schulleiterin-kritik-wahlergebnis-sachsen-anhalt",
-     "date": "2026-12-22T03:00:10.000Z",
-     "text": "Die Direktorin des Gymnasiums Trudering in München hat in einem offiziellen Elternbrief das Wahlergebnis in Sachsen-Anhalt kritisiert und auf Unterstützungsmöglichkeiten für den dortigen Flüchtlingsrat hingewiesen. Eltern wandten sich daraufhin an NIUS. Die Schulleiterin verteidigt ihre Äußerungen."
-    },
-    {
-     "title": "Wie der öffentlich-rechtliche Rundfunk Sterilisation propagiert",
-     "url": "https://nius.de/gesellschaft/oerr-frauen-sterilisation-propaganda",
-     "date": "2026-12-22T02:00:00.000Z",
-     "text": "Der öffentlich-rechtliche Rundfunk propagiert Sterilisation immer wieder als „risikoarm“ oder „empowernd“. Doch warum berichtet der durch Zwangsabgaben finanzierte Milliardenkomplex nicht auch über die Schattenseiten eines solchen Eingriffs?"
-    },
-    {
-     "title": "Die große NIUS-Weihnachts-Show mit Andreas Dorfmann bei NIUS Radio",
-     "url": "https://nius.de/nius-live/nius-radio-weihnachtsshow-mit-andreas-dorfmann",
-     "date": "2026-12-22T00:00:08.000Z",
-     "text": "Einschalten und weitersagen: die große NIUS-Weihnachts-Show mit Andreas Dorfmann am 24.12.2026 ab 8 Uhr, nur bei NIUS Radio!"
-    },
-    {
-     "title": "AfD-Verbot – Medien außer Kontrolle",
-     "url": "https://nius.de/nius-live/afd-verbot-medien-ausser-kontrolle",
-     "date": "2026-12-21T23:44:16.000Z",
-     "text": "Der Tag beginnt mit NIUS! NIUS-Moderator Alexander Kissler begrüßt am 22. Dezember 2026 bei der NIUS Live Weihnachtsshow in Stollberg seine Gäste: NIUS-Politikchef Ralf Schuler und NIUS-Reporter Julius Böhm."
-    },
-    {
-     "title": "Sternsinger meiden Staatskanzlei in Sachsen-Anhalt – so reagiert Siegmund",
-     "url": "https://nius.de/politik/sternsinger-meiden-staatskanzlei-sachsen-anhalt",
-     "date": "2026-12-21T21:06:00.000Z",
-     "text": "Die Sternsinger werden im kommenden Januar nicht in der Magdeburger Staatskanzlei Station machen."
-    },
-    {
-     "title": "AfD bereitet sich auf vorgezogene Bundestagswahlen vor",
-     "url": "https://nius.de/politik/afd-vorbereitung-vorgezogene-bundestagswahlen-2027",
-     "date": "2026-12-21T19:48:46.000Z",
-     "text": "Die AfD-Spitze hat einem Medienbericht zufolge beschlossen, sich systematisch auf ein mögliches vorzeitiges Ende der schwarz-roten Bundesregierung und vorgezogene Neuwahlen zum Bundestag ab Herbst 2027 vorzubereiten."
     }
    ]
   }
