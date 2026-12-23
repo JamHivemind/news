@@ -1,18 +1,62 @@
 {
- "fetched": "2026-12-23T09:47:36.086Z",
+ "fetched": "2026-12-23T15:03:59.956Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": false,
-   "error": "HTTP 520",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "#Brandneu - 5 nagelneue Kölner Startups, auf die sich ein Blick lohnt",
+     "url": "https://www.deutsche-startups.de/2026/12/23/5-nagelneue-koelner-startups-auf-die-sich-ein-blick-lohnt/",
+     "date": "2026-12-23T12:55:00.000Z",
+     "text": "Die Kölner Startup-Szene bleibt dynamisch. Hier sind erneut einige der vielversprechendsten, vor allem noch jungen Kölner Gründungen, die wir genauer verfolgen. Dazu gehören: The Orange Growth, happy hours, PrivatJet.one, Babsi und REFJUEL."
+    },
+    {
+     "title": "#Gastbeitrag - Too little, too late: Deutschland braucht eine Gründerstrategie",
+     "url": "https://www.deutsche-startups.de/2026/12/23/too-little-too-late-deutschland-braucht-eine-gruenderstrategie/",
+     "date": "2026-12-23T10:55:00.000Z",
+     "text": "Die Start-up- und Scale-up-Strategie der Bundesregierung mobilisiert Milliarden für Investoren und verspricht schnellere Gründungen. Für die allermeisten Menschen, die in Deutschland ein Unternehmen starten, ändert sich damit wenig."
+    },
+    {
+     "title": "#StartupTicker - +++ Quantum Systems +++ Decacorn +++ Pivot +++ EquityPitcher Ventures +++ Drafted Ventures +++",
+     "url": "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures/",
+     "date": "2026-12-23T06:55:00.000Z",
+     "text": "+++ #StartupTicker +++ DefenceTech Quantum Systems steigt zum Decacorn auf +++ Pivot: Warum sich Startups von ihrer ursprünglichen Geschäftsidee verabschieden +++ EquityPitcher Ventures schließt dritten Fonds (60 Mio) +++ Drafted Ventures sammelt 26 Mio für Dachfonds ein +++"
+    },
+    {
+     "title": "#Brandneu - 5 neue Startups: Ollsoft, Sobbatical, Worklayer, Reguly, arflo",
+     "url": "https://www.deutsche-startups.de/2026/12/22/5-neue-startups-ollsoft-sobbatical-worklayer-reguly-arflo/",
+     "date": "2026-12-22T12:55:00.000Z",
+     "text": "Die Startup-Welt schläft nie! Zeit, einen Blick auf einige brandneue Unternehmen zu werfen, die man unbedingt auf dem Radar haben sollte. Diese Jungfirmen stellen wir euch heute vor: Ollsoft, Sobbatical, Worklayer, Reguly und arflo."
+    },
+    {
+     "title": "#Gastbeitrag - Vibe Coding im Social Media: Wie Teams Reporting und Analyse automatisieren",
+     "url": "https://www.deutsche-startups.de/2026/12/22/vibe-coding-im-social-media-wie-teams-reporting-und-analyse-automatisieren/",
+     "date": "2026-12-22T10:55:00.000Z",
+     "text": "Statt Stunden in Excel-Tabellen zu verbringen, bauen Social-Media-Manager:innen ihre Tools heute per Dialog. Vibe Coding erlaubt komplexe Datenanalysen und Automatisierungen über KI-Modelle direkt selbst zu steuern. Ein Gastbeitrag von Mirco Gluch (Piggyback)."
+    },
+    {
+     "title": "#StartupTicker - +++ HRTech +++ Factorial +++ Personio +++ Gründerplattform +++ Peec AI +++ Beo Energy +++ Haiilo +++",
+     "url": "https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/",
+     "date": "2026-12-22T06:55:00.000Z",
+     "text": "+++ #StartupTicker +++ Factorial aus Spanien greift Münchner Unicorn Personio an +++ Gründerplattform: Ein Blick hinter die Kulissen +++ KI-Startup Peec AI knackt 25 Millionen ARR +++ EnergyTech Beo wächst im Eiltempo +++ Interact Software kauft Haiilo +++"
+    }
+   ]
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "2auf3 GmbH AI Coach / Forward Deployed Engineer (ab sofort, ab 32h / Woche, vor Ort) - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZG9nb1hQU0JvelJrS1pmcWR3ZTkyQU5qUkR0QXhaT01ka1hLaE1MaXRLaHlSejFUS1dob2kxTlZrbEdvSWYxUG1tXzIzeUdLX2JIN1ZTT08ybm94blZnTU5iSnl5V2ZkcjdCbVJ3OHpTZTB5UTBZeUtTQ0hwQ1drX0RNTFNIN2ItaTVfakVWaXVFVDJKUGt5QTBfQnREQUVLdHZSS3djNGw5NnhmeURNWWxuOE00czJXUDJGRXhJakNqeERJY3Z1QnZzeTN3MllBcnJ5V0RtUHZ4eEYxaWVJ?oc=5",
+     "date": "2026-12-22T16:10:42.000Z",
+     "text": "2auf3 GmbH AI Coach / Forward Deployed Engineer (ab sofort, ab 32h / Woche, vor Ort) deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    }
+   ]
   },
   {
    "name": "Gründerszene",
@@ -20,15 +64,9 @@
    "items": [
     {
      "title": "Quantencomputer: Deutsche Startups können technologisch mithalten – aber reicht das?",
-     "url": "https://www.businessinsider.de/gruenderszene/deutschland-ist-bei-quantencomputern-vorne-dabei-doch-die-startups-haben-ein-problem/0c2et7b/",
-     "date": "2026-12-22T08:49:26.000Z",
+     "url": "https://www.businessinsider.de/gruenderszene/quantencomputer-deutsche-startups-sind-vorne-dabei-doch-sie-haben-ein-problem/0c2et7b/",
+     "date": "2026-12-23T11:03:00.000Z",
      "text": "Ulm ist der Ort, wo ein Bauplan für eine neue Generation von Rechenmaschinen entsteht – eine Technologie, die nach der Künstlichen Intelligenz darüber mitentscheiden könnte, wer künftig die Weltwirtschaft prägt. Das Startup NVision arbeitet dort an einem Quantencomputer. Er soll Aufgaben bewältigen, an denen selbst die leistungsfähigsten Superrechner der Welt scheitern."
-    },
-    {
-     "title": "Was wurde eigentlich aus ...? – Der Gründerszene-Jahresrückblick 2026",
-     "url": "https://www.businessinsider.de/gruenderszene/business/jahresrueckblick-das-war-2026-in-der-startup-szene-los/p0q65h0/",
-     "date": "2026-12-21T14:14:02.000Z",
-     "text": "2026 war in der Startup-Szene einiges los. Wir haben über Gründer, Unternehmen, große Pläne und überraschende Wendungen berichtet. Doch wie gingen die Geschichten weiter? Zum Jahresende haben wir noch einmal nachgefragt:"
     }
    ]
   },
@@ -36,6 +74,24 @@
    "name": "EU-Startups",
    "ok": true,
    "items": [
+    {
+     "title": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
+     "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+     "date": "2026-12-23T13:48:05.000Z",
+     "text": "Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the conversion of a €4.5 million participatory loan into equity through its industrial investment arm, Avançsa. The operation follows the company’s €19.6 million Series A first close in October 2026, […] The post Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quant"
+    },
+    {
+     "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+     "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+     "date": "2026-12-23T11:18:16.000Z",
+     "text": "Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion. All existing investors participated in the round, including CDP Venture Capital, […] The post Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoi"
+    },
+    {
+     "title": "“We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of SAS",
+     "url": "https://www.eu-startups.com/2026/12/we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-lila-fernandez-delgado-amazons-europe-director-of-sas/",
+     "date": "2026-12-23T10:39:00.000Z",
+     "text": "Key Points How Lila’s day-to-day work with thousands of European sellers shapes Amazon’s view of what SMEs actually need from AI. The main findings of the “Applying AI” report, including why adoption has doubled yet most SMEs remain novices. The real barriers preventing European entrepreneurs from moving beyond basic AI tools, and when advanced AI […] The post “We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of SAS appeared first on EU-Startu"
+    },
     {
      "title": "Mistral takes aim at closed AI ecosystems with new scientific research division",
      "url": "https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/",
@@ -77,24 +133,6 @@
      "url": "https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/",
      "date": "2026-12-22T10:00:22.000Z",
      "text": "A founder recently described his company as building “quantum AI thought-to-text.” His goal: give a voice to people who cannot speak. Some heard three buzzwords and stopped listening. One experienced founder kept listening. A few months later, he showed thought-to-text working on recorded brain data. Skepticism is now giving way to co-investment. The next challenge? […] The post OPINION: Europe’s best ideas reach consensus already wounded appeared first on EU-Startups ."
-    },
-    {
-     "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
-     "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
-     "date": "2026-12-22T08:51:12.000Z",
-     "text": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is reportedly leading the Series D extension. According to […] The post Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’ appe"
-    },
-    {
-     "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
-     "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
-     "date": "2026-12-22T07:00:43.000Z",
-     "text": "OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round. The round was led by Royalis Investments and InnovationQuarter Capital with participation from General Catalyst, which joined after OASYS NOW won the Slush 100 […] The post Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities appeared fir"
-    },
-    {
-     "title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
-     "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
-     "date": "2026-12-22T06:00:22.000Z",
-     "text": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatings for medical devices, has raised around €6.23 million (SEK 70 million) in an oversubscribed financing round. According to the company’s announcement, the round drew strong demand from existing shareholders as well as new institutional and private investors. Existing backers, led by Segulah Medical, put […] The post Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infect"
     }
    ]
   },
@@ -102,6 +140,12 @@
    "name": "Sifted",
    "ok": true,
    "items": [
+    {
+     "title": "AI companies are raising billions for products few want",
+     "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
+     "date": "2026-12-23T10:00:30.000Z",
+     "text": ""
+    },
     {
      "title": "All the new European funds launched in 2026",
      "url": "https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/",
@@ -190,14 +234,22 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Food Innovation Camp 2027 Hamburg: Termin, Stände - Gründerfreunde",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lSmY2N3BOeDNHV0s0UHlRc0NSeTZkWEdEWE9KdmM3ZUEzT2FOc0x6b3ZxNXhybGRDUnpPZU5qal9KN0RXX2IzZFN5QWYtQWxPZ3RLSWdoMDg5MF9JWS1KWjhqWWJnT2MxWmZn?oc=5",
+     "date": "2026-12-21T21:09:04.000Z",
+     "text": "Food Innovation Camp 2027 Hamburg: Termin, Stände Gründerfreunde",
+     "via": "Gründerfreunde"
+    }
+   ]
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
-   "ok": false,
-   "error": "HTTP 503",
+   "focus": "Finanzierungsrunden deutscher Startups mit Betrag",
+   "ok": true,
    "items": []
   }
  ]

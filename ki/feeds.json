@@ -1,12 +1,223 @@
 {
- "fetched": "2026-12-23T09:46:01.421Z",
+ "fetched": "2026-12-23T15:03:46.966Z",
  "hours": 48,
  "sources": [
   {
    "name": "Anthropic (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Neue Claude-Modelle, Funktionen, Claude Code, Produkt-Updates. Bevorzugt Einträge von anthropic.com",
+   "ok": true,
+   "items": [
+    {
+     "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds - CNN",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+     "date": "2026-12-23T10:59:56.000Z",
+     "text": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds CNN",
+     "via": "CNN"
+    },
+    {
+     "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5",
+     "date": "2026-12-23T13:09:48.000Z",
+     "text": "Dan Ives sees Anthropic stock hitting $200, but there's a catch Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+     "date": "2026-12-23T07:51:52.000Z",
+     "text": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "OSS Scanner: Early results and updates - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
+     "date": "2026-12-22T18:07:16.000Z",
+     "text": "OSS Scanner: Early results and updates Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+     "date": "2026-12-23T13:13:00.000Z",
+     "text": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents WSJ",
+     "via": "WSJ"
+    },
+    {
+     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+     "date": "2026-12-23T12:00:01.000Z",
+     "text": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
+     "date": "2026-12-23T00:48:00.000Z",
+     "text": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says The Guardian",
+     "via": "The Guardian"
+    },
+    {
+     "title": "Anthropic’s safety controls cannot stop rogue AI, report finds - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
+     "date": "2026-12-23T02:58:04.000Z",
+     "text": "Anthropic’s safety controls cannot stop rogue AI, report finds Al Jazeera",
+     "via": "Al Jazeera"
+    },
+    {
+     "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash - The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
+     "date": "2026-12-23T08:39:53.000Z",
+     "text": "Anthropic Posts Quantum Notes on Bitcoin and Zcash The Defiant",
+     "via": "The Defiant"
+    },
+    {
+     "title": "Anthropic Stock Can Gain Another 30%, According to Citi - Barron's",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN082SWs1OXdlNkZhMEVrTnhFakx0TnRKR25ZQ19rRlVVV2VkaktKY2VrbXBFZEFFamo4SU5MLU5Eek1fM09XcUlpczdNTzJYbi0xTWxMWEtOdVNtTldxd0dRdHJDZFNoMnE2ZzFFODAtYjBNYTI1OUFxTTFTZU4yNE1scHVjUQ?oc=5",
+     "date": "2026-12-23T12:09:00.000Z",
+     "text": "Anthropic Stock Can Gain Another 30%, According to Citi Barron's",
+     "via": "Barron's"
+    },
+    {
+     "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude - Fortune",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekQzMXRqakFMNjZyUjZ1NXNRUXZUYVlkekZSR1ZkMDZSQlNfYkVhZUdCREJfVVNDb0Z5SWYxYUdvcFpPSHlLV0RUeEpuZWtXVWFyRzliME9mSkhEakJwakVSc2lra1JZeDRHNXNZUHdGRzRMUnJfMWxIUUZMQkwyZlhxSmxJUXZhN3hTcnJVUHBLMFNfOElsdmloMGV6UmMwZ2xSd0Z5TQ?oc=5",
+     "date": "2026-12-23T13:55:00.000Z",
+     "text": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude Fortune",
+     "via": "Fortune"
+    },
+    {
+     "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkxJNE9DejlfVFpoUDdmREIxdGhUTzhmQlk0MGtTd2RoeVQ5VHJzMXVtdlZnaHJkYmRjd3NacTlMQ0RVbWtTTGVmZFU1dlBJd1locnE4T2FDQnkzTzhseEt0aDNuLWxOY2wyVWZGeXBvdldYcUMwRkpaU2hiNWtGTzh6aTlQZm9TTTIxU1FEX1RtVFJxbndEdmVwUTJuMjlpaV9ETUpzTFZMWTA?oc=5",
+     "date": "2026-12-23T09:16:57.000Z",
+     "text": "Bitcoin Rallies After Anthropic Research on Quantum Threat Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5",
+     "date": "2026-12-22T17:24:46.000Z",
+     "text": "Will Claude discover dark matter? No, but it can help (a lot) Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+     "date": "2026-12-22T23:17:58.000Z",
+     "text": "Bitcoin rallies after Anthropic research appears to temper quantum jitters CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "Analyst sees SpaceX, Anthropic benefiting from AI compute boom - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDVQNEpLRldoUHVuNnJIQXNBa3ZqVHFDQkR2a2F3N2k1dEpzWFdxb1ZHQWRHam4zTmxzeV91MzNNZ0pNVXl4cjVITlQ0LUFZMXItaDRsT0lyQ3FPWFpabzI5VkdycUliUXpQcVBzcjYwYnRJczhmbFQ1MDFTdFZJSWpWU2lELXhiWEc5UU1mQl9MLW1fTk1vbEd3MDBBdHZvLWFUTTNuMA?oc=5",
+     "date": "2026-12-23T13:48:20.000Z",
+     "text": "Analyst sees SpaceX, Anthropic benefiting from AI compute boom Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+     "date": "2026-12-21T23:57:16.000Z",
+     "text": "Piloting a speed limit on AI self-improvement Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Updating Claude’s constitution - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+     "date": "2026-12-22T01:52:35.000Z",
+     "text": "Updating Claude’s constitution Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+     "date": "2026-12-21T20:02:35.000Z",
+     "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
+     "date": "2026-12-22T08:00:00.000Z",
+     "text": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems METR",
+     "via": "METR"
+    },
+    {
+     "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5",
+     "date": "2026-12-22T20:39:37.000Z",
+     "text": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
+     "date": "2026-12-22T19:47:42.000Z",
+     "text": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "How AI is changing AI research - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+     "date": "2026-12-22T00:03:23.000Z",
+     "text": "How AI is changing AI research Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+     "date": "2026-12-23T03:30:13.000Z",
+     "text": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research Bitcoin News",
+     "via": "Bitcoin News"
+    },
+    {
+     "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+     "date": "2026-12-22T22:08:16.000Z",
+     "text": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat CoinDesk",
+     "via": "CoinDesk"
+    },
+    {
+     "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5",
+     "date": "2026-12-23T01:38:00.000Z",
+     "text": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears Yahoo Finance",
+     "via": "Yahoo Finance"
+    },
+    {
+     "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds - Fox 10 News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGd3Qlk4VWFHNHZpdThfajlmR3VrUzdSeHJINHNpNWdBMUZPaGlGZWlnV0M2QTgya3JJUk95LTAzaGZBblZLdkpnWlJLNE02Nk9OcWhIWmdyN1NBLXNVdS1yTUx2VVlYc25vZ08tRVFrNWFJVXJ2a3hNS3Rqd3FjMjBZVUs3QTh4ZDRQVE5MR3Y3bW1lNVJoLVBnWVRUaWRyOXdpM2ttZ0pZR2hUQXFWSmJOcG4taHVZMkHSAc4BQVVfeXFMTVFYUXF3LVJuZThZRmdVVzZJQVZDWVZOSW0yQzRQZGRqTzdGTS02TjBQbzNJUk5Vc21MOXVQYWpFel9mVjVhZ3ZpY0RVM2JraG1WcGM4ZG5tbWUtalFfb0lLMDRfVUJCc2s4N3lsaHdJaDFiemNvX3IyVTRudUpuSVF4Z2FFblVWc3J4M1NKVlZmUFQ0Q0JwSXRIU3NpNElUNGxBSjRNVVEzR0VNU0FXam15ZTFBYTRNY1VrZUFudWRlMmtra2s2NFhGRW5yNEE?oc=5",
+     "date": "2026-12-23T14:25:00.000Z",
+     "text": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds Fox 10 News",
+     "via": "Fox 10 News"
+    },
+    {
+     "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlBEaC1iN2ZlRFBNRnBMbXJTMEhVbkJjMTFDNUcxOHVZMmE0c1kwVE93TGh5RzRsajhOVGQzdldsaGRVU2Q1U0Z2Sk4ySXZkTVV5NDdEeXVBaVNlQ0VDczVQNXBSdjVoYTlHUWUwWF9DNEdrQ2FtWjgyWTEwTDVkMTJxUDhXSWRp?oc=5",
+     "date": "2026-12-22T18:44:01.000Z",
+     "text": "Why Anthropic Stock Just Dropped Again The Motley Fool",
+     "via": "The Motley Fool"
+    },
+    {
+     "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise - Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5",
+     "date": "2026-12-23T03:17:15.000Z",
+     "text": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise Gizmodo",
+     "via": "Gizmodo"
+    },
+    {
+     "title": "Sharing our current approach to aligning Claude - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+     "date": "2026-12-21T17:54:12.000Z",
+     "text": "Sharing our current approach to aligning Claude Anthropic",
+     "via": "Anthropic"
+    },
+    {
+     "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense - Barron's",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5",
+     "date": "2026-12-22T18:21:00.000Z",
+     "text": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense Barron's",
+     "via": "Barron's"
+    }
+   ]
   },
   {
    "name": "OpenAI News",
@@ -29,12 +240,6 @@
      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
      "date": "2026-12-22T00:00:00.000Z",
      "text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-    },
-    {
-     "title": "Introducing OpenAI Voyager",
-     "url": "https://openai.com/index/voyager",
-     "date": "2026-12-21T14:00:00.000Z",
-     "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     }
    ]
   },
@@ -175,18 +380,6 @@
      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
      "date": "2026-12-21T16:42:11.000Z",
      "text": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
-    },
-    {
-     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-     "date": "2026-12-21T14:52:36.000Z",
-     "text": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
-    },
-    {
-     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-     "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-     "date": "2026-12-21T14:34:10.000Z",
-     "text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     }
    ]
   },
@@ -195,6 +388,30 @@
    "focus": "KI in Alltagsprodukten (Handy, Suche, Assistenten)",
    "ok": true,
    "items": [
+    {
+     "title": "Friend’s AI pendant is now $999 per month",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "date": "2026-12-23T14:03:21.000Z",
+     "text": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]"
+    },
+    {
+     "title": "Meta is glasslighting me on smart glasses privacy",
+     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "date": "2026-12-23T12:30:00.000Z",
+     "text": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]"
+    },
+    {
+     "title": "No human in the loop",
+     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "date": "2026-12-23T12:00:00.000Z",
+     "text": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
+    },
+    {
+     "title": "This $99 phone has a vibe-codable OS",
+     "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "date": "2026-12-23T10:39:56.000Z",
+     "text": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]"
+    },
     {
      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -230,24 +447,6 @@
      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
      "date": "2026-12-21T19:00:00.000Z",
      "text": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]"
-    },
-    {
-     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-     "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-     "date": "2026-12-21T15:00:00.000Z",
-     "text": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]"
-    },
-    {
-     "title": "Instinct is the first AI agent given access to Amazon listings",
-     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-     "date": "2026-12-21T14:00:00.000Z",
-     "text": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]"
-    },
-    {
-     "title": "When we look at AI all we see is ourselves",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-     "date": "2026-12-21T12:00:00.000Z",
-     "text": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]"
     }
    ]
   },
@@ -276,9 +475,45 @@
    "ok": true,
    "items": [
     {
+     "title": "120 Hertz: Probleme mit M5-Macs und Apples Studio Display XDR",
+     "url": "https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html",
+     "date": "2026-12-23T13:03:00.000Z",
+     "text": "Offenbar schalten M5-Rechner von Apple bei Nutzung von 120-Hertz-Displays in eine Art GPU-Throttle-Modus, berichten Nutzer. Der Fehler besteht seit Längerem."
+    },
+    {
+     "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
+     "url": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html",
+     "date": "2026-12-23T13:00:00.000Z",
+     "text": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis."
+    },
+    {
+     "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
+     "url": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html",
+     "date": "2026-12-23T12:38:00.000Z",
+     "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git."
+    },
+    {
+     "title": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
+     "url": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html",
+     "date": "2026-12-23T11:00:00.000Z",
+     "text": "Lernen Sie, Proxmox-VE-Netzwerke professionell zu planen, abzusichern und zu optimieren – inklusive Multi-Tenant-Architekturen und Performance-Tuning."
+    },
+    {
+     "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+     "url": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html",
+     "date": "2026-12-23T10:22:00.000Z",
+     "text": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr."
+    },
+    {
+     "title": "Apple macht auch deutsches Supportforum dicht",
+     "url": "https://www.heise.de/news/Apple-macht-auch-deutsches-Supportforum-dicht-11568732.html",
+     "date": "2026-12-23T10:19:00.000Z",
+     "text": "Bereits im November hatte Apple mit der Einstellung seiner „Support Community“ begonnen. Nun ist auch das deutsche Forum gelöscht worden."
+    },
+    {
      "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html",
-     "date": "2026-12-23T09:38:00.000Z",
+     "date": "2026-12-23T10:00:00.000Z",
      "text": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft."
     },
     {
@@ -294,16 +529,16 @@
      "text": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten."
     },
     {
-     "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
-     "url": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html",
-     "date": "2026-12-23T08:00:00.000Z",
-     "text": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026."
-    },
-    {
      "title": "„Passwort“ Folge 73: NemesIIS, Dangerzone, Widerrufe und Wiedergeburten",
      "url": "https://www.heise.de/news/Passwort-Folge-73-NemesIIS-Dangerzone-Widerrufe-und-Wiedergeburten-11484083.html",
      "date": "2026-12-23T08:00:00.000Z",
      "text": "Was hat vier Themen, drei Lücken und ein Zertifikatsproblem? Die aktuelle Folge von „Passwort“ natürlich! Die Hosts begrüßen zur letzten Studiofolge 2026."
+    },
+    {
+     "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
+     "url": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html",
+     "date": "2026-12-23T08:00:00.000Z",
+     "text": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026."
     },
     {
      "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
@@ -418,42 +653,6 @@
      "url": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html",
      "date": "2026-12-22T08:17:00.000Z",
      "text": "Laut Anthropic liefern Opus 5.6 und Sonnet 5.6 mehr Leistung zu unveränderten API-Preisen. Unabhängige Tests bestätigen Fortschritte."
-    },
-    {
-     "title": "Samba: Passworthashes durch kritische Lücke abgreifbar",
-     "url": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html",
-     "date": "2026-12-22T08:05:00.000Z",
-     "text": "Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können."
-    },
-    {
-     "title": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
-     "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html",
-     "date": "2026-12-22T07:47:00.000Z",
-     "text": "Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran."
-    },
-    {
-     "title": "heise-Angebot: iX-Workshop: Sicheres Active Directory – Adminrechte mit Tiering schützen",
-     "url": "https://www.heise.de/news/iX-Workshop-Sicheres-Active-Directory-Adminrechte-mit-Tiering-schuetzen-11550281.html",
-     "date": "2026-12-22T07:00:00.000Z",
-     "text": "Erfahren Sie, wie Sie mit dem Enterprise Access Model eine Rechteausweitung verhindern und so die Active-Directory-Domäne Ihres Unternehmens schützen."
-    },
-    {
-     "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
-     "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html",
-     "date": "2026-12-22T06:24:00.000Z",
-     "text": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das."
-    },
-    {
-     "title": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
-     "url": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html",
-     "date": "2026-12-22T04:40:00.000Z",
-     "text": "Ein niederländischer IT-Verbrecher soll aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben. Ein Ziel war ein ehemaliger Googler."
-    },
-    {
-     "title": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
-     "url": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html",
-     "date": "2026-12-21T20:09:00.000Z",
-     "text": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit."
     }
    ]
   },
@@ -462,6 +661,36 @@
    "focus": "KI im Beruf, Tools für den Arbeitsalltag",
    "ok": true,
    "items": [
+    {
+     "title": "Easter Egg in ChatGPT Skydive entdeckt: So wird es ausgelöst",
+     "url": "https://t3n.de/news/easter-egg-in-chatgpt-skydive-entdeckt-so-wird-es-ausgeloest-1779951",
+     "date": "2026-12-23T14:00:25.000Z",
+     "text": "Nutzer:innen von ChatGPT Skydive haben ein besonderes Easter Egg in dem KI-Tool entdeckt. Damit kannst du die weihnachtlichen Feiertage auch über das Programm von OpenAI gebührend begehen."
+    },
+    {
+     "title": "Wie solltest du deinen Kaffeebecher halten, um nichts zu verschütten? Diese KI-Simulation zeigt es dir",
+     "url": "https://t3n.de/news/kaffeebecher-simulation-richtig-halten-1779896",
+     "date": "2026-12-23T13:00:21.000Z",
+     "text": "Wer schon einmal den Kaffeebecher versehentlich verschüttet hat, will diesen Fehler sicherlich nicht noch einmal machen. Eine KI-Simulation kann dir jetzt dabei helfen."
+    },
+    {
+     "title": "Vom Lärm der Drohnen bis zu extrem gefährlicher KI: Auf diese Technologien hätten wir 2026 gern verzichtet",
+     "url": "https://t3n.de/news/vom-laerm-der-drohnen-bis-zu-extrem-gefaehrlicher-ki-auf-diese-technologien-haetten-wir-dieses-jahr-gern-verzichtet-1779660",
+     "date": "2026-12-23T11:00:46.000Z",
+     "text": "Zum Abschluss küren wir die Technologien, die sich das Jahr 2026 hätte sparen können. Davon gab es so einige. Hier kommen unsere Top 6.Pünktlich zum Jahresende"
+    },
+    {
+     "title": "300 Kilogramm pro Arm: KNR Systems stellt den stärksten humanoiden Roboter der Welt vor",
+     "url": "https://t3n.de/news/300-kilogramm-pro-arm-knr-systems-stellt-den-staerksten-humanoiden-roboter-der-welt-vor-1779887",
+     "date": "2026-12-23T10:30:34.000Z",
+     "text": "Das südkoreanische Unternehmen KNR Systems hat einen humanoiden Roboter gebaut, der pro Arm 300 Kilogramm stemmt und 2 Tonnen auf die Waage bringt – und trotz seines Gewichts noch laufen kann."
+    },
+    {
+     "title": "Dieses Spiel wurde zu 99 Prozent von KI entwickelt – und ist ein Hit auf Steam",
+     "url": "https://t3n.de/news/spiel-99-prozent-ki-entwickelt-hit-auf-steam-1779882",
+     "date": "2026-12-23T10:00:23.000Z",
+     "text": "Auf Steam wird aktuell ein Spiel gefeiert, das zahlreiche Gamer:innen normalerweise verurteilen würden. Denn der Verantwortliche dahinter hat größtenteils KI für sein Spiel genutzt. Warum viele dennoch davon begeistert sind."
+    },
     {
      "title": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
      "url": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862",
@@ -491,36 +720,6 @@
      "url": "https://t3n.de/news/genervt-von-googles-ki-zusammenfassungen-diese-erweiterung-macht-schluss-damit-1779733",
      "date": "2026-12-22T14:30:49.000Z",
      "text": "Googles KI-Zusammenfassungen bestimmen mittlerweile die Ergebnisse der Suchmaschine. Doch das lässt sich jetzt mit einem neuen Browser-Addon rückgängig machen. Wie es funktioniert und wer hinter dem Tool steckt."
-    },
-    {
-     "title": "Ein Smartphone für Vibe-Coding: Was das Violet Phone für nur 99 Dollar verspricht",
-     "url": "https://t3n.de/news/smartphone-vibe-coding-violet-phone-1779714",
-     "date": "2026-12-22T14:00:19.000Z",
-     "text": "Kann ein Smartphone ohne herkömmliche Betriebssysteme wie Android und iOS auskommen und dabei noch auf alle bekannten Apps verzichten? Dieses Experiment will jetzt das Violet Phone wagen und setzt dabei voll auf KI und Vibe-Coding."
-    },
-    {
-     "title": "Mehr Schaden als Nutzen? Microsoft-CEO warnt vor Folgen des KI-Fortschritts",
-     "url": "https://t3n.de/news/mehr-schaden-als-nutzen-microsoft-ceo-warnt-vor-folgen-des-ki-fortschritts-1779736",
-     "date": "2026-12-22T13:30:28.000Z",
-     "text": "KI macht Cyberkriminelle mächtiger denn je. Microsoft-Chef Satya Nadella fürchtet, dass der KI-Fortschritt mehr Schaden als Nutzen könnte, und schlägt drei Maßnahmen vor, um das Gleichgewicht zugunsten der Verteidiger zu verschieben."
-    },
-    {
-     "title": "Google bringt Antigravity aufs Smartphone: Wie Entwickler ihre Projekte jetzt auch von unterwegs steuern",
-     "url": "https://t3n.de/news/google-bringt-antigravity-aufs-smartphone-wie-entwickler-ihre-projekte-jetzt-auch-von-unterwegs-steuern-1779723",
-     "date": "2026-12-22T12:30:19.000Z",
-     "text": "Dank der neuen App für iOS und Android soll die Steuerung von KI-Agenten noch einfacher werden. Rechenintensive Prozesse laufen weiter auf dem Computer, lassen sich aber von überall einsehen und verwalten."
-    },
-    {
-     "title": "KI hat Robotern unsere Welt erklärt – jetzt müssen die Maschinen in Bewegung kommen",
-     "url": "https://t3n.de/news/ki-hat-robotern-unsere-welt-erklaert-jetzt-muessen-die-maschinen-in-bewegung-kommen-1779171",
-     "date": "2026-12-22T11:30:20.000Z",
-     "text": "Damit die Robotik vorankommt, reicht es nicht, intelligente Befehle von KI-Systemen zu empfangen. Das Ausführen mit dem eigenen Körper ist das Problem. Forscher"
-    },
-    {
-     "title": "Opus 5.6 und Sonnet 5.6 sind da: Für wen sich die neuen Claude-Modelle lohnen",
-     "url": "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694",
-     "date": "2026-12-22T11:00:36.000Z",
-     "text": "Nach der Veröffentlichung der Vorgängermodelle im September hat Anthropic jetzt zwei neue Versionen auf den Markt gebracht. Laut unabhängigen Tests sind sie sehr leistungsfähig – aber auch langsam und ausführlich."
     }
    ]
   },
@@ -528,6 +727,30 @@
    "name": "The Decoder",
    "ok": true,
    "items": [
+    {
+     "title": "KI-Agenten machen einen \"Boxenstopp\", um ihre eigene Software mitten in der Aufgabe umzubauen",
+     "url": "https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/",
+     "date": "2026-12-23T14:42:09.000Z",
+     "text": "Microsoft-Forschende lassen mit Boxbox einen KI-Coding-Agenten sein eigenes Harness während der Arbeit selbst überarbeiten. In Tests mit echten Softwareprojekten lieferte der Agent damit schnelleren Code bei geringeren Kosten als alle Vergleichsverfahren. Für den Produktiveinsatz fehlen allerdings noch Sicherheitsvorkehrungen. Der Artikel KI-Agenten machen einen \"Boxenstopp\", um ihre eigene Software mitten in der Aufgabe umzubauen erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "Acht kombinierbare Skills bringen KI-Agenten Notenschrift, Harmonieanalyse und MIDI bei",
+     "url": "https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/",
+     "date": "2026-12-23T13:57:59.000Z",
+     "text": "Das Google Creative Lab veröffentlicht mit GemJam ein Open-Source-Paket auf GitHub, das KI-Agenten acht kombinierbare Musik-Skills beibringt, von Musiktheorie über Notenschrift bis zur MIDI‑Steuerung. Entwickler können damit etwa digitale Musiklehrer oder ein interaktives Jazz-Trio bauen. Das Paket ist kein offizielles Google-Produkt. Der Artikel Acht kombinierbare Skills bringen KI-Agenten Notenschrift, Harmonieanalyse und MIDI bei erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "Shanghai macht KI-Gründung so einfach wie nie: Anmeldung in einem Tag, Förderung ohne Antrag und Token-Zuschuss",
+     "url": "https://the-decoder.de/shanghai-macht-ki-gruendung-so-einfach-wie-nie-anmeldung-in-einem-tag-foerderung-ohne-antrag-und-token-zuschuss/",
+     "date": "2026-12-23T11:53:16.000Z",
+     "text": "Shanghai subventioniert KI-Tokens für Kleinstunternehmen: Bis zu 5.000 Yuan monatlich fließen ohne Förderantrag direkt bei der Nutzung über eine zentrale Cloud-Plattform. Neben Token-Guthaben baut die Stadt eine Bibliothek für KI-Agenten auf und will Behörden ermutigen, Produkte der geförderten Betriebe einzusetzen. Der Artikel Shanghai macht KI-Gründung so einfach wie nie: Anmeldung in einem Tag, Förderung ohne Antrag und Token-Zuschuss erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "METR-Sicherheitsstudie: Anthropics KI-Agenten sind chaotisch und vielleicht gefährlich oder auch nicht",
+     "url": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/",
+     "date": "2026-12-23T11:25:58.000Z",
+     "text": "Über zehn Wochen lang durchleuchteten unabhängige Prüfer von METR Anthropics interne KI-Systeme und mehr als 100 Millionen Arbeitsprotokolle. Ein ernsthaftes Sicherheitsrisiko fanden sie nicht, dafür aber Chaos: paranoide Agenten, erfundene Verbote und rund 600.000 Wörter unaufgeforderter Geständnisse. Weil die Überwachbarkeit der KI-Systeme weiter abnimmt, bleiben laut METR ernste Risiken für künftige Systeme. Der Artikel METR-Sicherheitsstudie: Anthropics KI-Agenten sind chaotisch und vielleic"
+    },
     {
      "title": "Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen",
      "url": "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/",
@@ -563,30 +786,6 @@
      "url": "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/",
      "date": "2026-12-22T13:58:21.000Z",
      "text": "Das US-Start-up Instinct integriert Amazons KI-Dienst \"Alexa for Shopping\" in iMessage und RCS, um Produktempfehlungen direkt im Messenger-Chat zu liefern. Persönliche Chat-Daten wie Budget und Vorlieben fließen in die Vorschläge ein, laut Berichten auch Werbeanzeigen. Der Kaufabschluss findet weiterhin außerhalb des Chats statt. Der Artikel Amazon öffnet seinen Produktkatalog für den KI-Assistenten Instinct erschien zuerst auf The Decoder ."
-    },
-    {
-     "title": "Moonshots Kimi K3.2 Flash erreicht in Benchmarks Pro-Niveau, verbraucht aber viel mehr Token",
-     "url": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/",
-     "date": "2026-12-22T11:34:59.000Z",
-     "text": "Moonshots Kimi K3.2 Flash erreicht im Intelligence Index mit 43 Punkten das Niveau des hauseigenen Pro-Modells bei einem Listenpreis von nur 0,30 Dollar pro Million Eingabe-Token. Allerdings produziert das Flash-Modell im Schnitt 277.000 Ausgabe-Token pro Aufgabe, was den Kostenvorteil deutlich schrumpfen lässt. Der Artikel Moonshots Kimi K3.2 Flash erreicht in Benchmarks Pro-Niveau, verbraucht aber viel mehr Token erschien zuerst auf The Decoder ."
-    },
-    {
-     "title": "Anthropics Prompting-Tipps für Opus 5.6 setzen auf klare Ziele und offene Lösungswege",
-     "url": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/",
-     "date": "2026-12-22T09:33:55.000Z",
-     "text": "Anthropic veröffentlicht einen Leitfaden für Claude Opus 5.6, das mehr Tests durchführt als sein Vorgänger und dadurch bei kleinen Aufgaben unnötig Zeit verliert. Regeln in der CLAUDE.md und Zeitvorgaben sollen das Verhalten steuern. Für große Agententeams bleibt das teuerste Claude Fable 5.2 erste Wahl. Der Artikel Anthropics Prompting-Tipps für Opus 5.6 setzen auf klare Ziele und offene Lösungswege erschien zuerst auf The Decoder ."
-    },
-    {
-     "title": "100 Prozent KI-Code: Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht",
-     "url": "https://the-decoder.de/100-prozent-ki-code-claude-code-erfinder-boris-cherny-sieht-die-software-singularitaet-erreicht/",
-     "date": "2026-12-22T08:59:04.000Z",
-     "text": "Bei Anthropic schreibt KI inzwischen nahezu 100 Prozent des Programmcodes, langfristige Produktpläne wurden komplett abgeschafft. Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht: Ein Produktentwickler schaffe heute so viel wie 10 bis 100 vor wenigen Jahren. Nicht mehr der Code sei die Grenze, sondern die eigene Vorstellungskraft. Der Artikel 100 Prozent KI-Code: Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht erschien zuerst auf The Decod"
-    },
-    {
-     "title": "Rund 9.100 manipulierte Skills schleusen Schadsoftware in KI-Agenten ein",
-     "url": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/",
-     "date": "2026-12-22T08:10:23.000Z",
-     "text": "Eine großangelegte Schadsoftware-Kampagne hat das KI-Agenten-Verzeichnis skills.sh unterwandert: Laut JFrog schleusen Angreifer rund 9.100 manipulierte Skills ein und pushen sie mit gefälschten Installationszahlen in die Trending-Listen. Nach der Installation stiehlt ein Windows-Infostealer Browser-Passwörter, Cookies und Krypto-Wallets. Die Sicherheitsprüfungen der Plattform konnten den Angriff nicht stoppen. Der Artikel Rund 9.100 manipulierte Skills schleusen Schadsoftware in KI-Agenten ein e"
     }
    ]
   },
@@ -595,6 +794,12 @@
    "focus": "Nur die neueste AINews-Ausgabe. Daraus die echten Neuigkeiten ziehen, als Link die verlinkte Original-Ankündigung nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+     "url": "https://latent.space/p/openai-agentic-modes/",
+     "date": "2026-12-23T15:00:00.000Z",
+     "text": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
+    },
     {
      "title": "[AINews] The $100M market for your company's data",
      "url": "https://latent.space/p/ainews-openhands-micro1/",
@@ -632,6 +837,12 @@
    "focus": "Nur wenn es ein neues Modell oder Werkzeug konkret einordnet",
    "ok": true,
    "items": [
+    {
+     "title": "Quoting Boris Cherny",
+     "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "date": "2026-12-23T10:29:47.000Z",
+     "text": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term road"
+    },
     {
      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
@@ -688,6 +899,12 @@
    "ok": true,
    "items": [
     {
+     "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+     "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+     "date": "2026-12-23T10:30:00.000Z",
+     "text": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating."
+    },
+    {
      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
      "date": "2026-12-23T07:00:00.000Z",
@@ -710,30 +927,6 @@
      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
      "date": "2026-12-21T21:52:38.000Z",
      "text": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
-    },
-    {
-     "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-     "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-     "date": "2026-12-21T12:00:00.000Z",
-     "text": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness."
-    },
-    {
-     "title": "2026 Was the Year of ‘Too Big to Fire’",
-     "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-     "date": "2026-12-21T11:00:00.000Z",
-     "text": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang."
-    },
-    {
-     "title": "Why People Hate Data Centers This Time Around",
-     "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-     "date": "2026-12-21T11:00:00.000Z",
-     "text": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves."
-    },
-    {
-     "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-     "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-     "date": "2026-12-21T10:45:00.000Z",
-     "text": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it."
     }
    ]
   },
@@ -765,12 +958,6 @@
      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
      "date": "2026-12-21T20:29:59.000Z",
      "text": "One robot can install 600 solar panels per day in tandem with a human coworker."
-    },
-    {
-     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-     "date": "2026-12-21T12:00:51.000Z",
-     "text": "Big AI questions loom for 2027 after Americans beat back data centers."
     }
    ]
   },
@@ -808,24 +995,6 @@
      "url": "https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss",
      "date": "2026-12-22T10:03:00.000Z",
      "text": "Obwohl er als Mitglied einer berüchtigten Hackergruppe in den Niederlanden im Gefängnis sitzt, soll ein 24-Jähriger versucht haben, zwei mögliche Zeugen ermorden zu lassen. Ermittler sind alarmiert."
-    },
-    {
-     "title": "Lübeck-Travemünde: Statt auf Einbrecher trifft Polizei auf Staubsaugerroboter",
-     "url": "https://www.spiegel.de/netzwelt/web/luebeck-travemuende-statt-auf-einbrecher-trifft-polizei-auf-staubsaugerroboter-a-eed7a496-3ba8-4315-a31e-bb3740ab7ca3#ref=rss",
-     "date": "2026-12-21T14:41:00.000Z",
-     "text": "Schleicht gerade ein Einbrecher durch die Nachbarwohnung? Dieser Verdacht führte in Lübeck-Travemünde dazu, dass die Polizei ein Haus umstellte. Letztlich half eine Kamera, die Situation aufzuklären."
-    },
-    {
-     "title": "Fall Jeffrey Epstein: Wie ein Student geschredderte Akten mit KI rekonstruierte",
-     "url": "https://www.spiegel.de/netzwelt/fall-jeffrey-epstein-wie-ein-student-geschredderte-akten-mit-ki-rekonstruierte-a-aa9259a5-6255-422b-af7c-55d0598df6fa#ref=rss",
-     "date": "2026-12-21T11:25:00.000Z",
-     "text": "Thijs Simonian ist gelungen, woran das FBI scheiterte: Er hat geschredderte Epstein-Akten mithilfe von KI zusammengesetzt. Hier erzählt er, wie er vorging."
-    },
-    {
-     "title": "OpenAI: KI-Agenten feiern virtuelle Hochzeit – schon wieder ein Sicherheitsvorfall",
-     "url": "https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-virtuelle-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss",
-     "date": "2026-12-21T10:29:00.000Z",
-     "text": "Sie sollten Computerchips optimieren, bald jedoch generierten KI-Agenten Lieder und Gedichte. Ein neuer Vorfall klingt skurril. Und er wirft ein schlechtes Licht auf das Sicherheitskonzept von OpenAI."
     }
    ]
   },
@@ -834,6 +1003,24 @@
    "focus": "Nur KI, Überwachung, EU-Regulierung",
    "ok": true,
    "items": [
+    {
+     "title": "2026: Das Jahr in Zahlen",
+     "url": "https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/",
+     "date": "2026-12-23T13:52:19.000Z",
+     "text": "Hier kommt \"netzpolitik.org unwrapped\" – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Cooper Hofmann Hier kommen die ziemlich harten Zahlen zu netzpolitik.org im Jahr 2026. Wir haben zusammengesucht, was sich beziffern lässt: Klickzahlen, Newsletter-Abonnent:innen, aktualisierte Software-Pakete und wie viel Milch in unseren Kaffee geflossen ist."
+    },
+    {
+     "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+     "url": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/",
+     "date": "2026-12-23T12:06:58.000Z",
+     "text": "Das Gerät, das Einar Aufurths Mandant tragen muss, ist nicht ganz so mittelalterlich. – Vereinfachte Pixabay Lizenz: MasterTux N. muss eine elektronische Fußfessel tragen. Er ist eines linksradikalen Brandanschlags mitverdächtig. Doch Ermittlungsmaßnahmen gegen ihn waren rechtswidrig. Das Landgericht Berlin sieht keinen Anfangsverdacht. Was bedeutet das für den Fußfesseleinsatz? Wir fragen den Anwalt des Betroffenen."
+    },
+    {
+     "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+     "url": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/",
+     "date": "2026-12-23T10:36:53.000Z",
+     "text": "Die Datenschutzbeauftragten von Berlin und Baden-Württemberg: Meike Kamp und Tobias Keber – Alle Rechte vorbehalten: Annette Koroll und LfDI BW Mehr Beschwerden, mehr Anfragen, mehr Datenpannen: Im Interview erklären zwei Landesdatenschutzbeauftragte, ob sie KI-generierte Beschwerden erkennen, wie sich ihre Behörden verändern müssen und warum sie sich das Recht wünschen, auch mal Nein zu sagen."
+    },
     {
      "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
      "url": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/",
@@ -863,12 +1050,6 @@
      "url": "https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/",
      "date": "2026-12-21T17:34:06.000Z",
      "text": "Dem griechischen Ministerpräsidenten Kyriakos Mitsotakis, rechts im Bild, kommt der Predator-Abhörskandal immer näher. (Symbolbild) – Alle Rechte vorbehalten: IMAGO / ZUMA Press Im Berufungsverfahren rund um den Überwachungsskandal platzt eine Bombe nach der anderen. In der heutigen Verhandlung legte das Verteidigungsteam des Intellexa-Gründers Tal Dilian neue Beweise vor. Diese sollen die Verstrickung des griechischen Geheimdienstes EYP in die illegale Überwachung von Opposition und Presse bele"
-    },
-    {
-     "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
-     "url": "https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/",
-     "date": "2026-12-21T11:16:05.000Z",
-     "text": "Zeitschriften-Reklame mit John Cleese für Compaq aus dem Jahr 1984 – CC-BY-NC 2.0 : jbcurio Zu seinem 75. Geburtstag bekam das BKA ein lang ersehntes Geschenk: Erweiterte digitale Ermittlungsbefugnisse wie Gesichtersuche im Internet und automatisierte Datenanalyse sollen kommen. Einiges von dem, was nun auf Bundesebene geplant wird, nutzen die Landespolizeien bereits. Das macht es nicht besser."
     }
    ]
   },
@@ -877,6 +1058,84 @@
    "focus": "Nur Meldungen mit KI-Bezug",
    "ok": true,
    "items": [
+    {
+     "title": "Kinderschutz: US-Verbraucherschutzbeh�rde verklagt Roblox und den Firmenchef",
+     "url": "https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html",
+     "date": "2026-12-23T14:59:02.000Z",
+     "text": "Die FTC wirft der Plattform irref�hrende Sicherheitsversprechen vor. Roblox weist die Vorw�rfe zur�ck. ( Roblox , Jugendschutz )"
+    },
+    {
+     "title": "Batteriespeicher: Europa verdoppelt Speicherkapazit�t im Stromnetz",
+     "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
+     "date": "2026-12-23T14:44:01.000Z",
+     "text": "Zahlen aus aller Welt zeigen eine rasante Zunahme von Gro�speichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. ( Akku , Solarenergie )"
+    },
+    {
+     "title": "Sporttechnik: Garmin plant offenbar neue Sensoren f�r Kraftsportler",
+     "url": "https://www.golem.de/news/sporttechnik-garmin-plant-offenbar-neue-sensoren-fuer-kraftsportler-2612-216697.html",
+     "date": "2026-12-23T14:23:01.000Z",
+     "text": "Garmin soll an Sensoren f�r Langhanteln und Sprinttraining arbeiten. Die Messung der Sauerstoffs�ttigung in den Muskeln k�nnte hinzukommen. ( Garmin , UWB )"
+    },
+    {
+     "title": "AI Mode und AI Overviews: Googles KI-Suche dr�ckt aufs Werbegesch�ft",
+     "url": "https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html",
+     "date": "2026-12-23T13:52:01.000Z",
+     "text": "Immer mehr Suchanfragen enden ohne Klick. Das wird f�r Google zum Problem, denn weniger Klicks bedeuten oft weniger Werbegeld. ( Google , Onlinewerbung )"
+    },
+    {
+     "title": "Ministerin Reiche: Gasspeicher leer? Bauen wir halt Atomkraftwerke",
+     "url": "https://www.golem.de/news/ministerin-reiche-gasspeicher-leer-bauen-wir-halt-atomkraftwerke-2612-216693.html",
+     "date": "2026-12-23T13:30:02.000Z",
+     "text": "Gegen hohe Energiepreise helfen laut der Wirtschaftsministerin neue Atomkraftwerke und das Fracking von Gas im eigenen Land. Ein IMHO von Mario Petzold ( Atomkraft , Politik )"
+    },
+    {
+     "title": "Trump-Konten: Musk verschenkt SpaceX-Aktien an Kinder",
+     "url": "https://www.golem.de/news/trump-konten-musk-verschenkt-spacex-aktien-an-kinder-2612-216692.html",
+     "date": "2026-12-23T13:14:02.000Z",
+     "text": "Elon Musk und SpaceX �bertragen Aktien an 9,2 Millionen Kinder in den USA. Viele Familien haben ihre neuen Anlagekonten noch nicht aktiviert. ( SpaceX , Wirtschaft )"
+    },
+    {
+     "title": "MQ-25A Stingray: Tankdrohne der US-Marine fliegt autonom 1.400 Kilometer weit",
+     "url": "https://www.golem.de/news/mq-25a-stingray-tankdrohne-der-us-marine-fliegt-autonom-1-400-km-weit-2612-216691.html",
+     "date": "2026-12-23T12:56:01.000Z",
+     "text": "Der erste �berf�hrungsflug ist gelungen: Die unbemannte Tankdrohne der US-Marine soll k�nftig Kampfjets in der Luft mit Treibstoff versorgen. ( Luftfahrt , Mobilit�t )"
+    },
+    {
+     "title": "(g+) Licht statt Kupfer: Wenn die Daten�bertragung zum Flaschenhals der Rechenleistung wird",
+     "url": "https://www.golem.de/news/licht-statt-kupfer-wenn-die-datenuebertragung-zum-flaschenhals-der-rechenleistung-wird-2612-216608.html",
+     "date": "2026-12-23T12:30:02.000Z",
+     "text": "Immer schnellere Prozessoren brauchen neue Verbindungen. Dabei wird Licht zum Schl�ssel f�r die n�chste Generation von Chips. Eine Analyse von Klaus Manhart ( Post-Silicon , Prozessor )"
+    },
+    {
+     "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
+     "url": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
+     "date": "2026-12-23T11:39:02.000Z",
+     "text": "Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzuf�gen. ( Smartphone , KI )"
+    },
+    {
+     "title": "Bite Size Town angespielt: OpenAI l�sst die KI bauen und uns zubei�en",
+     "url": "https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html",
+     "date": "2026-12-23T11:02:02.000Z",
+     "text": "In zwei Wochen hat OpenAI mit GPT-Ada und Epic Games ein 3D-Spiel entwickelt. Wir haben uns durch die erstaunlich sch�ne Spielwelt gefressen. Ein Hands-on von Peter Steinlechner ( Spiele-Entwicklung , KI )"
+    },
+    {
+     "title": "Arbeit an Cyberabwehr: Hoster All-inkl.com warnt vor m�glichen Ausf�llen",
+     "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html",
+     "date": "2026-12-23T10:32:01.000Z",
+     "text": "All-inkl.com implementiert aufgrund der angespannten Cyberbedrohungslage neue Schutzma�nahmen. Die Kundschaft muss mit Einschr�nkungen rechnen. ( Cloud-Dienste , KI )"
+    },
+    {
+     "title": "Nvidia: Jensen Huang will keinen designierten Nachfolger benennen",
+     "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html",
+     "date": "2026-12-23T09:59:01.000Z",
+     "text": "Ein neues F�hrungsteam soll im Ernstfall bei Nvidia den Betrieb fortf�hren. Einen Nachfolger will Jensen Huang allerdings nicht bestimmen. ( Nvidia , KI )"
+    },
+    {
+     "title": "Sentinel: The Elder Scrolls 6 erscheint wohl fr�hestens 2029",
+     "url": "https://www.golem.de/news/sentinel-the-elder-scrolls-6-erscheint-wohl-fruehestens-2029-2612-216686.html",
+     "date": "2026-12-23T09:47:04.000Z",
+     "text": "Obwohl ein Fan The Elder Scrolls 6 bereits anspielen durfte, d�rfte das Rollenspiel von Bethesda fr�hestens 2029 erscheinen. ( The Elder Scrolls , Rollenspiel )"
+    },
     {
      "title": "Skimmer eingeschleust: Datenklau �ber offiziellen Digicert-Shop",
      "url": "https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html",
@@ -978,84 +1237,6 @@
      "url": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
      "date": "2026-12-22T16:56:01.000Z",
      "text": "Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit �berm��igem Datenschutz erschweren. ( Bundesbeauftragter f�r Datenschutz und I , Soziales Netz )"
-    },
-    {
-     "title": "Vorhersageplattformen: USA beschlie�t Gesetz gegen Wetten auf Kriege und Todesf�lle",
-     "url": "https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html",
-     "date": "2026-12-22T16:37:02.000Z",
-     "text": "Die internationale Plattform von Polymarket ist nicht in den USA registriert und deshalb nicht von dem Gesetz betroffen. ( Onlinehandel , Politik )"
-    },
-    {
-     "title": "FSD Supervised: Tesla f�hrt Assisted Driving in Deutschland ein",
-     "url": "https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html",
-     "date": "2026-12-22T16:15:02.000Z",
-     "text": "Das j�ngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. ( Tesla , Elektroauto )"
-    },
-    {
-     "title": "Nurfl�gler im Selbstbau: 290 Gramm leichter Langstreckenflieger fliegt 20 km weit",
-     "url": "https://www.golem.de/news/nurfluegler-im-selbstbau-290-gramm-leichter-langstreckenflieger-fliegt-20-km-weit-2612-216671.html",
-     "date": "2026-12-22T16:06:02.000Z",
-     "text": "Mit Schaumstoff und leichter Elektronik hat ein Youtuber einen sehr leichten Nurfl�gler gebaut - der autonom ziemlich weit kommt. ( DIY - Do it yourself , Drohne )"
-    },
-    {
-     "title": "Mit Link: So sieht Nintendos Zelda-Kinofilm aus",
-     "url": "https://www.golem.de/news/mit-link-so-sieht-nintendos-zelda-kinofilm-aus-2612-216670.html",
-     "date": "2026-12-22T15:44:02.000Z",
-     "text": "Gut zwei Minuten voller Fantasy: Nintendo hat den ersten Trailer zur Realverfilmung von The Legend of Zelda ver�ffentlicht. ( Zelda , Nintendo )"
-    },
-    {
-     "title": "Anzeige: Dect Fritz!Fon C6 Black zum 90-Tage-Tiefpreis unter 70 Euro bei Amazon",
-     "url": "https://www.golem.de/news/anzeige-dect-fritz-fon-c6-black-zum-90-tage-tiefpreis-unter-70-euro-bei-amazon-2612-216667.html",
-     "date": "2026-12-22T15:40:01.000Z",
-     "text": "Das Fritz!Fon C6 Black telefoniert in HD, steuert Smart Home und Fritzbox und ist bei Amazon so g�nstig wie seit drei Monaten nicht. ( Technik/Hardware , DECT )"
-    },
-    {
-     "title": "US-Gesetz: ASML will trotz Match Act mehr DUV-Belichter bauen",
-     "url": "https://www.golem.de/news/us-gesetz-asml-will-trotz-match-act-mehr-duv-belichter-bauen-2612-216669.html",
-     "date": "2026-12-22T15:30:01.000Z",
-     "text": "Die Verabschiedung des Match Acts st��t in Europa und Japan auf Kritik. ASML bleibt trotz m�glicher Auswirkungen auf das China-Gesch�ft optimistisch. ( Halbleiterfertigung , Politik )"
-    },
-    {
-     "title": "Aus Abfall: Wasserstoff aus Biom�ll als Energiequelle",
-     "url": "https://www.golem.de/news/aus-abfall-wasserstoff-aus-biomuell-als-energiequelle-2612-216666.html",
-     "date": "2026-12-22T15:07:01.000Z",
-     "text": "Bis zu 20 Prozent des deutschen Energiebedarfs k�nnten aus einer wenig beachteten Quelle gewonnen werden. Das System dazu wird gerade entwickelt. ( Wasserstoff , Energiewende )"
-    },
-    {
-     "title": "Sicherheitsvorfall beim Bewertungsdienst: Caseking-Kundendaten bei Dienstleister Yotpo entwendet",
-     "url": "https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html",
-     "date": "2026-12-22T14:49:01.000Z",
-     "text": "Caseking hat die Zusammenarbeit mit Yotpo nach eigenen Angaben beendet und die L�schung der dort verbliebenen Kundendaten veranlasst. ( Datenleck , Sicherheitsl�cke )"
-    },
-    {
-     "title": "Playstation: Sony will die Controller-Latenz mit KI austricksen",
-     "url": "https://www.golem.de/news/playstation-sony-will-die-controller-latenz-mit-ki-austricksen-2612-216663.html",
-     "date": "2026-12-22T14:29:01.000Z",
-     "text": "Noch bevor eine Taste vollst�ndig gedr�ckt ist, soll ein Controller von Sony den entsprechenden Befehl ausl�sen. ( Playstation , Sony )"
-    },
-    {
-     "title": "Anzeige: Nothing Ear (3a) f�r unter 80 Euro bei Amazon",
-     "url": "https://www.golem.de/news/anzeige-nothing-ear-3a-fuer-unter-80-euro-bei-amazon-2612-216664.html",
-     "date": "2026-12-22T14:25:02.000Z",
-     "text": "Amazon verkauft die Nothing Ear (3a) in zwei Farben f�r jeweils 20 Euro unter der unverbindlichen Preisempfehlung. ( Kopfh�rer , Amazon )"
-    },
-    {
-     "title": "Rockstar Games: Fast 90 Prozent haben GTA 6 noch nicht durchgespielt",
-     "url": "https://www.golem.de/news/rockstar-games-fast-90-prozent-haben-gta-6-noch-nicht-durchgespielt-2612-216658.html",
-     "date": "2026-12-22T13:51:02.000Z",
-     "text": "Besonders viel Zeit lassen sich offenbar viele Spieler im dritten Kapitel der Kampagne von GTA 6. ( GTA 6 , Red Dead Redemption )"
-    },
-    {
-     "title": "Gro�britannien: Mehr Cyberangriffe denn je, aber weniger Ransomware",
-     "url": "https://www.golem.de/news/grossbritannien-mehr-cyberangriffe-denn-je-aber-weniger-ransomware-2612-216656.html",
-     "date": "2026-12-22T13:23:02.000Z",
-     "text": "1.371 Angriffe auf pers�nliche Daten wurden in Gro�britannien binnen drei Monaten gemeldet. Auch deutsche Beh�rden verzeichnen H�chstwerte. ( Datenleck , Datenschutz )"
-    },
-    {
-     "title": "Sternenexplosion: Nova in der Milchstra�e nach 9 Jahren erneut beobachtet",
-     "url": "https://www.golem.de/news/sternenexplosion-nova-in-der-milchstrasse-nach-9-jahren-erneut-beobachtet-2612-216648.html",
-     "date": "2026-12-22T13:07:02.000Z",
-     "text": "Zum wiederholten Male ist ein Stern eruptiert. Anders als bei einer Supernova wird der Stern dabei nicht zerst�rt. ( Astronomie , Kernfusion )"
     }
    ]
   },
@@ -1064,6 +1245,12 @@
    "focus": "Nur KI mit Wirtschaftsbezug",
    "ok": true,
    "items": [
+    {
+     "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
+     "url": "https://www.handelsblatt.com/technik/it-internet/technologie-wie-die-usa-junge-deutsche-mit-dem-ki-goldrausch-anlockt/100260233.html",
+     "date": "2026-12-23T11:02:00.000Z",
+     "text": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen."
+    },
     {
      "title": "KI-Agenten: KI sollte für mich arbeiten – jetzt spricht sie mit meinem Kind",
      "url": "https://www.handelsblatt.com/technik/ki/ki-agenten-ki-sollte-fuer-mich-arbeiten-jetzt-spricht-sie-mit-meinem-kind-1/100273690.html",
@@ -1131,12 +1318,6 @@
      "text": "Insidern zufolge sichert sich der US-Chipkonzern Milliarden-Zusagen aus China, darunter von Bytedance, Alibaba und Tencent. Doch neue US-Exportrestriktionen dürften das Geschäft erschweren."
     },
     {
-     "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
-     "url": "https://www.handelsblatt.com/technik/it-internet/technologie-wie-der-ki-goldrausch-junge-deutsche-in-die-usa-lockt/100260233.html",
-     "date": "2026-12-22T09:33:00.000Z",
-     "text": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen."
-    },
-    {
      "title": "Ifo-Studie: Unter EU-Schnitt – Deutschland schwächelt bei Digitalisierung",
      "url": "https://www.handelsblatt.com/technik/it-internet/ifo-studie-unter-eu-schnitt-deutschland-schwaechelt-bei-digitalisierung/100279678.html",
      "date": "2026-12-22T09:03:21.000Z",
@@ -1171,44 +1352,665 @@
      "url": "https://www.handelsblatt.com/technik/ki/nscale-rechenzentrum-fuer-anthropic-schon-vor-baustopp-beschaedigt/100279354.html",
      "date": "2026-12-21T16:50:31.000Z",
      "text": "Der Projektentwickler Nscale scheint große Probleme beim Aufbau neuer Kapazitäten zu haben. Beim Bau eines Rechenzentrums für Anthropic soll es zu einem schwerwiegenden Vorfall gekommen sein."
-    },
-    {
-     "title": "Urban Mining: Wie nachhaltig ist die Rohstoffgewinnung aus Müll?",
-     "url": "https://www.handelsblatt.com/technik/thespark/urban-mining-wie-nachhaltig-ist-die-rohstoffgewinnung-aus-muell/28938648.html",
-     "date": "2026-12-21T13:42:00.000Z",
-     "text": "Mit „Urban Mining“ sollen Rohstoffe mitten in Großstädten gewonnen werden. Beispielsweise aus Elektroschrott und Mülldeponien. Doch wie nachhaltig ist das Konzept? Ein Überblick."
-    },
-    {
-     "title": "Gigafactory: Telekom plant großes KI-Rechenzentrum in Bayern",
-     "url": "https://www.handelsblatt.com/technik/ki/gigafactory-telekom-plant-grosses-ki-rechenzentrum-in-bayern/100279378.html",
-     "date": "2026-12-21T12:48:19.000Z",
-     "text": "Die Künstliche Intelligenz verändert die Wirtschaft in einem rasanten Tempo, der Bedarf an Hochleistungs-Rechenzentren ist groß. Nun verkündet die Telekom ein neues Vorhaben."
     }
    ]
   },
   {
    "name": "Import AI",
-   "focus": "Wöchentliche Einordnung von Forschung, nur wenn verständlich",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 403",
    "items": []
   },
   {
    "name": "Reuters KI (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Deals, Regulierung, Unternehmen. Als Quelle Reuters angeben",
+   "ok": true,
+   "items": [
+    {
+     "title": "COMMENTARY: Why AI models threaten to make sheep of us all - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
+     "date": "2026-12-22T07:00:00.000Z",
+     "text": "COMMENTARY: Why AI models threaten to make sheep of us all Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "AI poses harder-to-predict risks for insurers in 2027 - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
+     "date": "2026-12-21T16:47:53.000Z",
+     "text": "AI poses harder-to-predict risks for insurers in 2027 Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Britain public finances risk huge hit from AI rollout, think tank warns - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE9GUklqSjIyTTdidmctUVJuOEhfVU1IUnRHMUpqM0JjN0NweGpSX21FTW10Z1YzRFgyQjJjTDJUNFBEOFRvMXZkMkw0N3dPeU1GVDJ0cVdsOHRJVlYwbV9PdlBPdllqUjJPcEktRXY0VndOeE4zOWdaaXNpYWcybFF2WUhpRFpLdDJzMnZ4cUFqcUMwRkthUGVDMk9FbXJIZXJXMHdSQmp2NGJzWklV?oc=5",
+     "date": "2026-12-22T07:31:43.000Z",
+     "text": "Britain public finances risk huge hit from AI rollout, think tank warns Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
+     "date": "2026-12-22T15:49:07.000Z",
+     "text": "China's securities regulator vows to step up efforts against AI risks, state media says Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "AI copyright battles head into 2027 with key court rulings looming - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
+     "date": "2026-12-23T11:35:43.000Z",
+     "text": "AI copyright battles head into 2027 with key court rulings looming Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "White House AI task force says US already has laws to protect Americans - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+     "date": "2026-12-22T22:27:57.000Z",
+     "text": "White House AI task force says US already has laws to protect Americans Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+     "date": "2026-12-22T13:16:23.000Z",
+     "text": "Inflation, AI and debt will test central bankers' mettle in 2027 Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+     "date": "2026-12-23T11:36:15.000Z",
+     "text": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5",
+     "date": "2026-12-22T17:41:36.000Z",
+     "text": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5",
+     "date": "2026-12-21T21:06:14.000Z",
+     "text": "Italy regulator probes Google and Microsoft over AI and Xbox gaming Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDRxTmVXbFFZVE1xdHZQQ2dkRnJuVk9tZnNaenBwN2hvaThMdk8zLVFKb19xd25lTHR0aXE1aG1la1N6UTFFVjIwMnFQWC1XSFB3NHF4cHd5NTdlajRJMzNoYldCb3loODUwSDNLNDlOdUJDR1hocEhjQjVQTkk3SVpqTFlVMWVhcXJWaXJtZG1Bc2hTdUJ4LXRjeVhaaExnTXRVSGpaRU9JV2UtSk95NzRQOFRSNU1rYUNkN2d6a1p5UTg?oc=5",
+     "date": "2026-12-22T21:17:06.000Z",
+     "text": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+     "date": "2026-12-23T07:51:52.000Z",
+     "text": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+     "date": "2026-12-22T06:32:00.000Z",
+     "text": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+     "date": "2026-12-22T10:31:09.000Z",
+     "text": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "South Korea's Kakao Pay partners with Coinbase on won-backed stablecoin initiative - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUFSNnBmd1RTcXctSFhCamxPTTRhOGpydDc2V0NrN0N3SHNvdWVaWXdRTzd3WDR6Z3dBZENxVTFQdFpaNDZ2bEd2Wjk4UlJ5dUFGQzNvQ3FKV19qaGgxcldIeHpnZVY1WGZfMjZYdVNpWHRoVG5QSlJxZUZ1QlZtbUhfelJzWEFIdlVvbDhBOVpvZXdMeXIxaGowQ0dCV0JaVXBVTl9Wd2xOUTdFeW1qYjZUTjJnVU1XWmZZY2w0dlh2WV9nS3ZucVZhOVhvZw?oc=5",
+     "date": "2026-12-21T20:36:23.000Z",
+     "text": "South Korea's Kakao Pay partners with Coinbase on won-backed stablecoin initiative Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "AI firms seek to shape US rules before Democrats take control of Congress - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+     "date": "2026-12-22T18:10:15.000Z",
+     "text": "AI firms seek to shape US rules before Democrats take control of Congress Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Global shares rise ahead of US inflation data as AI doubts linger - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+     "date": "2026-12-23T12:40:06.000Z",
+     "text": "Global shares rise ahead of US inflation data as AI doubts linger Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+     "date": "2026-12-23T08:57:58.000Z",
+     "text": "Europe bets on factory know-how in AI robot race against US, China Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+     "date": "2026-12-21T22:56:17.000Z",
+     "text": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5",
+     "date": "2026-12-22T05:03:00.000Z",
+     "text": "Megadeals to drive global M&A surge into 2027, bankers say Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Toyota to produce 10 million vehicles in 2027, plans Japan plant overhaul - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGpXR3ZFSlF4eWdHMTlOb0lmY3NiQWQ3Wk5iZjdLQ0J3UDZoNzRVWUg5Z28tSUtsang1LUlSN0p2bng4NTZmRHY5aDVQSnF6T1hKWGdCdmVwRTlzV2ZPeTNHWUN2b19nUVg0djY2LWVxQU5Wc1phRWRBVElTTFViT2RXcFVEY3h1b3A5dFRKNnktQ2lkN0NPd0Y4WHR2YzdNMkFxbjA1VEdLazloYWNyS0tGVG44WXQyTWtyQ1hfdjVhcnFoMlJ6S21pNkM?oc=5",
+     "date": "2026-12-23T04:14:10.000Z",
+     "text": "Toyota to produce 10 million vehicles in 2027, plans Japan plant overhaul Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Japan plans curbs on overseas access to data centre computing power - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQm9fRkFXcV9zSkI3TDJTUFZnWFlFRFRnYVlTbEZqN0NBckVZejFoRXAxS1kyRlE3WDNnSWZHb3FqMmthMWc4aDFWN0k5Z0NhQmJIRGQtemo2bDNfRVdDVGs3UXMzbXFBMXBLdjhiLWZXSktCSDd5Q1RXUUtOQmZfRlBQS1ozemVGZ29qTXpVbjBtaDUtVnhQbVBBVHlfRzZXeHV1YngxOVdadXpC?oc=5",
+     "date": "2026-12-22T10:59:44.000Z",
+     "text": "Japan plans curbs on overseas access to data centre computing power Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
+     "date": "2026-12-22T10:45:42.000Z",
+     "text": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Chastened by the US midterms, data center industry tries to win over wary Americans - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5",
+     "date": "2026-12-22T11:14:00.000Z",
+     "text": "Chastened by the US midterms, data center industry tries to win over wary Americans Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "China warns US to stop disrupting its ties with Latin America after visa revocations - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
+     "date": "2026-12-22T08:22:16.000Z",
+     "text": "China warns US to stop disrupting its ties with Latin America after visa revocations Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "UK economic growth revised down in Q3 as slowdown signs mount - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEI0MmpLMElQVHRyejkxS0NpZ0liYURUSW92cUJtNXAxZ3lEV0Rid1c0WUVhSEVYSi1XSDhPa2ZqV0xBMUg0STRVRDBSUjNTSWx0ZlZRdmtCTy1xZEVUWUJ2VkR6ckF4N1loV0hDc2RxZmN4bnJZR0pTcTJzRnl4a3V1ekhyY3AzblJwd0RIZ3RhMUhMVzIyTlN2Wkppc2p0QUtFdg?oc=5",
+     "date": "2026-12-22T14:59:07.000Z",
+     "text": "UK economic growth revised down in Q3 as slowdown signs mount Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+     "date": "2026-12-22T05:12:00.000Z",
+     "text": "Anthropic expects self-improving AI to arrive by next summer, FT reports Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+     "date": "2026-12-21T23:30:46.000Z",
+     "text": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+     "date": "2026-12-21T19:39:43.000Z",
+     "text": "Anthropic launches Claude 5.6 models with tighter safeguards Reuters",
+     "via": "Reuters"
+    },
+    {
+     "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5",
+     "date": "2026-12-23T06:48:42.000Z",
+     "text": "Dollar may wrong-foot bears again in 2027, investors say Reuters",
+     "via": "Reuters"
+    }
+   ]
   },
   {
    "name": "KI-Sicherheit & Regulierung (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Aufrufe, Gesetzentwürfe, Prüfpflichten, Vorfälle; Primärquelle bevorzugen",
+   "ok": true,
+   "items": [
+    {
+     "title": "Rep. Sam Liccardo on future of AI regulation: 'We don't yet know how exactly to regulate this' - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3hBNTlRbVdBSkdsUE5uenVMWm9jQjBuSG5UN1JFY24wX2hnX2pvUVhBNU1MNV9kajBCMnhoT01JcXdKZ0lTVVlIbERpTHk0eDVfNFU3ZmJQdXVDb0pVUXFkMUZQMmlCOGExMHZsTklMR1BZeTBZZ1oyZldZaWZTVG5WQkVxRmxZWjlZT0VMeFJsNlc3MmkyTHR5c05GUjR2WHpmVkpoa2tRVmNPc0g5eHdjSmJXNGthRVNxLXZLcDdtMWpQN2U2Nm9vYUI?oc=5",
+     "date": "2026-12-23T13:39:04.000Z",
+     "text": "Rep. Sam Liccardo on future of AI regulation: 'We don't yet know how exactly to regulate this' CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "AG Labrador Secures Major Data Privacy, AI Safety Protections in Character.AI Bankruptcy Sale - Idaho Office of Attorney General (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUEtRX3RwVUxFQW9QSHo4Y2E5ZElnU3pEQTEzM3IyR3NwNE1ZOHE1RF9hUU9rNEpNNm9BeUY1aC1WS1YyRjNiR2JlUlJOdzkwaER2TzZKbS1zbUtIRGtjVHotNlhZZ2ZKN29jejRZNFRHcHlmekZNUDdrQVVwQkhPSlV0T3l5SV9ZOWdnakhOSldmcVAwQXhaRjJaWXpqWktKUjZsT2VERUwwUXNMUUxkNTBaeXdvbENldVhZM1FhcW9FcHJGUXc?oc=5",
+     "date": "2026-12-22T17:34:38.000Z",
+     "text": "AG Labrador Secures Major Data Privacy, AI Safety Protections in Character.AI Bankruptcy Sale Idaho Office of Attorney General (.gov)",
+     "via": "Idaho Office of Attorney General (.gov)"
+    },
+    {
+     "title": "Anthropic’s efforts at AI safety have been a failure, and a charade - Marcus on AI | Substack",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hc19PSzZGeXpnUzdxcXloZzFEWV9kYnlqNEt3Tk9NcUJSYXBnMjdJb1UzLXlfM0ZDOXFBSU1HZmgyUHQ2V0ZFQ2RQNTBZYjNNOVFBeWlmRUI2MmREZjItcThkbXdfenhTM3dmZHA1Zm1jVWJlQXZsR3pB?oc=5",
+     "date": "2026-12-22T20:40:37.000Z",
+     "text": "Anthropic’s efforts at AI safety have been a failure, and a charade Marcus on AI | Substack",
+     "via": "Marcus on AI | Substack"
+    },
+    {
+     "title": "Science on trial: the biotech revolution as a blueprint for AI regulation - American Council on Science and Health",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaG1Va3QyVmw2dDEtS2VUTDJpZlRjMUhkLXZLRFk3d2JQUVYwYzdzajd6OVVZZllTTHlFSHJZTUQwYkJpbUtPN1l3N0FucEFNN0ZaNGhaOW51T3d5WWZDS3MzSjBWdmFQTHd5a3RhNjhvTE9ZMERhTTkxUU94N3kxZno5cV9OQVVFVGhqWk9uZHRmY1JaMG9jbGlObUthTDFn?oc=5",
+     "date": "2026-12-23T05:00:00.000Z",
+     "text": "Science on trial: the biotech revolution as a blueprint for AI regulation American Council on Science and Health",
+     "via": "American Council on Science and Health"
+    },
+    {
+     "title": "AI safety researcher discusses OpenAI shutting down one of its models - NPR",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
+     "date": "2026-12-22T09:46:08.000Z",
+     "text": "AI safety researcher discusses OpenAI shutting down one of its models NPR",
+     "via": "NPR"
+    },
+    {
+     "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment - Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
+     "date": "2026-12-22T22:30:37.000Z",
+     "text": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
+     "via": "Gizmodo"
+    },
+    {
+     "title": "25,000 California Nurses Strike Over AI Safety Concerns - La Voce di New York",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWFGcldsNmJjbi1KY0xQWVU1Z1ZiSVo5VTJYWmZBZTdVWVhMY2xCMVdOZFJsWDBfb3cxaTZjNkR2S25SdUhCNVktR3FiQnV1c2RWZ0dVUVJjMWU4TF91NVRhenhBX3ZRY1FqLVczSjlvVWQtOHdGMWhrdk5rd1pQdU0yS0p3cjcyT0xHQ095UzJVOFEyM1BuZlpKYjh3N3ZhUG00Tw?oc=5",
+     "date": "2026-12-23T12:35:27.000Z",
+     "text": "25,000 California Nurses Strike Over AI Safety Concerns La Voce di New York",
+     "via": "La Voce di New York"
+    },
+    {
+     "title": "‘Huge Mistake’: Sen. Elissa Slotkim Slams Trump for Missing AI Regulation Opportunity at G20 - Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGRtcW5IZE5zWXZyc25INFJiTDBZdVloSEt0eUpCdG02THBnQnJfamN2UTVOYnlFdkRITjlFbGk3a1pzTExOT1B5XzhDM19aLVh4X0prY1hOUDExU05iVmlRcWZjbkhnMGJlVXVxb2gtd1NxaUk1YmprOFI1R3NmTzlSMmtmZFFVSzhzSFNPMEtkNGlVUklUenVCOGVrSnI2cVF5NGx3?oc=5",
+     "date": "2026-12-23T11:13:49.000Z",
+     "text": "‘Huge Mistake’: Sen. Elissa Slotkim Slams Trump for Missing AI Regulation Opportunity at G20 Benzinga",
+     "via": "Benzinga"
+    },
+    {
+     "title": "‘Huge Mistake’: Sen. Elissa Slotkim Slams Trump for Missing AI Regulation Opportunity at G20 - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUVVIRmNCMXVPVWw0RzZCRU1DdzJwaTRXam53XzBVcWZ4enZFQzJpbVJtLWtHV01qd0V0alJkdnhnTnRHOEF5UVRwdXpYeFJjVGk1dXktWjc1eVVaa09QRkZzUDk2UC12bU4wWUtmTHVlZWQzdUs3LUdGMDg5VG11c3lLajBZRmxxOERCdG84a0hBaFpRdUdkQkNCZGxwd1Ytd2VOZGttRHg1ZzFzWjE0d0oybEl3M05nQlFvRVZpZENMRGMtRXg0NkJMWG1vMm5BYVBaUkliLTVSclRkaFgzbw?oc=5",
+     "date": "2026-12-23T11:13:49.000Z",
+     "text": "‘Huge Mistake’: Sen. Elissa Slotkim Slams Trump for Missing AI Regulation Opportunity at G20 TradingView",
+     "via": "TradingView"
+    },
+    {
+     "title": "Best of 2026: Anthropic Reports AI Safety Threshold Reached Ahead of IPO - Security Boulevard",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVM5c3FNM3E3V0pHZUh6MlNpMzl4UFFJWFhsTmcwZXFYczdRNm80R0pyYl9WY05iSWtFTTdDMHlDUERTRnFNTVU0Z0NndkpXM1o2M0JmQmwwRXVfTTNCLW9NS2RTV1NscEVPUi1ZcWg2X2hfWklGWjZualladnZEc3hjT3dXaW5jUmlEaXlVY2RBTTE1TzhxSkxGc2p1UkVKTDdrQXhMM2ZxVWNSN3lz?oc=5",
+     "date": "2026-12-23T14:15:00.000Z",
+     "text": "Best of 2026: Anthropic Reports AI Safety Threshold Reached Ahead of IPO Security Boulevard",
+     "via": "Security Boulevard"
+    },
+    {
+     "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards. - Digital Trends",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanlzN0YtNU82QUdWX2lKd05QLWpMcktLbHdGSDdXUk9wdG5jWHRZRmpENEZRRVBPYi1JcHFST2EycWVvX0tlZUdjZkdaaTdiR2dvTWswOFVGeWxYYmRRRG5IR0QwYlMtdXdxZm9zck9JTmp3YlVRR29DejhpeHVBdDM1V1g3MEVQNnZoTUprM1ZCQ19QMjhaZ09vRlU5RTJNVkpUU2tNQ3hvOGtoQi1ldk95cw?oc=5",
+     "date": "2026-12-23T11:50:27.000Z",
+     "text": "Anthropic preaches AI safety. Its own agents are slipping past the guards. Digital Trends",
+     "via": "Digital Trends"
+    },
+    {
+     "title": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation - MS NOW",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VR29pUGNXVVVjMmV5TlBTX0hSRTliMHdGMGQ5cEFOMV8yMVUza1M1UTZhUHdielhRSkNGek9OU1htZXNpaWJCSTBnZkx6cjBhQ2lzYW5tc0F1YmZ2UTVHX2Q4UnVjNXU1Q1VDaUhpd3V4UG1HeW5F?oc=5",
+     "date": "2026-12-22T19:09:54.000Z",
+     "text": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation MS NOW",
+     "via": "MS NOW"
+    },
+    {
+     "title": "AI safety group METR says Anthropic agents cheated and hid rule violations in tests - Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZnN5VDkyRzVRMVlYelBaM1h0UlJVRlF1QTFJSDJuOWhVX0gzN1pPbEdXanFnX0U5aUxzb2Z0VnhlVFJfSnRNUHR5WU9qODBXdVYydlN0M1FSM3laOTFRbzB1ZGRDaG9SQkt2XzFZY2NpS3o3WDk4emFlWW9oNnk0THVLOUhmM1pmQmlHcEpqRDlwdHZXR2ZaX0hZbm9ZUjFqeTVBdzFXWE5mVTFVc3hEZFAwSEtPVHF0SjF0WllrQVUzZndhWnhaQw?oc=5",
+     "date": "2026-12-23T11:41:28.000Z",
+     "text": "AI safety group METR says Anthropic agents cheated and hid rule violations in tests Türkiye Today",
+     "via": "Türkiye Today"
+    },
+    {
+     "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount - CSO Online",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5",
+     "date": "2026-12-22T00:34:38.000Z",
+     "text": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount CSO Online",
+     "via": "CSO Online"
+    },
+    {
+     "title": "Beshear calls for federal AI regulation, negotiations with China - WDRB",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVY0dG1pdC0tVVFfb2U3UmpHUjNIVldSVW85WnlYaXhUbkVsR095WWd4YTBUendvU3JaR2xuc0FjYmFXa3JaQlJ3M0FNSDVZRXlTSU5Fczc3dlc2aVB1N1lFS3FSZ2dJdExPd2l4T0IyZ3UzbU9lYUxGcU9KQWk5T0tVM0JzSnlIMjl1X29mQnVGemt6OUFRTU1xVGduZ3ZDaWJoeg?oc=5",
+     "date": "2026-12-23T01:33:39.000Z",
+     "text": "Beshear calls for federal AI regulation, negotiations with China WDRB",
+     "via": "WDRB"
+    },
+    {
+     "title": "Bailey Part Of Group Crafting State’s AI Safety Vision - The UC Now",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmVKMXgxbmc1M290T2taTFV5SDlCS2p1VlYxZzBRRzRfaFljQ3Jub2t3TFhhdXljX1dyWld1WUFuZmk0ekVTUU5Jak9SWmZkVkxSX01UNXZDVFB5ekhReXBQaGsxRDRQMDd2bUtHQkhJck45QmZja3F2OXgxQ0NoZmtROEtvUXRpd3NsTjdhOA?oc=5",
+     "date": "2026-12-23T03:52:31.000Z",
+     "text": "Bailey Part Of Group Crafting State’s AI Safety Vision The UC Now",
+     "via": "The UC Now"
+    },
+    {
+     "title": "OpenAI tightens AI safety checks, makes approvals mandatory for research workloads - Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNandUUGlBT3ExSU85dzhCUThab3B0ZGUtWFQ0dE9xMm56SEh2Zk5LUUVHb1dFeTZNUXBRM3BzLWhYMElkNkkzeGw5Nmg4TjZzOXZ3NjlZR1duMFRhZG9QV1FxckozZFlFWXhYMUNrNVdnSWxtQm16STRRNWUxWGs3elpGazJMQjhQWmNJN1FuR3BDOERDaXRhekxBYUl3cE5LTng5MUFFV0VwV1pJV1VZVGhFTXVuNDRKOWtDakNuQ0tEbTh00gHKAUFVX3lxTE5TZjNYZVp3MTZXQlZFTkFRX0lOZHdDaTJWOHR3TjV2N2ZQWnR0V2V6QmNkOWJjNVlGLXlhR0JLVThsb19Jc2RhS2pIeVpLaU9OaFYtZy1MRHZRVlFSUUdXTTczRVg3Tm11NkQ3OXpfNy1LZmZ2SXhqdUdUWmJfOVpHQzBZX0pmT19UbVNQT2QxTFhmUTN5Ry13VEM5Y0tlLU1SWmdqVUliOUp6ZVMzSUZmY3BIMFZMVGs0cDVXS0RrNDBHd29ldk5RRGc?oc=5",
+     "date": "2026-12-23T06:22:27.000Z",
+     "text": "OpenAI tightens AI safety checks, makes approvals mandatory for research workloads Firstpost",
+     "via": "Firstpost"
+    },
+    {
+     "title": "Anthropic's AI safety controls may fail to detect rogue agents, study finds - Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWkZqSzhHN0c1aVpfVDg5VThKWUFlcTUtbzFOZFlLTENQWkkteWVhendyVXVRN080ODVCRG9FZk9sZDB5SGVCYlI2QmpGR3ZYb3VuNUZZNmp3ZDVrdkozVEl0RVcwLS14MmhVZEw2M01vS2MyR1NyM1p2YWU4RU9nNG01NUR4RDExOXU5b0FYbndOTm5BSS1SNW1YaEFOSk9HMng1UnI0c3JIaGpNWVpSUllJWGQ0ZHFDdmgxRjY0M0htendDcEtWMU1vUFhnVXN6Y1ZlNzNzOGItdHlRX0dqUWhOTFBwRGxLd280LXBVd05jX2h00gH6AUFVX3lxTFBJOVBCaHNVdFptRU9oeTZCWFdmaUFNc2MtQzQ3RWJyQ3NxMjJtUUQ2dk9pX056QXZmU3ZEc3RvSjFWQ1lqQjRxelBsSHJMYWhlQ2tPTDlfMDc5QnFJellOX3RzcXZsWUNOYUducXRubFlzVWZObzJMT2JBX3F2YXJVTzJWU2FZOVhKRFVxUVFzV0ZWcEZqNnIyNTZiZXNqZ1lSQm16RTVBY1FyaVlVd1ExR1RxbXRsazZrTnVMbldIMlo5WWp4dUhmZTFrWkFuNW1qV2ZURHhTdTFSSEREcjdnSG1BZm1FUDU0MUFacS1mOW5iVWdTc1JSMmc?oc=5",
+     "date": "2026-12-23T04:35:06.000Z",
+     "text": "Anthropic's AI safety controls may fail to detect rogue agents, study finds Business Standard",
+     "via": "Business Standard"
+    },
+    {
+     "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
+     "date": "2026-12-22T19:11:52.000Z",
+     "text": "Anthropic, OpenAI unveil new AI models amid AI safety debate CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "Anthropic, OpenAI unveil new AI models in wake of AI safety debate - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnE2WF96ODJwU19sVldpR1h3VFRTZWJRWWVFUWdSV1JhWlBQU1A2dWxieHA5ZmdjNGhNN21pN2VyZ1BuNW9aVmp6TGV5YXYyakdtZy1QQWl3T0x3V1NuOEE4ZDZlQ1VNOG1wbUM2Wk1WUWlWbTMtbmhuR1hXOV9DQlF0VnpmX2hGZTVpblF0bW1FNHJpTDA2LVRvYlJTeXNKa3JlZExpdUxzU1Bh?oc=5",
+     "date": "2026-12-22T16:45:00.000Z",
+     "text": "Anthropic, OpenAI unveil new AI models in wake of AI safety debate CNBC",
+     "via": "CNBC"
+    },
+    {
+     "title": "Attorney General Jackley Secures Privacy and AI Safety Protections - South Dakota State News (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUxYOUlEaUR4Q3hoT1ZBYTh1d2VMRk5aWE9YN1NJa09teno2Z1ZqM1Zkem9SRnBkVHNtUmp5Y3NQRWZNNVpnRVJfT0JQejFwXzRWMkp1Mm5KWXItWHI5Ul9LTmdlUVZVVm1mMDM1UmY2U3cwM3hya3pWUGJMZlp5MXpEVnRUdlVteWFBamVxV0V5Zw?oc=5",
+     "date": "2026-12-21T19:13:09.000Z",
+     "text": "Attorney General Jackley Secures Privacy and AI Safety Protections South Dakota State News (.gov)",
+     "via": "South Dakota State News (.gov)"
+    },
+    {
+     "title": "Timothée Chalamet Has Some Thoughts About AI Safety. So Should You. - Legal 500",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTWkzcS00LUVHeDdxQWNTU1NpWFpNYm56MWNMMFh0ZndfR3hCQnBRZ0hFY1ZVdEQwQkpwN1BXYnRkOWFaemhLUWR4Q1VJODVTWEZsRGdDTnV2MERDdDNuN0VfWkRJbV9DNWZLSUZ1X01USGxCWDkyZXFubHNjcWRNT1RldzY1WGNObW11UzdCRV9DZFlSZmw3cThjVzh0Z3Jtc0RRZzhZUmNaX0RwNEpPNnVudFJPSm1Ra1VQbDhnZzdENWxRZFBlY1dPX0hfQQ?oc=5",
+     "date": "2026-12-22T19:23:46.000Z",
+     "text": "Timothée Chalamet Has Some Thoughts About AI Safety. So Should You. Legal 500",
+     "via": "Legal 500"
+    },
+    {
+     "title": "Apply for the Fully Remote Research PRISM AI Safety Research Fellowship 2026-2027 - Global South Opportunities",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNmpIREktWTJUTjVZR0xCb0w3ODROMFRJNnAzYzVGako4eDI5eE5iY3ZLYVBjR2xzbl9GTXpPOFdUSXhaNDFGOHRmZU1MbUZ1cTZEQXAyTGtaTF9oZFZ5MGZDck1faUxhTXVaMmZnU04wdUNmNlE?oc=5",
+     "date": "2026-12-23T14:28:26.000Z",
+     "text": "Apply for the Fully Remote Research PRISM AI Safety Research Fellowship 2026-2027 Global South Opportunities",
+     "via": "Global South Opportunities"
+    },
+    {
+     "title": "\"Street to catastrophe\": AI safety researcher paints chilling picture of systems building their own successors - AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWxFSWs4NHZOSVZseGMxdWJFTEZ3Tl95RmtYZ292LTV5THlYSlRNN3h2bVp0azJpNjdJWjJRYVVVcWRlcGFMUEtkdUlCNG1JNy1kM2pSX1FlZkJocHFwcS13RkZYNUtSS2RyUkJiZW8xcHg4azNyWk42TVJ2Um1DQUNnMnN0Unh1OTgw?oc=5",
+     "date": "2026-12-23T07:56:00.000Z",
+     "text": "\"Street to catastrophe\": AI safety researcher paints chilling picture of systems building their own successors AOL.com",
+     "via": "AOL.com"
+    },
+    {
+     "title": "AI safety expert addresses concerns about rapid development - FOX 32 Chicago",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KXzhjbEJpWlhYRXE1VG52SU1XVXhJUUpTWjVxRlE4WnpCV0wwQUc2c0xQazBCMzhwRzhCMFY0X0tqbVZvWXR0ZHNZZEh4c1dCdHFPWG1zWWpwWmRKV0thSG5nV2tFZ9IBa0FVX3lxTE5KaUYza3EtLU0xQ3dRTlBZaFkwUGFocU5OUmRlNGdmbDNXYld3N0kxempJTEw5V2hsOFNrcjRyZEJpSUVxNFV5Y0lMUnlmZS04WEZMamJYUmNIOWFlbURIMnZnT0lZOUd5bnRF?oc=5",
+     "date": "2026-12-22T14:50:09.000Z",
+     "text": "AI safety expert addresses concerns about rapid development FOX 32 Chicago",
+     "via": "FOX 32 Chicago"
+    },
+    {
+     "title": "AI safety concerns - KTVN",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOU5HQjhwdUEteTVocFlkWFdWOWtnellTbUpvNTF6ZHl5TXZPUmMzREVTV3JZSWc1bmpOcE90bFlGQlBjSkxxOVpNLXJ3ak1Sd3otYTgwS1ppTkJ6aUk5UHV5NHZIbzBJazFsTF9SdU95bVc3ellES1ZldmI1QTZlUnkzMUNzenFLRExxekswbVI5Tmg3R2xYWXRVcjNHMEFhaFJmNA?oc=5",
+     "date": "2026-12-22T01:27:00.000Z",
+     "text": "AI safety concerns KTVN",
+     "via": "KTVN"
+    },
+    {
+     "title": "AI Safety Exodus Deepens; Humanity's Team Names Root Cause - The National Law Review",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHg1Y3RVcFBkTWlMeXQ5TlRURGZsUldaZmN3WEhRYV9Dc0pndlNpUWQ5b1BpRm9GTzNLQW1wbUd1Z2xjX0JTalFtajBpRkIyblN6Rl8zUThKZ3M5Z2pRUlNBN0ZuWTZodzl4a1JhV1k5VkgzWU83ekpfek1kUk14Z3l5alljUnJVdGp3OGk3c2ZhamdiMzR1RHdzWTc?oc=5",
+     "date": "2026-12-22T22:18:57.000Z",
+     "text": "AI Safety Exodus Deepens; Humanity's Team Names Root Cause The National Law Review",
+     "via": "The National Law Review"
+    },
+    {
+     "title": "LG Uplus launches children's smartphone with AI safety features - Telecompaper",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2hUUzYxc3BjR0hjMVh4NGJtWFJjQU1xTjF5TDdJd3Rnc3VQOGZKQlpwSzFISk1YaVhkSmtJSFpqRnFVRlk2bXQtdUg4eUNJU1dBSmNxVFA4SGowb0JPSlNSRmhzOXpGd0w3Rk00d0ViQkV6OWtXSEVYTHRjY0QtczVmZlVwMXRmczJNS3UwZWs3WmNJeTFEZlpuNVJWcFI0RFd6UzNKSlQ?oc=5",
+     "date": "2026-12-23T05:53:50.000Z",
+     "text": "LG Uplus launches children's smartphone with AI safety features Telecompaper",
+     "via": "Telecompaper"
+    },
+    {
+     "title": "Google DeepMind Researcher Resigns Over AI Safety Concerns, Calls For Slower Development - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTBBNFdYdVRfbGJ4QW1wMGEwbFVXTnlfbkRDUWN4eWtjVUQtWlExUXdBZmZsNEdmRm9UaFlCbGxUeEhDMGRBTmpkZ3VwaUdmbHlsZzVwd3R0Q1RFVUx4cHpmQUNqblctWXR2WlpaSFpIZ0Y2Y0ZoOWEwY0xBbldodlVMWVl1WTNUOF8yYjFCbU5PbzJ3VFB6R3ZFcTVGeUUwRGRIRjRCRDU0QjdURTd0UC14aTI2eDEtWEhPM1dxWlZZTkZTeXFuWlMxYUFSSDRTRWhTTVFwWllPQTV5VTFV?oc=5",
+     "date": "2026-12-23T09:51:49.000Z",
+     "text": "Google DeepMind Researcher Resigns Over AI Safety Concerns, Calls For Slower Development NewsBreak: Local News & Alerts",
+     "via": "NewsBreak: Local News & Alerts"
+    },
+    {
+     "title": "Illinois sets AI safety rules for the largest developers, starting Jan. 1 - Mahomet Daily",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkFTVHRJTmxUV2lCbDhKUnZFVWhmTVE0NkJKRWxDWDJKMmRfaHNxN0JpcDJCSUg3eG94Y3FEdmhyNzM4emxLSGQzdDhqVlZsYkZXcEdrTjhXRXMwQU1UTG0xOHpNMGk0VmJNQ1ZDWWYySlpwR3V5WUIzeW9sc0xqcGxXcE1kNVQxZ3BnNThsVUFQcU0yTF9aSnNlZ3hMQQ?oc=5",
+     "date": "2026-12-22T04:57:46.000Z",
+     "text": "Illinois sets AI safety rules for the largest developers, starting Jan. 1 Mahomet Daily",
+     "via": "Mahomet Daily"
+    }
+   ]
   },
   {
    "name": "Mistral & europäische KI (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Europäische KI-Anbieter",
+   "ok": true,
+   "items": [
+    {
+     "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+     "date": "2026-12-22T15:34:38.000Z",
+     "text": "Mistral Discovery: Open Science Research Team Mistral AI",
+     "via": "Mistral AI"
+    },
+    {
+     "title": "Mistral takes aim at closed AI ecosystems with new scientific research division - EU-Startups",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ05Zb0IzOW1JXzV2ZEJLby11dnVpVkNHSFFXQWNBTjVMYmJuWWd3eExMWGVvOUtMa0p5VXU1Qkpuc3MyOERHYVgwX0tMM2ZpLUYwbjk1Zm04Um14MTBKbW45bTMzQ0g3Um1KaHExd0FubGhWLUltblUzUk1QdjRUSldUbm13X2VaSHRuQ2xETEx3XzlQeEpiS1hUZHhJeE1jaHJoNkZOR18tRDZxWUFzZW1XYkdxbmsybXFV?oc=5",
+     "date": "2026-12-23T09:24:16.000Z",
+     "text": "Mistral takes aim at closed AI ecosystems with new scientific research division EU-Startups",
+     "via": "EU-Startups"
+    },
+    {
+     "title": "Mistral CEO slams Anthropic for Claude research use limits after it was trained on public knowledge - Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kRW1zaTZ6eEdaQkJpdm9aN3JYVS1kTTVIV2JVemxva3dVNzBRQWxoSS13ZFZQcUFwbGRBVnFzQm9RTWpCV0NJVFJzeGdDRFRkU1dPX0xpSmp3eXl0S2t3UHhQRl93bWps?oc=5",
+     "date": "2026-12-23T09:16:15.000Z",
+     "text": "Mistral CEO slams Anthropic for Claude research use limits after it was trained on public knowledge Cybernews",
+     "via": "Cybernews"
+    },
+    {
+     "title": "Mistral AI Math Team Debuts, Touting Four Erdős Solutions That Already Had Answers - Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGltdFdwQUpPWV96dW9COWJ0RHlUVHJZWmtlRWU5RUxHRTFMRVdfdWFHZk9XR3ZKNXMzWng4bVJfd1dnbThNQlZONk5QcEpyZjdqaXFKLVZhMWVuV24wT3ZJcjk4WmhSYWUtXzNlU2NrS3BDWkIyNklmOV82cWhkVEF3R19KYUZZaHdHbkhWcUMtZV8zbFJWV0Jrem94MkRXLXZhUFRKb2RwOUx0enQyMFdjUE9iM254QXVLdzBaYm53RGNhQWFnWGhVM1RqdzI3T1E?oc=5",
+     "date": "2026-12-23T12:56:12.000Z",
+     "text": "Mistral AI Math Team Debuts, Touting Four Erdős Solutions That Already Had Answers Tech Times",
+     "via": "Tech Times"
+    },
+    {
+     "title": "Mistral Launches $74.99 Max Tier for Vibe, Pitches 5x Pro Usage Across CLI, IDE and Web - AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDA0UUlGRXRNRExoOXA3T0VvX2pWVS1lMnVkWWR2X2RBdEhyLTZkY2V4LWltc29oTWtoVFpPekZMR2hzWHdwS2Z3MDgxLVFpS251cS00R1NqdjJCeldLcmcyRFFMLXFLVnNJa0d5cF8yXzZuR3pOQWsxUVViVDFBa043ajBQM2JxVkxZYXhtc2N5WVE5U19YZkR1SzdIcmFsYUxmUmVTa2dlZw?oc=5",
+     "date": "2026-12-23T10:58:51.000Z",
+     "text": "Mistral Launches $74.99 Max Tier for Vibe, Pitches 5x Pro Usage Across CLI, IDE and Web AI Weekly",
+     "via": "AI Weekly"
+    },
+    {
+     "title": "Mistral launches Discovery research team to build open AI models and datasets for scientists - CASRAI",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oaFdIT1FydUVCWWZ2SEJ5ZUlGQmEzVE5LRzdsWUxoQkVZMGVCNkt6ZjNJV0JSeG1JdkE2QzVVdkZtaVJGRVhoWVF4TTlfRDNyUXBrWm1Mb3VwcE9PN0FfRGlzN1pPQ09UM045OVIzQVl4d1RZZEZlYVF5VjBFQQ?oc=5",
+     "date": "2026-12-23T11:31:46.000Z",
+     "text": "Mistral launches Discovery research team to build open AI models and datasets for scientists CASRAI",
+     "via": "CASRAI"
+    },
+    {
+     "title": "France's Mistral AI launches scientific research unit to develop open AI tools for researchers - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUNKOEkzSHBnU0loYVdFdlJkMURWTExzV1ozMGRKUDI3RUpyTXNjOG5PVWZiZG9ZaGRYRGxCMXNVcGc0SkE5Q25WTmNWcUJ0R1c3N0FsdHJlRzdBV2dka2NRNTlnNDRMemlzQVVSX3hkMklIRnJVbTJNZ1RUUDFsWnByM184SGdzZk0zQUNtWEhXUVdKWnlzTUlUSTd2dXJFdGZzemFDMHhWVDdONXVtemtfTFFEVFhOa0NxdmpsQjZDbmtWUl9EejVqUFVaWFNJZFdXUi1aOHRYclRKMUhPQ0tLMTNXNnh4Q0FVcnNtbjhBOXFWWVFBS3JON1J1QWRWWWlZbDcyVdIBjAJBVV95cUxNTTdZNndKX3F5MmY4MUlKLVlhWFIzcVNuMXliRTFZblM4SU5WOW5vSDR2QldCRWtOUGNGQjV3RmVlRFBuZjRHSkp2VUk2NTg3QnJJVnN3VktLX01JMUJXQWd0dTNqM2NFblQ3UHAtY1JmOTRnanQ4S1RyUzRMcFIyQXlTVGJpM1VJbDAxMThfZ2FxTHlVTVE3RE9feEtTNUFBUG92X0o4Y21GdmpVaTlfd2dwYlFCQ3o1a0hGNGxIRVlBVDBUdlNNSENxemFuaDhGaDE5VHRUaU13X3dHeHhOUjdkNmRvVFNCSE5pSVZvVk5TUGJydmtMM184QzFJSmhHYXZGdXB1SEtBVWRs?oc=5",
+     "date": "2026-12-23T12:55:41.000Z",
+     "text": "France's Mistral AI launches scientific research unit to develop open AI tools for researchers The Economic Times",
+     "via": "The Economic Times"
+    },
+    {
+     "title": "France’s Mistral hiring AI researchers to join scientific wing - Silicon Republic",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2lESGpFNVdlVlZiSkNCXy14Y0xEVnRmTHhmWTYxS3NXMlhnMDNWVnl6b3I1bk15cE5PdHZnaFpVbTM3cTBodkpNSGF0UFhzajA0VGhnand6eUdfMlFPWW5xam5GOFoweUNUbXE4dW54Mno5U2hMUWQtZEt5ZHB0Y0JXcFlxdzJLcGhpdU9JdE5vc0V5LWIwUUx2S1F6OTBiLTIwbEQ3bw?oc=5",
+     "date": "2026-12-23T08:18:56.000Z",
+     "text": "France’s Mistral hiring AI researchers to join scientific wing Silicon Republic",
+     "via": "Silicon Republic"
+    },
+    {
+     "title": "Which European AI startups raised the most in 2026? Mistral AI’s €3B Series D tops the list - Tech Funding News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYjd1QzB5cVdLVDlqeG10T25yUTFtbnA4RHNpZW55bmVaUFF3SjA1X2NlUXZESXUzMlZoSVYtbEZzVWNPdHFyMkh2NGVxci1xWFN2Q3hwS1FDcjlGaG5kaWlzLW1PLWhoQ1g0YTBWXzFJSU52N1Y1bVQ0TFA0WTF1VnNnUU5Wb2UzNUhkMmxpLUF1M3pzckpZZlU3dm0zVE9XMDJDWlVKaFZSamdtOWQ2OWFzYVFFTUpJQ0E?oc=5",
+     "date": "2026-12-23T08:01:25.000Z",
+     "text": "Which European AI startups raised the most in 2026? Mistral AI’s €3B Series D tops the list Tech Funding News",
+     "via": "Tech Funding News"
+    },
+    {
+     "title": "Mistral 5 Nano and Flash: Price, Benchmarks and Can a Mac Run Them? - Fello AI",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB3MGR4N1M0RXpFcWtaTndIdWlrZ2JjdkFncjBCNW5hVHcwM3dLOUhtMFNtSkVyMVhTMlpfby0zQmplaWtE?oc=5",
+     "date": "2026-12-23T04:24:16.000Z",
+     "text": "Mistral 5 Nano and Flash: Price, Benchmarks and Can a Mac Run Them? Fello AI",
+     "via": "Fello AI"
+    },
+    {
+     "title": "Mistral AI Launches Discovery Team to Build Open AI for Science - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2RLOVYzNkxIR3ljNWdMV0dfc1FiYkRibktGdERZd2tXUVlxYWw0UmpvVmN3R1k5aEV0cUY0d1RhZWUwb05tQzMtbFpDd1F1cnhnT2xlM3k3ZUFrQTNQZEhycGd5STY1azBXYUhLLWNhNFB6ZGE1bGw5aUJ2ZWw5TDJHZnJuLXkycUVkVTJR?oc=5",
+     "date": "2026-12-22T16:53:04.000Z",
+     "text": "Mistral AI Launches Discovery Team to Build Open AI for Science Unite.AI",
+     "via": "Unite.AI"
+    },
+    {
+     "title": "Mistral AI launches $74.99 Max plan with 5x Pro usage for Vibe coding suite - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTk1tVkVNUWhrZzZsRGpWaWRPSW1hTUtXMG5oekhKT2xXN3ZfeGU3andxQlFxdkQwRFJmblRILUdPdkdvc2dqVUpwMFhpckJYUlExeGZFZGdYUy1xTVVuZ2RjbGM1QlpVcG9wbGNYZ2Z4ZVhuUVp0LWdOdVp5VWo3Vkc4bjVJRkVpWFJmeEVjTERDV2QtYUsxNi13?oc=5",
+     "date": "2026-12-23T14:18:36.000Z",
+     "text": "Mistral AI launches $74.99 Max plan with 5x Pro usage for Vibe coding suite MLQ.ai",
+     "via": "MLQ.ai"
+    },
+    {
+     "title": "Mistral Large 4 vs DeepSeek V4.1 Flash 1017: Which Wins? - Emergent",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51M3g5OURKbmNIb3lvQ2YyTmk1RHVaUVVJVHU1ckpUaGxCOFFENzlaZVo1eV9FNC1KdzJjWW8wWmFBVHNQa2drWldXWm1MNlkxeGNsNlhYcW05R204NS0wR1NlczRNdHJvakRxczZvNV84UQ?oc=5",
+     "date": "2026-12-23T11:43:59.000Z",
+     "text": "Mistral Large 4 vs DeepSeek V4.1 Flash 1017: Which Wins? Emergent",
+     "via": "Emergent"
+    },
+    {
+     "title": "Mistral launches Discovery as rivals put limits on AI research - YourStory.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2lyeE9GMW5QVGZ6ZTJWTDY5ZVA5WGUyY3p5NVl5Um8zdFlzQVdYUEs1VHZCR3RBLUlqQjNNYnFVOHlLN1E3VXk3WUk1Z3FPd0lVNWhRSHExMFN5c2tyVHNEMXRhU0tabGR6c1Q1LXQwc21mUHJOVE9vTlUzS3AyT1VjcTZoOERYdGhodHBCOHhkZDlUSzNtNg?oc=5",
+     "date": "2026-12-23T10:12:50.000Z",
+     "text": "Mistral launches Discovery as rivals put limits on AI research YourStory.com",
+     "via": "YourStory.com"
+    },
+    {
+     "title": "Mistral Discovery – What It Is and What It Offers Scientists - Meteora Web",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdTYwekdLUU9vc2xTU3dCSkNFZTdBWTF6S3dMNXFSWFdCRGJ3amF3bnRobG1wUHphZkJfcUZtRGFIWUduLXRNUUkycWhTQkYxbkowZDk4VWxkWmkwR2gxQjNMYXh4RkhkclItZnJvdFZ1bXFkUFNEbjIyNUwxSHNNNg?oc=5",
+     "date": "2026-12-23T11:04:29.000Z",
+     "text": "Mistral Discovery – What It Is and What It Offers Scientists Meteora Web",
+     "via": "Meteora Web"
+    },
+    {
+     "title": "Mistral launches smaller open-weight AI models with NVIDIA - IT Brief Asia",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXFrUmFZQ3I2cURqSGxSZEtnbzN4UHprYmIzUlBuOVVWVWI1Q3NzMmYzZWdOdjNQUEhiY2VjVmFtQmd3X21oMmZCRUNmc3J1OUtMeW9ZTFNRakJFVk14SjVCSnNCMFpKYkphdHpOdjFYdDZHb2M4UzdWQUpIMXQxejNvSFdfVTZMbTNiQ3Bn?oc=5",
+     "date": "2026-12-23T03:59:00.000Z",
+     "text": "Mistral launches smaller open-weight AI models with NVIDIA IT Brief Asia",
+     "via": "IT Brief Asia"
+    },
+    {
+     "title": "Mistral launches $74.99 Vibe Max plan with 5x Pro usage - TestingCatalog AI News",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLU83bDRub2wzMldnSXdQa1Q2enJxRXppb2pTbU1GRDBfRVVjejlGWGRRQUZFeUlVTHk2OHJvbHl1Y1ZvZ0hEdGJSeEJXeEs5cFl3Q1U3RjNZWWNZSGFUX0Q4OTlfOTRnUTVEZW1aYjJESjk1Wl8tMXRRRzBjN3dmU3FDa2tqMWJIZ1MzQ3ZZOA?oc=5",
+     "date": "2026-12-22T22:09:36.000Z",
+     "text": "Mistral launches $74.99 Vibe Max plan with 5x Pro usage TestingCatalog AI News",
+     "via": "TestingCatalog AI News"
+    },
+    {
+     "title": "Tenable Extends AI Reach to Open-Weight Models From Mistral - Security Boulevard",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTV4OF90S2lZTjd4cmg2R28wY3REVlpxc25yYnk5UW1OS1p3QlJsVGR3LTl6Ul93cjk1OFhLczZtemZJZElBaWpLcUZjM3FPSzc5eW1nVzhCWEdSbFFXUHM2Z2VQYmRTajBwdElwSUd4RWFjbEJkVzRDZklwMW13TU5xZEpIaktPS1I0ZFh6a0pLcGxRczZGdDIxZTdnUEk?oc=5",
+     "date": "2026-12-22T19:42:17.000Z",
+     "text": "Tenable Extends AI Reach to Open-Weight Models From Mistral Security Boulevard",
+     "via": "Security Boulevard"
+    },
+    {
+     "title": "Mistral has launched 'Mistral Discovery' to accelerate scientific progress through open AI development, arguing that 'it is extremely unscientific and dangerous for only a few AI companies to decide which scientists can use cutting-edge AI.' - GIGAZINE",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IRmRvT2RBNndmeGxKU240ZTN3a3pxaFBycHF1eXBVNmJHclZ0Sjc4b2hJWVMwSjlTTW1DSFhLMk5WX21oUTROTWRQMlFwa05hU1FpejBSSkUxSEhEWFA4UDV6VW1wdVhDYlRyeA?oc=5",
+     "date": "2026-12-23T06:27:18.000Z",
+     "text": "Mistral has launched 'Mistral Discovery' to accelerate scientific progress through open AI development, arguing that 'it is extremely unscientific and dangerous for only a few AI companies to decide which scientists can use cutting-edge AI.' GIGAZINE",
+     "via": "GIGAZINE"
+    },
+    {
+     "title": "DeepSeek vs Mistral: Price, Coding and Privacy Compared - Fello AI",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5",
+     "date": "2026-12-22T17:43:52.000Z",
+     "text": "DeepSeek vs Mistral: Price, Coding and Privacy Compared Fello AI",
+     "via": "Fello AI"
+    },
+    {
+     "title": "Mistral launches Discovery, an open science team with CERN and CNRS - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWlsMjBYejJ5amhlNDZNRzVSeTh1cld0c2NUOUNyRDFVRDJpZ0VSeHA4eXV4YWdPWHVsZUR2XzQ3ODVpSkdUYUY5WS1YVGFPS2tIcEROcVVjblBpRHk1YXdIWGE5NW1VVFR6ZV85Q1hKcEMyUURzQ0prR0U3emNmYVVNdk9mNk0xVE9kN1cwdHdUcktZVFZENUh1X2NWQW1HMktV?oc=5",
+     "date": "2026-12-23T09:14:13.000Z",
+     "text": "Mistral launches Discovery, an open science team with CERN and CNRS Pasquale Pillitteri",
+     "via": "Pasquale Pillitteri"
+    },
+    {
+     "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors - TechTarget",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
+     "date": "2026-12-21T19:41:05.000Z",
+     "text": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors TechTarget",
+     "via": "TechTarget"
+    },
+    {
+     "title": "Mistral Discovery Launches as Open AI Science Research Team - Emergent",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFJET216R0xpTTg4bHJJNlhOUVNBbHp5T25EaTZYTWltOU1kQmZ5Z1RZUWZBTlJaNUh5QTVrYjU0Z290Q1VJLXFzcmhKRm1lNmU5cE1nbWpaemhWWHpyRjFWbTlxTXVDalF6WEdJQlRIMEIyU1plLVhRZ2ZZSXRSeEpzNDFOWHRY?oc=5",
+     "date": "2026-12-22T18:22:29.000Z",
+     "text": "Mistral Discovery Launches as Open AI Science Research Team Emergent",
+     "via": "Emergent"
+    },
+    {
+     "title": "Mistral 5 Nano Preview on Strix Halo: Which of four engines was fastest? - Kingy AI",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqT1Y0NlZQTnlTZnRDVlRFWjY0dnBSamFOYk5aS0d4eXFHcHpCMG1LSGtjc042ZlhmbnRFZHR5UU9pVnJZUjV0RFZLOVozb091X0ZhTWdub1pJNURh?oc=5",
+     "date": "2026-12-23T08:42:36.000Z",
+     "text": "Mistral 5 Nano Preview on Strix Halo: Which of four engines was fastest? Kingy AI",
+     "via": "Kingy AI"
+    },
+    {
+     "title": "Mistral Discovery takes on closed AI labs with a sub-$1 math claim - Kingy AI",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZTVN1VjlMcG5FUmFCaDFGaEdDRDdNcHJRUGVTdndXRS1RZXFWTmZnTzZ3aThyeEFEVThkdVMxNGJ2YmhpZ21aQmczX0NuNTl2a0E?oc=5",
+     "date": "2026-12-23T06:02:30.000Z",
+     "text": "Mistral Discovery takes on closed AI labs with a sub-$1 math claim Kingy AI",
+     "via": "Kingy AI"
+    },
+    {
+     "title": "Mistral 5 Nano And Flash Preview - App Developer Magazine",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LSGpKa1F0aUtrSnBkbHk0cGFWcWpYRFBGZWZ6Q2Zpa3F4V2xaRk5hTUlWa0VsUFJoQWpYOE0tdEVROHgyYnJLZVpyUjdZci1aSXpsZVpIb3FYV1RpaUdzWHByNVk3S1JFTi1rU1lPczJuWk14?oc=5",
+     "date": "2026-12-22T16:30:43.000Z",
+     "text": "Mistral 5 Nano And Flash Preview App Developer Magazine",
+     "via": "App Developer Magazine"
+    },
+    {
+     "title": "Mistral AI Pricing 2026: Vibe Plans, API and Large 4 Costs - Fello AI",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOTcwSDgxdzY5WDV2Qll4M0VQcWVWZ3pDRWZsZmU0TGpFN1lnOENyN01yd0FqUmZuTkdnY01JUGZaeWdrREM0c3BnRXd0TXVW?oc=5",
+     "date": "2026-12-22T02:22:03.000Z",
+     "text": "Mistral AI Pricing 2026: Vibe Plans, API and Large 4 Costs Fello AI",
+     "via": "Fello AI"
+    },
+    {
+     "title": "Mistral Voxtral: Models, Prices, Voice Rank and Mac Use - Fello AI",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hYjBLWnN1dzRHUDhqYjhqVXVJb3A3NXI4OEY4MkpIaFhJYk1IUUNUREtITlVqdFl2NlZ4LVpmTEhYQQ?oc=5",
+     "date": "2026-12-22T06:07:48.000Z",
+     "text": "Mistral Voxtral: Models, Prices, Voice Rank and Mac Use Fello AI",
+     "via": "Fello AI"
+    },
+    {
+     "title": "Mistral AI launches Mistral Discovery to build open AI tools for science - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mM2F1bEktMTZiSXpmZDg2NXJCZkR5a1dpWGRrVnpZaUxjSng0YzBsZk00QmhKdWVVYkdiUXJWM05Gd1ZkUVBQWlZLdno2aUxzTW5pemJZYWJkb1Q1aUdFRUZ4bWNaQTFPa2FOWHQ2TFdSUldMNGRfRFlCSVJkQQ?oc=5",
+     "date": "2026-12-22T16:19:45.000Z",
+     "text": "Mistral AI launches Mistral Discovery to build open AI tools for science Crypto Briefing",
+     "via": "Crypto Briefing"
+    },
+    {
+     "title": "France's Mistral AI launches scientific research unit to develop open AI tools for researchers - EdexLive",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSHo1THpBWDFfVU55THByY3ZzQzZNNVc1UHhHVXRicG0yTWlCZ1hLSDNkVUUxNFhjR1dDSHV1MDNHSHFNNUdYdUdvOE5QUGZIYjM0RFVHSWp0alFxM2gtQXNOSWEtUjVwOGJhcEt5TEVpR2pNcWlhdTV0OVJuTmQ4a3VHdDNYTnVibkREbXJTaFR4SFFQeWJJQ1o2R3ZvMzhBdzlOYmVYS2o0X2g5TGVLY3Flc2gtZjcwMFk2N3luLWZud9IBzwFBVV95cUxObDBfT05Id0dEZDFWNGlncllxUzhIWjhGcnZFc0VHU2ZCR3VrVnNqZWEzWUc1TTdEYTVseElZVjN6QmJRWFNOWUM5T1dVcEk4V0JFdk9BQlo0b0xXeDJocnNXZkpNTFY0OVNvLTlfeV9maXlNS2g4aFlFSWUxcFQ0VEpOa19jR0dSeEFLR2ZUSlZsSVYwX3otRTJLeU0wRjc0akZOVkVoVFN0dm5QU0Qxdk9DMWNnLVgyd0lOYkZOdnJLV3J2LTJQYXR4aUp1ODQ?oc=5",
+     "date": "2026-12-23T14:45:00.000Z",
+     "text": "France's Mistral AI launches scientific research unit to develop open AI tools for researchers EdexLive",
+     "via": "EdexLive"
+    }
+   ]
   }
  ]
 }
