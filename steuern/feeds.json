@@ -1,222 +1,59 @@
 {
- "fetched": "2026-12-23T07:44:51.078Z",
+ "fetched": "2026-12-23T09:48:05.210Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
    "name": "Google News: Grundsteuer",
-   "focus": "Länder- und bundesweite Meldungen, keine Einzelfall-Ratgeber",
-   "ok": true,
-   "items": [
-    {
-     "title": "Landwirt zahlt doppelt so hohe Grundsteuer - für leere Ställe: Gemeinde kassiert ab - agrarheute.com",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNXgyU0NBZmRFSHJQME1nNDljeWhhVGt6LXZWNUxkZl9iVTRhdXUyNlhiRUVFYUdYTkwxb1lQeXljb2Fyb3pQcXZMRTM4SmoxMHY0TjhKNnVBd0puN2dBNWVKQlBUaHlTd3owY2JuVC1CXzdmVDZjUVRNMUpZNk4wN0FpVDdWZXpsYkNialgyUm9oclBkcmRyd2czU2hYaVBTSFQ5TXNqRnhtcGJLT3V2MHVxUF84QS1jZGhGekpDSGowSTItWXhYUHRyd2J5QQ?oc=5",
-     "date": "2026-12-23T03:00:00.000Z",
-     "text": "Landwirt zahlt doppelt so hohe Grundsteuer - für leere Ställe: Gemeinde kassiert ab agrarheute.com",
-     "via": "agrarheute.com"
-    },
-    {
-     "title": "Steuererhöhung in Eschweiler nicht vom Tisch - Aachener Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGpJS1RDQVR2UnFDV3poN0NFTjdPT1VqUzhZT0lSc2RlSVJhNEp4QloyUlRYVDZLYzRJWDhuMXJOOFRzOHJkMU1fVkM4YjAxaXpXeko4ZzlfM0RFdGctNVhrVjBub3Z0bVE0YmZ2cGN0R25PcEYtVkxCYnRObjdmNDZFUGI2Y2pKR1dMZW1RZXZKTXFkWnM3Qzg1Q3NnLXJUVC1ZNHdXMk40ZDgtYXJVZ0pnU3NvT3plLTdVMXM1a19fX0k?oc=5",
-     "date": "2026-12-23T05:06:58.000Z",
-     "text": "Steuererhöhung in Eschweiler nicht vom Tisch Aachener Zeitung",
-     "via": "Aachener Zeitung"
-    },
-    {
-     "title": "Grundsteuer B in Gießen steigt um 70 Prozent: 26.000 Eigentümer zahlen mehr - Gießener Allgemeine",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPczJwUTN0blRqTDFKSjFZaURKbEdhSmVBdWdpOGdzenFFZmJjWTNtdnZibGQzZ1F2ZVdaVlRQMnJSS2hzd0NhbkVjQm5NX1E3NkVGdkdxYXdwcklIc2luNERfQkJPalhHQmtYY3o2bDVXTXp6dnE1S0xPMDhqS2kwSi0zaEhjZ05MZlZZdy1YT1JHZjdreG9qcEVmaUFVTmpwdzRXaEFpRmZTQ1piUkpnbnlrSmdfaVFGNm1PalpDMk5RaTljdEV2WkJWcHg?oc=5",
-     "date": "2026-12-22T12:30:00.000Z",
-     "text": "Grundsteuer B in Gießen steigt um 70 Prozent: 26.000 Eigentümer zahlen mehr Gießener Allgemeine",
-     "via": "Gießener Allgemeine"
-    },
-    {
-     "title": "Ruppichteroth fehlen Millionen: Grundsteuer wird weiter steigen - General-Anzeiger Bonn",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVdZeWdzSDlLWFhZdG5aNGlTR3lOTzMtbGM2SUpLdkVFUWw4N0RxcXpWNW5jUWRBMmUzbkZjRWU5OHF3elUxT2E5czZ5aTVFVU5jcHpXVXdnZ1QtbUNzYVdlTjdUZFZSMFZXZkhrVTItZC03M21UZzZlREUxbzNxeVZJa2Y3dWFwemFScUxHdzM1VGZZV0hSYmJrcmR2OVZ6TU9hOS14Nkl0YWUtMEdFMV9PVlJMdnhtYlZj?oc=5",
-     "date": "2026-12-22T13:30:00.000Z",
-     "text": "Ruppichteroth fehlen Millionen: Grundsteuer wird weiter steigen General-Anzeiger Bonn",
-     "via": "General-Anzeiger Bonn"
-    },
-    {
-     "title": "Grundsteuer B in Sundern: Rat kippt differenzierte Hebesätze - Westfalenpost",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ0VZZTNXalA2T1VQUnJOVm5iMlpvMGlCUW5scU5seGs2UzI0SGxzZVFnR3VzTnhod2xiZXl3ZFdhaEhnTmdKbkVzdERUTDBaTnpJUmRucHNkWGswTTdhSWhJbHNpNDY5enpfWkNQQUt4aTVoQi1adnlabkI4TVhmM1YtZElNdjdaZ0x5Rk51b0cyNXo4RExLcmt6ZXpMdGphMlc1b2tGQ2VHM0tRRVozMHU2OTk0NTk4?oc=5",
-     "date": "2026-12-22T11:00:00.000Z",
-     "text": "Grundsteuer B in Sundern: Rat kippt differenzierte Hebesätze Westfalenpost",
-     "via": "Westfalenpost"
-    },
-    {
-     "title": "Grundsteuer B steigt in Heek: Gemeinde rechnet mit 128.000 Euro Mehreinnahmen - Münsterland Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzhnaGlDQmI0NGxFZHVqakpZRk02YS1TdUdEcmFfS0RocFhyWDBDRGJMSmlTb2pGejFJVl9QU2tNbUZaQ3Y0NXhPTElTazF3MUQ0RGlWMkd1VGNRRmEwQ09NVXJzVWxhYmxLbzI3Tk5Oc3RhWU9qR0FkLUQ4STlVcUQxV2d3X1c5SXJNMmFwSmZTbFFLMVNCajNmVGdNZ1NDOEEzTWhDNU9hSGZIME9nYkRPekpvU0ZzLW9xaWZSTlo?oc=5",
-     "date": "2026-12-22T05:00:00.000Z",
-     "text": "Grundsteuer B steigt in Heek: Gemeinde rechnet mit 128.000 Euro Mehreinnahmen Münsterland Zeitung",
-     "via": "Münsterland Zeitung"
-    },
-    {
-     "title": "Grundsteuer B 2026: Rottweil 440, Schramberg 470, Oberndorf 400 Prozent - NRWZ.de",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSHdxalc0ams4X3pCd1hSZjc4b1o5eXNPUHV2djRaU0Y3LXNWdVFXSzVqdThfS0ZyZ0RNTjJZUFczWDFhVW0zXzVOQWNPdWNkZjl0cGhpQzBBejZyd0pyUmFfUldTRmdHNlBuSDNsMkVjMGRWZXBTLXVmUVg0TDR2dFpUbXlVU19PNXpOUXlqaXBkSURJSUZVZEZNeUJKdFhUNm5CaFcyNlJrdWhNVkw4QmFpUjJkdw?oc=5",
-     "date": "2026-12-21T11:00:00.000Z",
-     "text": "Grundsteuer B 2026: Rottweil 440, Schramberg 470, Oberndorf 400 Prozent NRWZ.de",
-     "via": "NRWZ.de"
-    },
-    {
-     "title": "Quierschied: Haushalt 2027 und höhere Grundsteuer - saarnews",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmVYSjVBYllmMnY5RTFxeUstNDNEdGNzNnFhc3pCU0VRd3BKb1FueUhMQTBwTkRpb0NDUm5vT3pQd1RpRDcybkRndU00b2FuQXJtdGZhMmMyeFZHTUd4TDJFRFV0ZGFGSUFIRFRYZEpKMHYtcVlWeU95TWhyR3FNQWhHZDJLYTl0dHEwQUozamFiR3JtZl9oYnVCS1RrYlY3MUJtc2NmQi1UQUpFVWxUX240X0c2ajDSAbwBQVVfeXFMTnQ4Z0JQTF9aNGpfQUdSOGpIcHpJakZ1WUlHY0t4T0RidXJKZ0xwTzQtQVRWd0pWb203UW5HUzRYelVIUVF3RW1pZ3gza2tXN0REcktvZzhibzFVaXFhUTNUNzVOY2EzdjlKYVE1WGl3Y2RYNGpEZFB4WHpOS1EyY1NidVA0aldQMW5BdkxFdVhRRmNLVHFOX3I3aFA3MC0zc3RiRWJDQjdueFZfeGtpVERudFBIUThfbHdiTzk?oc=5",
-     "date": "2026-12-22T21:47:03.000Z",
-     "text": "Quierschied: Haushalt 2027 und höhere Grundsteuer saarnews",
-     "via": "saarnews"
-    },
-    {
-     "title": "Dank Fördergeld: Schauenburg erhöht vorerst Grundsteuer nicht noch weiter - HNA",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNnlFNW9ZZ3ZDeFdFQi12WGo5MXhVejVCN3B4eGlOeHRKcWI5MHM5OGNzaE1Zclh5QVhaQWNIVFBwSEtyRTlPemxaZk9PVDZkd0pJRmRtcUpOb3NCZ0RFLTNGRzVRVkVmVGtRWlNQWEJrdDlyLUZEWXRTaGlDYVlMSmU2V21zVEljOG5xWEc5LUxBRS1sWUdyUkdSTWpDVWV1NGFfa0YyY0NKTXJCcU56RDRWNU90bi0tUnJtN28xTHlDb0I4cEo1cEtlSQ?oc=5",
-     "date": "2026-12-22T08:44:29.000Z",
-     "text": "Dank Fördergeld: Schauenburg erhöht vorerst Grundsteuer nicht noch weiter HNA",
-     "via": "HNA"
-    },
-    {
-     "title": "Hofmann zur Erhöhung der Grundsteuer B: \"Ich verstehe Ihren Ärger\" - Osthessen|News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckJNWDA2WnFlUmMwWm5EOFYwaldZZVZXbVB5ZURFUGhpcnB0N0dPbkMxaXBMOXNWdjRoVDdLcEhvaUVsaWxESUVTSl9BTlc3T2c4X2NwblFseDR1SC1pY2tBOGRQamFJMTlsNnJ3UjZhajdkREtzay1OVDFvWnEwNl9QWFBiSkZTSmpJci1TTTBmbjJSd3FjZWdrRm9tTkI4V1RQTHJNZDQtQQ?oc=5",
-     "date": "2026-12-21T17:01:49.000Z",
-     "text": "Hofmann zur Erhöhung der Grundsteuer B: \"Ich verstehe Ihren Ärger\" Osthessen|News",
-     "via": "Osthessen|News"
-    },
-    {
-     "title": "Rat in Bornheim beschließt neue Gebühren: Grundsteuer steigt, Wasser wird teuerer - General-Anzeiger Bonn",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1p2a0ZWSnNRSERneV9aMUtnOV83d1R4djIzamJISzQ1Y3VSbzZLQndaVWNHVHY5S2FVaFlBZEZwa183WFRUZloxbE4zNDBFNnhqTE40RVVQZFRqbllsT0xKeHRINnNESUs4LUpFM0FfNjBrU0FlQXdMQk0wRU93ck85SnFKY2dOckdWYlN6Z1hlRFF6a2Y3MmdzeUlSTU1QOTYzNE9rcUpOSXZnSUVSWGN4WlNvUHBsejI3SFpB?oc=5",
-     "date": "2026-12-21T14:00:00.000Z",
-     "text": "Rat in Bornheim beschließt neue Gebühren: Grundsteuer steigt, Wasser wird teuerer General-Anzeiger Bonn",
-     "via": "General-Anzeiger Bonn"
-    },
-    {
-     "title": "Kampf gegen große Finanzlöcher: Grundsteuer und Gewerbesteuer in Espelkamp erhöht - Neue Westfälische",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdlgwVWpNZ3VOVkREblN6ZGhpZVRDam95c2Uzd0ZrVGtEbGc1empGM3dpc2dNNmNQLUk5Wm1Bc2ZqVXhIOW9Ta1hiSVVZRUY2dW15RXZxblZ2SFB0Q1lqUC1sVGZMZC1SWk5YTjVQZ296MHI0Z1ktTkRzWW1abHJEaWdPd1NTUXRjampSUGxZdHV5VHFXUVlPcnhac1BFaDk4bEJiZnhSYnRLWkhHenhRd2dwZVRGcVdIYWpzX2tnZXExeUx2QTlyUGVkZ19OYlB2enNXM25XNFJvVnFiNjdDWTZJaXFBbktUR3c?oc=5",
-     "date": "2026-12-22T08:58:53.000Z",
-     "text": "Kampf gegen große Finanzlöcher: Grundsteuer und Gewerbesteuer in Espelkamp erhöht Neue Westfälische",
-     "via": "Neue Westfälische"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Google News: Grunderwerbsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Grunderwerbsteuer: Familien zahlen, Konzerne profitieren - FOCUS online",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMENXcHlsQlp1VjZBU2NLMDJVeHB3N3RCR2s2SGtaQ0FHQ29KRDVVUXNzeDNtSVhyZXdzWkFzV19KN1c4bzVXNmZ3VS1QeFFDWkVNR25lNkJWWEhURFRCaUdKSzZCVXdBbjlwVVhLdkhNdkltR1RVUGlLa0lBbzBidFFUbGpqV1YtN2k1aW9iRFMwVjZldXhnSHU0NTNIX1ZKcFZWTWlzUEowNk9Jd3BraVpQQ3RIaHVjS1VtYjZWbGtta3VqZjRkQTljUlBnWnI0?oc=5",
-     "date": "2026-12-22T17:15:44.000Z",
-     "text": "Grunderwerbsteuer: Familien zahlen, Konzerne profitieren FOCUS online",
-     "via": "FOCUS online"
-    },
-    {
-     "title": "Grunderwerbsteuer auf dem Prüfstand des Europäischen Gerichtshofs (EuGH) - Taylor Wessing",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2VTWi1iQjdDV2tSZkZIeTNidFRnMXhJMEpwV3ZUbDFjekRLUDR3WUhqM2R0WjNwb09GTGt0SDdFSDhCMTN1X1JNcDc4WjlMOHJYVlBxaktGVUxYdUo5ZXNPNnBLbUdhM0ZvdTdUSlFmTlZBVm04MFVPNVNBZzdUZXNqekhidVBEc211SmhxQ3lWY1V3R2ZuY0pmMzA4MzJ5cFJuejA0c2hzZw?oc=5",
-     "date": "2026-12-21T15:47:22.000Z",
-     "text": "Grunderwerbsteuer auf dem Prüfstand des Europäischen Gerichtshofs (EuGH) Taylor Wessing",
-     "via": "Taylor Wessing"
-    },
-    {
-     "title": "VdW saar fordert niedrigere Grunderwerbsteuer - saarnews",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2JNQzVxdFRwWjc3M0xWZ1FEMnFha08xTmhITFBPeGI2LWJnUy1xaWtzaHV4ZHZLUkNrOTFZMGNvbzlGREdqeU1icTJmS0FoMVVfN2tmcjhxNU9RTHNZUHEtMFZjSV8tdnhodk1iUXgwRFdiRW1pNjRVVHFEcWVSakJSMVUyLW9obnJaak1R0gGTAUFVX3lxTE9JREUwNzY1NU5lWjhBRDJLaGVNWW9lS243dl9EdGNEbzI0WWEyQkd2OHZZT1NhdmhRM09KSmZJVGxiQS1rZGJEU09rVy1KUXQwMlZWQm93U1RXS0ZFRG40M2VBTVUzR1lNbHdUd0FYQnNEMFp6bDEyNDQ1XzQwX0tlX1VyNW5qU2R4bWRGam10OFBDaw?oc=5",
-     "date": "2026-12-22T21:47:03.000Z",
-     "text": "VdW saar fordert niedrigere Grunderwerbsteuer saarnews",
-     "via": "saarnews"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Google News: Gewerbesteuer",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
    "name": "Google News: Sonderwirtschaftszonen",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
    "name": "Google News: BFH und BVerfG",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
    "name": "Google News: Steuergesetze",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
    "name": "LTO (Google News)",
-   "ok": true,
-   "items": [
-    {
-     "title": "KI - Seite 996 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EeEc2UXB1SFQ0clNVb0ptRFlZNEcwS3p5R1lUYk9qTGZKQ3M4bDBTc1BIbFo4Y1JEQ0YwTFNwbkxzM1oyVWJxVG1OdlBoQUNUSHJpNjQ0cjMtVEhLSHlOUWJqaw?oc=5",
-     "date": "2026-12-22T08:05:36.000Z",
-     "text": "KI - Seite 996 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "KI - Seite 1198 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZWJJcHFuVGl5YVJQR1BlVFBqdHloTXdRczBSLUU0bGdOMk5ObTFJUzg5UUk3bk5iVExIVE9odEw5dFhrYjBZZWtaMm56RFZNTWdWZDhtRDdsYnF6ekRLUlBtd2s?oc=5",
-     "date": "2026-12-21T17:11:22.000Z",
-     "text": "KI - Seite 1198 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online",
-     "via": "Legal Tribune Online"
-    },
-    {
-     "title": "Steuerfachangestellte / Steuerfachwirt (m/w/d) - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSmhCOTFVcnBocUkyeFA0TWFmd2FrQXNqYTNYVDZBNGU3aDRnMDRvcjB0SmRubW9FMnBxdTZaX3paLXBvUDFGNDVUMDc5bUJwMDZIbXUza2hDS091bGRtTUtGVk9tRnFWZEhRXzZVSU1QZ1Jjc3kzbjB3ZXJWWjkxeXpUN2gxd21tZ18xRmVXU1BSQlNtS0ZDMUJ3M0k4b0pEMlNsYjlUQmxhOXFYQmtoaFhYc05lMjBodzBReVItc1UwZzl5Y3FqUFZhRDN0c21VdWhqR1NiYm14ZFlSMzhaTlVjZ0RvRXlSSGZaYktB?oc=5",
-     "date": "2026-12-22T05:10:35.000Z",
-     "text": "Steuerfachangestellte / Steuerfachwirt (m/w/d) LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "KI - Seite 1014 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldkxQbmN6MGJGSWZ4bWZSSjFJLWN1UldaTkJlUW14N0VQMXAtbE5UUHhLOWFrNldGbkhtdFZKNWlJMGZiRGs4RGJaOE9JWWlveHBuUjFaVDE0cFNyWW5oRTBjLVk?oc=5",
-     "date": "2026-12-22T07:07:07.000Z",
-     "text": "KI - Seite 1014 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "Umsatzsteuer-Rundschau Intensiv 2027 - Legal Tribune Online",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnZpSFJHX1JVenl0NU13bDdyMDRabVEwVm1SSUZWNFJxeC1Ed3RzTmNDT3FDblhJMlVJYy1iQzRsVGNRX0Y0eVpSeUZxZmJKd2F6ZElwSTJGRFZsckJtQXFEQk5TaTkwTFhzRWVUUmJCd09CZjZQV3hNeDhXUmxDQk84NFMxVVVPVTJMVEtvcko?oc=5",
-     "date": "2026-12-21T16:09:02.000Z",
-     "text": "Umsatzsteuer-Rundschau Intensiv 2027 Legal Tribune Online",
-     "via": "Legal Tribune Online"
-    },
-    {
-     "title": "KI - Seite 890 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CRllWUGN1NEdUM3dxblJkbFV2RVpUV2tYd084WEdXS2YycVBFSGp1QzZ3Z05ZMlBKdHJrS0V4b2NEbTgzczdEYWdoSFZVTzRjampwME5oLVdWbDdWXzdqT0czNA?oc=5",
-     "date": "2026-12-22T18:44:39.000Z",
-     "text": "KI - Seite 890 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "KI - Seite 1228 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqLVhPQWZZOG5BSnk5QVM4T2VQU3ZHQkxheUhlcGtQNXBVTnRYejd2cEFYX2FIWHJUdlpISHJIQ1QtcHM5dGRjWHpKM2IzckE5eXY2amx3VHFEWjlkeF96aW5CVEg?oc=5",
-     "date": "2026-12-21T12:04:38.000Z",
-     "text": "KI - Seite 1228 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "Reform - Seite 1383 - Aktuelles aus Recht, Gesetz und Justiz - Legal Tribune Online",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBXzAzZ3EyU01FVVJWaHVaS0RwN0lWUFR3eFAxWFItTXNMaE9NaVZvLUZ2MXhqR0t6aDNCaW9rSzdtRFJaX3VNVDlwOS1fRU1NRTg0NFhnOWNnUzJUQXhtOTdxM29sODd0SVE?oc=5",
-     "date": "2026-12-21T11:32:35.000Z",
-     "text": "Reform - Seite 1383 - Aktuelles aus Recht, Gesetz und Justiz Legal Tribune Online",
-     "via": "Legal Tribune Online"
-    },
-    {
-     "title": "Rechtsanwalt oder Fachanwalt (m/w/d) Bankrecht & Kapitalmarktrecht mit Berufserfahrung - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYW1SYnB5Vm5sbUlJbDBYTF9vTy1GU3ZleDM1Nzd3cE1BYzJvSDJySU9ia3dqYVBqb3RZRlgyNmJtdHJuTjFzQkZzR0o4VzFfVms1dU9yaDViU29yZXF0UE5jdWdJTGxqU1BZQk1VVzBES2JZdUVxRGJGU3VTcHk2ZXJJdHJnOTY5MlIyWTNLMTlMSjg5QkRUb2ZIOG9fYU83dXhHWm9GQkxnMU85RC15S2tkcFlkUWxGeVZJTk11SGJpTmYxemxzbmZpRVV5Y1BZTGZwTU9jamhjOURNamhqQVBPMVgxdw?oc=5",
-     "date": "2026-12-21T12:48:35.000Z",
-     "text": "Rechtsanwalt oder Fachanwalt (m/w/d) Bankrecht & Kapitalmarktrecht mit Berufserfahrung LTO.de",
-     "via": "LTO.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Haufe Steuern (Google News)",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
@@ -224,6 +61,48 @@
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Ulrich Siegmund stichelt mit „Kabinett Siegmund 1“",
+     "url": "https://nius.de/politik/siegmund-kabinett-weihnachtsvideo",
+     "date": "2026-12-23T09:32:17.000Z",
+     "text": "Eine Ziffer im Weihnachtsvideo verrät, wie lange der AfD-Ministerpräsident offenbar in Magdeburg plant."
+    },
+    {
+     "title": "Supermond heute: Wann und wo der Riesen-Vollmond zu sehen ist",
+     "url": "https://nius.de/gesellschaft/supermond-heute-sehen-wetter",
+     "date": "2026-12-23T09:27:28.000Z",
+     "text": "So nah war der Vollmond seit 2018 nicht. Ausgerechnet heute Nacht drohen Wolken und Regen die Show zu verderben."
+    },
+    {
+     "title": "Jugendschutz für 53-jährigen Vergewaltiger vor Gericht",
+     "url": "https://nius.de/kriminalitaet/jugendschutz-landgericht-ravensburg-missbrauch-prozess",
+     "date": "2026-12-23T09:24:53.000Z",
+     "text": "Ein 53-Jähriger soll seit 1990 Kinder sexuell missbraucht haben"
+    },
+    {
+     "title": "Kirchen brennen, Christen werden verfolgt: Weihnachten muss verteidigt werden",
+     "url": "https://nius.de/kissler-kompakt/kirchen-brennen-christen-werden-verfolgt-weihnachten-muss-verteidigt-werden",
+     "date": "2026-12-23T09:21:58.000Z",
+     "text": "Mit dem Christentum steht das Abenland auf dem Spiel - und damit die Wiege von Aufklärung, Rechtsstaat und Freiheit."
+    },
+    {
+     "title": "Hessen schiebt zweiten Tatverdächtigen ab – Algerier war bereits zur Tatzeit ausreisepflichtig",
+     "url": "https://nius.de/news/hessen-schiebt-tatverdaechtigen-algerier-genz",
+     "date": "2026-12-23T08:53:06.000Z",
+     "text": "Nach den Ausschreitungen in der Halloween-Nacht hat Hessen einen zweiten Tatverdächtigen abgeschoben."
+    },
+    {
+     "title": "Über 1,1 Millionen Euro für Correctiv: Bund finanziert KI-Faktenchecks, kennt aber die Prüfkriterien nicht",
+     "url": "https://nius.de/politik/correctiv-bund-finanziert-ki-faktenchecks",
+     "date": "2026-12-23T08:25:12.000Z",
+     "text": "Der Bund bewilligt Correctiv über 1,1 Millionen Euro. Konkrete Prüfkriterien für KI-gestützte Faktenchecks sind ihm bislang nicht bekannt."
+    },
+    {
+     "title": "„Der Wille ist erkennbar, das Vermögen bislang nicht“: Gauck rechnet mit Merz und seiner Koalition ab",
+     "url": "https://nius.de/politik/gauck-rechnet-mit-merz-ab",
+     "date": "2026-12-23T07:55:31.000Z",
+     "text": "Joachim Gauck kritisiert Merz’ Führungsschwäche, moralisches Wunschdenken in der Migrationspolitik und die AfD-Verbotsdebatte."
+    },
     {
      "title": "Hollywood-Legende Clint Eastwood ist tot",
      "url": "https://nius.de/nachrichten/hollywood-legende-clint-eastwood-tot",
@@ -361,48 +240,6 @@
      "url": "https://nius.de/nachrichten/belgien-kunstwerke-netzwerk-kunstfaelschung-ausstellung",
      "date": "2026-12-22T11:20:32.000Z",
      "text": "In Belgien wurde ein Netzwerk für Kunstfälschung aufgedeckt"
-    },
-    {
-     "title": "Smartphones und Laptops werden 2027 noch einmal deutlich teurer",
-     "url": "https://nius.de/wirtschaft/smartphones-laptops-2027-teurer",
-     "date": "2026-12-22T11:13:23.000Z",
-     "text": "Bis zu 30 Prozent Aufschlag: Warum Handys und PCs teurer werden – und welche Technik sogar billiger wurde."
-    },
-    {
-     "title": "Mieten: Wohnungen in Großstädten für Singles kaum noch bezahlbar",
-     "url": "https://nius.de/wirtschaft/wohnungen-grossstaedte-singles-bezahlbar",
-     "date": "2026-12-22T10:56:27.000Z",
-     "text": "Nur 29 Prozent der Angebote passen ins Budget. Warum die Mietbelastungsquote davon nichts zeigt."
-    },
-    {
-     "title": "Zentralbank rät Bürgern zu Bargeld-Reserve",
-     "url": "https://nius.de/wirtschaft/europaeische-zentralbank-empfehlung-bargeld-aufbewahren",
-     "date": "2026-12-22T10:53:33.000Z",
-     "text": "Die Europäische Zentralbank empfiehlt Bürgern deshalb, Bargeld zu Hause aufzubewahren."
-    },
-    {
-     "title": "Bundesregierung gibt Sprach-Leitfaden fürs Weihnachtsessen heraus",
-     "url": "https://nius.de/gesellschaft/besinnliche-belehrung-vom-bundesamt",
-     "date": "2026-12-22T10:30:41.000Z",
-     "text": "Das BAMF veröffentlicht einen Leitfaden mit Sprachtipps für Weihnachten – falls es zum Thema Migration kommt."
-    },
-    {
-     "title": "Mutmaßlich russische Agenten vor Anschlag in Freiburg festgenommen",
-     "url": "https://nius.de/kriminalitaet/agenten-brandanschlag-ruestungskonzern-northrop-grumman",
-     "date": "2026-12-22T10:08:10.000Z",
-     "text": "Russische Agenten sollen einen Brandanschlag auf den US-Rüstungskonzern Northrop Grumman vorbereitet haben."
-    },
-    {
-     "title": "Reiches Ministerium zahlt 6,3 Millionen Euro an Anwaltskanzleien",
-     "url": "https://nius.de/politik/reiche-ministerium-anwaltskanzleien-millionen",
-     "date": "2026-12-22T09:49:22.000Z",
-     "text": "Kein Ressort beschäftigt mehr Volljuristen, keines zahlt Kanzleien mehr. Wofür, bleibt teils unter Verschluss."
-    },
-    {
-     "title": "Trump will wissen, warum Europa abgelehnte Asylbewerber nicht abschiebt",
-     "url": "https://nius.de/politik/donald-trump-eu-migrationspolitik-bruessel",
-     "date": "2026-12-22T09:29:14.000Z",
-     "text": "US-Präsident Donald Trump setzt die Europäische Union in der Migrationspolitik unter Druck."
     }
    ]
   }

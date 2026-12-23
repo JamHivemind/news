@@ -1,80 +1,47 @@
 {
- "fetched": "2026-12-23T07:44:48.242Z",
+ "fetched": "2026-12-23T09:47:36.086Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": true,
-   "items": [
-    {
-     "title": "#StartupTicker - +++ Quantum Systems +++ Decacorn +++ Pivot +++ EquityPitcher Ventures +++ Drafted Ventures +++",
-     "url": "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures/",
-     "date": "2026-12-23T06:55:00.000Z",
-     "text": "+++ #StartupTicker +++ DefenceTech Quantum Systems steigt zum Decacorn auf +++ Pivot: Warum sich Startups von ihrer ursprünglichen Geschäftsidee verabschieden +++ EquityPitcher Ventures schließt dritten Fonds (60 Mio) +++ Drafted Ventures sammelt 26 Mio für Dachfonds ein +++"
-    },
-    {
-     "title": "#Brandneu - 5 neue Startups: Ollsoft, Sobbatical, Worklayer, Reguly, arflo",
-     "url": "https://www.deutsche-startups.de/2026/12/22/5-neue-startups-ollsoft-sobbatical-worklayer-reguly-arflo/",
-     "date": "2026-12-22T12:55:00.000Z",
-     "text": "Die Startup-Welt schläft nie! Zeit, einen Blick auf einige brandneue Unternehmen zu werfen, die man unbedingt auf dem Radar haben sollte. Diese Jungfirmen stellen wir euch heute vor: Ollsoft, Sobbatical, Worklayer, Reguly und arflo."
-    },
-    {
-     "title": "#Gastbeitrag - Vibe Coding im Social Media: Wie Teams Reporting und Analyse automatisieren",
-     "url": "https://www.deutsche-startups.de/2026/12/22/vibe-coding-im-social-media-wie-teams-reporting-und-analyse-automatisieren/",
-     "date": "2026-12-22T10:55:00.000Z",
-     "text": "Statt Stunden in Excel-Tabellen zu verbringen, bauen Social-Media-Manager:innen ihre Tools heute per Dialog. Vibe Coding erlaubt komplexe Datenanalysen und Automatisierungen über KI-Modelle direkt selbst zu steuern. Ein Gastbeitrag von Mirco Gluch (Piggyback)."
-    },
-    {
-     "title": "#StartupTicker - +++ HRTech +++ Factorial +++ Personio +++ Gründerplattform +++ Peec AI +++ Beo Energy +++ Haiilo +++",
-     "url": "https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/",
-     "date": "2026-12-22T06:55:00.000Z",
-     "text": "+++ #StartupTicker +++ Factorial aus Spanien greift Münchner Unicorn Personio an +++ Gründerplattform: Ein Blick hinter die Kulissen +++ KI-Startup Peec AI knackt 25 Millionen ARR +++ EnergyTech Beo wächst im Eiltempo +++ Interact Software kauft Haiilo +++"
-    },
-    {
-     "title": "#Brandneu - 5 neue Startups: Flottenfuchs, Gratify, nordnung.ai, Adjuvanto, Zymbiox",
-     "url": "https://www.deutsche-startups.de/2026/12/21/5-neue-startups-flottenfuchs-gratify-nordnung-ai-adjuvanto-zymbiox/",
-     "date": "2026-12-21T12:55:00.000Z",
-     "text": "Es ist wieder soweit – neue Startups stehen in den Startlöchern! Hier sind einige spannende junge Unternehmen, die man kennen sollte. Heute werfen wir einen Blick auf diese Neugründungen: Flottenfuchs, Gratify, nordnung.ai, Adjuvanto und Zymbiox."
-    },
-    {
-     "title": "#Gastbeitrag - Warum nicht jede Gründerin dauerhaft auf Social Media sichtbar sein muss",
-     "url": "https://www.deutsche-startups.de/2026/12/21/warum-nicht-jede-gruenderin-dauerhaft-auf-social-media-sichtbar-sein-muss/",
-     "date": "2026-12-21T10:55:00.000Z",
-     "text": "Viele Gründerinnen und Gründer investieren viel Zeit in Social Media und vernachlässigen dabei ihre eigentliche Positionierung. Warum eine gute Website oft der nachhaltigere Sichtbarkeitshebel ist, zeigt dieser Gastbeitrag von Lea Rosenboom."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 520",
+   "items": []
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "2auf3 GmbH AI Coach / Forward Deployed Engineer (ab sofort, ab 32h / Woche, vor Ort) - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZG9nb1hQU0JvelJrS1pmcWR3ZTkyQU5qUkR0QXhaT01ka1hLaE1MaXRLaHlSejFUS1dob2kxTlZrbEdvSWYxUG1tXzIzeUdLX2JIN1ZTT08ybm94blZnTU5iSnl5V2ZkcjdCbVJ3OHpTZTB5UTBZeUtTQ0hwQ1drX0RNTFNIN2ItaTVfakVWaXVFVDJKUGt5QTBfQnREQUVLdHZSS3djNGw5NnhmeURNWWxuOE00czJXUDJGRXhJakNqeERJY3Z1QnZzeTN3MllBcnJ5V0RtUHZ4eEYxaWVJ?oc=5",
-     "date": "2026-12-22T16:10:42.000Z",
-     "text": "2auf3 GmbH AI Coach / Forward Deployed Engineer (ab sofort, ab 32h / Woche, vor Ort) deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    },
-    {
-     "title": "Software & IT - deutsche-startups.de",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcmRBREE4YzQxX1BHR0NxVXZMNjZWUzY1RGF6bjI0cFF5YU5KNEhCS3lCOHNFTXlkUEE0T25KUnRWVEFvelRrSVQzZWVidnRTNDlYYXdYeTBkZTFyTnRvb01GR1NXTTJqakRmeFRQTTc?oc=5",
-     "date": "2026-12-22T07:41:57.000Z",
-     "text": "Software & IT deutsche-startups.de",
-     "via": "deutsche-startups.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Quantencomputer: Deutsche Startups können technologisch mithalten – aber reicht das?",
+     "url": "https://www.businessinsider.de/gruenderszene/deutschland-ist-bei-quantencomputern-vorne-dabei-doch-die-startups-haben-ein-problem/0c2et7b/",
+     "date": "2026-12-22T08:49:26.000Z",
+     "text": "Ulm ist der Ort, wo ein Bauplan für eine neue Generation von Rechenmaschinen entsteht – eine Technologie, die nach der Künstlichen Intelligenz darüber mitentscheiden könnte, wer künftig die Weltwirtschaft prägt. Das Startup NVision arbeitet dort an einem Quantencomputer. Er soll Aufgaben bewältigen, an denen selbst die leistungsfähigsten Superrechner der Welt scheitern."
+    },
+    {
+     "title": "Was wurde eigentlich aus ...? – Der Gründerszene-Jahresrückblick 2026",
+     "url": "https://www.businessinsider.de/gruenderszene/business/jahresrueckblick-das-war-2026-in-der-startup-szene-los/p0q65h0/",
+     "date": "2026-12-21T14:14:02.000Z",
+     "text": "2026 war in der Startup-Szene einiges los. Wir haben über Gründer, Unternehmen, große Pläne und überraschende Wendungen berichtet. Doch wie gingen die Geschichten weiter? Zum Jahresende haben wir noch einmal nachgefragt:"
+    }
+   ]
   },
   {
    "name": "EU-Startups",
    "ok": true,
    "items": [
+    {
+     "title": "Mistral takes aim at closed AI ecosystems with new scientific research division",
+     "url": "https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/",
+     "date": "2026-12-23T09:24:16.000Z",
+     "text": "Paris-based AI scale-up Mistral AI has announced the launch of Mistral Discovery, a dedicated research division focused on developing open AI models and computational tools for scientific discovery, working with research institutions and industrial partners including CERN, CNRS, INRIA, ASML and Samsung. The team currently comprises around 12 scientists and is expected to expand significantly […] The post Mistral takes aim at closed AI ecosystems with new scientific research division appeared fir"
+    },
     {
      "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
      "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
@@ -128,12 +95,6 @@
      "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
      "date": "2026-12-22T06:00:22.000Z",
      "text": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatings for medical devices, has raised around €6.23 million (SEK 70 million) in an oversubscribed financing round. According to the company’s announcement, the round drew strong demand from existing shareholders as well as new institutional and private investors. Existing backers, led by Segulah Medical, put […] The post Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infect"
-    },
-    {
-     "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
-     "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
-     "date": "2026-12-21T15:27:35.000Z",
-     "text": "With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban Mobility today announced that up to €16 million will be available over the next two years for early-stage mobility startups across the UK and Europe, with London-based Sustainable Ventures supporting access to the capital. This comes after a November 2026 Investment […] The post As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity appea"
     }
    ]
   },
@@ -218,12 +179,6 @@
      "url": "https://sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026/",
      "date": "2026-12-22T05:00:13.000Z",
      "text": ""
-    },
-    {
-     "title": "Inside Zurich's robotics revolution",
-     "url": "https://sifted.eu/articles/inside-zurichs-robotics-revolution/",
-     "date": "2026-12-21T08:48:28.000Z",
-     "text": ""
     }
    ]
   },
@@ -235,29 +190,14 @@
   },
   {
    "name": "Google News: Startups Hamburg",
-   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Food Innovation Camp 2027 Hamburg: Termin, Stände - Gründerfreunde",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lSmY2N3BOeDNHV0s0UHlRc0NSeTZkWEdEWE9KdmM3ZUEzT2FOc0x6b3ZxNXhybGRDUnpPZU5qal9KN0RXX2IzZFN5QWYtQWxPZ3RLSWdoMDg5MF9JWS1KWjhqWWJnT2MxWmZn?oc=5",
-     "date": "2026-12-21T21:09:04.000Z",
-     "text": "Food Innovation Camp 2027 Hamburg: Termin, Stände Gründerfreunde",
-     "via": "Gründerfreunde"
-    },
-    {
-     "title": "Trotz Budni-Kooperation: Bei Hamburger Start-up Sea Me gehen die Lichter aus - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelJJblpzbDJyMUE4eFdhM1ByREo5bzktRWM0QTh0X0R4WU91ZUoyYlV3STZtcWkxUWdIaHpvbGNVbzltMkFheVdFZy1vaU8wcG94MGs3MTVLbEtyUHdDb19ac1NGVlhORnVCcjVFaFROcEhfOGt1VlpqT04zRFo5RXV3NHF5b2tGMnBSYUl4cXBfUHpMVlVaYW01S2p0MTFYY2VjelZuYmd0dkxmbE9ISXBhcDBWbEM0N3Q1M1dneGVQazVIak5wWmM0MmM2QmFuTVVZemNOVk1FQQ?oc=5",
-     "date": "2026-12-16T13:00:00.000Z",
-     "text": "Trotz Budni-Kooperation: Bei Hamburger Start-up Sea Me gehen die Lichter aus Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
-   "focus": "Finanzierungsrunden deutscher Startups mit Betrag",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   }
  ]
