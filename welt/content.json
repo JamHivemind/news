@@ -1,240 +1,106 @@
 {
- "date": "2026-12-23",
- "intro": "Israels neuer Premier Gadi Eisenkot trifft Donald Trump, in der Ukraine laufen vor der ersten Weihnachts-Waffenruhe die Angriffe auf Brücken weiter, und im Iran drohen wegen Gasmangels Stromausfälle.",
+ "date": "2026-12-24",
+ "intro": "Kurz vor einer geplanten Weihnachtswaffenruhe in der Ukraine gab es neue russische Angriffe. Finnland schoss ein unbekanntes Flugobjekt ab, und in Beirut blockieren Hisbollah-Anhänger Straßen.",
+ "regionen": {
+  "Europa": "In der Ukraine bleibt die Lage vor der Weihnachtswaffenruhe angespannt, Finnland schießt ein Flugobjekt ab, in Spanien beginnt mit Vox-Stimmen ein Machtwechsel im Parlament, und Ungarn bekommt wieder EU-Gelder.",
+  "Nahost": "In Beirut blockieren Hisbollah-Anhänger Straßen, die EU und Israel nähern sich wieder an, und Christen in Syrien beklagen ihre schwindende Zahl.",
+  "Asien": "In Japan gerät der Verteidigungsminister wegen des Todes eines Leutnants unter Druck, und Intel meldet laut Reuters Zusagen für KI-Chips aus China.",
+  "Amerika": "Trump kündigt einen Zoll von 100 Prozent auf Anthrazitkohle an, und der designierte Trump-Mitarbeiter Waltz warnt Kuba.",
+  "Afrika": "Eine Reportage aus der Elfenbeinküste zeigt Kinderarbeit auf Kakaoplantagen."
+ },
  "top": [
   {
-   "title": "Eisenkot trifft Trump: Iran und Gaza im Mittelpunkt",
-   "text": "Israels neuer Ministerpräsident Gadi Eisenkot besucht Donald Trump in Mar-a-Lago. Nach Berichten setzt seine Regierung Trump beim Gaza-Friedensplan eine Frist von 90 Tagen. Eisenkot nennt den Iran das wichtigste Thema. Er will die Hamas innerhalb von 18 Monaten zerschlagen.",
-   "url": "https://www.focus.de/politik/ausland/neue-israel-regierung-setzt-trump-eine-90-tage-frist_1b53e023-36d8-4a89-938d-171d51b5150b.html",
-   "source": "Focus",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Mar-a-Lago, USA",
-    "lat": 26.68,
-    "lon": -80.04
-   },
-   "stimmen": [
-    {
-     "source": "tagesschau",
-     "richtung": "mitte",
-     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
-    },
-    {
-     "source": "Spiegel",
-     "richtung": "links",
-     "url": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss"
-    },
-    {
-     "source": "NZZ",
-     "richtung": "rechts",
-     "url": "https://www.nzz.ch/international/ein-neustart-was-vom-treffen-zwischen-us-praesident-trump-und-israels-premier-eisenkot-zu-erwarten-ist-ld.10098730"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine: Angriffe auf Brücken vor der ersten Weihnachts-Waffenruhe",
-   "text": "Russland und die Ukraine greifen vor der ersten Waffenruhe zu Weihnachten verstärkt Brücken an. Der Kreml stellt neue Gespräche mit der Ukraine und den USA nach Neujahr in Aussicht. US-Gesandter Kushner will laut Berliner Zeitung zuerst ein europäisches Sicherheitsabkommen mit Russland, Brüssel verlangt dagegen erst einen Waffenstillstand.",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "title": "Russische Angriffe töten mindestens 14 Menschen vor der Weihnachtswaffenruhe",
+   "text": "Bei russischen Angriffen in der Ukraine sind laut BBC mindestens 14 Menschen gestorben, darunter eine Mutter und ihre zwei Töchter in Saporischschja. Ein anhaltender Angriff auf Kiew ließ in Tausenden Haushalten den Strom ausfallen. Die Attacken kamen wenige Stunden vor der geplanten Waffenruhe zu Weihnachten.",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
-    "name": "Ukraine",
-    "lat": 50.45,
-    "lon": 30.52
+    "name": "Saporischschja",
+    "lat": 47.84,
+    "lon": 35.14
    },
-   "hamburg": "Ein Ende der Kämpfe wäre auch für Hamburg wichtig, weil hier viele Geflüchtete aus der Ukraine leben.",
    "stimmen": [
+    {
+     "source": "Fox News",
+     "richtung": "rechts",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+    },
     {
      "source": "WELT",
      "richtung": "rechts",
-     "url": "https://www.welt.de/politik/ausland/video6b2a7d965a25007e0a367ade/nico-lange-ueber-wladimir-putins-friedenssignale-im-ukraine-krieg-und-die-rolle-von-donald-trump-bei-moeglichen-verhandlungen.html"
-    },
-    {
-     "source": "Berliner Zeitung",
-     "richtung": "mitte",
-     "url": "https://www.berliner-zeitung.de/article/kushner-ukraine-sicherheitsgarantie-russland-europa-10729003"
-    },
-    {
-     "source": "taz",
-     "richtung": "links",
-     "url": "https://taz.de/Weihnachtskonzerte-in-der-Ukraine/!6240622/"
+     "url": "https://www.welt.de/politik/ausland/video6b2bd809a11b8fcd31847212/ukraine-krieg-ich-gehe-davon-aus-dass-der-charakter-dieser-waffenruhe-eingehalten-wird.html"
     }
    ]
   },
   {
-   "title": "Iran: dritter landesweiter Shutdown wegen Gasmangels",
-   "text": "Teheran hat zum dritten Mal ein landesweites Herunterfahren angeordnet. Gasmangel und wechselnde Stromausfälle belasten das Land. Zugleich wurde laut FAZ bei einem Anschlag ein Chemiker getötet, der angeblich ein Chemiewaffenprojekt leitete. Das könnte auf einen israelischen Einsatz hindeuten, bestätigt ist das nicht.",
-   "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
-   "source": "Fox News",
+   "title": "Finnland schießt unbekanntes Flugobjekt ab",
+   "text": "Kampfjets der finnischen Luftwaffe haben im Grenzgebiet ein vermutlich unbemanntes Objekt verfolgt und abgeschossen. Woher es kam, ist noch unklar. Finnland hat wegen des Ukraine-Kriegs zuletzt seine Drohnenabwehr an der Grenze zu Russland und an der Küste verstärkt.",
+   "url": "https://www.nzz.ch/international/finnische-luftwaffe-schiesst-unbekanntes-flugobjekt-ab-ld.10100654",
+   "source": "NZZ",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
-    "name": "Iran",
-    "lat": 35.69,
-    "lon": 51.39
+    "name": "Finnland",
+    "lat": 60.17,
+    "lon": 24.94
+   },
+   "hamburg": "Finnland und Deutschland sind beide Nato-Mitglieder, Luftraumverletzungen an der Ostflanke gehen deshalb auch Deutschland an.",
+   "stimmen": [
+    {
+     "source": "Spiegel",
+     "richtung": "links",
+     "url": "https://www.spiegel.de/ausland/finnland-luftwaffe-faengt-flugobjekt-ab-a-3ac77b77-d152-4bb3-ae8a-9c67266849ad#ref=rss"
+    },
+    {
+     "source": "tagesschau",
+     "richtung": "mitte",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-drohne-rakete-abschuss-li.3597521"
+    }
+   ]
+  },
+  {
+   "title": "Hisbollah-Anhänger blockieren Straßen und stören Zugang zum Flughafen Beirut",
+   "text": "Bei Protesten gegen die Entwaffnung der Hisbollah blockieren Demonstranten in Beirut Straßen und erschweren den Weg zum Flughafen. Am Sonntag war ein Demonstrant am Rande der Proteste ums Leben gekommen. Die Lage bleibt angespannt.",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Beirut",
+    "lat": 33.89,
+    "lon": 35.5
    },
    "stimmen": [
     {
-     "source": "FAZ",
-     "richtung": "rechts",
-     "url": "https://www.faz.net/aktuell/politik/ausland/bei-einem-attentat-in-iran-wurde-ein-chemiker-getoetet-201798507.html"
+     "source": "Spiegel",
+     "richtung": "links",
+     "url": "https://www.spiegel.de/ausland/libanon-hisbollah-anhaenger-blockieren-strassen-in-beirut-a-b7cff8ef-8e48-4247-9b73-314a751ad2de#ref=rss"
     }
    ]
   }
  ],
  "entries": [
   {
-   "title": "Serbien: Zahl der Toten nach Explosion auf 20 gestiegen",
-   "summary": "Die Behörden schließen Sabotage nicht aus. Der Kreml weist den Vorwurf einer russischen Beteiligung zurück.",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "category": "Katastrophen & Klima",
-   "art": "katastrophe",
-   "ort": {
-    "name": "Serbien",
-    "lat": 44.79,
-    "lon": 20.45
-   }
-  },
-  {
-   "title": "China und EU kritisieren US-Beschränkungen für KI-Chips",
-   "summary": "Peking droht mit Gegenmaßnahmen, falls die USA das Gesetz umsetzen. Das Repräsentantenhaus hat die Exportkontrollen beschlossen und an Trump geschickt.",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Washington, USA",
-    "lat": 38.91,
-    "lon": -77.04
-   }
-  },
-  {
-   "title": "Türkei: Hunderte Jahre Haft für İmamoğlu gefordert",
-   "summary": "Der frühere Oberbürgermeister von Istanbul sitzt seit März 2025 in Haft. Im Prozess fordert die Anklage extrem hohe Strafen.",
-   "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
-   "source": "tagesschau",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Istanbul, Türkei",
-    "lat": 41.01,
-    "lon": 28.98
-   }
-  },
-  {
-   "title": "Brasilien: Büro von Flávio Bolsonaro durchsucht",
-   "summary": "Die Justiz geht gegen den Präsidentschaftskandidaten wegen Korruptions- und Geldwäscheverdachts vor.",
-   "url": "https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss",
-   "source": "Spiegel",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Brasília, Brasilien",
-    "lat": -15.79,
-    "lon": -47.88
-   }
-  },
-  {
-   "title": "Kuba: Furcht vor einem US-Militärschlag",
-   "summary": "Laut Medienberichten soll Washington einen Coup wie in Venezuela geplant haben. Die NZZ ordnet ein, was dafür spricht und was fehlt.",
-   "url": "https://www.nzz.ch/international/ein-staatsstreich-ueber-die-feiertage-trump-soll-vor-einer-militaerischen-intervention-in-kuba-stehen-ld.10098757",
-   "source": "NZZ",
-   "category": "Weltpolitik",
-   "art": "konflikt",
-   "ort": {
-    "name": "Havanna, Kuba",
-    "lat": 23.11,
-    "lon": -82.37
-   }
-  },
-  {
-   "title": "Rumänien fordert Gold von Russland zurück",
-   "summary": "Bukarest verlangt 91,5 Tonnen Gold im Wert von rund zehn Milliarden Euro, die in Russland lagern.",
-   "url": "https://www.focus.de/politik/ausland/die-rumaenien-fordern-ueber-90-tonnen-goldreserve-von-putin-zurueck_70a44019-83c7-4720-919f-36588210a44d.html",
-   "source": "Focus",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Bukarest, Rumänien",
-    "lat": 44.43,
-    "lon": 26.1
-   }
-  },
-  {
-   "title": "EU kauft deutlich mehr russisches Flüssiggas",
-   "summary": "Im November kaufte die EU 84 Prozent mehr als im Oktober, um die Speicher zu füllen. Bei Kälte fürchtet sie laut WELT einen Preissprung.",
-   "url": "https://www.welt.de/politik/ausland/article6b2a64c75d22e006c25ded6d/gasspeicher-versorger-kaufen-84-prozent-mehr-russisches-gas-bruessel-fuerchtet-drastischen-preissprung-bei-kaelte.html",
-   "source": "WELT",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Brüssel, Belgien",
-    "lat": 50.85,
-    "lon": 4.35
-   },
-   "hamburg": "Steigende Gaspreise würden auch Heizkosten in Deutschland treffen."
-  },
-  {
-   "title": "Italien verlangt Abgaben von Big Tech",
-   "summary": "Die Behörden werten Daten als Einnahmen und fordern von großen Tech-Konzernen wie Spotify und Google Zahlungen.",
-   "url": "https://taz.de/Abgaben-fuer-Spotify-und-Google/!6240693/",
-   "source": "taz",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Rom, Italien",
-    "lat": 41.9,
-    "lon": 12.5
-   }
-  },
-  {
-   "title": "Senegal braucht 6,55 Milliarden Dollar Schuldenerleichterung",
-   "summary": "Laut IWF braucht das Land bis 2029 Entlastung durch Gläubiger.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
-   "source": "Reuters",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Senegal",
-    "lat": 14.72,
-    "lon": -17.47
-   }
-  },
-  {
-   "title": "EU leitet Verfahren gegen deutsches Heizungsgesetz ein",
-   "summary": "Gegen das seit Ende Juli geltende Gebäudemodernisierungsgesetz, das das alte Heizungsgesetz ersetzt, startet Brüssel ein Verfahren.",
-   "url": "https://www.t-online.de/finanzen/energie/id_101587086/aerger-fuer-neues-heizungsgesetz-in-bruessel-eu-leitet-verfahren-ein.html",
+   "title": "Europäische Firmen horten russisches Flüssiggas vor dem Importverbot",
+   "summary": "Ab Januar darf kein russisches Flüssigerdgas (LNG) mehr in die EU fließen. Im November stiegen die Importe um 84 Prozent, Russland verdiente so viel mit LNG wie seit 2022 nicht.",
+   "url": "https://www.t-online.de/finanzen/energie/id_101590826/europa-kauft-so-viel-russisches-gas-wie-lange-nicht.html",
    "source": "t-online",
-   "category": "Europa",
-   "art": "politik",
-   "ort": {
-    "name": "Brüssel, Belgien",
-    "lat": 50.85,
-    "lon": 4.35
-   },
-   "hamburg": "Das Gesetz betrifft auch Hausbesitzer und Vermieter in Hamburg."
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "hamburg": "Das EU-Importverbot gilt ab Januar auch für Unternehmen in Deutschland."
   },
   {
-   "title": "Italien: Fünf Sterne und Linke gemeinsam gegen Meloni",
-   "summary": "Vor der Wahl 2027 schließen sich die Fünf Sterne und andere Mitte-links-Parteien zu einem Oppositionsbündnis zusammen.",
-   "url": "https://www.faz.net/aktuell/politik/ausland/italien-linksparteien-und-fuenf-sterne-einigen-sich-auf-buendnis-gegen-giorgia-meloni-201799867.html",
-   "source": "FAZ",
-   "category": "Europa",
-   "art": "politik",
-   "ort": {
-    "name": "Rom, Italien",
-    "lat": 41.9,
-    "lon": 12.5
-   }
-  },
-  {
-   "title": "Neues Gaskraftwerk im Hafen speist erstmals Wärme ein",
-   "summary": "Das neue Kraftwerk im Hamburger Hafen liefert erstmals Fernwärme ins Hamburger Netz.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU5NZWtqSTJZc0xwbVJoZlN4bW8zNGN6Ylg2a0o4bU1fcm1NeTEtSjktZENaVHRqQnFwTk4zRVhoaXE5akNVMnVJcjE5TWFyd0JfRi1IS0F1bFNDMi1icDJpbHhDSkFyeUJJS1lpNF9PZW5OWEVyd0xabHRGdHplVm5sbU95OUxrNGNxcDMtMXNudmxaNmpRX1RnU2hSNW1jN1hhVTRFQzc2NHlNbEVWNXliUUhIdmQyU1Y5em91NlQ?oc=5",
-   "source": "NDR.de",
+   "title": "Neues Gaskraftwerk im Hamburger Hafen liefert erstmals Wärme",
+   "summary": "Die Anlage in Hamburg hat nach Angaben von n-tv erstmals Wärme geliefert.",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV09tRVhzYnc4SUQ4anl2UWlnaE1YUE1zXzA2M3RrT0dCdExOMVZ1NE9lb2l4Q19ZN1BIRWlhR0l5MUM0UnBpd2M1Nkw0Y1VOUHNsNEw5Rzg3MlFEb0ZTQVcwRnh3LVB2TVBCTGwybkFRRHNYaDlDY3JZRHJ5eEpsU1JrWDBIVWJWbHFCazdBR3pjS19PcUdXd21ITGUySDVlWWxRcGM5Y0xoX3g0eVJPWUFJS09YM2o1WkZ5UG5aTVVQSTA3anhyVy1fUUR4TWJaRllYS2t3?oc=5",
+   "source": "n-tv.de",
    "category": "Hafen & Schifffahrt",
    "art": "wirtschaft",
    "ort": {
@@ -242,14 +108,124 @@
     "lat": 53.55,
     "lon": 9.99
    },
-   "hamburg": "Das Kraftwerk versorgt Haushalte in Hamburg mit Fernwärme."
+   "hamburg": "Die Wärme kommt direkt aus dem Hamburger Hafen und dürfte die Fernwärme der Stadt betreffen."
+  },
+  {
+   "title": "Spanien: Hardlinerin wird Parlamentspräsidentin",
+   "summary": "Die Nationalistin Cayetana Álvarez de Toledo übernimmt den Vorsitz im spanischen Parlament. PP und Vox wählten sie gemeinsam. Über eine Koalition wird noch verhandelt.",
+   "url": "https://www.faz.net/aktuell/politik/ausland/der-machtwechsel-in-spanien-beginnt-mit-einer-hardlinerin-201801857.html",
+   "source": "FAZ",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Madrid",
+    "lat": 40.42,
+    "lon": -3.7
+   }
+  },
+  {
+   "title": "Ungarn erhält nach dem Regierungswechsel wieder Milliarden von der EU",
+   "summary": "Brüssel hatte Gelder unter Viktor Orbán wegen Verstößen gegen EU-Werte zurückgehalten. Nach dem Regierungswechsel fließen sie wieder.",
+   "url": "https://taz.de/Demokratie-lohnt-sich/!6240878/",
+   "source": "taz",
+   "category": "Europa",
+   "art": "politik",
+   "ort": {
+    "name": "Ungarn",
+    "lat": 47.5,
+    "lon": 19.04
+   }
+  },
+  {
+   "title": "EU und Israel einigen sich auf Wiederannäherung",
+   "summary": "Laut Liveblog haben sich beide Seiten auf einen „Fahrplan“ geeinigt. Zudem soll das US-Militär ein Schiff beschossen haben, das gegen die Blockade iranischer Häfen verstoßen habe.",
+   "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-und-israel-einigen-sich-auf-wiederannaeherung-faz-200583539.html",
+   "source": "FAZ",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Jerusalem",
+    "lat": 31.77,
+    "lon": 35.22
+   }
+  },
+  {
+   "title": "Syrien: Christen fühlen sich ausgegrenzt",
+   "summary": "Die Zahl der Christen schrumpft, und in der neuen Regierung sind sie nicht mehr vertreten. Vielen fällt die Weihnachtsfreude schwer.",
+   "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+   "source": "tagesschau",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Damaskus",
+    "lat": 33.51,
+    "lon": 36.29
+   }
+  },
+  {
+   "title": "Trump kündigt 100 Prozent Zoll auf Anthrazitkohle an",
+   "summary": "Die Einfuhr von Anthrazitkohle in die USA soll aus Gründen der nationalen Sicherheit mit 100 Prozent Zoll belegt werden.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+   "source": "Reuters",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Washington",
+    "lat": 38.9,
+    "lon": -77.04
+   }
+  },
+  {
+   "title": "Intel gewinnt laut Reuters Zusagen für KI-Chips aus China",
+   "summary": "Während Nvidia in China Probleme hat, soll Intel wichtige Zusagen für KI-Chips bekommen haben. Das meldet Reuters exklusiv.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+   "source": "Reuters",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Peking",
+    "lat": 39.9,
+    "lon": 116.41
+   }
+  },
+  {
+   "title": "Japan: Tod eines Leutnants bringt Verteidigungsminister in Bedrängnis",
+   "summary": "Shinjiro Koizumi informierte die Öffentlichkeit nach NZZ-Angaben spät und bruchstückhaft. Das könnte seiner Karriere schaden.",
+   "url": "https://www.nzz.ch/international/der-tod-eines-leutnants-bringt-japans-verteidigungsminister-in-bedraengnis-ld.10100264",
+   "source": "NZZ",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Tokio",
+    "lat": 35.68,
+    "lon": 139.69
+   }
+  },
+  {
+   "title": "Waltz warnt vor seinem Wechsel ins Weiße Haus Kubas Führung",
+   "summary": "Der scheidende UN-Botschafter sagt, keine Option sei vom Tisch. Er verweist auf russischen und chinesischen Einfluss.",
+   "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
+   "source": "Fox News",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Havanna",
+    "lat": 23.11,
+    "lon": -82.36
+   }
+  },
+  {
+   "title": "Kinderarbeit auf Kakaoplantagen in der Elfenbeinküste",
+   "summary": "Ein 15-Jähriger schuftet ohne eigenen Lohn, das Geld bekommt seine Mutter. Die SZ zeigt die Schattenseiten des Milliardengeschäfts.",
+   "url": "https://www.sueddeutsche.de/projekte/artikel/politik/kinderarbeit-elfenbeinkueste-kakao-kakaoplantage-e197796/",
+   "source": "Süddeutsche Zeitung",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Elfenbeinküste",
+    "lat": 5.36,
+    "lon": -4.01
+   }
   }
- ],
- "regionen": {
-  "Europa": "In der Ukraine gehen Angriffe auf Brücken weiter, während eine Weihnachts-Waffenruhe näher rückt. In Serbien sind nach einer Explosion 20 Menschen gestorben.",
-  "Nahost": "Israels Premier Eisenkot trifft Trump, im Iran verschärft der Gasmangel die Lage.",
-  "Asien": "China droht mit Gegenmaßnahmen gegen die neuen US-Exportregeln für KI-Chips.",
-  "Amerika": "In Brasilien wird das Büro von Flávio Bolsonaro durchsucht, und in Kuba wächst die Sorge vor einem US-Schlag.",
-  "Afrika": "Der Senegal braucht laut IWF Schuldenerleichterungen in Milliardenhöhe."
- }
+ ]
 }
