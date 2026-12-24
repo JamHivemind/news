@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T05:17:17.112Z",
+ "fetched": "2026-12-24T05:21:01.489Z",
  "hours": 48,
  "sources": [
   {
@@ -789,24 +789,9 @@
   },
   {
    "name": "Google News: Büromarkt Hamburg",
-   "focus": "Büromarkt Hamburg. Reicht 7 Tage zurück, weil Marktberichte selten erscheinen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Immobilien: Frühere HSH Nordbank hat Hauptsitz in Hamburg verlegt - STERN.de",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcHh1aWJUUWRmYzd6Ujg4MEJGWVg1c00xUVNNY25sNjNRVVNWZDJjLUcwX0lpZU5VUm5PTnNsR0RjcHQxdk44RjJ1emlMcnkwWjlTZXhWNk9oVHh2QklFUDNJLVh1Z280aGZiRl9YYXJscGNzSDd0WVFDZHN6VlhkRkhES0ZZWlc0LWprX2RheVlOMm5qV3JQZWVJSVJ1clBiTS1uQjFhQ0M1WWxHQW5ibXhpdHFxZzY0MWNOTlRFUlQ0Z2RINk1fdEROeVZuM1g1aEY3SUh3S2dfcXFiSktqdzRkYko?oc=5",
-     "date": "2026-12-18T10:58:14.000Z",
-     "text": "Immobilien: Frühere HSH Nordbank hat Hauptsitz in Hamburg verlegt STERN.de",
-     "via": "STERN.de"
-    },
-    {
-     "title": "75-Jähriger zahlt halbe Million Euro für Wohnung – und erlebt Immobilien-Albtraum - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSkxvcUdTSEFWRkd1bVhaN1pnUnQ2OElYS3ZzN290bm96ZWQ3Y2p5eGVKVEMwd3EwSVN2NS1XdV84M1dmcWhta0I2eWRJUHVfRjZCa1NPNHNFU3JMNlpaN2tRZmRnVXY2SnhpbFFsN18teUF0OGNhZVRMbHAyLUhRdVZiOVpVNW92WURncFdtZVNzLUV0XzdKUEFmblk3d3pjSmNkU3ptVlB2Ql83d3k1TGtPNXRVNGcwOXR4Q1RJQzR5TmNfY3EyS2FsYnRsV21XYkdnR1lvYVlyTk5tbUFzUF9FU2lYdw?oc=5",
-     "date": "2026-12-17T09:17:00.000Z",
-     "text": "75-Jähriger zahlt halbe Million Euro für Wohnung – und erlebt Immobilien-Albtraum Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Immobilienmarkt Deutschland",
