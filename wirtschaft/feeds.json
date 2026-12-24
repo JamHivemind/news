@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-24T05:24:14.862Z",
+ "fetched": "2026-12-24T07:48:52.488Z",
  "hours": 48,
  "sources": [
   {
    "name": "tagesschau Wirtschaft",
    "ok": true,
    "items": [
+    {
+     "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
+     "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
+     "date": "2026-12-24T07:31:18.000Z",
+     "text": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss."
+    },
     {
      "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
      "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
@@ -179,12 +185,6 @@
      "url": "https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d#ref=rss",
      "date": "2026-12-22T08:33:00.000Z",
      "text": "In Wien laufen Ermittlungen gegen den deutschen Unternehmer Florian Fritsch. Nun könnte eine internationale Fahndergruppe den Fall aufrollen – wenn Liechtenstein denn mitmacht."
-    },
-    {
-     "title": "Immobilien-Krise: Die Mieten sind zu hoch? Eine Studie sieht das anders",
-     "url": "https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss",
-     "date": "2026-12-22T06:49:00.000Z",
-     "text": "Wohnen wird gefühlt immer teurer, in Wirklichkeit ist die Belastung für Mieter in den vergangenen Jahren aber laut einer Studie sogar gesunken. Das gilt allerdings nicht, wenn man umziehen muss."
     }
    ]
   },
@@ -313,18 +313,6 @@
      "text": "In deutschen Innenstädten schließen immer mehr Geschäfte. Die Mieten sind oft gestiegen. Doch es finden sich auch Ideen, um Einkaufsstraßen wiederzubeleben."
     },
     {
-     "title": "„verlorene Lebenszeit“: Zwischen Berlin und Hannover sammelt die Bahn elf Tage Verspätung an – pro Tag",
-     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/verlorene-lebenszeit-deutsche-bahn-sammelt-auf-strecke-berlin-hannover-pro-tag-elf-tage-verspaetung-an-accg-201798012.html",
-     "date": "2026-12-22T05:47:57.000Z",
-     "text": "Wer zwischen Berlin und Hannover Zug fährt, braucht wegen einer Umleitung aktuell 80 Minuten länger. Nun zeigt sich: Auch auf der Umleitung läuft es alles andere als rund."
-    },
-    {
-     "title": "Neue Studie: In diesen Städten kostet Parken weniger als einen Euro pro Stunde",
-     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/in-diesen-staedten-kostet-das-parken-weniger-als-einen-euro-pro-stunde-accg-201798013.html",
-     "date": "2026-12-22T05:39:48.000Z",
-     "text": "In vielen deutschen Städten kostet eine Einzelfahrkarte für Bus oder Bahn mehr als eine Stunde Parken. Mancherorts ist das Abstellen des Autos aber richtig teuer. Das zeigt eine Untersuchung der Deutschen Umwelthilfe."
-    },
-    {
      "title": "Netzentgelt neu geregelt: Solarstrom darf nicht mehr gratis ins Netz",
      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/solarstrom-darf-nicht-mehr-gratis-ins-netz-201795159.html",
      "date": "2026-12-22T17:01:35.000Z",
@@ -366,6 +354,24 @@
    "name": "Handelsblatt",
    "ok": true,
    "items": [
+    {
+     "title": "Steuern: Griechenlands Steuerwunder – und was Deutschland davon lernen kann",
+     "url": "https://www.handelsblatt.com/politik/international/steuern-griechenlands-steuerwunder-und-was-deutschland-davon-lernen-kann/100273683.html",
+     "date": "2026-12-24T07:08:55.000Z",
+     "text": "Mit digitalen Rechnungen, vernetzten Daten und Künstlicher Intelligenz geht Athen gegen Steuerhinterziehung vor. Der finanzielle Ertrag ist beträchtlich."
+    },
+    {
+     "title": "Familien: Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
+     "url": "https://www.handelsblatt.com/politik/deutschland/familien-kindergeld-erhoehung-verspaetet-gruene-verlangen-zusage/100280113.html",
+     "date": "2026-12-24T07:05:04.000Z",
+     "text": "Die geplante Kindergeld-Erhöhung ist nicht mehr rechtzeitig vor dem Jahreswechsel beschlossen worden. Die Grünen im Bundestag haben eine klare Forderung an die schwarz-rote Koalition."
+    },
+    {
+     "title": "Zollstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
+     "url": "https://www.handelsblatt.com/politik/international/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280069.html",
+     "date": "2026-12-24T06:46:17.000Z",
+     "text": "Die USA und China verlängern ihre Handelspause bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für Verhandlungen."
+    },
     {
      "title": "Handelsstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
      "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280065.html",
@@ -502,13 +508,7 @@
      "title": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
      "url": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
      "date": "2026-12-23T22:53:00.000Z",
-     "text": "+++ Selenskyj schlägt Trump längere Waffenruhe vor +++ Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog."
-    },
-    {
-     "title": "Zollstreit: USA verlängern Pause im Zollstreit mit China um sechs Monate",
-     "url": "https://www.handelsblatt.com/politik/international/zollstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280069.html",
-     "date": "2026-12-23T22:45:06.000Z",
-     "text": "Die USA und China verlängern ihre Handelspause bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für weitere Verhandlungen."
+     "text": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog."
     },
     {
      "title": "Ukraine-Krieg: SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
@@ -533,18 +533,6 @@
      "url": "https://www.handelsblatt.com/politik/international/feuerpausen-ueber-jahreswechsel-erste-von-drei-waffenruhen-im-ukraine-krieg-beginnt/100279916.html",
      "date": "2026-12-23T21:22:15.000Z",
      "text": "Drei kurze Feuerpausen sollen Weihnachten und den Jahreswechsel sichern. Kiew wollte stattdessen eine längere Waffenruhe – warum Moskau nicht mitzieht und was nun an der Front geschieht."
-    },
-    {
-     "title": "Luxuskonzern: Familie Arnault will 426 Euro je Aktie für restliche Christian-Dior-Anteile bieten",
-     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/luxuskonzern-familie-arnault-will-426-euro-je-aktie-fuer-restliche-christian-dior-anteile-bieten/100280059.html",
-     "date": "2026-12-23T21:07:55.000Z",
-     "text": "Die Familie des französischen Milliardärs Bernard Arnault will ihre Beteiligung am Luxuskonzern Christian Dior ausbauen. Ziel ist es, die Kontrollstruktur des Mutterkonzerns LVMH zu vereinfachen."
-    },
-    {
-     "title": "United Nations: Erste Frau im Amt – Pollard als Übergangs-Generalsekretärin bestätigt",
-     "url": "https://www.handelsblatt.com/politik/international/united-nations-erste-frau-im-amt-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html",
-     "date": "2026-12-23T20:47:13.000Z",
-     "text": "Lange hat der UN-Sicherheitsrat versucht, sich auf eine Nachfolge für Generalsekretär Guterres zu einigen. Jetzt gibt es eine Übergangslösung. Die hat jetzt auch die Vollversammlung abgenickt."
     }
    ]
   },
@@ -552,7 +540,14 @@
    "name": "EZB",
    "focus": "Nur Zinsentscheidungen und wichtige Berichte",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+     "date": "2026-12-24T07:00:00.000Z",
+     "text": ""
+    }
+   ]
   },
   {
    "name": "Bundesbank",
@@ -604,13 +599,6 @@
      "via": "Allgemeine Zeitung"
     },
     {
-     "title": "Standort Deutschland 2026: 26.200 Firmenpleiten, 127.300 Industrie-Jobs weniger – was bedeutet die Jahresbilanz für DAX und MDAX? Wann dreht die Konjunktur? - AktienCheck.de",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmdIdUt2ajM3eks0Ny1pZVF1T1A5ellCa3hEeGFNT211QV8zVVBVdENjbldKejd1czZlNXNfZUNEU1J2ajRuS19leHVuQlY5WldEb3gtU3Ytb0YzZzJET3g5SzIwd2tTWmpiOHVuWUZTaFN0LWJCTDk5SC00Zm1TNWgzaDJ3dnQ1eFlYajMtVzVOWHNpYmREUE9LRk4?oc=5",
-     "date": "2026-12-23T07:13:15.000Z",
-     "text": "Standort Deutschland 2026: 26.200 Firmenpleiten, 127.300 Industrie-Jobs weniger – was bedeutet die Jahresbilanz für DAX und MDAX? Wann dreht die Konjunktur? AktienCheck.de",
-     "via": "AktienCheck.de"
-    },
-    {
      "title": "Deutschlands Wirtschaft in der Krise: Sind die Löhne zu hoch? „Das ist blanker Unsinn“ - WELT",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRS1wZGcyRi1VSXU1VWRJdlVNQ2JJclJ6ZW5JdnBwc3djVzdiWDZoSFFyVGZZbGh0SmE5LVVZVFJKd2oweElfOUtYTlRSOG80dnNtYW0zN0g0Y21jZHQ0NFQyTUdvQWphdGNBdFFYMC0yZFdjQWk0RTgxX0VuTjJoZDlwMGNqZHpFMWUyLWxoOV9XVmk3WFlLVHRNSEdrbXk1cXZSY1VEbXVBTjBBYlNqTTFqdWFheHU3NzNMaG0yODhwa2FFMEpHd1lUQUktMXNuaXBxZmlQZFlHMGZ6MHRwZzM3RW9FMzg0d01aNlZn?oc=5",
      "date": "2026-12-23T00:08:18.000Z",
@@ -618,10 +606,24 @@
      "via": "WELT"
     },
     {
+     "title": "Standort Deutschland 2026: 26.200 Firmenpleiten, 127.300 Industrie-Jobs weniger – was bedeutet die Jahresbilanz für DAX und MDAX? Wann dreht die Konjunktur? - AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmdIdUt2ajM3eks0Ny1pZVF1T1A5ellCa3hEeGFNT211QV8zVVBVdENjbldKejd1czZlNXNfZUNEU1J2ajRuS19leHVuQlY5WldEb3gtU3Ytb0YzZzJET3g5SzIwd2tTWmpiOHVuWUZTaFN0LWJCTDk5SC00Zm1TNWgzaDJ3dnQ1eFlYajMtVzVOWHNpYmREUE9LRk4?oc=5",
+     "date": "2026-12-23T07:13:15.000Z",
+     "text": "Standort Deutschland 2026: 26.200 Firmenpleiten, 127.300 Industrie-Jobs weniger – was bedeutet die Jahresbilanz für DAX und MDAX? Wann dreht die Konjunktur? AktienCheck.de",
+     "via": "AktienCheck.de"
+    },
+    {
      "title": "DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen - Allgemeine Zeitung",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTjlXbGZZU0RLZkJ4a2FlRDdZcUE4OXZMOGlodW9VdWdWRGNaemlBYVNXYjZSQm9kVGFqNDduR2ZkdGR4azVaX2M4NXQ1R2FSMFpUVTdwTEhxbmI5ZXlha1NzWFdaM0RoSjNqMmlERDdNZ0lIY2NRSFp4aDBRMU9XU1dhQmFCSlplZXNqdmFiUjNlem5JakRueXliVTdGNHV1LWtkMS1vcHE0WEFxN2E4QUZnYUt4c2NPRkxETXFfV1hrcm5nbDNvdzBIUnZ2dFVPeFE?oc=5",
      "date": "2026-12-23T18:30:00.000Z",
      "text": "DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen Allgemeine Zeitung",
+     "via": "Allgemeine Zeitung"
+    },
+    {
+     "title": "Rekord: Mehr als eine Million neue SUVs in einem Jahr - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU292Qjd2U1FveE96aTlqcTkwa3lHa05QQ2NfYkUxN1J4NS1hUHRiSFFRQ2owdVQwUmpGVC1CUWZaeXZxVjZSU0hra1pKc2J3ZnRQNjUweU94YnZ1UUtCcC1UMUpRWkd0WWVXUzc0emEwWHV1S0F2bWIyQkZoN1JkVFE0OUdDeVBtNFF3UHRXSXprVHJHWUpvQ2JHQkxBZmIzeGJpbzE0Y1k4VnRwak82Z0VFb3paZ01OR1I3Q0FZbjVEUVBNbk5n?oc=5",
+     "date": "2026-12-23T18:00:00.000Z",
+     "text": "Rekord: Mehr als eine Million neue SUVs in einem Jahr Allgemeine Zeitung",
      "via": "Allgemeine Zeitung"
     },
     {
@@ -697,8 +699,20 @@
     {
      "title": "Die große NIUS-Weihnachts-Show mit Andreas Dorfmann bei NIUS Radio",
      "url": "https://nius.de/nius-live/nius-radio-weihnachtsshow-mit-andreas-dorfmann",
-     "date": "2026-12-24T00:00:01.000Z",
+     "date": "2026-12-24T07:10:01.000Z",
      "text": "Einschalten und weitersagen: die große NIUS-Weihnachts-Show mit Andreas Dorfmann am 24.12.2026 ab 8 Uhr, nur bei NIUS Radio!"
+    },
+    {
+     "title": "Vor diesen Weihnachtsschurken wird gewarnt",
+     "url": "https://nius.de/medien/vor-diesen-weihnachtsschurken-wird-gewarnt",
+     "date": "2026-12-24T07:00:04.000Z",
+     "text": "„Belastende Szene“, „Problematisches Vorbild“, „Ausgrenzung“ – so lauten Warnhinweise, die in der ARD-Mediathek neuerdings bei harmlosen Filmen eingeblendet werden."
+    },
+    {
+     "title": "So entstand das schönste Weihnachtslied der Welt",
+     "url": "https://nius.de/kommentar/so-entstand-das-schoenste-weihnachtslied-der-welt",
+     "date": "2026-12-24T06:00:04.000Z",
+     "text": "Wir schreiben das Jahr 1818, es ist Weihnachten, genauer: Heiligabend. In der St.-Nikolaus-Kirche in Oberndorf bei Salzburg hören die Salzschiffer und Bauern der Gemeinde Oberndorf zum ersten Mal das schönste, beliebteste und am weitesten verbreitete Weihnachtslied der Welt: „Stille Nacht, heilige Nacht“."
     },
     {
      "title": "Millionen für linke Wunschprojekte: CDU-Abgeordneter Pohle rechnet mit Sachsens Staatsregierung ab",
@@ -861,18 +875,6 @@
      "url": "https://nius.de/politik/spd-wirft-kanzleramt-blockade-vor",
      "date": "2026-12-23T05:50:16.000Z",
      "text": "Das Kanzleramt drängt auf Einsparungen bei der Bundesagentur für Arbeit. Die SPD kritisiert das Vorgehen als „lange Blockade“."
-    },
-    {
-     "title": "685 Seiten gegen die Opposition: Wie der Verfassungsschutz mit seinem neuen AfD-Gutachten die Grundrechte angreift",
-     "url": "https://nius.de/politik/verfassungsschutz-afd-gutachten-grundrechte-angriff",
-     "date": "2026-12-23T04:00:33.000Z",
-     "text": "Auch seine Angst um die Meinungsfreiheit auszudrücken, ist laut Verfassungsschutz ein Beleg für Rechtsextremismus."
-    },
-    {
-     "title": "Der antiwestliche Vandalismus der Palästina-Anhänger",
-     "url": "https://nius.de/analyse/antiwestlicher-vandalismus-palaestina-anhaenger",
-     "date": "2026-12-23T02:59:41.000Z",
-     "text": "Wieder einmal hat ein radikaler „Pro-Palästina“-Aktivist westliche Kulturgüter attackiert. Was treibt die Bewegung an?"
     }
    ]
   },
@@ -880,6 +882,18 @@
    "name": "WELT Wirtschaft",
    "ok": true,
    "items": [
+    {
+     "title": "Zur Not würden wir auf Zetteln aufschreiben, Herr Müller hat 200 Euro bekommen“",
+     "url": "https://www.welt.de/regionales/hamburg/article6b29268aaa1b70b3025aa5fc/cyberattacken-zur-not-wuerden-wir-auf-zetteln-aufschreiben-herr-mueller-hat-200-euro-bekommen.html",
+     "date": "2026-12-24T07:30:11.000Z",
+     "text": "Nach 20 Jahren gibt Harald Vogelsang die Führung der Hamburger Sparkasse ab. Im Doppelinterview mit seinem Nachfolger Olaf Oesterhelweg sagt er, wie sich die größte deutsche Sparkasse gegen das wachsende Risiko von Cyberattacken wappnet."
+    },
+    {
+     "title": "„Die Menschen sind verunsichert“ – Handel unzufrieden mit dem Weihnachtsgeschäft",
+     "url": "https://www.welt.de/wirtschaft/video6b2cbaac5a25007e0a369eae/konsum-die-menschen-sind-verunsichert-handel-unzufrieden-mit-dem-weihnachtsgeschaeft.html",
+     "date": "2026-12-24T06:57:33.000Z",
+     "text": "Viele Händler ziehen in diesem Jahr eine enttäuschende Bilanz des Weihnachtsgeschäfts. Die schwache Kauflaune und gestiegene Lebenshaltungskosten bremsten die Umsätze."
+    },
     {
      "title": "Formel-1-Weltmeister Antonelli kündigt gemeinsames Rennen mit Verstappen an",
      "url": "https://www.welt.de/wirtschaft/article6b2a68215a25007e0a367820/formel-1-weltmeister-kimi-antonelli-kuendigt-gemeinsames-rennen-mit-max-verstappen-an.html",
@@ -900,7 +914,7 @@
     },
     {
      "title": "Die Deutschen haben Angst um ihren Arbeitsplatz",
-     "url": "https://www.welt.de/wirtschaft/article6b22a6a413d9c2a4b2c3e1f3/die-stimmung-kippt-die-deutschen-haben-angst-um-ihren-arbeitsplatz.html",
+     "url": "https://www.welt.de/wirtschaft/article6b22a6a413d9c2a4b2c3e1f3/arbeitsplatz-in-gefahr-die-stimmung-kippt-deutsche-fuerchten-zunehmend-um-ihren-job.html",
      "date": "2026-12-24T00:04:45.000Z",
      "text": "„Die Stimmung kippt“: Nach drei Jahren wachsender Zuversicht blicken die Deutschen wieder pessimistisch nach vorn. Jeder Fünfte hält den eigenen Arbeitsplatz für unsicher."
     },
@@ -948,7 +962,7 @@
     },
     {
      "title": "Immobilienpreise fallen erstmals seit zwei Jahren – besonders Großstädte betroffen",
-     "url": "https://www.welt.de/wirtschaft/article6b2bc04e756b1eb7ae8accc7/wohnen-immobilienpreise-fallen-erstmals-seit-zwei-jahren-besonders-grossstaedte-betroffen.html",
+     "url": "https://www.welt.de/wirtschaft/article6b2bc04e756b1eb7ae8accc7/immobilien-in-deutschland-preise-sinken-erstmals-seit-zwei-jahren-besonders-grossstaedte-betroffen.html",
      "date": "2026-12-23T13:32:15.000Z",
      "text": "In Deutschlands größten Städten wie Berlin, Hamburg, München und Köln geraten die Immobilienpreise unter Druck. Sowohl Häuser als auch Eigentumswohnungen verlieren deutlich an Wert."
     },
@@ -1043,6 +1057,54 @@
    "ok": true,
    "items": [
     {
+     "title": "Nach dem turbulenten Börsenjahr 2026 eröffnen sich 2027 neue Chancen bei Aktien, KI, Dividenden und europäischen Unternehmen",
+     "url": "https://www.focus.de/finanzen/nach-dem-turbulenten-boersenjahr-2026-eroeffnen-sich-2027-neue-chancen-bei-aktien-ki-dividenden-und-europaeischen-unternehmen_d15a33d7-1f29-4885-b36b-08bac864d678.html",
+     "date": "2026-12-24T07:41:00.000Z",
+     "text": "2026 hat Anleger geerdet. Für 2027 sprechen günstigere Zinsaussichten, KI-Produktivität und Chancen bei europäischen Aktien."
+    },
+    {
+     "title": "Schnitzer für härtere Pflege-Reform: „Hausverkauf zumutbar“",
+     "url": "https://www.focus.de/finanzen/versicherungen/schnitzer-fuer-haertere-pflege-reform-hausverkauf-zumutbar_58e97d02-c314-4863-9e75-f940a7424688.html",
+     "date": "2026-12-24T07:22:00.000Z",
+     "text": "Die Chefin der Wirtschaftsweisen, Monika Schnitzer, fordert eine Verschärfung der Pflegereform."
+    },
+    {
+     "title": "Nach 115 erfolglosen Bewerbungen: Charlie macht mit sich mit Tuk-Tuk-Unternehmen selbstständig",
+     "url": "https://www.focus.de/finanzen/karriere/nach-115-erfolglosen-bewerbungen-charlie-macht-mit-sich-mit-tuk-tuk-unternehmen-selbststaendig_7398eba0-9403-4061-a54f-c6bebecb8687.html",
+     "date": "2026-12-24T06:30:00.000Z",
+     "text": "115 Bewerbungen, keine Zusage: Nach seiner Kündigung wagte ein Brite einen Neuanfang. Heute betreibt er drei mobile Kaffeestände."
+    },
+    {
+     "title": "Aldi, Lidl, Rewe, Edeka: Der Öffnungszeiten-Fahrplan für Weihnachten 2026",
+     "url": "https://www.focus.de/finanzen/aldi-lidl-rewe-edeka-der-oeffnungszeiten-fahrplan-fuer-weihnachten-2026_da222a88-e606-4f4a-af6d-2463db208e0b.html",
+     "date": "2026-12-24T06:27:00.000Z",
+     "text": "Heiligabend 2026 schließen Supermärkte bis spätestens 14 Uhr – danach ist drei Tage zu. Öffnungszeiten von Aldi, Lidl & Rewe sowie wichtige Ausnahmen."
+    },
+    {
+     "title": "Warum eine Rentnerin fast 10.000 Euro Frührente nicht zurückzahlen muss",
+     "url": "https://www.focus.de/finanzen/warum-eine-rentnerin-fast-10-000-euro-fruehrente-nicht-zurueckzahlen-muss_b0af981a-0fdf-45c1-8d0f-5d0467138f31.html",
+     "date": "2026-12-24T06:24:00.000Z",
+     "text": "Erst drängte das Jobcenter eine Frau in Frührente, dann forderte die Rentenversicherung 10.000 Euro zurück. Das Gericht stoppte die Forderung."
+    },
+    {
+     "title": "Merz öffnet die Tür zur Mehrwertsteuererhöhung",
+     "url": "https://www.focus.de/finanzen/und-ploetzlich-oeffnet-merz-die-tuer-zur-mehrwertsteuererhoehung_895c3507-3aaa-4aa6-b49d-7639a3bb51a2.html",
+     "date": "2026-12-24T06:11:00.000Z",
+     "text": "Merz schließt eine höhere Mehrwertsteuer nicht aus. 21 Prozent sind im Gespräch – mit Milliardenfolgen für Staat und Verbraucher."
+    },
+    {
+     "title": "Pubbesitzer ersetzen 20 vergammelte Holzfenster durch PVC-Alternativen - jetzt drohen Gefängnis und 59.734 Euro Geldstrafe",
+     "url": "https://www.focus.de/finanzen/pubbesitzer-ersetzen-20-vergammelte-holzfenster-durch-pvc-alternativen-jetzt-drohen-gefaengnis-und-59-734-euro-geldstrafe_28b9b0f2-6dfe-43c2-a174-5da524599f2e.html",
+     "date": "2026-12-24T05:50:00.000Z",
+     "text": "Fast 20 neue Fenster bringen die Betreiber eines schottischen Pubs in Konflikt mit der Denkmalbehörde. Nun drohen ihnen eine hohe Geldstrafe – oder sogar Haft."
+    },
+    {
+     "title": "Importwert 54.000 Euro: Zollbeamten beschlagnahmen über 70.000 gefährliche Schleim-Spielzeuge aus China",
+     "url": "https://www.focus.de/finanzen/importwert-54-000-euro-zollbeamten-beschlagnahmen-ueber-70-000-gefaehrliche-schleim-spielzeuge-aus-china_91edbacb-aaf6-4f5a-a7f2-cb09ffd08516.html",
+     "date": "2026-12-24T05:35:00.000Z",
+     "text": "Italienische Behörden haben im Hafen Genua mehr als 70.000 unsichere Spielzeuge beschlagnahmt. Betroffen sind Schleim-Spielzeuge mit zu viel Bor und Spielzeuggewehre mit Quetschgefahr."
+    },
+    {
      "title": "China erwägt einen Exportstopp für Seltene Erden, der auch deutsche Unternehmen und Anleger treffen könnte",
      "url": "https://www.focus.de/finanzen/china-erwaegt-einen-exportstopp-fuer-seltene-erden-der-auch-deutsche-unternehmen-und-anleger-treffen-koennte_d52ebcb2-3d7b-4fdd-a2b4-fd00e8c3d86f.html",
      "date": "2026-12-23T18:32:00.000Z",
@@ -1065,12 +1127,6 @@
      "url": "https://www.focus.de/finanzen/news/wegen-versorgungsengpaessen-in-russland-putin-schliesst-die-faust-fest-um-lpg-exporte_1c14b31b-308d-4d4e-8de2-f5bad54a1593.html",
      "date": "2026-12-23T16:43:00.000Z",
      "text": "Nachdem Russland bereits die Exporte von Benzin und Diesel beschränkt hat, folgt nun LPG. Das Gasprodukt darf bis Frühjahr nicht mehr im selben Maße ausgefahren werden."
-    },
-    {
-     "title": "Aldi, Lidl, Rewe, Edeka: Der Öffnungszeiten-Fahrplan für Weihnachten 2026",
-     "url": "https://www.focus.de/finanzen/aldi-lidl-rewe-edeka-der-oeffnungszeiten-fahrplan-fuer-weihnachten-2026_da222a88-e606-4f4a-af6d-2463db208e0b.html",
-     "date": "2026-12-23T16:14:00.000Z",
-     "text": "Heiligabend 2026 schließen Supermärkte bis spätestens 14 Uhr – danach ist drei Tage zu. Öffnungszeiten von Aldi, Lidl & Rewe sowie wichtige Ausnahmen."
     },
     {
      "title": "Immer mehr Rentner arbeiten länger als nötig",
@@ -1097,22 +1153,10 @@
      "text": "Die Dax-Konzerne dürften 2027 insgesamt 58,4 Milliarden Euro ausschütten. Doch während 30 Unternehmen ihre Dividende wohl erhöhen, müssen Aktionäre von BMW, Mercedes und VW mit Kürzungen rechnen."
     },
     {
-     "title": "Importwert 54.000 Euro: Zollbeamten gehen über 70.000 gefährliche Schleim-Spielzeuge aus China ins Netz",
-     "url": "https://www.focus.de/finanzen/importwert-54-000-euro-zollbeamten-gehen-ueber-70-000-gefaehrliche-schleim-spielzeuge-aus-china-ins-netz_91edbacb-aaf6-4f5a-a7f2-cb09ffd08516.html",
-     "date": "2026-12-23T10:32:00.000Z",
-     "text": "Italienische Behörden haben im Hafen Genua mehr als 70.000 unsichere Spielzeuge beschlagnahmt. Betroffen sind Schleim-Spielzeuge mit zu viel Bor und Spielzeuggewehre mit Quetschgefahr."
-    },
-    {
      "title": "Rheinmetall-Boss verliert 4,3 Millionen mit eigener Aktie",
      "url": "https://www.focus.de/finanzen/rheinmetall-boss-verliert-4-3-millionen-mit-eigener-aktie_09503da0-3674-4e82-98f9-f9695759d19e.html",
      "date": "2026-12-23T07:33:00.000Z",
      "text": "Armin Papperger liegt mit seinen Rheinmetall-Käufen 2026 rund 4,3 Millionen Euro im Minus. Sein Gesamtbestand ist dennoch deutlich mehr wert."
-    },
-    {
-     "title": "Merz öffnet die Tür zur Mehrwertsteuererhöhung",
-     "url": "https://www.focus.de/finanzen/und-ploetzlich-oeffnet-merz-die-tuer-zur-mehrwertsteuererhoehung_895c3507-3aaa-4aa6-b49d-7639a3bb51a2.html",
-     "date": "2026-12-23T06:40:00.000Z",
-     "text": "Merz schließt eine höhere Mehrwertsteuer nicht aus. 21 Prozent sind im Gespräch – mit Milliardenfolgen für Staat und Verbraucher."
     },
     {
      "title": "Ein Jahr lang Gratis-Eis: Weil Eisdiele keinen Manager findet, schreibt Kim einen „Finderlohn“ aus",
@@ -1187,40 +1231,10 @@
      "text": "Ein Rentner springt für den Studienkredit seines Großneffen ein, der ihn nicht zurückzahlen kann. Jahre später landet der Fall vor Gericht."
     },
     {
-     "title": "Pubbesitzer ersetzen 20 vergammelte Holzfenster durch PVC-Alternativen - nun drohen Gefängnis und 59.734 Euro Geldstrafe",
-     "url": "https://www.focus.de/finanzen/pubbesitzer-ersetzen-20-vergammelte-holzfenster-durch-pvc-alternativen-nun-drohen-gefaengnis-und-59-734-euro-geldstrafe_28b9b0f2-6dfe-43c2-a174-5da524599f2e.html",
-     "date": "2026-12-22T17:22:00.000Z",
-     "text": "Fast 20 neue Fenster bringen die Betreiber eines schottischen Pubs in Konflikt mit der Denkmalbehörde. Nun drohen ihnen eine hohe Geldstrafe – oder sogar Haft."
-    },
-    {
      "title": "Dieser 24-Jährige will der KI das Bauchgefühl beibringen",
      "url": "https://www.focus.de/finanzen/news/dieser-24-jaehrige-will-der-ki-das-bauchgefuehl-beibringen_73067947-483a-45c3-b534-03c25fd2f4ee.html",
      "date": "2026-12-22T17:19:00.000Z",
      "text": "Der 24-Jährige Student Tim Töpper hat ein Start-Up gegründet, das mithilfe künstlicher Intelligenz Herzinfarkte, Schlaganfälle und Blutvergiftungen vorhersagen soll. Investoren haben acht Millionen Dollar auf seine Idee gesetzt."
-    },
-    {
-     "title": "Medikamente kosten ab 2027 mindestens 7,50 und Patienten erhalten höchstens 15 Euro Zuzahlung",
-     "url": "https://www.focus.de/finanzen/medikamente-kosten-ab-2027-mindestens-7-50-und-patienten-erhalten-hoechstens-15-euro-zuzahlung_82ee9d44-5727-43ba-9aec-ca228b2147f0.html",
-     "date": "2026-12-22T17:09:00.000Z",
-     "text": "Ab 2027 steigen die Zuzahlungen für Medikamente und Krankenhausaufenthalte. Doch eine Belastungsgrenze schützt Versicherte vor zu hohen Kosten."
-    },
-    {
-     "title": "Ungarn und die USA zeigen, dass staatliche Eingriffe in die Preise oft zu Knappheit, schlechterer Versorgung und Problemen führen",
-     "url": "https://www.focus.de/finanzen/ungarn-und-die-usa-zeigen-dass-staatliche-eingriffe-in-die-preise-oft-zu-knappheit-schlechterer-versorgung-und-problemen-fuehren_e227cf64-267c-4ca0-bf5e-9dd40c1d7882.html",
-     "date": "2026-12-22T17:03:00.000Z",
-     "text": "Preiskontrollen sollen Inflation bremsen. Doch Beispiele aus Ungarn, den USA und der Türkei zeigen, warum staatliche Preisstopps oft scheitern."
-    },
-    {
-     "title": "Überschuldung in Deutschland – auch Mittelschicht gefährdet",
-     "url": "https://www.focus.de/finanzen/ueberschuldung-in-deutschland-auch-mittelschicht-gefaehrdet_804c57ee-a5a1-4548-a72c-996cc42d05ef.html",
-     "date": "2026-12-22T16:59:00.000Z",
-     "text": "Überschuldung gilt oft als Folge von Leichtsinn. Die Daten zeigen etwas anderes: Vielen fehlen Einkommen und Rücklagen."
-    },
-    {
-     "title": "Lieferroboter rollen bald über deutsche Gehwege",
-     "url": "https://www.focus.de/finanzen/lieferroboter-rollen-bald-ueber-deutsche-gehwege_829a093a-a28f-416b-9c79-7db625d0d437.html",
-     "date": "2026-12-22T16:52:00.000Z",
-     "text": "Lieferroboter fahren in ersten US-Städten. Wie sicher sie sind, wann sie nach Deutschland kommen und worauf Fußgänger achten sollten."
     }
    ]
   },
@@ -1228,6 +1242,12 @@
    "name": "WirtschaftsWoche",
    "ok": true,
    "items": [
+    {
+     "title": "Weihnachtsgespräch: „Wir Deutschen sind beim Thema Zusammenhalt besser als unser Ruf“",
+     "url": "https://www.wiwo.de/politik/deutschland/ekd-chefin-kirsten-fehrs-im-interview-waffen-fuer-die-ukraine-sind-legitim/100272353.html",
+     "date": "2026-12-24T06:00:00.000Z",
+     "text": "Die Vorsitzende der Evangelischen Kirche in Deutschland, Kirsten Fehrs, spricht über die Sehnsucht nach Frieden, warum Streit darüber wichtig ist – und was Nächstenliebe für die Ukraine ganz konkret bedeutet."
+    },
     {
      "title": "Wohnungsbau: „Langfristig müssen wir weniger bauen – und vor allem flexibler“",
      "url": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
@@ -1341,12 +1361,6 @@
      "url": "https://www.wiwo.de/erfolg/beruf/gehalt-personaler-in-diesen-branchen-verdienen-sie-am-meisten/100268436.html",
      "date": "2026-12-23T11:57:00.000Z",
      "text": "Abfindungsprogramme, KI‑Schulungen, Kündigungsschutzklagen – der Job von Personalern ist gerade anspruchsvoll. Wo zeigt sich das auch im Gehalt?"
-    },
-    {
-     "title": "Gehaltsreport 2026: Über 130.000 Euro mittleres Grundgehalt – in dieser Branche sind Informatiker weiter Topverdiener",
-     "url": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html",
-     "date": "2026-12-23T11:56:00.000Z",
-     "text": "Künstliche Intelligenz verändert den Arbeitsmarkt radikal – besonders in der IT. In diesen Branchen winken trotzdem noch Spitzengehälter."
     }
    ]
   },
@@ -1355,6 +1369,18 @@
    "focus": "Nur Wirtschaft, Energie, Steuern, Bürokratie",
    "ok": true,
    "items": [
+    {
+     "title": "„Legitimer Akt des Widerstands“: Scheidende Pressesprecher sollen gezielt Archiv-Daten gelöscht haben",
+     "url": "https://apollo-news.net/legitimer-akt-des-widerstands-scheidende-pressesprecher-sollen-gezielt-pressedaten-gelscht-haben/",
+     "date": "2026-12-24T07:20:34.000Z",
+     "text": "Mitarbeiter des Sozialministeriums in Sachsen-Anhalt haben gegenüber der Zeit eingeräumt, dass im Zuge der Amtsübernahme durch die neue AfD-Regierung gezielt ... The post „Legitimer Akt des Widerstands“: Scheidende Pressesprecher sollen gezielt Archiv-Daten gelöscht haben appeared first on Apollo News ."
+    },
+    {
+     "title": "Schuldenzuwachs im Kernhaushalt mehr als verdoppelt – Bund mit fast 2 Billionen Euro verschuldet",
+     "url": "https://apollo-news.net/schuldenzuwachs-im-kernhaushalt-mehr-als-verdoppelt-bund-mit-fast-2-billionen-euro-verschuldet/",
+     "date": "2026-12-24T06:00:00.000Z",
+     "text": "Die Verschuldung des Bundes hat im dritten Quartal 2026 deutlich an Dynamik gewonnen. Wie das Statistische Bundesamt am Dienstag mitteilte, ... The post Schuldenzuwachs im Kernhaushalt mehr als verdoppelt &ndash; Bund mit fast 2 Billionen Euro verschuldet appeared first on Apollo News ."
+    },
     {
      "title": "Auf der Suche nach Weihnachten",
      "url": "https://apollo-news.net/auf-der-suche-nach-weihnachten/",
@@ -1402,18 +1428,6 @@
      "url": "https://apollo-news.net/der-rechtsextreme-gewalttter-die-verurteilung-von-felix-cassel-und-was-wirklich-passiert-ist/",
      "date": "2026-12-23T18:23:51.000Z",
      "text": "Ein „rechtsextremer Gewalttäter“ soll künftig das Büro des Justizministers Bennet Brämer in Sachsen-Anhalt leiten, so hat es der Spiegel am ... The post Der &bdquo;rechtsextreme Gewaltt&auml;ter&ldquo;: Die Verurteilung von Felix Cassel und was wirklich passiert ist appeared first on Apollo News ."
-    },
-    {
-     "title": "So nimmt man ein Volk mit: Milei erklärt den Argentiniern, warum das Wachstum ausblieb",
-     "url": "https://apollo-news.net/so-nimmt-man-ein-volk-mit-milei-erklrt-den-argentiniern-warum-das-wachstum-ausblieb/",
-     "date": "2026-12-23T17:23:33.000Z",
-     "text": "Javier Milei weiß, wie wichtig der Kulturkampf ist, der Kampf um die besseren Ideen. Gesetze kann die nächste Regierung zurückdrehen. ... The post So nimmt man ein Volk mit: Milei erkl&auml;rt den Argentiniern, warum das Wachstum ausblieb appeared first on Apollo News ."
-    },
-    {
-     "title": "Kein „Sündenfall“: CDU-Brandmauer-Kommissionschef offen für Zustimmung zu AfD-Anträgen",
-     "url": "https://apollo-news.net/kein-suendenfall-cdu-brandmauer-kommissionschef-offen-fuer-zustimmung-zu-afd-antraegen/",
-     "date": "2026-12-23T16:43:03.000Z",
-     "text": "Im Interview mit Welt TV hat Holger Stahlknecht, designierter Chef der Grundsatzkommission der CDU Sachsen-Anhalt, dafür plädiert, AfD-Anträgen zuzustimmen, wenn ... The post Kein „Sündenfall“: CDU-Brandmauer-Kommissionschef offen für Zustimmung zu AfD-Anträgen appeared first on Apollo News ."
     }
    ]
   },
@@ -1422,6 +1436,12 @@
    "focus": "Nur Wirtschaft, Energie, Steuern; keine Meinungsstücke",
    "ok": true,
    "items": [
+    {
+     "title": "Deutschland sucht den Super-Grinch",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/deutschland-sucht-den-super-grinch/",
+     "date": "2026-12-24T06:30:57.000Z",
+     "text": "Der Grinch hasst bekanntlich Weihnachten, stiehlt den Bewohnern des Örtchens Whoville die Geschenke und damit die Freude am Fest. Der Autor Theodor Seuss Geisel erfand die Gestalt 1957, etliche Jahre später wurde der Roman verfilmt. Die schlechtgelaunte Gestalt fernab von fröhlichen Menschen laboriert an einem Kindheitstrauma, außerdem fällt sie durch ihre ungesunde grünliche Farbe auf. Der Beitrag Deutschland sucht den Super-Grinch erschien zuerst auf Tichys Einblick ."
+    },
     {
      "title": "Lösch-Attacke in Sachsen-Anhalt: Geständnis der „AfD-Kritiker“",
      "url": "https://www.tichyseinblick.de/daili-es-sentials/loesch-attacke-gestaendnis-der-afd-kritiker/",
@@ -1475,12 +1495,6 @@
      "url": "https://www.tichyseinblick.de/wirtschaft/mobilitaet/bei-stellantis-stehen-die-baender-still-auch-opel-ist-betroffen/",
      "date": "2026-12-23T14:20:23.000Z",
      "text": "Mitten in der Vorweihnachtszeit kündigte Stellantis am 14. Dezember an, die Produktion an neun nordamerikanischen Werken im ersten Quartal 2027 zurückzufahren. Krise kennt kein Weihnachtsfest. Betroffen sind Standorte in den USA, Kanada und Mexiko. Auch in Europa kommt es zum Produktionsstopp: Im italienischen Melfi soll die Produktion bis zum 10. Februar ruhen, im französischen Rennes Der Beitrag Bei Stellantis stehen die Bänder still – auch Opel ist betroffen erschien zuerst auf Tichys Einblic"
-    },
-    {
-     "title": "„Geheimer Ausnahmezustand“: BND und Verfassungsschutz dürfen Unternehmen instrumentalisieren",
-     "url": "https://www.tichyseinblick.de/meinungen/geheimer-ausnahmezustand-bnd-und-verfassungsschutz-duerfen-unternehmen-instrumentalisieren/",
-     "date": "2026-12-23T13:38:31.000Z",
-     "text": "Deutschland hat drei „Dienste“: den Bundesnachrichtendienst (BND) als Auslandsgeheimdienst, das Bundesamt für Verfassungsschutz (BfV) als Inlandgeheimdienst und den Militärischen Abschirmdienst (MAD). Skandalumwittert sind alle drei immer mal wieder. Was die drei Dienste leisten beziehungsweise nicht leisten, ist geheim. Wenn es mal nicht geheim ist, dann legt man als Außenstehender schon auch mal die Ohren an. Der Beitrag „Geheimer Ausnahmezustand“: BND und Verfassungsschutz dürfen Unternehmen "
     }
    ]
   }

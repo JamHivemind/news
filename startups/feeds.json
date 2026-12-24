@@ -1,11 +1,17 @@
 {
- "fetched": "2026-12-24T05:23:51.925Z",
+ "fetched": "2026-12-24T07:48:29.005Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
    "ok": true,
    "items": [
+    {
+     "title": "#StartupTicker - +++ Frohe Weihnachten +++ Decacorns +++ DefenseTech +++ Startup-Bingo +++ Oviva +++ HelloBetter +++",
+     "url": "https://www.deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter/",
+     "date": "2026-12-24T06:55:00.000Z",
+     "text": "+++ #StartupTicker +++ Frohe Weihnachten und einen guten Rutsch +++ Decacorns: DefenseTech dominiert die Spitze +++ Milliardenclub: Die 10 wertvollsten deutschen Startups +++ Startup-Bingo: Von Physical AI bis zum ARR-Hype +++ Oviva übernimmt HelloBetter +++"
+    },
     {
      "title": "#Brandneu - 5 nagelneue Kölner Startups, auf die sich ein Blick lohnt",
      "url": "https://www.deutsche-startups.de/2026/12/23/5-nagelneue-koelner-startups-auf-die-sich-ein-blick-lohnt/",
@@ -35,12 +41,6 @@
      "url": "https://www.deutsche-startups.de/2026/12/22/vibe-coding-im-social-media-wie-teams-reporting-und-analyse-automatisieren/",
      "date": "2026-12-22T10:55:00.000Z",
      "text": "Statt Stunden in Excel-Tabellen zu verbringen, bauen Social-Media-Manager:innen ihre Tools heute per Dialog. Vibe Coding erlaubt komplexe Datenanalysen und Automatisierungen über KI-Modelle direkt selbst zu steuern. Ein Gastbeitrag von Mirco Gluch (Piggyback)."
-    },
-    {
-     "title": "#StartupTicker - +++ HRTech +++ Factorial +++ Personio +++ Gründerplattform +++ Peec AI +++ Beo Energy +++ Haiilo +++",
-     "url": "https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/",
-     "date": "2026-12-22T06:55:00.000Z",
-     "text": "+++ #StartupTicker +++ Factorial aus Spanien greift Münchner Unicorn Personio an +++ Gründerplattform: Ein Blick hinter die Kulissen +++ KI-Startup Peec AI knackt 25 Millionen ARR +++ EnergyTech Beo wächst im Eiltempo +++ Interact Software kauft Haiilo +++"
     }
    ]
   },
@@ -60,9 +60,15 @@
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Quantencomputer: Deutsche Startups können technologisch mithalten – aber reicht das?",
+     "url": "https://www.businessinsider.de/gruenderszene/quantencomputer-deutsche-startups-sind-vorne-dabei-doch-sie-haben-ein-problem/0c2et7b/",
+     "date": "2026-12-23T11:03:00.000Z",
+     "text": "Ulm ist der Ort, wo ein Bauplan für eine neue Generation von Rechenmaschinen entsteht – eine Technologie, die nach der Künstlichen Intelligenz darüber mitentscheiden könnte, wer künftig die Weltwirtschaft prägt. Das Startup NVision arbeitet dort an einem Quantencomputer. Er soll Aufgaben bewältigen, an denen selbst die leistungsfähigsten Superrechner der Welt scheitern."
+    }
+   ]
   },
   {
    "name": "EU-Startups",
