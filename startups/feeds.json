@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T05:21:20.514Z",
+ "fetched": "2026-12-24T05:23:51.925Z",
  "hours": 48,
  "sources": [
   {
@@ -60,15 +60,9 @@
   },
   {
    "name": "Gründerszene",
-   "ok": true,
-   "items": [
-    {
-     "title": "Quantencomputer: Deutsche Startups können technologisch mithalten – aber reicht das?",
-     "url": "https://www.businessinsider.de/gruenderszene/quantencomputer-deutsche-startups-sind-vorne-dabei-doch-sie-haben-ein-problem/0c2et7b/",
-     "date": "2026-12-23T11:03:00.000Z",
-     "text": "Ulm ist der Ort, wo ein Bauplan für eine neue Generation von Rechenmaschinen entsteht – eine Technologie, die nach der Künstlichen Intelligenz darüber mitentscheiden könnte, wer künftig die Weltwirtschaft prägt. Das Startup NVision arbeitet dort an einem Quantencomputer. Er soll Aufgaben bewältigen, an denen selbst die leistungsfähigsten Superrechner der Welt scheitern."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 403",
+   "items": []
   },
   {
    "name": "EU-Startups",
@@ -231,6 +225,13 @@
      "date": "2026-12-21T21:09:04.000Z",
      "text": "Food Innovation Camp 2027 Hamburg: Termin, Stände Gründerfreunde",
      "via": "Gründerfreunde"
+    },
+    {
+     "title": "Energie: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2prcm56SVhVMHlJbFM2b1BxUm00SEk1ejJMM0VwbThMQ3VfWXdCSV9mV2h5dEtYMmhTZVNEMXJZX0Vtc0pzeVBQUVVrU2I2ZlZWc285MEhvWHRjdld5RWhMaW5pLTlMdVhxOW9adDNpbjRlS3ZybTVSd3JTVExLc1RrTlhpdmpUaVNDWUJwaDhZaHE5UXRNX1FjOHBvY3U2c2t2V2Z4aUw4NUtRa2I5enlxVnpDd0xzZGV2SXZkNjdUWnRZLXpHandTdGQzN3pKY2tacUNRd19MVjZjWU05bGxaZmE2Y3Z3S0pj?oc=5",
+     "date": "2026-12-18T08:00:00.000Z",
+     "text": "Energie: Start-up klagt gegen Reiches Gaskraftwerke – 35 Milliarden Euro in Gefahr WELT",
+     "via": "WELT"
     }
    ]
   },
