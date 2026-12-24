@@ -47,10 +47,14 @@
     {
      "datum": "2026-12-18",
      "anzahl": 0
+    },
+    {
+     "datum": "2026-12-24",
+     "anzahl": 0
     }
    ],
    "hamburg": {
-    "datum": "2026-12-18",
+    "datum": "2026-12-24",
     "angebote": [
      {
       "haendler": "DAVID Finest Sports Cars",
@@ -176,10 +180,20 @@
      "min": 56500,
      "max": 195000,
      "kmMedian": 126200
+    },
+    {
+     "datum": "2026-12-24",
+     "anzahl": 61,
+     "median": 86900,
+     "p25": 77890,
+     "p75": 98989,
+     "min": 56500,
+     "max": 195000,
+     "kmMedian": 126200
     }
    ],
    "hamburg": {
-    "datum": "2026-12-18",
+    "datum": "2026-12-24",
     "angebote": [
      {
       "haendler": "Fineeleven",
@@ -305,10 +319,20 @@
      "min": 47800,
      "max": 125000,
      "kmMedian": 107000
+    },
+    {
+     "datum": "2026-12-24",
+     "anzahl": 28,
+     "median": 66994,
+     "p25": 59900,
+     "p75": 78103,
+     "min": 47800,
+     "max": 125000,
+     "kmMedian": 108457
     }
    ],
    "hamburg": {
-    "datum": "2026-12-18",
+    "datum": "2026-12-24",
     "angebote": [
      {
       "haendler": "SN Heritage Automobile GmbH",
@@ -404,10 +428,20 @@
      "min": 63500,
      "max": 120000,
      "kmMedian": 43800
+    },
+    {
+     "datum": "2026-12-24",
+     "anzahl": 34,
+     "median": 82470,
+     "p25": 77325,
+     "p75": 92224,
+     "min": 63500,
+     "max": 120000,
+     "kmMedian": 46000
     }
    ],
    "hamburg": {
-    "datum": "2026-12-18",
+    "datum": "2026-12-24",
     "angebote": [
      {
       "haendler": "Blue Carline GmbH",
@@ -513,10 +547,20 @@
      "min": 5999,
      "max": 118500,
      "kmMedian": 135236
+    },
+    {
+     "datum": "2026-12-24",
+     "anzahl": 253,
+     "median": 34000,
+     "p25": 25500,
+     "p75": 43950,
+     "min": 5999,
+     "max": 118500,
+     "kmMedian": 135000
     }
    ],
    "hamburg": {
-    "datum": "2026-12-18",
+    "datum": "2026-12-24",
     "angebote": [
      {
       "haendler": "Classic Youngtimer",
@@ -612,5 +656,5 @@
    }
   }
  },
- "abgerufen": "2026-12-18"
+ "abgerufen": "2026-12-24"
 }
