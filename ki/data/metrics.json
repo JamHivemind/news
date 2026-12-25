@@ -174,14 +174,15 @@
    "cs.AI": 99,
    "cs.LG": 131,
    "cs.CL": 82
+  },
+  "2026-12-25": {
+   "cs.AI": 119,
+   "cs.LG": 97,
+   "cs.CL": 79
   }
  },
  "stocks": {
   "NVDA": [
-   [
-    "2026-09-24",
-    224.58
-   ],
    [
     "2026-09-25",
     225.07
@@ -436,14 +437,10 @@
    ],
    [
     "2026-12-24",
-    143.48
+    141.83
    ]
   ],
   "MSFT": [
-   [
-    "2026-09-24",
-    497.93
-   ],
    [
     "2026-09-25",
     516.17
@@ -698,14 +695,10 @@
    ],
    [
     "2026-12-24",
-    463.52
+    466.63
    ]
   ],
   "GOOGL": [
-   [
-    "2026-09-24",
-    342.36
-   ],
    [
     "2026-09-25",
     343.92
@@ -960,14 +953,10 @@
    ],
    [
     "2026-12-24",
-    292.99
+    292.91
    ]
   ],
   "META": [
-   [
-    "2026-09-24",
-    777.59
-   ],
    [
     "2026-09-25",
     751.66
@@ -1222,7 +1211,7 @@
    ],
    [
     "2026-12-24",
-    737.64
+    736.89
    ]
   ]
  },
@@ -1234,42 +1223,42 @@
  },
  "hf": [
   {
-   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "likes": 2626,
-   "downloads": 38728,
-   "task": "image-text-to-text"
-  },
-  {
    "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "likes": 1743,
+   "likes": 1838,
    "downloads": 54301,
    "task": "image-text-to-text"
   },
   {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "likes": 2715,
+   "downloads": 38728,
+   "task": "image-text-to-text"
+  },
+  {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 4943,
+   "likes": 5041,
    "downloads": 195267,
    "task": "image-text-to-text"
   },
   {
-   "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 11563,
-   "downloads": 516189,
-   "task": "image-text-to-text"
-  },
-  {
    "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "likes": 988,
+   "likes": 1047,
    "downloads": 16410,
    "task": "text-generation"
   },
   {
-   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "likes": 943,
-   "downloads": 9847,
+   "id": "Qwen/Qwen4-35B-A3B",
+   "likes": 11647,
+   "downloads": 516189,
    "task": "image-text-to-text"
+  },
+  {
+   "id": "zai-org/GLM-5.4",
+   "likes": 811,
+   "downloads": 4275,
+   "task": "text-generation"
   }
  ],
- "updated": "2026-12-24T16:32:28.068Z",
+ "updated": "2026-12-25T08:00:58.228Z",
  "updatedDay": "2026-11-06"
 }
