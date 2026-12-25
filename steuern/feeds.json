@@ -1,61 +1,12 @@
 {
- "fetched": "2026-12-25T10:00:02.292Z",
+ "fetched": "2026-12-25T15:01:02.555Z",
  "hours": 48,
  "sources": [
   {
    "name": "Google News: Erbschaftsteuer",
-   "ok": true,
-   "items": [
-    {
-     "title": "Schenkungsteuer bei einer KGaA: Auch ohne Aktien kann eine steuerlich relevante Beteiligung bestehen - Anwalt.de",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXBOelJhbXBPOU1sWTdvRlZzaDNTVmVEb3ZuQm5DeFRfRGhVNVBwSG1tTk9KTnM5Tmo3eVhRTG8wbU12NW1mQ3VUb2NwTFp1UHc4OXlIUjE1c3VhaW9zT1NRRDZGWFdzVmttSmIteGZwcXF2NU0xSm1hVENZTGhlcHg2VHlPOUttbl9ack1VZVp1LWRUTFFidlJzUHRTOHJwN1VxOENyYmEzcTVfZkhiS2xyUXh0T3NDLUlOOTJCaGhWMkdMekl2b2E1UjJod3RoNjM1TE5qUDdmYjFZUXc?oc=5",
-     "date": "2026-12-25T05:57:35.000Z",
-     "text": "Schenkungsteuer bei einer KGaA: Auch ohne Aktien kann eine steuerlich relevante Beteiligung bestehen Anwalt.de",
-     "via": "Anwalt.de"
-    },
-    {
-     "title": "Warnung bei Erbschaftsteuer: Diese Urteile erwarten Experten 2027 - Börse Online",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmZpRkptUUNIX1Nuc2hYZWViQndOS2ZCZnZibXNvUlBmT25MV3JOdzhqZ2hkTXJndXAyM3p2ZjlMSkl1endaOGhtYTZ0NFpoWF9FUlVHLW5ETVVnNEhvdWctUjB5TXdya09Pd3RHMm96cXg4cEo4YW5Za3ZsQTNPVFVNQmF5S0lfeFRfeW1aU0w2Yk03RjhIWmotbVhydzItWWlXSWZpYlVobDFzU2xwSTdoQ05tS3VhejZUUGMxd3dndGpuQ1NJS0dMWnU0VEd0TVE?oc=5",
-     "date": "2026-12-24T15:45:00.000Z",
-     "text": "Warnung bei Erbschaftsteuer: Diese Urteile erwarten Experten 2027 Börse Online",
-     "via": "Börse Online"
-    },
-    {
-     "title": "Rentenänderungen 2027 in Großbritannien: Was sie für Geld bedeuten - Around Prague",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdkQySnVsdTlNQ01VT3VCb2NEcmhQeVA4dkxxN0Z0T010MWtvM1BndURoVTRISlBfQ3l5YzQyTElkQ2MtQnVKVVV5bUVVMUZySzJVZF9HVzhrbzJhVF92SnBLMHhFYTkwcDNXcTRvVzFUaFNYNmlMNzBpa2gtc05QZ2NySWhpaTlaNzA4Z0E5ZVBEUkNfTDBwLWJKRi1uOHdLclJPNkF6NA?oc=5",
-     "date": "2026-12-25T08:37:46.000Z",
-     "text": "Rentenänderungen 2027 in Großbritannien: Was sie für Geld bedeuten Around Prague",
-     "via": "Around Prague"
-    },
-    {
-     "title": "Der 1. IWW-Kongress Erbschaftsteuer und Unternehmensnachfolge: Aktuelle Gestaltungsimpulse für die Nachfolgeberatung - IWW Institut",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYUwwcEZjM1JyQnR1MmdPOU1XLU9vNEQ4MWpzM084TkJKZGJOLWRyUFZOWXU4cGlFQ21JUVZMeGpTSTd0Z3F6b1BmYUx4T1pqc3M1UU5DX2JEMXV5YTEtVnF4RWg1U2dCRk1DM21HYnFOU3lhN2ZfQjFxZGR1ZkFqYmpDVzBMaFpMV3NkWE1ReTBGMldoSGZyTzZqeENLdElKTUl3ZHFwazVJYzgxQjFCeXJOb1NKV3lmQ0ZlQkVrQXpnRVdVQmNwMFdKb1kyMjZCaG53TXNETmNMdGVGV1AwbzRLUlB1dDdaR1BFM2x5R3ZoZXl1bGJWSERsWHJHcEtpUlkwa2wzZkV0OUk?oc=5",
-     "date": "2026-12-23T11:19:00.000Z",
-     "text": "Der 1. IWW-Kongress Erbschaftsteuer und Unternehmensnachfolge: Aktuelle Gestaltungsimpulse für die Nachfolgeberatung IWW Institut",
-     "via": "IWW Institut"
-    },
-    {
-     "title": "Rainer warnt vor höherer Erbschaftsteuer für Bauernhöfe - upday News",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2xTMVByWklzaXRNNVNBdWVHdzlrak90cnVYRGEycG9wdU4xR0d1SmhWM2NQQWtCY3hyREViTEdiRFhfNFlZSlRqcnBhZUpOTDIxTE5QVktsMjRYZDR1X3Nsb2xOSllKZl96SFZTZXF4OUMzT1hrUE5TdzYydW1qaUFhekNrdGVxQU5GV3JxZ0N1YmJQYzZkYQ?oc=5",
-     "date": "2026-12-24T11:29:06.000Z",
-     "text": "Rainer warnt vor höherer Erbschaftsteuer für Bauernhöfe upday News",
-     "via": "upday News"
-    },
-    {
-     "title": "Kurz nach dem Umzug nach Frankreich verstorben, Erbschaftsteuer auf das gesamte Vermögen verlangt: Wie Erben die Fünf-Jahres-Regel durchsetzen - Hassan KOHEN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2FMOERaNGYzLTBvZXEyNld3WWE1WXcwdG9VeXR1WEdKd2VVRUtQbzNTdVo5bnpmSTFxYmEtdlVCWlZyUGswQXhiNTFmclk3T2F6RjJCbEJhaGFlbk1kbDJGcmJiNWFoQnVZdlMzYnpCNGRMNGZ6R1JNRkVoN0ttRTQtaWlBd2Nvalc2X2hqczduSVZIMUM3S01hdjluNTE0ZzU4TzhDYXB6Y2tPbF93RHdIZEoxUQ?oc=5",
-     "date": "2026-12-23T17:48:00.000Z",
-     "text": "Kurz nach dem Umzug nach Frankreich verstorben, Erbschaftsteuer auf das gesamte Vermögen verlangt: Wie Erben die Fünf-Jahres-Regel durchsetzen Hassan KOHEN",
-     "via": "Hassan KOHEN"
-    },
-    {
-     "title": "Pflichtteil gezahlt, Erbschaftsteuer in Frankreich auf das ganze Haus verlangt: Wie Erben den Abzug durchsetzen - Hassan KOHEN",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREQyVjY2VmNyTm04RzRmYXVDSmRja3N0TnkwWTh5RVFkbE1QeV9sMnJQOHdLc1Q1bnZWakNCMUIzbUFiaFJ1N1B4S2VtVEZ2S2N4WUNEbUZ3RUtra2JTaV9TOEVxNXRUVEZyRUVQVW9CelhtU05ybjlRS3k2YUE1aXRSX1o2M0VyUmJISjkzTWVnRWpHOUVIVHdUajFGeVdOTkdaUDVlcjE?oc=5",
-     "date": "2026-12-23T14:29:00.000Z",
-     "text": "Pflichtteil gezahlt, Erbschaftsteuer in Frankreich auf das ganze Haus verlangt: Wie Erben den Abzug durchsetzen Hassan KOHEN",
-     "via": "Hassan KOHEN"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Google News: Grundsteuer",
@@ -68,13 +19,6 @@
      "date": "2026-12-24T12:30:03.000Z",
      "text": "Grundsteuer B in Gießen steigt um 70 Prozent: 26.000 Eigentümer zahlen mehr Gießener Allgemeine",
      "via": "Gießener Allgemeine"
-    },
-    {
-     "title": "Steuererhöhung in Eschweiler nicht vom Tisch - Aachener Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGpJS1RDQVR2UnFDV3poN0NFTjdPT1VqUzhZT0lSc2RlSVJhNEp4QloyUlRYVDZLYzRJWDhuMXJOOFRzOHJkMU1fVkM4YjAxaXpXeko4ZzlfM0RFdGctNVhrVjBub3Z0bVE0YmZ2cGN0R25PcEYtVkxCYnRObjdmNDZFUGI2Y2pKR1dMZW1RZXZKTXFkWnM3Qzg1Q3NnLXJUVC1ZNHdXMk40ZDgtYXJVZ0pnU3NvT3plLTdVMXM1a19fX0k?oc=5",
-     "date": "2026-12-23T14:00:00.000Z",
-     "text": "Steuererhöhung in Eschweiler nicht vom Tisch Aachener Zeitung",
-     "via": "Aachener Zeitung"
     }
    ]
   },
@@ -82,13 +26,6 @@
    "name": "Google News: Grunderwerbsteuer",
    "ok": true,
    "items": [
-    {
-     "title": "Grunderwerbsteuer: Familien zahlen, Konzerne profitieren - FOCUS online",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMENXcHlsQlp1VjZBU2NLMDJVeHB3N3RCR2s2SGtaQ0FHQ29KRDVVUXNzeDNtSVhyZXdzWkFzV19KN1c4bzVXNmZ3VS1QeFFDWkVNR25lNkJWWEhURFRCaUdKSzZCVXdBbjlwVVhLdkhNdkltR1RVUGlLa0lBbzBidFFUbGpqV1YtN2k1aW9iRFMwVjZldXhnSHU0NTNIX1ZKcFZWTWlzUEowNk9Jd3BraVpQQ3RIaHVjS1VtYjZWbGtta3VqZjRkQTljUlBnWnI0?oc=5",
-     "date": "2026-12-25T09:56:53.000Z",
-     "text": "Grunderwerbsteuer: Familien zahlen, Konzerne profitieren FOCUS online",
-     "via": "FOCUS online"
-    },
     {
      "title": "VdW saar fordert niedrigere Grunderwerbsteuer - saarnews",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2JNQzVxdFRwWjc3M0xWZ1FEMnFha08xTmhITFBPeGI2LWJnUy1xaWtzaHV4ZHZLUkNrOTFZMGNvbzlGREdqeU1icTJmS0FoMVVfN2tmcjhxNU9RTHNZUHEtMFZjSV8tdnhodk1iUXgwRFdiRW1pNjRVVHFEcWVSakJSMVUyLW9obnJaak1R0gGTAUFVX3lxTE9JREUwNzY1NU5lWjhBRDJLaGVNWW9lS243dl9EdGNEbzI0WWEyQkd2OHZZT1NhdmhRM09KSmZJVGxiQS1rZGJEU09rVy1KUXQwMlZWQm93U1RXS0ZFRG40M2VBTVUzR1lNbHdUd0FYQnNEMFp6bDEyNDQ1XzQwX0tlX1VyNW5qU2R4bWRGam10OFBDaw?oc=5",
@@ -107,7 +44,8 @@
   },
   {
    "name": "Google News: Gewerbesteuer",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
@@ -117,54 +55,21 @@
   },
   {
    "name": "Google News: BFH und BVerfG",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
    "name": "Google News: Steuergesetze",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
    "name": "LTO (Google News)",
-   "ok": true,
-   "items": [
-    {
-     "title": "Weihnachtsmann und Zuckersteuer: Süßer die Kassen nie klingeln - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaExGdEJYOC1UZW1tVVZyaDNoNlNKZklGLVA1dHZWZ1VhN09obVRGdHl3YzB4a056NGg2WmFHdE9pMDVFa2JpeGpEMDduUi1ON1dQNFVvc2Q5RVRBbm1GRVJWb21kbThxMDBDSHNhMUlsbmc1M3VsOUszYTljVm9mUS1fdzliSHRDY2JnalRMWUkza25YckpNbTMtV2xtck5rN0dF?oc=5",
-     "date": "2026-12-24T06:30:00.000Z",
-     "text": "Weihnachtsmann und Zuckersteuer: Süßer die Kassen nie klingeln LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "Plattformregulierung - Seite 4078 - Aktuelles aus Recht, Gesetz und Justiz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTTdtR0VJUjRYaVZ0U1pqZll4eC1TSGwtdW1nTkJ5RjA0XzZaaFg0WW5QUDkzaHNOOUo1RzI3Z1NSdWlVa2JHOWlTVlh2NHBmb1pFZkU4VG5MSmt6T1BuRC1sa0xMelVOMGs5WWtrTXF3OWo0WnU0SjBVU1lMOVZYY1R2TQ?oc=5",
-     "date": "2026-12-24T00:53:04.000Z",
-     "text": "Plattformregulierung - Seite 4078 - Aktuelles aus Recht, Gesetz und Justiz LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "Cannabis-Teillegalisierung: Eine Zwischenbilanz - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY05WempUWi0zVDJlU2NfWC1yUGxRTlkzNnE2UnRoUG9PYkt0VkJROGFuZEVqbURBdVlya0dGdUhzazBLeU1xUEpLSmdUX2R2SjhBaTFVNTRxUFB1T0RwVWU2aUNzeFF0aHRIN09SM1RSeUNwVGdFQ2xzRVNLeFRPa3FBTlhhVWlQQWtNcThHRENURjk0ZW9jdUZxMy1GamZLU1NDQ2VMa2ZGYXFRVVlfeFdvMURYUFRsbVNzT3Fn?oc=5",
-     "date": "2026-12-23T11:00:00.000Z",
-     "text": "Cannabis-Teillegalisierung: Eine Zwischenbilanz LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "VG Berlin: Fahrerlaubnis weg nach 50 Parkverstößen - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmdPRGRGOHVwRWl3MExKcEYxU0ROWHRsT2V0RHFDOVRNVXNoMnZMeDU1dGRMaE1uR2lMcl9ab0ozZ3hXQ05iWGF1alIwazU0dThJZHRmSHVaODF2WlZPUk8tX005enRSVjBkOTNuQUZnM2pMNDBCSmRzQXB2Q3NJTVF3M2N3dVF1Y01hS1RNX2x1MjBUeEtaYlNuM1h2Z2RwTV9lSnRSRzRwdw?oc=5",
-     "date": "2026-12-23T14:02:37.000Z",
-     "text": "VG Berlin: Fahrerlaubnis weg nach 50 Parkverstößen LTO.de",
-     "via": "LTO.de"
-    },
-    {
-     "title": "Rechtsanwalt oder Fachanwalt (m/w/d) Bankrecht & Kapitalmarktrecht mit Berufserfahrung - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYW1SYnB5Vm5sbUlJbDBYTF9vTy1GU3ZleDM1Nzd3cE1BYzJvSDJySU9ia3dqYVBqb3RZRlgyNmJtdHJuTjFzQkZzR0o4VzFfVms1dU9yaDViU29yZXF0UE5jdWdJTGxqU1BZQk1VVzBES2JZdUVxRGJGU3VTcHk2ZXJJdHJnOTY5MlIyWTNLMTlMSjg5QkRUb2ZIOG9fYU83dXhHWm9GQkxnMU85RC15S2tkcFlkUWxGeVZJTk11SGJpTmYxemxzbmZpRVV5Y1BZTGZwTU9jamhjOURNamhqQVBPMVgxdw?oc=5",
-     "date": "2026-12-24T04:52:52.000Z",
-     "text": "Rechtsanwalt oder Fachanwalt (m/w/d) Bankrecht & Kapitalmarktrecht mit Berufserfahrung LTO.de",
-     "via": "LTO.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Haufe Steuern (Google News)",
@@ -176,6 +81,30 @@
    "focus": "Nur Steuern, Grundsteuer, Erbschaft, Abgaben und Standortfragen. Talk- und Meinungsformate (NIUS Live, Zwei Helle, Kommentare) nicht als Nachricht nehmen.",
    "ok": true,
    "items": [
+    {
+     "title": "Sein Reich ist nicht von ihrer Welt",
+     "url": "https://nius.de/kommentar/sein-reich-ist-nicht-von-ihrer-welt",
+     "date": "2026-12-25T14:18:41.000Z",
+     "text": "Die rituelle Selbstironie geht weniger aggressiv als die Weihnachtsscham mit dem Fest um: Sie macht es scheinbar brav mit, macht dabei aber immer Witze."
+    },
+    {
+     "title": "Finnland schießt offenbar russischen Marschflugkörper mit Sprengladung ab",
+     "url": "https://nius.de/news/finnland-schiesst-offenbar-russischen-marschflugkoerper-mit-sprengladung-ab",
+     "date": "2026-12-25T13:38:44.000Z",
+     "text": "Die finnische Luftwaffe hat am Mittwoch einen mutmaßlich russischen Marschflugkörper über dem eigenen Staatsgebiet abgeschossen."
+    },
+    {
+     "title": "Linken-Politikerin Eralp stellt Berliner auf höhere Steuern und Gebühren ein",
+     "url": "https://nius.de/berlin/eralp-berlin-steuern-gebuehren",
+     "date": "2026-12-25T12:27:38.000Z",
+     "text": "Noch steht die neue rot-grün-rote Landesregierung in Berlin nicht, da stellt die mögliche Regierende Bürgermeisterin Elif Eralp (Linke) die Hauptstädter bereits auf höhere Steuern und Gebühren ein."
+    },
+    {
+     "title": "Tarek Baé für sein Lebenswerk",
+     "url": "https://nius.de/gesellschaft/antisemit-tarek-bae",
+     "date": "2026-12-25T12:22:33.000Z",
+     "text": "Unser Negativpreis geht diesmal an den Influencer Tarek Baé, der im Gewand eines Journalisten agitiert."
+    },
     {
      "title": "Au revoir, „Emily in Paris“ – warum dieses herrlich normale Serienmärchen fehlen wird",
      "url": "https://nius.de/unterhaltung/au-revoir-emily-in-paris-warum-dieses-herrlich-normale-serienmaerchen-fehlen-wird",
@@ -271,84 +200,6 @@
      "url": "https://nius.de/politik/clan-chef-issa-remmo-politik",
      "date": "2026-12-23T15:12:50.000Z",
      "text": "Der umstrittene Clan-Chef will sich wählen lassen"
-    },
-    {
-     "title": "Super-Kafka, oder wie Bayern Alischer Usmanow seine Liebe vergolten hat",
-     "url": "https://nius.de/ausland/super-kafka-oder-wie-bayern-alischer-usmanow-seine-liebe-vergolten-hat",
-     "date": "2026-12-23T14:31:07.000Z",
-     "text": "Josef K.s Prozess dauerte ein Jahr. Gegen Alischer Usmanow ermittelt die Staatsanwaltschaft München II jetzt im fünften."
-    },
-    {
-     "title": "Schwere Vorwürfe! RTL-News-Chef muss gehen",
-     "url": "https://nius.de/nachrichten/rtl-gradl-rauswurf-beziehung",
-     "date": "2026-12-23T14:19:05.000Z",
-     "text": "Martin Gradl, Geschäftsführer von RTL News und des Nachrichtensenders ntv, verlässt den Konzern mit sofortiger Wirkung."
-    },
-    {
-     "title": "Neue Netzkosten für bestehende private Solaranlagen",
-     "url": "https://nius.de/energie/solar-aufschlag-netzentgelte-2029",
-     "date": "2026-12-23T14:11:59.000Z",
-     "text": "Bis zu 90 Prozent mehr Grundpreis: Wer Strom vom eigenen Dach nutzt, zahlt ab 2029 drauf. Bestandsschutz? Abgelehnt."
-    },
-    {
-     "title": "Netzagentur: Bis zu fünffaches Netzentgelt für Strom über Plan",
-     "url": "https://nius.de/energie/kapazitaetsbestellung-netzentgelt-firmen",
-     "date": "2026-12-23T13:40:25.000Z",
-     "text": "Netzstrom ein Jahr im Voraus bestellen, sonst bis zu fünffacher Preis. Rechenzentren protestierten vergeblich."
-    },
-    {
-     "title": "Gauck rechnet mit Merz ab",
-     "url": "https://nius.de/nius-live/gauck-rechnet-mit-merz",
-     "date": "2026-12-23T13:37:33.000Z",
-     "text": "Bei NIUS Live am Abend beleuchten wir immer das Wichtigste des Tages. Am Mittwoch, den 23. Dezember, begrüßt NIUS-Moderator Andreas Dorfmann im NIUS Radio-Studio folgende Gäste: Ralf Schuler, NIUS-Politikchef und Chris Hayn, Redaktionsleiter NIUS Live."
-    },
-    {
-     "title": "Die vier wichtigsten Buchstaben des Zweiten Weltkriegs",
-     "url": "https://nius.de/kommentar/vier-wichtigsten-buchstaben-zweiten-weltkriegs",
-     "date": "2026-12-23T13:01:12.000Z",
-     "text": "In diesen Tagen jährt sich die letzte große Schlacht des Zweiten Weltkriegs – die Ardennenoffensive."
-    },
-    {
-     "title": "Wähler sehen hohe Kompetenzwerte bei der AfD",
-     "url": "https://nius.de/politik/afd-migration-unionswaehler-umfrage",
-     "date": "2026-12-23T12:41:58.000Z",
-     "text": "34 zu 19: Die AfD deklassiert die Union, und das liegt nicht nur an ihren eigenen Wählern."
-    },
-    {
-     "title": "Lesen sie mal, welche Autofarben die Deutschen lieben",
-     "url": "https://nius.de/nachrichten/neue-autos-schwarz-weiss-grau",
-     "date": "2026-12-23T11:44:13.000Z",
-     "text": "76,7 Prozent aller neu zugelassenen Autos sind grau, schwarz oder weiß."
-    },
-    {
-     "title": "Liebe Deinen Nächsten! Egal, was er wählt!",
-     "url": "https://nius.de/kommentar/liebe-naechsten-egal-was-waehlt",
-     "date": "2026-12-23T11:38:17.000Z",
-     "text": "Die Botschaft, die von diesem Weihnachtsfest ausgeht: Wir sitzen alle um einen Tisch und lieben unseren Nächsten."
-    },
-    {
-     "title": "Energiepreis-Irrsinn: Bauernbund will jetzt mit Brotweizen heizen",
-     "url": "https://nius.de/wirtschaft/bauernbund-will-mit-brotweizen-heizen",
-     "date": "2026-12-23T11:24:12.000Z",
-     "text": "Hohe Energiepreise, billiges Getreide: Der Bauernbund Brandenburg fordert, auch Brotweizen als Heizmaterial zuzulassen."
-    },
-    {
-     "title": "Alt-Präsident Gauck spricht Kanzler Friedrich Merz die Führungsfähigkeit ab",
-     "url": "https://nius.de/politik/gauck-spricht-kanzler-merz-fuehrungsfaehigkeit",
-     "date": "2026-12-23T10:50:04.000Z",
-     "text": "Im Interview spricht Alt-Bundespräsident Gauck Kanzler Merz Führungsfähigkeit ab."
-    },
-    {
-     "title": "Das Granitgesicht der Freiheit",
-     "url": "https://nius.de/kommentar/hollywood-clint-eastwood-tot-2026",
-     "date": "2026-12-23T10:40:44.000Z",
-     "text": "Hollywood-Legende Clint Eastwood ist tot."
-    },
-    {
-     "title": "Weil die Energiewende nicht funktioniert, greift die Bundesregierung zu immer mehr Planwirtschaft",
-     "url": "https://nius.de/analyse/energiewende-bundesregierung-mehr-planwirtschaft",
-     "date": "2026-12-23T10:03:49.000Z",
-     "text": "Die Regierung entscheidet über Netzzugänge, während sie in Planwirtschaft versinkt."
     }
    ]
   }
