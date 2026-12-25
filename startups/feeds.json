@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T15:00:59.335Z",
+ "fetched": "2026-12-25T16:36:22.193Z",
  "hours": 48,
  "sources": [
   {
@@ -16,21 +16,15 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
    "items": []
   },
   {
    "name": "Gründerszene",
-   "ok": true,
-   "items": [
-    {
-     "title": "Diese zwölf Startups sind 2026 zu Unicorns geworden",
-     "url": "https://www.businessinsider.de/gruenderszene/unicorn-geworden-diese-12-deutsche-startups-haben-es-2026-geschafft/57x3e5j/",
-     "date": "2026-12-25T08:44:39.000Z",
-     "text": "Einhörner gibt es eigentlich nur in Märchen. In der Startup-Welt sind sie ziemlich real. Zumindest auf dem Papier: Als Unicorn gilt ein junges Unternehmen, sobald es mit mindestens einer Milliarde US-Dollar bewertet wird. 2026 sind gleich zwölf Startups aus dem deutschen Ökosystem in diesen exklusiven Club aufgestiegen. Wir haben sie für euch parat!"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 403",
+   "items": []
   },
   {
    "name": "EU-Startups",
