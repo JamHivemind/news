@@ -1,44 +1,49 @@
 {
- "date": "2026-12-24",
- "intro": "Kurz vor einer geplanten Weihnachtswaffenruhe in der Ukraine gab es neue russische Angriffe. Finnland schoss ein unbekanntes Flugobjekt ab, und in Beirut blockieren Hisbollah-Anhänger Straßen.",
+ "date": "2026-12-26",
+ "intro": "Die kurze Weihnachts-Waffenruhe in der Ukraine ist vorbei, Kiew steht wieder unter Beschuss. Dazu meldet Finnland neue Zwischenfälle mit Russland, und der Streit um das US-Chipgesetz verschärft den Handelskonflikt mit China.",
  "regionen": {
-  "Europa": "In der Ukraine bleibt die Lage vor der Weihnachtswaffenruhe angespannt, Finnland schießt ein Flugobjekt ab, in Spanien beginnt mit Vox-Stimmen ein Machtwechsel im Parlament, und Ungarn bekommt wieder EU-Gelder.",
-  "Nahost": "In Beirut blockieren Hisbollah-Anhänger Straßen, die EU und Israel nähern sich wieder an, und Christen in Syrien beklagen ihre schwindende Zahl.",
-  "Asien": "In Japan gerät der Verteidigungsminister wegen des Todes eines Leutnants unter Druck, und Intel meldet laut Reuters Zusagen für KI-Chips aus China.",
-  "Amerika": "Trump kündigt einen Zoll von 100 Prozent auf Anthrazitkohle an, und der scheidende UN-Botschafter Waltz warnt Kuba.",
-  "Afrika": "Eine Reportage aus der Elfenbeinküste zeigt Kinderarbeit auf Kakaoplantagen."
+  "Europa": "Nach dem Ende der Waffenruhe wird Kiew wieder angegriffen; Finnland meldet nach dem Abschuss eines Marschflugkörpers eine weitere mutmaßliche Luftraumverletzung durch Russland.",
+  "Nahost": "In Israel treffen sich Eisenkot und Netanjahu bei großen innenpolitischen Spannungen; der Papst betet in seiner Weihnachtsbotschaft für die Kinder im Gazastreifen.",
+  "Asien": "Japan beschließt einen Rekordhaushalt, vor allem wegen höherer Verteidigungsausgaben; China warnt wegen des US-Chipgesetzes vor weltweitem Wirtschaftschaos.",
+  "Amerika": "Im Nordosten der USA stören Stürme Strom und Flugverkehr; Kuba bereitet sich laut Bericht auf mögliche US-Militäraktionen vor; Chile schließt eine Kupfermine.",
+  "Afrika": "In Kinshasa sterben nach schwerem Regen und Erdrutschen mindestens 115 Menschen."
  },
  "top": [
   {
-   "title": "Russische Angriffe töten mindestens 14 Menschen vor der Weihnachtswaffenruhe",
-   "text": "Bei russischen Angriffen in der Ukraine sind laut BBC mindestens 14 Menschen gestorben, darunter eine Mutter und ihre zwei Töchter in Saporischschja. Ein anhaltender Angriff auf Kiew ließ in Tausenden Haushalten den Strom ausfallen. Die Attacken kamen wenige Stunden vor der geplanten Waffenruhe zu Weihnachten.",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "title": "Kiew nach Ende der Waffenruhe wieder unter Beschuss",
+   "text": "Kurz nach dem Ende der zweitägigen Weihnachts-Waffenruhe haben russische Angriffe Kiew getroffen. Nach Angaben der Stadt sind mindestens 11 Menschen verletzt, im Osten der Hauptstadt ist die Wasserversorgung ausgefallen. Bürgermeister Klitschko wies die Bewohner an, Schutz zu suchen. Die kurze Feuerpause hielt nur für einige Regionen.",
    "source": "BBC",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
-    "name": "Saporischschja",
-    "lat": 47.84,
-    "lon": 35.14
+    "name": "Kiew, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52
    },
+   "hamburg": "Der Krieg bleibt auch für Deutschland ein Dauerthema: Er prägt Energiepreise, Sicherheitsdebatte und die Aufnahme ukrainischer Geflüchteter.",
    "stimmen": [
     {
-     "source": "Fox News",
-     "richtung": "rechts",
-     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+     "source": "Süddeutsche Zeitung",
+     "richtung": "links",
+     "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-weihnachten-kiew-russland-beschuss-li.3597521"
+    },
+    {
+     "source": "tagesschau",
+     "richtung": "mitte",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
     },
     {
      "source": "WELT",
      "richtung": "rechts",
-     "url": "https://www.welt.de/politik/ausland/video6b2bd809a11b8fcd31847212/ukraine-krieg-ich-gehe-davon-aus-dass-der-charakter-dieser-waffenruhe-eingehalten-wird.html"
+     "url": "https://www.welt.de/politik/ausland/video6b2e28d2a11b8fcd318487ad/ukraine-krieg-hunderttausende-von-menschen-sitzen-in-kiew-ohne-heizung-und-ohne-wasser-in-ihren-wohnungen.html"
     }
-   ]
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Finnland schießt unbekanntes Flugobjekt ab",
-   "text": "Kampfjets der finnischen Luftwaffe haben im Grenzgebiet ein vermutlich unbemanntes Objekt verfolgt und abgeschossen. Woher es kam, ist noch unklar. Finnland hat wegen des Ukraine-Kriegs zuletzt seine Drohnenabwehr an der Grenze zu Russland und an der Küste verstärkt.",
-   "url": "https://www.nzz.ch/international/finnische-luftwaffe-schiesst-unbekanntes-flugobjekt-ab-ld.10100654",
-   "source": "NZZ",
+   "title": "Finnland: Abgeschossenes Flugobjekt war russischer Marschflugkörper",
+   "text": "Nach Angaben der finnischen Regierung war das am Mittwoch abgeschossene Objekt mit sehr hoher Wahrscheinlichkeit ein russischer Marschflugkörper mit Sprengstoff. Nahe der Absturzstelle liegt ein Munitionslager der finnischen Streitkräfte. Inzwischen meldet Helsinki zudem eine mögliche weitere Luftraumverletzung durch ein russisches Militärflugzeug. Zuvor war schon in Polen ein ähnliches Geschoss in Nato-Gebiet eingedrungen.",
+   "source": "Focus",
    "category": "Krieg & Konflikte",
    "art": "konflikt",
    "ort": {
@@ -46,186 +51,239 @@
     "lat": 60.17,
     "lon": 24.94
    },
-   "hamburg": "Finnland und Deutschland sind beide Nato-Mitglieder, Luftraumverletzungen an der Ostflanke gehen deshalb auch Deutschland an.",
+   "hamburg": "Deutschland gehört zum Nato-Bündnis; Vorfälle an der Ostflanke heizen die Sicherheitsdebatte auch in Hamburg an.",
    "stimmen": [
-    {
-     "source": "Spiegel",
-     "richtung": "links",
-     "url": "https://www.spiegel.de/ausland/finnland-luftwaffe-faengt-flugobjekt-ab-a-3ac77b77-d152-4bb3-ae8a-9c67266849ad#ref=rss"
-    },
-    {
-     "source": "tagesschau",
-     "richtung": "mitte",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
-    },
     {
      "source": "Süddeutsche Zeitung",
      "richtung": "links",
-     "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-drohne-rakete-abschuss-li.3597521"
+     "url": "https://www.sueddeutsche.de/politik/finnland-russland-nato-marschflugkoerper-schattenkrieg-li.3601218"
+    },
+    {
+     "source": "WELT",
+     "richtung": "rechts",
+     "url": "https://www.welt.de/politik/ausland/video6b2e3a4a3df47422cf4cf91b/laut-praesident-stubb-finnland-hat-mit-sehr-hoher-wahrscheinlichkeit-russischen-marschflugkoerper-abgeschossen.html"
+    },
+    {
+     "source": "NZZ",
+     "richtung": "rechts",
+     "url": "https://www.nzz.ch/international/russische-rakete-in-finnland-das-ist-ueber-den-vorfall-bekannt-ld.10101603"
     }
-   ]
+   ],
+   "url": "https://www.focus.de/politik/ausland/flugobjekt-ueber-finnland-war-russischer-marschflugkoerper_95a46b3f-6aaa-4827-b085-dd232c449182.html"
   },
   {
-   "title": "Hisbollah-Anhänger blockieren Straßen und stören Zugang zum Flughafen Beirut",
-   "text": "Bei Protesten gegen die Entwaffnung der Hisbollah blockieren Demonstranten in Beirut Straßen und erschweren den Weg zum Flughafen. Am Sonntag war ein Demonstrant am Rande der Proteste ums Leben gekommen. Die Lage bleibt angespannt.",
-   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "title": "China warnt wegen US-Chipgesetz vor weltweitem Wirtschaftschaos",
+   "text": "Die US-Regierung will ein Gesetz mit strengeren Exportregeln für moderne Chips in Kraft setzen. China warnt vor globalem Wirtschaftschaos und erwägt laut Reuters weitere Ausfuhrbeschränkungen für seltene Erden (Rohstoffe, die für Elektronik und Windräder wichtig sind). Präsident Trump räumte selbst ein, das Gesetz könne einen Handelskrieg im großen Maßstab auslösen. Erst kurz zuvor hatten beide Länder ihre Zollpause um sechs Monate verlängert.",
    "source": "BBC",
-   "category": "Weltpolitik",
-   "art": "politik",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
    "ort": {
-    "name": "Beirut",
-    "lat": 33.89,
-    "lon": 35.5
+    "name": "Peking, China",
+    "lat": 39.9,
+    "lon": 116.4
    },
+   "hamburg": "China ist ein wichtiger Handelspartner des Hamburger Hafens; ein eskalierender Handelsstreit trifft den Containerumschlag und exportabhängige Firmen.",
    "stimmen": [
     {
-     "source": "Spiegel",
-     "richtung": "links",
-     "url": "https://www.spiegel.de/ausland/libanon-hisbollah-anhaenger-blockieren-strassen-in-beirut-a-b7cff8ef-8e48-4247-9b73-314a751ad2de#ref=rss"
+     "source": "Reuters",
+     "richtung": "mitte",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "richtung": "mitte",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
     }
-   ]
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   }
  ],
  "entries": [
   {
-   "title": "Europäische Firmen horten russisches Flüssiggas vor dem Importverbot",
-   "summary": "Ab Januar darf kein russisches Flüssigerdgas (LNG) mehr in die EU fließen. Im November stiegen die Importe um 84 Prozent, Russland verdiente so viel mit LNG wie seit 2022 nicht.",
-   "url": "https://www.t-online.de/finanzen/energie/id_101590826/europa-kauft-so-viel-russisches-gas-wie-lange-nicht.html",
-   "source": "t-online",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "hamburg": "Das EU-Importverbot gilt ab Januar auch für Unternehmen in Deutschland."
+   "title": "Papst Leo XIV. betet in Weihnachtsbotschaft für Kinder in Ukraine, Gaza und Sudan",
+   "summary": "Der Papst sprach beim Segen „Urbi et Orbi“ von der Dunkelheit der Konflikte und vom Leid der Einsamen und Obdachlosen. Laut taz warnt er auch vor den Gefahren künstlicher Intelligenz.",
+   "source": "BBC",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Vatikanstadt",
+    "lat": 41.9,
+    "lon": 12.45
+   },
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Neues Gaskraftwerk im Hamburger Hafen liefert erstmals Wärme",
-   "summary": "Die Anlage in Hamburg hat nach Angaben von n-tv erstmals Wärme geliefert.",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV09tRVhzYnc4SUQ4anl2UWlnaE1YUE1zXzA2M3RrT0dCdExOMVZ1NE9lb2l4Q19ZN1BIRWlhR0l5MUM0UnBpd2M1Nkw0Y1VOUHNsNEw5Rzg3MlFEb0ZTQVcwRnh3LVB2TVBCTGwybkFRRHNYaDlDY3JZRHJ5eEpsU1JrWDBIVWJWbHFCazdBR3pjS19PcUdXd21ITGUySDVlWWxRcGM5Y0xoX3g0eVJPWUFJS09YM2o1WkZ5UG5aTVVQSTA3anhyVy1fUUR4TWJaRllYS2t3?oc=5",
-   "source": "n-tv.de",
+   "title": "Kinshasa: Schwerer Regen fordert mindestens 115 Tote",
+   "summary": "In der kongolesischen Hauptstadt traten drei Flüsse über die Ufer, der Regen löste schwere Erdrutsche aus.",
+   "source": "NZZ",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Kinshasa, DR Kongo",
+    "lat": -4.44,
+    "lon": 15.27
+   },
+   "url": "https://www.nzz.ch/international/nahost-und-afrika/nach-schwerem-regen-sterben-in-der-kongolesischen-hauptstadt-mehr-als-100-menschen-ld.10101477"
+  },
+  {
+   "title": "US-Stürme: Tausende ohne Strom, Flugverkehr gestört",
+   "summary": "Am Weihnachtstag traf es den Nordosten am härtesten. Über 2.700 Flüge hatten Verspätung, rund 400 wurden gestrichen.",
+   "source": "BBC",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "New York, USA",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Österreich: Neuschnee und Lawinengefahr, Orte abgeschnitten",
+   "summary": "Bis zu ein Meter Neuschnee, einige Orte sind mit dem Auto nicht mehr erreichbar. Am Dachstein wurden zwei Skifahrer verschüttet und gerettet.",
+   "source": "tagesschau",
+   "category": "Katastrophen & Klima",
+   "art": "katastrophe",
+   "ort": {
+    "name": "Dachstein, Österreich",
+    "lat": 47.48,
+    "lon": 13.61
+   },
+   "hamburg": "Wer aus Norddeutschland in den Skiurlaub fährt, sollte sich über Straßenzustand und Lawinenlage informieren.",
+   "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
+  },
+  {
+   "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
+   "summary": "Aus der Mine eines britischen Bergbaukonzerns traten wochenlang giftige Flüssigkeiten aus. Die Staatsanwaltschaft ermittelt gegen den Vorstand. Chile fördert ein Viertel des weltweiten Kupfers.",
+   "source": "tagesschau",
+   "category": "Wirtschaft & Handel",
+   "art": "wirtschaft",
+   "ort": {
+    "name": "Santiago, Chile",
+    "lat": -33.45,
+    "lon": -70.67
+   },
+   "hamburg": "In Hamburg sitzt mit Aurubis ein großer Kupferverarbeiter; ob die Schließung Preise oder Lieferungen beeinflusst, ist offen.",
+   "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
+  },
+  {
+   "title": "Japan beschließt Haushaltsentwurf in Rekordhöhe",
+   "summary": "Vor allem steigende Verteidigungsausgaben treiben das Budget. Ministerpräsidentin Takaichi verweist auf das schwierige sicherheitspolitische Umfeld.",
+   "source": "FAZ",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Tokio, Japan",
+    "lat": 35.68,
+    "lon": 139.69
+   },
+   "url": "https://www.faz.net/aktuell/politik/ausland/japans-regierung-beschliesst-haushaltsentwurf-in-rekordhoehe-accg-201805249.html"
+  },
+  {
+   "title": "Türkei testet zweiten Prototyp des Tarnkappenjets Kaan",
+   "summary": "Die ersten Maschinen sollen 2028 an die türkische Armee gehen. Ankara will trotzdem weiter amerikanische F-35 kaufen.",
+   "source": "FAZ",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Ankara, Türkei",
+    "lat": 39.93,
+    "lon": 32.86
+   },
+   "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-testet-erfolgreich-tarnkappenflugzeug-kaan-accg-201805206.html"
+  },
+  {
+   "title": "Putin lässt 286.000 Wehrpflichtige für 2027 einziehen",
+   "summary": "Laut Moscow Times, auf die sich Fox News stützt, ist das ein Plus von 10 Prozent gegenüber 2026. Die von den USA vermittelte Feuerpause in der Ukraine gilt als brüchig.",
+   "source": "Fox News",
+   "category": "Krieg & Konflikte",
+   "art": "konflikt",
+   "ort": {
+    "name": "Moskau, Russland",
+    "lat": 55.75,
+    "lon": 37.62
+   },
+   "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+  },
+  {
+   "title": "Kuba bereitet sich laut Bericht auf mögliche US-Militäraktion vor",
+   "summary": "Berichten zufolge gibt es Luftschutzübungen, und Truppen werden verlegt, während Präsident Trump eine Aktion gegen die Insel abwägt.",
+   "source": "Fox News",
+   "category": "Weltpolitik",
+   "art": "konflikt",
+   "ort": {
+    "name": "Havanna, Kuba",
+    "lat": 23.11,
+    "lon": -82.37
+   },
+   "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+  },
+  {
+   "title": "Serbien: Explosion in Sprengstoffwerk bei Belgrad",
+   "summary": "US-Medien machen russische Spione verantwortlich. Präsidentschaftskandidat Saicic lehnt Spekulationen über die Urheber ab.",
+   "source": "Spiegel",
+   "category": "Europa",
+   "art": "konflikt",
+   "ort": {
+    "name": "Belgrad, Serbien",
+    "lat": 44.79,
+    "lon": 20.45
+   },
+   "url": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142#ref=rss"
+  },
+  {
+   "title": "Israel: Eisenkot und Netanjahu treffen sich",
+   "summary": "Beide haben regelmäßige Gespräche angekündigt. Im Land gibt es seit dem Machtwechsel massive innenpolitische Spannungen.",
+   "source": "Spiegel",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Jerusalem, Israel",
+    "lat": 31.77,
+    "lon": 35.22
+   },
+   "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-trifft-benjamin-netanyahu-regelmaessige-gespraeche-angekuendigt-a-e6bd215a-0859-4a75-83ca-55e0abac0c8c#ref=rss"
+  },
+  {
+   "title": "Malediven verbieten öffentliche Weihnachtsfeiern",
+   "summary": "Weihnachtsbäume, Kostüme und öffentliche Musikveranstaltungen sind verboten. Die Regierung beruft sich auf den islamischen Charakter des Inselstaates.",
+   "source": "WELT",
+   "category": "Weltpolitik",
+   "art": "politik",
+   "ort": {
+    "name": "Malé, Malediven",
+    "lat": 4.18,
+    "lon": 73.51
+   },
+   "url": "https://www.welt.de/politik/ausland/article6b2e8f20a11b8fcd31848dec/islamischer-inselstaat-malediven-verbieten-oeffentliche-weihnachten.html"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFpBWWtvRDN3b19EZmRwNzQzaWNCTVh4WmhiN2t5WjVYV3pkZWZHbHFpak0wcm1JMVc4dlBMVGJpS3lFcGsxOW1ENk5xdzVwVUMzSFpETVUxWWs4WFFfZnNFS1h4NFFmaFozRXhGRlRXNEtQcXpmN1VyQzctcVFqM0pVaTlvUURSQmhRd1htck1yNWV4Mi1lNnZtbWo4YlhNbnQ0SUJ3TmRMV1E?oc=5",
+   "title": "Seehäfen: Hamburg schwächelt, JadeWeser-Port legt zu",
+   "summary": "Der Hamburger Hafen verliert laut NDR im Vergleich an Boden, während der Tiefwasserhafen in Wilhelmshaven wächst.",
+   "source": "NDR.de",
    "category": "Hafen & Schifffahrt",
    "art": "wirtschaft",
    "ort": {
-    "name": "Hamburg",
+    "name": "Hamburg, Deutschland",
     "lat": 53.55,
     "lon": 9.99
    },
-   "hamburg": "Die Anlage steht in Hamburg und liefert erstmals Wärme."
+   "hamburg": "Direkt betroffen: Weniger Umschlag im Hafen bedeutet weniger Arbeit und Einnahmen für die Stadt."
   },
   {
-   "title": "Spanien: Hardlinerin wird Parlamentspräsidentin",
-   "summary": "Die Nationalistin Cayetana Álvarez de Toledo übernimmt den Vorsitz im spanischen Parlament. PP und Vox wählten sie gemeinsam. Über eine Koalition wird noch verhandelt.",
-   "url": "https://www.faz.net/aktuell/politik/ausland/der-machtwechsel-in-spanien-beginnt-mit-einer-hardlinerin-201801857.html",
-   "source": "FAZ",
-   "category": "Europa",
-   "art": "politik",
-   "ort": {
-    "name": "Madrid",
-    "lat": 40.42,
-    "lon": -3.7
-   }
-  },
-  {
-   "title": "Ungarn erhält nach dem Regierungswechsel wieder Milliarden von der EU",
-   "summary": "Brüssel hatte Gelder unter Viktor Orbán wegen Verstößen gegen EU-Werte zurückgehalten. Nach dem Regierungswechsel fließen sie wieder.",
-   "url": "https://taz.de/Demokratie-lohnt-sich/!6240878/",
-   "source": "taz",
-   "category": "Europa",
-   "art": "politik",
-   "ort": {
-    "name": "Ungarn",
-    "lat": 47.5,
-    "lon": 19.04
-   }
-  },
-  {
-   "title": "EU und Israel einigen sich auf Wiederannäherung",
-   "summary": "Laut Liveblog haben sich beide Seiten auf einen „Fahrplan“ geeinigt. Zudem soll das US-Militär ein Schiff beschossen haben, das gegen die Blockade iranischer Häfen verstoßen habe.",
-   "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-und-israel-einigen-sich-auf-wiederannaeherung-faz-200583539.html",
-   "source": "FAZ",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Jerusalem",
-    "lat": 31.77,
-    "lon": 35.22
-   }
-  },
-  {
-   "title": "Syrien: Christen fühlen sich ausgegrenzt",
-   "summary": "Die Zahl der Christen schrumpft, und in der neuen Regierung sind sie nicht mehr vertreten. Vielen fällt die Weihnachtsfreude schwer.",
-   "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-   "source": "tagesschau",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Damaskus",
-    "lat": 33.51,
-    "lon": 36.29
-   }
-  },
-  {
-   "title": "Trump kündigt 100 Prozent Zoll auf Anthrazitkohle an",
-   "summary": "Die Einfuhr von Anthrazitkohle in die USA soll aus Gründen der nationalen Sicherheit mit 100 Prozent Zoll belegt werden.",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
-   "source": "Reuters",
-   "category": "Wirtschaft & Handel",
+   "title": "A26-Ost: Finanzierung steht",
+   "summary": "Der Autobahnbau im Süden Hamburgs ist finanziell gesichert, meldet der Stern.",
+   "source": "STERN.de",
+   "category": "Hafen & Schifffahrt",
    "art": "wirtschaft",
    "ort": {
-    "name": "Washington",
-    "lat": 38.9,
-    "lon": -77.04
-   }
-  },
-  {
-   "title": "Intel gewinnt laut Reuters Zusagen für KI-Chips aus China",
-   "summary": "Während Nvidia in China Probleme hat, soll Intel wichtige Zusagen für KI-Chips bekommen haben. Das meldet Reuters exklusiv.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-   "source": "Reuters",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Peking",
-    "lat": 39.9,
-    "lon": 116.41
-   }
-  },
-  {
-   "title": "Japan: Tod eines Leutnants bringt Verteidigungsminister in Bedrängnis",
-   "summary": "Shinjiro Koizumi informierte die Öffentlichkeit nach NZZ-Angaben spät und bruchstückhaft. Das könnte seiner Karriere schaden.",
-   "url": "https://www.nzz.ch/international/der-tod-eines-leutnants-bringt-japans-verteidigungsminister-in-bedraengnis-ld.10100264",
-   "source": "NZZ",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Tokio",
-    "lat": 35.68,
-    "lon": 139.69
-   }
-  },
-  {
-   "title": "Waltz warnt vor seinem Wechsel ins Weiße Haus Kubas Führung",
-   "summary": "Der scheidende UN-Botschafter sagt, keine Option sei vom Tisch. Er verweist auf russischen und chinesischen Einfluss.",
-   "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
-   "source": "Fox News",
-   "category": "Weltpolitik",
-   "art": "politik",
-   "ort": {
-    "name": "Havanna",
-    "lat": 23.11,
-    "lon": -82.36
-   }
-  },
-  {
-   "title": "Kinderarbeit auf Kakaoplantagen in der Elfenbeinküste",
-   "summary": "Ein 15-Jähriger schuftet ohne eigenen Lohn, das Geld bekommt seine Mutter. Die SZ zeigt die Schattenseiten des Milliardengeschäfts.",
-   "url": "https://www.sueddeutsche.de/projekte/artikel/politik/kinderarbeit-elfenbeinkueste-kakao-kakaoplantage-e197796/",
-   "source": "Süddeutsche Zeitung",
-   "category": "Wirtschaft & Handel",
-   "art": "wirtschaft",
-   "ort": {
-    "name": "Elfenbeinküste",
-    "lat": 5.36,
-    "lon": -4.01
-   }
+    "name": "Hamburg, Deutschland",
+    "lat": 53.51,
+    "lon": 9.96
+   },
+   "hamburg": "Die A26-Ost soll Autobahnen im Hamburger Süden verbinden und den Verkehr rund um den Hafen entlasten.",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZlhZUEJzTjA2bUpsaG1xbFMwd052YkZ4clhMUU5uN0FmRjQ2V2VHSkZEbFRORDE1ZDliXzhoSWNfSmRKLXFSUTktVGpmZlJzU2NybjVxcks0N0o3RURzdEhCQ3RRM25WeVBuTWZqYllKdmkxbTBRWDZIMUl3c1NQVndpZFBTMzR1cS1xSndmLTRaRnpTVVRUWTB2SDhFc0tXVWJ5cW9QSDJYX2UzTEpHOHlUbFZQWGJJUnVGMmFLRWpYa1RCcGpB?oc=5"
   }
  ]
 }
