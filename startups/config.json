@@ -32,6 +32,12 @@
       "type": "rss"
     },
     {
+      "name": "Gründerszene (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abusinessinsider.de%2Fgruenderszene&hl=de&gl=DE&ceid=DE:de",
+      "type": "rss",
+      "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server zeitweise). Doppelte nur einmal nehmen."
+    },
+    {
       "name": "EU-Startups",
       "url": "https://www.eu-startups.com/feed/",
       "type": "rss"

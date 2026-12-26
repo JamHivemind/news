@@ -1,7 +1,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
   --bg:#f6f5f2;--surface:#ffffff;--surface2:#f0eee9;--border:#e2dfd8;
-  --text:#1c1b19;--muted:#6b6862;--accent:#c2410c;--accent-soft:rgba(194,65,12,.09);
+  --text:#1c1b19;--muted:#6b6862;--accent:#c2410c;--on-accent:#ffffff;--accent-soft:rgba(194,65,12,.09);
   --tipp:#0f766e;--tipp-soft:rgba(15,118,110,.09);
   --s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100;--s5:#7c5cd6;
   --grid:#e8e6e1;--axis:#c9c6bf;
@@ -9,7 +9,7 @@
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#121212;--surface:#1b1b1b;--surface2:#232323;--border:#2f2f2f;
-    --text:#ececea;--muted:#9a9893;--accent:#fb923c;--accent-soft:rgba(251,146,60,.12);
+    --text:#ececea;--muted:#9a9893;--accent:#fb923c;--on-accent:#1a1a1a;--accent-soft:rgba(251,146,60,.12);
     --tipp:#2dd4bf;--tipp-soft:rgba(45,212,191,.1);
     --s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s5:#9b82f0;
     --grid:#262626;--axis:#3a3a3a;
@@ -72,7 +72,7 @@ h1{font-size:1.9rem;line-height:1.2;margin:.25rem 0 .35rem;letter-spacing:-.01em
 
 .vorlesen{display:flex;align-items:center;gap:8px;margin-top:16px;flex-wrap:wrap}
 .vorlesen[hidden],.vorlesen [hidden]{display:none}
-.vorlesen button{font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;border-radius:999px;padding:8px 16px;border:1px solid var(--accent);background:var(--accent);color:#fff}
+.vorlesen button{font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;border-radius:999px;padding:8px 16px;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent)}
 .vorlesen button[data-stop]{background:transparent;color:var(--accent)}
 .vorlesen button:hover{filter:brightness(1.08)}
 .vorlesen button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -85,15 +85,15 @@ h2 .n{background:var(--surface2);border-radius:10px;padding:1px 8px;font-size:.7
 
 .top{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .top-card .meta,.top-card .tipp{grid-column:1 / -1}
-.top-card{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
-.top-card .num{grid-row:span 3;font-size:1.6rem;font-weight:700;color:var(--accent);line-height:1.1}
+.top-card{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-content:start}
+.top-card .num{grid-row:span 2;font-size:1.6rem;font-weight:700;color:var(--accent);line-height:1.1}
 .top-card h3{font-size:1.08rem;line-height:1.35}
 .top-card p{font-size:.95rem}
 
 .item{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:8px}
 .item h3{font-size:.98rem;line-height:1.35;margin-bottom:3px}
 .item p{font-size:.92rem;color:var(--text)}
-.meta{font-size:.8rem;color:var(--muted);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.meta{font-size:.8rem;color:var(--muted);margin-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .meta a{color:var(--accent);text-decoration:none;font-weight:500}
 .meta a:hover{text-decoration:underline}
 .tag{font-size:.72rem;background:var(--accent-soft);color:var(--accent);padding:1px 8px;border-radius:10px}
@@ -214,7 +214,7 @@ footer a{color:var(--muted)}
 .feedback{margin:36px 0 0;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .feedback p{margin:0;font-size:.92rem}
 .feedback p b{display:block;font-size:1rem;margin-bottom:2px}
-.feedback a.btn{flex:0 0 auto;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:999px}
+.feedback a.btn{flex:0 0 auto;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:999px}
 .feedback a.btn:hover{opacity:.9}
 
 /* Modelle im Blick (config.json → modelle, scripts/modelle.mjs) */

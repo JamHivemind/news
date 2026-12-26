@@ -45,7 +45,7 @@ body.theme-lameiro header .kicker{color:var(--accent)}
 .lm-det{font-size:.84rem;color:var(--muted)}
 .lm-rolle{font-size:.78rem;font-style:italic;color:var(--accent);margin-top:4px}
 .lm-vs{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 4px}
-.lm-vs b{font-size:1.25rem;background:var(--accent);color:#fff;border-radius:999px;padding:6px 12px;font-variant-numeric:tabular-nums}
+.lm-vs b{font-size:1.25rem;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:6px 12px;font-variant-numeric:tabular-nums}
 .lm-vs span{font-size:.7rem;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:.05em}
 .lm-satz{font-size:.9rem;margin:8px 2px 0}
 .lm-satz span{color:var(--muted);font-size:.78rem;margin-left:4px}

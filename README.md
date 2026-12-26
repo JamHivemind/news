@@ -62,6 +62,9 @@ scripts/metrics.mjs       holt Börsenkurse (Yahoo Finance) und Zinsen (EZB)
 Ablauf: Die Routine schreibt morgens je Dashboard `content.json` und pusht. Die GitHub Action holt die
 Kennzahlen, baut alle Seiten und GitHub Pages zeigt sie an.
 
+Reihenfolge je Seite: Einleitung, Top 3, alle Meldungen, danach Bühne (Karte, Globus, Traumwagen), Kennzahlen und
+Diagramme. `"buehneOben": true` in der `config.json` lässt die Bühne oben (HSV: nächstes Spiel, Lameiro: Wetter).
+
 Neues Dashboard: Ordner mit `config.json` anlegen (wie die vorhandenen), fertig. Die Routine und die
 Startseite finden es von selbst.
 

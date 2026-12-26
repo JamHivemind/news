@@ -50,7 +50,7 @@
     function zeige(m) {
       aktiv = m;
       var link = !m.href ? "" : m.ext ? '<a href="' + esc(m.href) + '" target="_blank" rel="noopener">Zur Warnung →</a>'
-        : '<a href="' + esc(m.href) + '">Zur Meldung ↓</a>';
+        : '<a href="' + esc(m.href) + '">Zur Meldung ↑</a>';
       info.innerHTML = '<div class="art" style="color:' + (FARBE[m.t] || "") + '">' + esc(NAME[m.t] || "") + '</div>' +
         '<div class="t">' + esc(m.n) + '</div><div>' + esc(m.title) + '</div>' +
         (m.hh ? '<div style="margin-top:6px"><b>Für Hamburg:</b> ' + esc(m.hh) + '</div>' : "") +

@@ -52,7 +52,7 @@
       if (tipp) parts.push(...sentences(text(tipp)));
       q.push({ el: a, parts });
     });
-    q.push({ el: null, parts: ["Das waren die KI-News für heute."] });
+    q.push({ el: null, parts: ["Das waren die Meldungen für heute."] });
     return q;
   }
 

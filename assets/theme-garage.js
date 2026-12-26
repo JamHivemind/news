@@ -63,17 +63,17 @@
     setTimeout(function () { card.classList.remove("g-flash"); }, 700);
   });
 
-  // Reinfahren beim Scrollen: Top 3 nacheinander vom Startplatz, Balken füllen sich
+  // Balken füllen sich beim Scrollen
   if (!reduce && "IntersectionObserver" in window) {
     document.body.classList.add("g-anim");
     var io = new IntersectionObserver(function (list) {
       list.forEach(function (x) {
         if (!x.isIntersecting) return;
-        var t = x.target, i = Array.prototype.indexOf.call(t.parentNode.children, t);
-        setTimeout(function () { t.classList.add("g-in"); }, t.classList.contains("top-card") ? i * 160 : 0);
+        var t = x.target;
+        t.classList.add("g-in");
         io.unobserve(t);
       });
     }, { threshold: 0.2 });
-    document.querySelectorAll(".top-card, .panel, .g-radar").forEach(function (n) { io.observe(n); });
+    document.querySelectorAll(".panel, .g-radar").forEach(function (n) { io.observe(n); });
   }
 })();

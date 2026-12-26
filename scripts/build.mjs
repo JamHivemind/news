@@ -201,6 +201,10 @@ function renderDashboard(cfg, manifest, date, metrics, dir) {
 
 // ---------- Ein Dashboard bauen ----------
 
+// Bühne (Karte, Globus, Traumwagen …) steht nach den Meldungen. "buehneOben": true in der config.json
+// lässt sie vor der Einleitung (nächstes Spiel beim HSV, Wetter in Lameiro).
+const buehne = (cfg, html) => cfg.buehneOben ? { FAN_OBEN: html } : { FAN: html };
+
 function buildDashboard(name, template) {
   const dir = join(ROOT, name);
   const cfg = loadJson(join(dir, "config.json"), null);
@@ -226,7 +230,7 @@ function buildDashboard(name, template) {
   if (!content?.date) {
     const { kpis, dashboard, fan } = renderDashboard(cfg, manifest, today(), metrics, dir);
     writeFileSync(join(dir, "index.html"), fill(template, {
-      ...base, ...theme("../assets/"), FAN: fan, PAGE_TITLE: esc(cfg.title), DATE_LONG: "Erste Ausgabe folgt", ASSETS: "../assets/",
+      ...base, ...theme("../assets/"), ...buehne(cfg, fan), PAGE_TITLE: esc(cfg.title), DATE_LONG: "Erste Ausgabe folgt", ASSETS: "../assets/",
       STATS: "Die erste Ausgabe erscheint mit dem nächsten Morgenlauf.", NAV: `<a href="../">Alle Dashboards</a>`,
       KPIS: kpis, DASHBOARD: dashboard, TOP_TITLE: "", SOURCES: (cfg.sources || []).map(s => esc(s.name)).join(", "),
     }).replace("<h2></h2>", ""));
@@ -272,7 +276,7 @@ function buildDashboard(name, template) {
     nav.push(`<a href="${root}archive/">Archiv</a>`);
     if (SITE.feedback) nav.push(feedbackNav());
     return fill(template, {
-      ...base, ...theme(assets), FAN: fan.replaceAll("%%ROOT%%", root), PAGE_TITLE: `${esc(cfg.title)} · ${esc(shortDate(date))}`, DATE_LONG: esc(longDate(date)), ASSETS: assets,
+      ...base, ...theme(assets), ...buehne(cfg, fan.replaceAll("%%ROOT%%", root)), PAGE_TITLE: `${esc(cfg.title)} · ${esc(shortDate(date))}`, DATE_LONG: esc(longDate(date)), ASSETS: assets,
       STATS: `${all.length} Meldungen aus ${sources.length} Quellen`, NAV: nav.join(""),
       KPIS: kpis, INTRO: content.intro ? `<div class="intro">${esc(content.intro)}</div>` : "",
       TOP_TITLE: "Top 3 des Tages", TOP: renderTop(top), DASHBOARD: dashboard.replaceAll("%%ROOT%%", root), SECTIONS: renderSections(entries, cfg.categories),
