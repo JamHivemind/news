@@ -941,6 +941,18 @@
    "type": "EQ",
    "art": "Erdbeben",
    "level": "Orange",
+   "name": "Earthquake in China",
+   "country": "China",
+   "from": "2026-12-26",
+   "to": "2026-12-26",
+   "lon": 105.6369,
+   "lat": 29.0843,
+   "url": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ"
+  },
+  {
+   "type": "EQ",
+   "art": "Erdbeben",
+   "level": "Orange",
    "name": "Earthquake in Turkey",
    "country": "Turkey",
    "from": "2026-12-19",
@@ -950,5 +962,5 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
   }
  ],
- "updated": "2026-12-26T07:44:21.682Z"
+ "updated": "2026-12-26T09:33:14.488Z"
 }
