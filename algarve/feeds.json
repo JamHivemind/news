@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-26T14:54:36.371Z",
+ "fetched": "2026-12-26T15:41:57.453Z",
  "hours": 48,
  "sources": [
   {
    "name": "Entdecken Sie Algarve (ESA)",
-   "focus": "Deutschsprachige Portugal-Zeitschrift. Algarve-Themen bevorzugen; Madeira und Azoren nur, wenn wichtig für ganz Portugal. Rubriken wie Rätsel, Rezepte und Wörterbuch überspringen.",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed",
    "items": []
   },
   {
@@ -80,6 +80,12 @@
    "focus": "Portugiesische Algarve-Zeitung. Nur Algarve, keine Sport-Ergebnisse aus dem Amateurfußball.",
    "ok": true,
    "items": [
+    {
+     "title": "Ultrapassou uma fila de mota e bateu numa carrinha que vinha de um STOP. Tribunal atribuiu-lhe toda a culpa",
+     "url": "https://postal.pt/auto/ultrapassagem-mota-fila-stop-culpa-relacao-lisboa/",
+     "date": "2026-12-26T15:00:00.000Z",
+     "text": "O condutor da carrinha parou duas vezes antes do embate. Para a Relação de Lisboa, foi o local escolhido pelo motociclista para ultrapassar que decidiu o caso."
+    },
     {
      "title": "Viver em Faro ou em Loulé pode fazer 90 euros de diferença no IRS. Quanto pode poupar no seu concelho em 2027?",
      "url": "https://postal.pt/algarve/desconto-irs-algarve-concelhos-rendimentos-2026/",
@@ -253,12 +259,6 @@
      "url": "https://postal.pt/mundo/covid-19-oms-confirma-eficacia-das-vacinas-em-casos-graves-e-mortes-numa-altura-em-que-nova-variante-ganha-forca-na-europa/",
      "date": "2026-12-24T20:12:00.000Z",
      "text": "A OMS recomenda que as pessoas de maior risco não adiem a vacinação contra a covid-19 à espera de vacinas atualizadas"
-    },
-    {
-     "title": "Núncio Apostólico diz “ter a certeza” que o Papa Leão XIV virá a Portugal em 2027: Santa Sé ainda não confirmou",
-     "url": "https://postal.pt/nacional/nuncio-apostolico-diz-ter-a-certeza-que-o-papa-leao-xiv-vira-a-portugal-em-2027-santa-se-ainda-nao-confirmou/",
-     "date": "2026-12-24T19:22:00.000Z",
-     "text": "Visita do Papa Leão XIV a Portugal poderá decorrer entre 10 e 14 de junho de 2027. A Santa Sé ainda não a confirmou."
     }
    ]
   },
@@ -515,13 +515,6 @@
      "via": "CNN Portugal"
     },
     {
-     "title": "O tempo no Algarve esta sexta-feira (25 de dezembro) - Algarve Marafado",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXVwbFhuVGZvc21TXzdhT0ZCSzkxekxfOXJZbmc2anFtYnRPRTAyYzA4dHB2RkVZbmI3S25IaDFPSm45UExHbGFKcWhJMXFkS29GTjU1UjdXMlVMdGZwdW05RjQ0UGRQSWFndG1MUGMxWkJvZWkxNEFwZ1JJb0RmM1poaThrb2tjVEU0Q3Bzek9HQTlSMWotVUNR?oc=5",
-     "date": "2026-12-24T16:36:23.000Z",
-     "text": "O tempo no Algarve esta sexta-feira (25 de dezembro) Algarve Marafado",
-     "via": "Algarve Marafado"
-    },
-    {
      "title": "Afonso do Ó da WWF Portugal explica ao TánaHora o projeto ‘Plantar Água’ na serra algarvia - diariOnline Região Sul",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMkVTcE9PcFU2cHJBWGIzOGIyUHg3anpaVktGb1B0QVRGbVcwSmRDbVNaMUJRTFNLRTFUdUk2b1BQdnFucDZNdFRtTW5naEduQjVEbDRlZnVNT3JqUDlveDNUTlFKcU9IbE84ak03YzZTSUJzTThXajg4cXkwYzkwMGRJdTVPamlEa003MEdxMHZHdHIwMEVnbzVHM0FLc1V6RGVwYW41aTNtS1VyYVRIbElMS3dtdXFMOTBLT2k1eHFlekdTY0M3bm9DVkxudXM?oc=5",
      "date": "2026-12-23T13:01:00.000Z",
@@ -536,25 +529,18 @@
      "via": "Plataforma Media"
     },
     {
-     "title": "Eurodreams: esta é a chave desta quinta-feira - CNN Portugal",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcy10U0tmT3BpNWtNb3Z3ZXBSVTB6SzFhVk9nckZHd1daNllUOHVXTjBmT0laaXN0ZWVQYk0zUlJuNHBZXzlZZDRkZzdRT0V2amVGYnhoVmVRWUFieWxJM1gtNTZvNTB3NGZFTm5sYl80TXFtUG5ldl9pNWtRWVRoc0h1UnQ2TkQ0M0dEdlZoOFlTbDdHZDRlVlFvOEpENURpZkRxSWVaWUxLRzlIR0tGczhuRmQySFozd3lGb2ZjeERrLXRqQV9pWjZEVFA?oc=5",
-     "date": "2026-12-24T20:53:00.000Z",
-     "text": "Eurodreams: esta é a chave desta quinta-feira CNN Portugal",
-     "via": "CNN Portugal"
-    },
-    {
-     "title": "O tempo que vamos ter no Algarve esta quinta-feira (24 de dezembro) - Algarve Marafado",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUl9xMlhvRnl1RnBQVHI2a25QSEwxdDRkRVo0TmhtSWJGZDVRM1h3Rk9nNmdpWmZoT1ZyTTZNX3JHSjVJcTBWSHVYRU0zRFBwXzJLdFRENWlmWkFWXzJxTWN4bDNDVXV6SlRhTlZvZVhkdDJwNUVIQ2xiOTNVOGRhQ1A1TEIwU0dVblp2Y3A3cFNqcUJHQUdSal9nT28zbGx3OVgyejM0NUtPbU9GWWc?oc=5",
-     "date": "2026-12-23T16:17:51.000Z",
-     "text": "O tempo que vamos ter no Algarve esta quinta-feira (24 de dezembro) Algarve Marafado",
-     "via": "Algarve Marafado"
-    },
-    {
      "title": "Bebé com pressa e barragens com muita água. Vai ser assim o dia no Algarve (sexta-feira, 25 de dezembro) - Algarve Marafado",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdEpjeDdiMnVwMUVtWFdxLW5kRDJDLVBoR1MyUm1TSGNPV3R1eWhlQmt0TGRTYXFPQnpBVGNMc3hWVmQyM21BM2hreG5vSHFPd2ZZMTd0eWY0dFc0NmExTEhpX013V0IteFVoSmJ2T1FNeDhNR1RpZHl1QzFUa2stSDZfTnczTGlkNXBOZkg2THdIekpFenQ2WUR3SWRtMVpXamQ4UzV5djQxMW15VndILVYtZUUyam9i?oc=5",
      "date": "2026-12-25T11:13:45.000Z",
      "text": "Bebé com pressa e barragens com muita água. Vai ser assim o dia no Algarve (sexta-feira, 25 de dezembro) Algarve Marafado",
      "via": "Algarve Marafado"
+    },
+    {
+     "title": "Eurodreams: esta é a chave desta quinta-feira - CNN Portugal",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcy10U0tmT3BpNWtNb3Z3ZXBSVTB6SzFhVk9nckZHd1daNllUOHVXTjBmT0laaXN0ZWVQYk0zUlJuNHBZXzlZZDRkZzdRT0V2amVGYnhoVmVRWUFieWxJM1gtNTZvNTB3NGZFTm5sYl80TXFtUG5ldl9pNWtRWVRoc0h1UnQ2TkQ0M0dEdlZoOFlTbDdHZDRlVlFvOEpENURpZkRxSWVaWUxLRzlIR0tGczhuRmQySFozd3lGb2ZjeERrLXRqQV9pWjZEVFA?oc=5",
+     "date": "2026-12-24T20:53:00.000Z",
+     "text": "Eurodreams: esta é a chave desta quinta-feira CNN Portugal",
+     "via": "CNN Portugal"
     }
    ]
   },
