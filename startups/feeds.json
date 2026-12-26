@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T16:36:22.193Z",
+ "fetched": "2026-12-26T05:17:55.558Z",
  "hours": 48,
  "sources": [
   {
@@ -22,9 +22,15 @@
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Diese zwölf Startups sind 2026 zu Unicorns geworden",
+     "url": "https://www.businessinsider.de/gruenderszene/unicorn-geworden-diese-12-deutsche-startups-haben-es-2026-geschafft/57x3e5j/",
+     "date": "2026-12-25T08:44:39.000Z",
+     "text": "Einhörner gibt es eigentlich nur in Märchen. In der Startup-Welt sind sie ziemlich real. Zumindest auf dem Papier: Als Unicorn gilt ein junges Unternehmen, sobald es mit mindestens einer Milliarde US-Dollar bewertet wird. 2026 sind gleich zwölf Startups aus dem deutschen Ökosystem in diesen exklusiven Club aufgestiegen. Wir haben sie für euch parat!"
+    }
+   ]
   },
   {
    "name": "EU-Startups",
@@ -34,26 +40,20 @@
   {
    "name": "Sifted",
    "ok": true,
-   "items": [
-    {
-     "title": "How did Sifted’s predictions for 2026 go?",
-     "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
-     "date": "2026-12-24T05:00:55.000Z",
-     "text": ""
-    },
-    {
-     "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
-     "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
-     "date": "2026-12-24T05:00:43.000Z",
-     "text": ""
-    }
-   ]
+   "items": []
   },
   {
    "name": "TechCrunch Startups",
    "focus": "Nur Europa-Bezug oder sehr große Runden",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "A look back at the European unicorns of 2026",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+     "date": "2026-12-25T23:45:00.000Z",
+     "text": "57 new unicorns were born out of Europe in 2026 — more than one a week."
+    }
+   ]
   },
   {
    "name": "Google News: Startups Hamburg",

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T16:35:59.305Z",
+ "fetched": "2026-12-26T05:17:29.917Z",
  "hours": 48,
  "sources": [
   {
@@ -28,9 +28,17 @@
   },
   {
    "name": "Immobilien Zeitung (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Mein Highlight 2026: „Häuserkampf am Stadtrand Ost“ - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSW5CeXk5NzVVb0N5dUd3aEEzWDdaOTBLLW1LS3lyYWIxdU84dlcxMXpXUTF4ZEVjdFMwVWtia0dGSS1wV1pQaVMzN2pEeE4xUlhnVEdWa1dGY0NhdUNjYzhRb25xbGxqLVQ1YW9EMzUxSm5rUzhLWUFLWC13WUJOYk5hRHY2REpPM3J2Y1lWc0dwc01yRlNKUg?oc=5",
+     "date": "2026-12-25T06:00:00.000Z",
+     "text": "Mein Highlight 2026: „Häuserkampf am Stadtrand Ost“ Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    }
+   ]
   },
   {
    "name": "Immobilien Manager",
@@ -63,7 +71,7 @@
     {
      "title": "Weihnachtsverkehr: Entspannte Lage auf den Straßen im Norden",
      "url": "https://www.ndr.de/nachrichten/info/weihnachtsverkehr-entspannte-lage-auf-strassen-im-norden,weihnachtsverkehr-106.html",
-     "date": "2026-12-25T10:23:41.000Z",
+     "date": "2026-12-25T17:14:14.000Z",
      "text": "Wie vom ADAC vorhergesagt, sind relativ wenig Autos unterwegs. Am Wochenende kann es auf den Autobahnen aber wieder voller werden."
     },
     {
@@ -109,48 +117,6 @@
      "text": "In den norddeutschen Supermärkten gibt es lange Schlangen und in den Fußgängerzonen wird noch manch ein Last-minute-Geschenk besorgt."
     },
     {
-     "title": "Hamburg Airport: Rettungseinsatz wegen berauschter Teenager",
-     "url": "https://www.ndr.de/nachrichten/info/hamburg-airport-rettungseinsatz-wegen-berauschter-teenager,ndrinfo-21094.html",
-     "date": "2026-12-23T20:59:45.000Z",
-     "text": "Die vier Mädchen hatten wohl Ecstasy konsumiert, drei von ihnen kamen ins Krankenhaus. Eine 13-Jährige wurde festgenommen."
-    },
-    {
-     "title": "Mammutprojekt: Forschungszentrum \"DESY\" baut neue Röntgenquelle",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/mammutprojekt-forschungszentrum-desy-baut-neue-roentgenquelle,hamj-17754.html",
-     "date": "2026-12-23T19:02:46.000Z",
-     "text": "Die Anlage soll eine der leistungsstärksten ihrer Art werden. Direktorin Britta Redlich gibt einen Einblick in die Arbeiten."
-    },
-    {
-     "title": "Vorbereitungen für ARD Weihnachtsgottesdienst in Nienstedten",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/vorbereitungen-fuer-ard-weihnachtsgottesdienst-in-nienstedten,hamj-17752.html",
-     "date": "2026-12-23T18:58:51.000Z",
-     "text": "Aus der barocken Nienstedtener Kirche wird die traditionelle Christvesper gesendet. Das geht natürlich nicht ohne Proben."
-    },
-    {
-     "title": "Handball Bundesliga: Hamburg und Hannover spielen unentschieden",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/handball-bundesliga-hamburg-und-hannover-spielen-unentschieden,hamj-17750.html",
-     "date": "2026-12-23T18:55:54.000Z",
-     "text": "Dank überragendem Torwart Robin Haug läuft beim HCH zwischenzeitlich alles rund - doch kurz vor Ende gelingt Hannover der Ausgleich."
-    },
-    {
-     "title": "Weihnachtsverkehr: Die Lage an Hauptbahnhof und Flughafen",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/weihnachtsverkehr-die-lage-an-hauptbahnhof-und-flughafen,hamj-17748.html",
-     "date": "2026-12-23T18:49:50.000Z",
-     "text": "Egal ob Menschen über die Feiertage nach Hause kommen, oder dem schlechten Wetter entfliehen wollen - es herrscht reges Treiben."
-    },
-    {
-     "title": "Vorweihnachtliches Einkaufen: Supermärkte völlig überfüllt",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/vorweihnachtliches-einkaufen-supermaerkte-voellig-ueberfuellt,hamj-17746.html",
-     "date": "2026-12-23T18:45:30.000Z",
-     "text": "Von besinnlicher Stimmung ist eher wenig zu spüren. Was kaufen die Hamburger so kurz vor den Feiertagen noch ein?"
-    },
-    {
-     "title": "Freiwillige Feuerwehr Neuenfelde-Süd auf Lichterfahrt",
-     "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/freiwillige-feuerwehr-neuenfelde-sued-auf-lichterfahrt,hamj-17744.html",
-     "date": "2026-12-23T18:40:52.000Z",
-     "text": "Historische Traktoren und andere Fahrzeuge erstrahlen bei dem Umzug in festlichem Glanz. Peter Kleffmann ist vor Ort."
-    },
-    {
      "title": "Weihnachts-Botschaften der Kirchen: \"Es braucht unseren Freudentrotz\"",
      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/weihnachtsbotschaften-der-kirchen-dieses-weihnachten-braucht-unseren-freudentrotz,weihnachtsbotschaft-102.html",
      "date": "2026-12-24T13:39:14.000Z",
@@ -187,36 +153,6 @@
      "text": "Seit April wird ein Teil von Ottensen umgebaut - Fußgänger und Radfahrer sollen mehr Platz bekommen. Laut Bezirksamtsleiter Sebastian Kloth kommt die Maßnahme gut an."
     },
     {
-     "title": "Streit um Schiller-Oper: Hamburg droht Eigentümerin mit Rechnung",
-     "url": "https://www.ndr.de/nachrichten/hamburg/streit-um-schiller-oper-hamburg-droht-eigentuemerin-mit-rechnung,schilleroper-106.html",
-     "date": "2026-12-23T18:26:38.000Z",
-     "text": "Die Stadt hat die städtische Sprinkenhof GmbH mit der Sicherung des freistehenden Stahlgerüstes beauftragt und will die Kosten der Eigentümerin in Rechnung stellen."
-    },
-    {
-     "title": "Franzosen vertreiben an Weihnachten 1813 \"unnütze Esser\" aus Hamburg",
-     "url": "https://www.ndr.de/geschichte/chronologie/unnuetze-esser-raus-hamburger-erlebten-1813-grausame-weihnachten,franzosenzeit121.html",
-     "date": "2026-12-24T04:00:00.000Z",
-     "text": "Tausende werden an Weihnachten 1813 von den französischen Besatzern aus Hamburg getrieben - viele in den Tod. In Barmbek geschieht ein kleines Wunder."
-    },
-    {
-     "title": "Triathlon-WM wird 2027 in Hamburg entschieden",
-     "url": "https://www.ndr.de/sport/mehr_sport/triathlon-wm-wird-2027-in-hamburg-entschieden,triathlon-406.html",
-     "date": "2026-12-23T21:18:45.000Z",
-     "text": "Die Triathlon-Weltmeistertitel über die Kurzdistanz werden 2027 nicht mehr in einer Serie, sondern wie bis 2008 üblich in einem einzelnen Wettkampf vergeben."
-    },
-    {
-     "title": "Echt, Plastik, schön, schräg: Die Tannenbäume des Nordens",
-     "url": "https://www.ndr.de/ndrfragt/echt-plastik-schoen-schraeg-die-tannenbaeume-des-nordens,tannenbaeume-106.html",
-     "date": "2026-12-24T05:00:02.000Z",
-     "text": "Die Tannenbäume der Norddeutschen sind so vielfältig wie die Menschen selbst. Einblicke in die Wohnzimmer der #NDRfragt-Community."
-    },
-    {
-     "title": "So war Weihnachten in Hamburg in den 60er-Jahren",
-     "url": "https://www.ndr.de/geschichte/chronologie/modelleisenbahnen-und-engel-weihnachten-in-60ern,weihnachtendamals-100.html",
-     "date": "2026-12-24T04:00:00.000Z",
-     "text": "In den Hamburger Warenhäusern war es voll, die Post hatte gut zu tun. Und zur Familie ging es noch mit der Dampflok."
-    },
-    {
      "title": "Hamburg und die Nordsee - eisige Erlebnisse und warmer Lichterglanz",
      "url": "https://www.ndr.de/fernsehen/hamburg-und-die-nordsee-eisige-erlebnisse-und-warmer-lichterglanz,doku-388.html",
      "date": "2026-12-25T10:37:59.000Z",
@@ -234,6 +170,24 @@
      "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414015405/umbau-der-borsteler-chaussee-in-hamburg-jetzt-gibt-es-erste-plaene.html",
      "date": "2026-12-25T06:17:00.000Z",
      "text": "Nach jahrelanger Diskussion steht jetzt fest, was genau sich verändern soll. Wer davon profitiert und was der Kommunalverein dazu sagt."
+    },
+    {
+     "title": "Kühlschrank wieder leer? Dieser Edeka bei Hamburg hat heute ganz normal geöffnet",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article413271135/supermarkt-ohne-personal-warum-kunden-sogar-aus-hamburg-kommen-1.html",
+     "date": "2026-12-26T05:10:06.000Z",
+     "text": "Supermarkt südlich von Hamburg öffnet an Feiertagen mit normalen Preisen, aber ohne Personal. Wie der Einkauf hier funktioniert."
+    },
+    {
+     "title": "„Täter fühlen sich zu sicher“: Hamburger Musikerin singt gegen das Wegschauen",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413766622/taeter-fuehlen-sich-zu-sicher-hamburger-musikerin-singt-gegen-das-wegschauen.html",
+     "date": "2026-12-25T18:30:00.000Z",
+     "text": "Antje Schomaker verarbeitet in ihren neuen Liedern „Buddy“ und „Hört nicht auf“ sexualisierte Gewalt. Für sich und für alle betroffenen Frauen."
+    },
+    {
+     "title": "Hamburgs Burj Khalifa: Als die Nikolaikirche den Rest der Welt überragte",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413925927/hamburgs-burj-khalifa-als-die-nikolaikirche-den-rest-der-welt-ueberragte.html",
+     "date": "2026-12-25T17:05:00.000Z",
+     "text": "1874 war die Hauptkirche St. Nikolai das höchste Gebäude der Welt. Heute erinnert ein Mahnmal an ihre Geschichte – und an die Schrecken des Krieges."
     },
     {
      "title": "Silvester in Bergedorf und Umgebung: Partys, Menüs und Preise im Überblick",
@@ -302,12 +256,6 @@
      "text": "Nicht jedes Weihnachtsgeschenk ist ein Volltreffer. In Harburg kann man unliebsame Präsente spenden und gleichzeitig Gutes bewirken."
     },
     {
-     "title": "„Sie wird mir fehlen“: An dieser Hamburger Shell-Tankstelle ist jetzt Schluss",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414008458/shell-volksdorf-tankstelle-hamburg-schliesst-benzin-diesel-ladesaeulen.html",
-     "date": "2026-12-25T06:55:00.000Z",
-     "text": "In den Walddörfern verschwindet eine vertraute Anlaufstelle. Auf Instagram wird der Abschied bedauert – aber auch mit Scherzen kommentiert."
-    },
-    {
      "title": "Weihnachten 2026: Diese Bäckereien in Hamburg haben heute geöffnet",
      "url": "https://www.abendblatt.de/hamburg/wandsbek/article413914987/heiligabend-und-weihnachten-2026-diese-baeckereien-in-hamburg-haben-geoeffnet-1.html",
      "date": "2026-12-25T06:33:40.000Z",
@@ -336,6 +284,12 @@
      "url": "https://www.abendblatt.de/hamburg/politik/article413998223/wenn-das-geld-fuers-sofa-fehlt-was-berlin-von-jedermann-lernen-kann.html",
      "date": "2026-12-25T04:09:00.000Z",
      "text": "Staatsfinanzen: Warum es jetzt einer gemeinsamen Sparanstrengung bedarf. Ein Gastbeitrag vom Unternehmer Hans Bellstedt."
+    },
+    {
+     "title": "58 Hamburger Haushalte an Heiligabend ohne Strom – zuvor war ein Baum umgestürzt",
+     "url": "https://www.abendblatt.de/hamburg/bergedorf/article414031407/baum-stuerzt-auf-stromleitung-etwa-58-haushalte-an-heiligabend-ohne-strom-2.html",
+     "date": "2026-12-24T21:41:00.000Z",
+     "text": "Sturm hat Baum entwurzelt. Aufgrund des Vorfalls fiel die Stromversorgung von mehreren Haushalten aus. Energienetze bis zum Abend im Einsatz."
     },
     {
      "title": "Weihnachtspäckchen bringen Freude ins AWO‑Servicewohnen Lenzweg",
@@ -390,24 +344,6 @@
      "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414002400/hamburger-regisseurin-schildert-hoechst-seltene-drillingsgeburt-wir-sind-ueberwaeltigt-1.html",
      "date": "2026-12-24T10:58:14.000Z",
      "text": "Rio ist schon auf der Welt: Lynn Oona Baur berichtet von einer zweizeitigen Geburt. Tausende Menschen fiebern auf Instagram mit."
-    },
-    {
-     "title": "Luxuswohntürme in der HafenCity bald fertig – aber bislang gibt es kaum Käufer",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article413944495/luxuswohntuerme-in-der-hafencity-bald-fertig-aber-bislang-gibt-es-kaum-kaeufer-1.html",
-     "date": "2026-12-24T10:39:52.000Z",
-     "text": "Die Gebäude im Baakenhafen können bald bezogen werden, aber die Vermarktung zieht sich hin. Bauherr spricht über Herausforderungen."
-    },
-    {
-     "title": "Essensausgabe in Nobelviertel: Mehr als 100 Bedürftige stehen freitags Schlange",
-     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article413959824/essensausgabe-in-hamburger-nobelviertel-mehr-als-100-beduerftige-stehen-freitags-schlange-02.html",
-     "date": "2026-12-24T10:09:00.000Z",
-     "text": "In der Villen-Nachbarschaft in Harvestehude warten freitags viele Menschen auf Lebensmittel. Ihre Schicksale sind ganz unterschiedlich."
-    },
-    {
-     "title": "Überraschender Deal: In Sichtweite zu Otto entstehen Hunderte neue Wohnungen",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413981184/350-weitere-wohnungen-gegenueber-von-otto-wer-dort-jetzt-baut-und-was-es-kostet1.html",
-     "date": "2026-12-24T10:02:00.000Z",
-     "text": "Projektentwickler gibt Fläche in Bramfeld an ein Bauunternehmen ab. Was dort nun geplant ist und wie hoch die Mieten sein könnten."
     }
    ]
   },
@@ -416,6 +352,84 @@
    "focus": "Nur Immobilien und Bauzinsen",
    "ok": true,
    "items": [
+    {
+     "title": "Entwicklung: Wie eine Naturkatastrophe ungeborene Kinder prägen kann",
+     "url": "https://www.handelsblatt.com/technik/forschung-innovation/entwicklung-wie-eine-naturkatastrophe-ungeborene-kinder-praegen-kann/100280290.html",
+     "date": "2026-12-26T05:00:07.000Z",
+     "text": "Kinder, deren Mütter während der Schwangerschaft den Wirbelsturm Sandy in New York erlebten, waren später häufiger ängstlich. Bei der Analyse von Stresshormonen wurde ein Forschungsteam überrascht."
+    },
+    {
+     "title": "Regelmäßige Marktstudie: Auf gefragte E-Autos gibt es weniger Rabatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/regelmaessige-marktstudie-auf-gefragte-e-autos-gibt-es-weniger-rabatt/100280286.html",
+     "date": "2026-12-26T04:00:21.000Z",
+     "text": "Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen und manche Modelle haben lange Lieferzeiten. Was Käufer in den kommenden Monaten erwarten können."
+    },
+    {
+     "title": "Kalte Progression: Lies zu Steuerentlastung: Söder hat im Ansatz recht",
+     "url": "https://www.handelsblatt.com/politik/deutschland/kalte-progression-lies-zu-steuerentlastung-soeder-hat-im-ansatz-recht/100280285.html",
+     "date": "2026-12-26T04:00:20.000Z",
+     "text": "Die kalte Progression zehrt über höhere Steuern an vielen Lohnerhöhungen. Was sagt Niedersachsens Regierungschef zu einem möglichen Ausgleich?"
+    },
+    {
+     "title": "Industrie: Industrie: Lage spitzt sich zu - Produktion geht zurück",
+     "url": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html",
+     "date": "2026-12-26T03:30:06.000Z",
+     "text": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?"
+    },
+    {
+     "title": "Bundestag: Hubig verteidigt Kandidatur-Sperre nach Volksverhetzung",
+     "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung/100280281.html",
+     "date": "2026-12-26T03:30:05.000Z",
+     "text": "Der Entwurf setzt eine hohe Schwelle für den Entzug des passiven Wahlrechts und überlässt die Entscheidung einem Gericht. Die Justizministerin spricht von einem Beitrag zur wehrhaften Demokratie."
+    },
+    {
+     "title": "Wirtschaftspolitik: DGB-Chefin warnt vor chinesischen Dumpingprodukten",
+     "url": "https://www.handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
+     "date": "2026-12-26T03:20:05.000Z",
+     "text": "Die Bundesregierung tut aus Sicht von DGB-Chefin Fahimi zu wenig für den Schutz des EU-Binnenmarkts. Auch im aktuellen EU-Budget-Streit wirft der DGB der Regierung Merz einen falschen Kurs vor."
+    },
+    {
+     "title": "Die Lage im Überblick: Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
+     "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-neue-angriffe-in-der-ukraine-kurz-nach-ende-der-waffenruhe/100280260.html",
+     "date": "2026-12-26T03:08:55.000Z",
+     "text": "Die zweitägige Weihnachts-Waffenruhe brachte dem ukrainischen Hinterland relative Ruhe. Kurz nach ihrem Ende gehen die Angriffe wieder los. In Kiew gibt es Verletzte."
+    },
+    {
+     "title": "Familienplanung: Ricarda Lang: Mehr Unterstützung für Kinderwunschbehandlung",
+     "url": "https://www.handelsblatt.com/politik/deutschland/familienplanung-ricarda-lang-mehr-unterstuetzung-fuer-kinderwunschbehandlung/100280275.html",
+     "date": "2026-12-26T03:02:04.000Z",
+     "text": "Bei manchen Paaren übernimmt die Krankenkasse einen Teil der Kosten für eine Kinderwunschbehandlung – andere bekommen nichts. Das sollte sich ändern, meint die Grünen-Politikerin Lang."
+    },
+    {
+     "title": "Verteidigung: Finnland: Mutmaßliche Luftraumverletzung durch Russland",
+     "url": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-mutmassliche-luftraumverletzung-durch-russland/100280269.html",
+     "date": "2026-12-26T02:02:54.000Z",
+     "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall."
+    },
+    {
+     "title": "Hohe Kosten: Verbraucherzentralen: Auch 2027 ein teures Jahr",
+     "url": "https://www.handelsblatt.com/politik/deutschland/hohe-kosten-verbraucherzentralen-auch-2027-ein-teures-jahr/100280270.html",
+     "date": "2026-12-26T02:00:08.000Z",
+     "text": "Der Alltag ist für viele Menschen teurer geworden - vom Einkaufen bis zu den Nebenkosten für die Wohnung. Kommt im nächsten Jahr Entlastung in Sicht?"
+    },
+    {
+     "title": "Forschungssicherheit: Bundesregierung sieht Sicherheitsrisiko bei chinesischen Gastforschern",
+     "url": "https://www.handelsblatt.com/politik/deutschland/wissenschaftsspionage-bund-sieht-sicherheitsrisiko-bei-chinesischen-gastforschern/100280252.html",
+     "date": "2026-12-26T02:00:00.000Z",
+     "text": "Die Bundesregierung fürchtet den Abfluss sicherheitsrelevanter Forschungserkenntnisse nach China. Sie schließt nicht aus, Forschungsgelder künftig an Sicherheitsauflagen zu knüpfen."
+    },
+    {
+     "title": "Machtkampf: Eisenkot will Netanjahu regelmäßig treffen",
+     "url": "https://www.handelsblatt.com/politik/international/machtkampf-eisenkot-will-netanjahu-regelmaessig-treffen/100280233.html",
+     "date": "2026-12-25T22:13:08.000Z",
+     "text": "Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft."
+    },
+    {
+     "title": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachts-waffenruhe-in-der-ukraine-beendet/100280183.html",
+     "date": "2026-12-25T21:30:14.000Z",
+     "text": "Russische und ukrainische Militärs haben die Weihnachts-Waffenruhe weitgehend respektiert. Mit dem Ende der Feuerpause sind wieder neue Angriffe zu erwarten."
+    },
     {
      "title": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
@@ -447,12 +461,6 @@
      "text": "Gerade erst haben China und die USA ihre Zollpause verlängert. Doch Trumps Ankündigung, den Zugang Chinas zu modernen KI-Chips weiter einzuschränken, sorgt für neue Spannungen."
     },
     {
-     "title": "Ukraine-Krieg: Weihnachtliche Ukraine-Waffenruhe wirkt nicht an der Front",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachtliche-ukraine-waffenruhe-wirkt-nicht-an-der-front/100280183.html",
-     "date": "2026-12-25T13:41:47.000Z",
-     "text": "Weihnachten ohne Angriffe im Hinterland, doch an der Front fliegen weiter Drohnen: Kiew und Moskau beschuldigen sich gegenseitig. Was die Waffenruhe tatsächlich gebracht hat."
-    },
-    {
      "title": "Politiker des Jahres: „Ein Mann, der das Spiel drehen will“ – Europas bester Mann ist ein Kanadier",
      "url": "https://www.handelsblatt.com/politik/international/geopolitik-europas-bester-mann-ist-der-kanadische-regierungschef/100275610.html",
      "date": "2026-12-25T13:00:16.000Z",
@@ -481,12 +489,6 @@
      "url": "https://www.handelsblatt.com/politik/deutschland/wohnungsbau-diese-vier-projekte-muss-die-bauministerin-2027-angehen/100275988.html",
      "date": "2026-12-25T10:57:57.000Z",
      "text": "Verena Hubertz hat die versprochene Wende im Bausektor noch nicht geschafft: Es entstehen zu langsam neue Wohnungen. Deshalb hat sie für das neue Jahr mehrere Projekte auf der Liste."
-    },
-    {
-     "title": "Inmitten eines Machtkampfs: Eisenkot trifft Netanjahu inmitten politischer Spannungen",
-     "url": "https://www.handelsblatt.com/politik/international/inmitten-eines-machtkampfs-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen/100280233.html",
-     "date": "2026-12-25T10:49:09.000Z",
-     "text": "Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft. Was bei dem Gespräch im Mittelpunkt stand."
     },
     {
      "title": "Bitte noch fünf Minuten: Draußen dunkel, drinnen müde: Schlafen wir im Winter länger?",
@@ -529,99 +531,18 @@
      "url": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-inside-america-u-bahn-gewalt-in-new-york-niemals-den-blickkontakt-suchen/100278142.html",
      "date": "2026-12-25T09:23:46.000Z",
      "text": "Acht Tote in der Subway in diesem Jahr, zu Tode geprügelt, erschossen oder auf die Gleise geschubst. Auch wenn es mehr Geld für Sicherheit gibt: was nicht nur Pendler beachten müssen."
-    },
-    {
-     "title": "+++ Ukraine-Krieg +++: Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-ukrainisches-militaer-meldet-viele-gefechte-trotz-waffenruhe/27982126.html",
-     "date": "2026-12-25T08:51:54.000Z",
-     "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog."
-    },
-    {
-     "title": "Gesundheit: Lichtblick bei Post-Covid: 94 Studien zeigen, wann die Beschwerden nachlassen",
-     "url": "https://www.handelsblatt.com/technik/medizin/post-covid-94-studien-zeigen-wann-die-beschwerden-nachlassen/100279696.html",
-     "date": "2026-12-25T08:17:53.000Z",
-     "text": "Besonders Erschöpfung, Atemnot und Schlafprobleme gehen zurück, oft schon in den ersten sechs Monaten. Doch nicht bei allen. Was heißt das für Therapien?"
-    },
-    {
-     "title": "Großbritannien: Diese britische TV-Show ist das Gegenteil von Schadenfreude",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/grossbritannien-diese-britische-tv-show-ist-das-gegenteil-von-schadenfreude/100277667.html",
-     "date": "2026-12-25T08:16:28.000Z",
-     "text": "Kann ein Back-Wettbewerb den modernen Kapitalismus retten? Vielleicht. Denn obwohl bei „The Great British Bake Off“ nur die Besten gewinnen, ist das Format ein Lehrstück für Menschlichkeit."
-    },
-    {
-     "title": "Verkehrssicherheit: China setzt Touchscreens im Auto Grenzen",
-     "url": "https://www.handelsblatt.com/politik/deutschland/verkehrssicherheit-china-setzt-touchscreens-im-auto-grenzen/100280220.html",
-     "date": "2026-12-25T08:01:17.000Z",
-     "text": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen nun die Bedienung von Autos ins Visier."
-    },
-    {
-     "title": "Autoindustrie: Das sind die Auto-Neuheiten im Jahr 2027",
-     "url": "https://www.handelsblatt.com/mobilitaet/motor/auto-neuheiten-2027-diese-neuen-modelle-warten-im-neuen-jahr/100272999.html",
-     "date": "2026-12-25T07:59:45.000Z",
-     "text": "Smart baut wieder einen Zweisitzer und VW arbeitet am elektrischen Nachfolger des Up. Die Kleinen feiern 2027 ein großes Comeback. Am anderen Ende des Marktes kommt eine große Marke zurück."
-    },
-    {
-     "title": "Steuern: So viel Geld haben Steuerzahler 2027 weniger in der Tasche",
-     "url": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html",
-     "date": "2026-12-25T07:03:13.000Z",
-     "text": "Die Steuerreform ist verschoben, doch die Sozialbeiträge steigen: Im neuen Jahr haben einige Steuerzahler netto erst einmal weniger. Berechnungen zeigen, um welche Summen es sich handelt."
-    },
-    {
-     "title": "Schwarz-rote Koalition: Reiche zu Reformen: „Erwartung noch einmal gestiegen“",
-     "url": "https://www.handelsblatt.com/politik/deutschland/schwarz-rote-koalition-reiche-zu-reformen-erwartung-noch-einmal-gestiegen/100280207.html",
-     "date": "2026-12-25T05:00:05.000Z",
-     "text": "Die Bundeswirtschaftsministerin lobt die Exportstärke deutscher Unternehmen. Auch Gewerkschaften hätten sich bewegt. Jetzt sei die Politik in der Pflicht, sagt die CDU-Politikerin im dpa-Interview."
-    },
-    {
-     "title": "Raumfahrt: China will 2027 neue Mondlandefähre testen",
-     "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-china-will-2027-neue-mondlandefaehre-testen/100280206.html",
-     "date": "2026-12-25T04:58:54.000Z",
-     "text": "Noch vor 2030 will China erstmals Menschen auf den Mond bringen. Ob die dafür entwickelte Landefähre sicher auf dem Erdtrabanten arbeiten kann, soll sich schon im kommenden Jahr zeigen."
-    },
-    {
-     "title": "Ermüdung erkennbar?: Sekundenschlaf am Steuer: Kippt Gericht Führerscheinentzug?",
-     "url": "https://www.handelsblatt.com/mobilitaet/motor/ermuedung-erkennbar-sekundenschlaf-am-steuer-kippt-gericht-fuehrerscheinentzug/100280205.html",
-     "date": "2026-12-25T04:57:04.000Z",
-     "text": "Ein Autofahrer nickte auf der Autobahn kurz ein und stieß mit der Leitplanke und einem anderen Wagen zusammen. Gegen den vorläufigen Entzug seines Führerscheins setzte sich der Fahrer zur Wehr."
-    },
-    {
-     "title": "Gebrauchtwagen-Check: Gut und günstig: Der Audi Q8 E-tron als Gebrauchter",
-     "url": "https://www.handelsblatt.com/mobilitaet/motor/gebrauchtwagen-check-gut-und-guenstig-der-audi-q8-e-tron-als-gebrauchter/100280202.html",
-     "date": "2026-12-25T04:55:04.000Z",
-     "text": "Solide mit einem Schönheitsfehler bei den Achsaufhängungen - das ist Audis großes E-SUV bei der HU. Das eher erfolglose, 2025 eingestellte Modell ist gebraucht weniger teuer als erwartet."
-    },
-    {
-     "title": "Feuerwerk zum Jahreswechsel: Böller, Raketen und Co: Kennen Sie diese Silvesterregeln?",
-     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/feuerwerk-zum-jahreswechsel-boeller-raketen-und-co-kennen-sie-diese-silvesterregeln/100280200.html",
-     "date": "2026-12-25T04:44:06.000Z",
-     "text": "Feuerwerk darf nicht überall gezündet werden, und auch beim Kauf gelten strenge Vorgaben. Was für Pyro-Fans an Silvester gilt – von Kennzeichnung über Handhabung und Haftung bis zum Aufräumen danach."
     }
    ]
   },
   {
    "name": "Google News: Wohnungsmarkt Hamburg",
    "ok": true,
-   "items": [
-    {
-     "title": "350 neue Wohnungen in Hamburg gegenüber von Otto: Welche Mieten zu erwarten sind - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb0xtaG15UW1icF9OaTNJRFNqWWZlTmplRE5tUnZmaEFmRzFXTUMwcG50Mm1SR3JZekJOU0ltVFhoSmdZYVpqTF82Rml2OVM1QUFHODFiNVpjekc5cnVQVGxzZnVKRWxZQ2UtNXdKczM5Znh1Q0hlek9CQ2xsSFpfbFNIcUFxX0lqUFVEb2gtRU42Smx6N1EzNnFQMUNJd1Y3LWZESTVIZVlpUWc0dDFDVVI1MXdyT05ieUVVb3dKTGFxdEMzRUEtTVBqaHlVQkQzSTgydGJnMUhYcVhLdDAyNQ?oc=5",
-     "date": "2026-12-24T10:02:00.000Z",
-     "text": "350 neue Wohnungen in Hamburg gegenüber von Otto: Welche Mieten zu erwarten sind Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
-    },
-    {
-     "title": "Primestar plant erstes June-Hotelprojekt in Hamburg mit 364 Einheiten - TAGESKARTE",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEU1SFlHdXVTcEYzQUprZy1DZWRGTE5nbWtVamRuQi0wVlV6QXc3QTVOcE43T3BTZHRYYU0ybnIzaFpqZ29mcEhTcWxiVWluT1BUVUxtNTcwSEtjdEt3Q3JER0pxVUIwMGh4SXNJemRlNzU2UEpPOFRZemVvdlNVSnJpTDFoNVBmVGN6U1lqa2lsdy10YXh2a0lqaVFOVEdaWWxpbU1QMFFjeExETkNVM3NUUTktdG9hR3c?oc=5",
-     "date": "2026-12-23T17:28:36.000Z",
-     "text": "Primestar plant erstes June-Hotelprojekt in Hamburg mit 364 Einheiten TAGESKARTE",
-     "via": "TAGESKARTE"
-    }
-   ]
+   "items": []
   },
   {
    "name": "Google News: Büromarkt Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Büromarkt Hamburg. Reicht 7 Tage zurück, weil Marktberichte selten erscheinen.",
+   "ok": true,
    "items": []
   },
   {
@@ -631,9 +552,16 @@
     {
      "title": "Immobilien als Kapitalanlage: Warum 2027 die Renditen steigen - WirtschaftsWoche",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1hJTERkTDdGcFFFYm41MngxR0pZckIxNDBMN3lubmhSd3o5dzhCcmlVandDblBsZUY4cFhiRVd6UzAzVV9JSTBUMW9IVXBhaUVlZXN6SFQ1SVBnUy1Hd0FINU9vaUkxdzJYRG8ybEJERGNIeTUxUXZwdXVscC1TTzJMM0pUTGpDZEozczhBZW5LQ2ljdWpESkllVFJFM2FLblRxUXdVYllUMmQwcXdFb1NYSEhnQQ?oc=5",
-     "date": "2026-12-25T14:30:51.000Z",
+     "date": "2026-12-25T23:31:31.000Z",
      "text": "Immobilien als Kapitalanlage: Warum 2027 die Renditen steigen WirtschaftsWoche",
      "via": "WirtschaftsWoche"
+    },
+    {
+     "title": "Nicht nur Immobilien: DIHK fürchtet Folgen von Enteignungen für ganz Deutschland - Berliner Morgenpost",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSmtSMWlITUxGeV9YSXduX0NkNTJqOE9BUmlWTmh5UWxjUHl2RVBhdVpxQl9kRlVMN21qNEoxS3lkR1RFMG84NlA3bU8zcndVOHZ0S2UxdzZmOThqdXZMR3dlVnhEaXdMdzNGelhKWTJtWmJhZ0d0N0RMekplTFUzUDRFNmdDMkNON1poZFhjeDdYSm9IYzhTRW5GeGFIUm05M3ZHSjRpeW9XcXdHUlA5TFBxaVZQSzVNMng5Z3BpRVU0clllRnZINXhpRkVBd3VjUlJ6OGhwWQ?oc=5",
+     "date": "2026-12-25T20:00:00.000Z",
+     "text": "Nicht nur Immobilien: DIHK fürchtet Folgen von Enteignungen für ganz Deutschland Berliner Morgenpost",
+     "via": "Berliner Morgenpost"
     },
     {
      "title": "Immobilien-Prognose für 2027: Mieter zahlen drauf, Käufer können handeln - BILD",
@@ -662,15 +590,7 @@
    "name": "Google News: Makler-Berichte Hamburg",
    "focus": "Marktberichte großer Makler zu Hamburg (Büro, Wohnen, Investment). Reicht 14 Tage zurück; nur Berichte, keine Werbung.",
    "ok": true,
-   "items": [
-    {
-     "title": "Real Estate | Investment | Finance - DEAL - Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjQxRFZnazNUd0pTNDhoOVpmWm14Ri1pUzhQdjBVR0xNdGdSZUgzalhSVXBFSHVjY3k1aEVOY2VxeUY4cUdVNkZjbVRnZnoxM0E1MUpwa2ZXSnZDRU1BNnQ4X3dIMkwwd1pZVklGZHhzbFh5VG1CNzN4VnNIY1hfXzlaRnNRTXR5b0cydTduWnhZYkhXRUJwZG9YQnFNM3J1eVFN?oc=5",
-     "date": "2026-12-15T14:11:46.000Z",
-     "text": "Real Estate | Investment | Finance DEAL - Magazine",
-     "via": "DEAL - Magazine"
-    }
-   ]
+   "items": []
   }
  ]
 }
