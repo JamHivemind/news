@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T05:17:03.773Z",
+ "fetched": "2026-12-27T05:19:14.542Z",
  "hours": 48,
  "sources": [
   {
@@ -22,9 +22,24 @@
   },
   {
    "name": "Immobilien Zeitung (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Mein Highlight 2026: „Häuserkampf am Stadtrand Ost“ - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSW5CeXk5NzVVb0N5dUd3aEEzWDdaOTBLLW1LS3lyYWIxdU84dlcxMXpXUTF4ZEVjdFMwVWtia0dGSS1wV1pQaVMzN2pEeE4xUlhnVEdWa1dGY0NhdUNjYzhRb25xbGxqLVQ1YW9EMzUxSm5rUzhLWUFLWC13WUJOYk5hRHY2REpPM3J2Y1lWc0dwc01yRlNKUg?oc=5",
+     "date": "2026-12-25T06:00:00.000Z",
+     "text": "Mein Highlight 2026: „Häuserkampf am Stadtrand Ost“ Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Mein Highlight 2026: „Die Bauträgerfalle“ - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEZVMnlWcnA4bjhIb3ZQQUhnQUswSGxqVndOTTdtZWpDbG5nOXkxY2haLVRURVNUd0E0bkV5UnU5WjBWXzU0V1BLZ0FNNE1vWWIzSEg5emszU2JyU2RYR1M3bi1MWGVyLUJ4bGxLNnd1eVlqR1VKUFEwemMzSXRIVHh3blJGWXZl?oc=5",
+     "date": "2026-12-26T06:00:00.000Z",
+     "text": "Mein Highlight 2026: „Die Bauträgerfalle“ Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    }
+   ]
   },
   {
    "name": "Immobilien Manager",
