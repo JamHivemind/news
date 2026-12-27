@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T14:44:35.497Z",
+ "fetched": "2026-12-27T16:11:20.825Z",
  "hours": 48,
  "sources": [
   {
@@ -28,24 +28,9 @@
   },
   {
    "name": "Immobilien Zeitung (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Mein Highlight 2026: „Es werden wieder Bunker gebaut“ - Immobilien Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU05kVWZmQ2tKdWpMak1uZEtFZm5ac0F1MzhCZ2d0anVhb29VdXAzNXVJMlMyV015QVo4MVlSTF84WnN1VkxFaEpQb2hKTDV1UE1OSTdreDFWMUZmV2F2cnc2UDMtczNVbVU5TmNUOGpOS01jdlhaQzJpakljZlZubzBoSGI1a1VsM0lYcWJJNVoxX0o0bnRVcXdB?oc=5",
-     "date": "2026-12-27T08:14:08.000Z",
-     "text": "Mein Highlight 2026: „Es werden wieder Bunker gebaut“ Immobilien Zeitung",
-     "via": "Immobilien Zeitung"
-    },
-    {
-     "title": "Mein Highlight 2026: „Die Bauträgerfalle“ - Immobilien Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEZVMnlWcnA4bjhIb3ZQQUhnQUswSGxqVndOTTdtZWpDbG5nOXkxY2haLVRURVNUd0E0bkV5UnU5WjBWXzU0V1BLZ0FNNE1vWWIzSEg5emszU2JyU2RYR1M3bi1MWGVyLUJ4bGxLNnd1eVlqR1VKUFEwemMzSXRIVHh3blJGWXZl?oc=5",
-     "date": "2026-12-26T06:00:00.000Z",
-     "text": "Mein Highlight 2026: „Die Bauträgerfalle“ Immobilien Zeitung",
-     "via": "Immobilien Zeitung"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Immobilien Manager",
@@ -72,8 +57,14 @@
     {
      "title": "Hamburg: Chaos Computer Club diskutiert über digitales Wallet \"d-you\"",
      "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-chaos-computer-club-diskutiert-ueber-digitales-wallet-d-you,chaoscomputerclub-104.html",
-     "date": "2026-12-27T11:59:15.000Z",
+     "date": "2026-12-27T15:18:49.000Z",
      "text": "Zum 40. Jahrestreffen in Hamburg haben sich mehrere Tausend Mitglieder der Hackerszene angemeldet. Das Treffen gilt als das größte in Europa."
+    },
+    {
+     "title": "Drogenhilfe Abrigado in Harburg: CDU drängt auf Zwischenlösung",
+     "url": "https://www.ndr.de/nachrichten/hamburg/drogenhilfe-abrigado-in-harburg-cdu-draengt-auf-zwischenloesung,abrigado-124.html",
+     "date": "2026-12-27T14:52:29.000Z",
+     "text": "Der Hamburger CDU dauert der Umzug der Drogenhilfe-Einrichtung Abrigado zu lange. Sie hält auch den geplanten Standort für falsch und fordert Nachbesserungen."
     },
     {
      "title": "Jahresrückblick 2026: Das hat Hamburg bewegt",
@@ -82,16 +73,16 @@
      "text": "Der Wintersturm in Hamburg, die Erneuerung der Sternbrücke und Hamburgs Ehrenbürger Udo Lindenberg wird 80 Jahre alt - das waren nur einige der Top-Themen des Jahres 2026 in Hamburg."
     },
     {
-     "title": "Weihnachtsrückreise und Jahreswechsel: Viel los auf den Straßen",
-     "url": "https://www.ndr.de/nachrichten/info/weihnachtsrueckreise-und-jahreswechsel-viel-los-auf-strassen,weihnachtsverkehr-106.html",
-     "date": "2026-12-27T14:36:50.000Z",
-     "text": "Vor allem auf den Autobahnen in Richtung Nord- und Ostsee geht es langsamer voran. Bis in die Abendstunden soll die Verkehrslage angespannt bleiben."
-    },
-    {
      "title": "\"Hamburg. In bunt\": Doku zeigt die Hansestadt ab 1935 in Farbe",
      "url": "https://www.ndr.de/kultur/film/tipps/hamburg-in-bunt-doku-zeigt-die-hansestadt-ab-1935-in-farbe,hamburginbunt-100.html",
      "date": "2026-12-27T13:59:18.000Z",
      "text": "Hermann Pölking vereint seltene Amateuraufnahmen aus drei Jahrzehnten - darunter den ältesten bisher bekannten Farbfilm über die Stadt."
+    },
+    {
+     "title": "Eimsbüttel: Silvesterrakete landet in Wohnung von schwangerer Frau",
+     "url": "https://www.ndr.de/nachrichten/hamburg/eimsbuettel-silvesterrakete-landet-in-wohnung-von-schwangerer-frau,kurzehh-5274.html",
+     "date": "2026-12-27T15:12:51.000Z",
+     "text": "Anwohner riefen die Feuerwehr, als sie den Knall hörten. Die Polizei ermittelt wegen Sachbeschädigung."
     },
     {
      "title": "Außergewöhnlicher Rettungseinsatz: Auto landet in Alster",
@@ -106,10 +97,16 @@
      "text": "Die Kehrmaschine stand in einer Garage auf einem Tankstellengelände. Der Brand griff auf Gegenstände und Gebäudeteile über."
     },
     {
-     "title": "Hafenkonzert: Udo Lindenberg - Musiker, Maler, Rebell und Ehrenbürger",
-     "url": "https://www.ndr.de/903/udo-lindenberg-musiker-maler-rebell-und-hamburger-ehrenbuerger,audio-3669922.html",
-     "date": "2026-12-25T16:00:05.000Z",
-     "text": "Udo Lindenberg ist im Mai 80 Jahre alt geworden - und zum Ende dieses Jahres erinnert der Hafenkonzert-Podcast noch einmal daran. Geboren im westfälischen Gronau, kam Udo Lindenberg 1968 nach Hamburg, um zu bleiben: in eine Stadt, die ihm Glück bringt, wie er sagt. Hier lebte er in einer wilden WG mit Otto Waalkes und Marius Müller-Westernhagen, hier traf sich die Szene im Onkel Pö, hier begann er, Rock auf Deutsch zu singen. Heute wohnt er in seiner Suite im Hotel Atlantic und ist nach Johannes"
+     "title": "Weihnachtsrückreise und Jahreswechsel: Viel los auf den Straßen",
+     "url": "https://www.ndr.de/nachrichten/info/weihnachtsrueckreise-und-jahreswechsel-viel-los-auf-strassen,weihnachtsverkehr-106.html",
+     "date": "2026-12-27T15:14:33.000Z",
+     "text": "Vor allem auf den Autobahnen in Richtung Nord- und Ostsee geht es langsamer voran. Bis in die Abendstunden soll die Verkehrslage angespannt bleiben."
+    },
+    {
+     "title": "Wetter an Silvester: Kalte Meeresluft könnte Schnee bringen",
+     "url": "https://www.ndr.de/nachrichten/niedersachsen/wetter-im-norden-stuermische-boeen-an-der-kueste-und-im-harz,wetter-7508.html",
+     "date": "2026-12-27T14:34:57.000Z",
+     "text": "Nach regnerischen Feiertagen rechnet der DWD zwischen den Jahren weiter mit Niederschlag. Für Silvester gibt es eine Tendenz."
     },
     {
      "title": "Souffleuse im Theater: Warum es um viel mehr geht als den Text",
@@ -177,6 +174,30 @@
      "url": "https://www.abendblatt.de/hamburg/politik/article414031173/dramatisch-wenig-spender-uke-intensivmediziner-wirbt-fuer-organspendeausweis.html",
      "date": "2026-12-27T09:53:00.000Z",
      "text": "Was Stefan Kluge und Kollegen auf Intensivstationen erleben: unsichere Angehörige, schwere Entscheidungen und Folgen, wenn kein Organ verfügbar ist."
+    },
+    {
+     "title": "„Schenkt ihnen ein zweites Leben“: Wie Sie mit blöden Geschenken etwas Gutes tun",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article414027393/wohin-mit-unbeliebten-geschenken-unser-tipp-auf-den-harburger-weihnachtsmarkt-1.html",
+     "date": "2026-12-27T15:45:00.000Z",
+     "text": "Nach den Feiertagen sammelt das DRK Hamburg-Harburg unpassende Weihnachtsgeschenke ein. Die Sachspenden unterstützen soziale Projekte."
+    },
+    {
+     "title": "Im Streit gegangen, Jahrzehnte verschwiegen – der unbekannte Halbbruder von Michael Otto",
+     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413974052/otto-group-michael-otto-unbekannter-halbbruder-otto-versand-peter-eugen-werner-2.html",
+     "date": "2026-12-27T15:34:43.000Z",
+     "text": "Sie zählen zu den reichsten und prominentesten Familien des Landes: die Ottos. Doch ein Mitglied findet bis heute keine Erwähnung: Peter-Eugen."
+    },
+    {
+     "title": "„Mehr Nächstenliebe“ – und was Hamburgern zum Weihnachtsfest noch wichtig war",
+     "url": "https://www.abendblatt.de/hamburg/altona/article414033645/schatzsuche-an-der-elbe-rock-E28099nE28099-roll-und-piroggen-so-war-weihnachten-in-hamburg-1.html",
+     "date": "2026-12-27T15:17:00.000Z",
+     "text": "Grauer Himmel, feuchtwarm. Beim Feiertagsspaziergang erzählen Hamburger, wie sie das Fest verbracht und was sie erlebt haben."
+    },
+    {
+     "title": "Hamburger vermisst: Polizei sucht 85‑Jährigen aus Poppenbüttel",
+     "url": "https://www.abendblatt.de/hamburg/wandsbek/article414039192/hamburger-vermisst-polizei-sucht-85-jaehrigen-aus-poppenbuettel.html",
+     "date": "2026-12-27T15:12:00.000Z",
+     "text": "Der Senior war am Freitag mit seinem Rad losgefahren. Er braucht dringend Hilfe. Jetzt wird die Bevölkerung gebeten, Hinweise zu geben."
     },
     {
      "title": "Autofahrer aus der Außenalster gerettet – Passanten greifen beherzt ein",
@@ -327,30 +348,6 @@
      "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414035440/weihnachtsbaby-alva-sie-ist-die-3000-geburt-des-jahres-im-albertinen-in-schnelsen.html",
      "date": "2026-12-26T17:50:00.000Z",
      "text": "Zwei Geburtstage im Dezember gab es in der Familie aus Großenaspe bereits. Jetzt kommt ein dritter dazu, den man sich gut merken kann."
-    },
-    {
-     "title": "Hamburgerin verliert 27.000 Euro an Betrüger: „Man fühlt sich komplett machtlos“",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413814311/online-betrug-ueber-instagram-und-whatsapp-hamburgerin-verliert-27000-euro.html",
-     "date": "2026-12-26T17:49:00.000Z",
-     "text": "Immer mehr Menschen fallen auf Kriminelle im Internet herein. Ihr Geld müssen sie fast immer abschreiben. Die psychische Belastung ist enorm."
-    },
-    {
-     "title": "Partystadt Hamburg trotz Clubkrise? Warum es Grund zum Feiern gibt",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413891323/partystadt-hamburg-trotz-clubkrise-warum-es-grund-zum-feiern-gibt.html",
-     "date": "2026-12-26T17:19:00.000Z",
-     "text": "Von „Clubsterben“ keine Spur: Seit 2024 öffneten diverse Clubs neu oder zogen um. Der Trend geht dabei in den Osten von Hamburg – ein Risiko?"
-    },
-    {
-     "title": "Neues Hotel June Six & Stay eröffnet an bekannter Verkehrsachse in Hamburg",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414017014/neues-hotel-june-six-stay-eroeffnet-an-bekannter-verkehrsachse-in-hamburg-01.html",
-     "date": "2026-12-26T14:50:00.000Z",
-     "text": "Das Hotel entsteht bis 2029 in Hammerbrook und bietet Apartments für längere Aufenthalte. Der Aufenthalt wird per Smartphone gesteuert."
-    },
-    {
-     "title": "„Die Nächstenliebe geht verloren“: So erlebten Menschen in Hamburg Weihnachten",
-     "url": "https://www.abendblatt.de/hamburg/altona/article414033645/schatzsuche-an-der-elbe-rock-E28099nE28099-roll-und-piroggen-so-war-weihnachten-in-hamburg.html",
-     "date": "2026-12-26T14:48:00.000Z",
-     "text": "Grauer Himmel, 10 Grad, feuchte Luft. An der Elbe erzählen Hamburger, wie sie ihre Feiertage verbracht und was sie erlebt haben."
     }
    ]
   },
@@ -359,6 +356,42 @@
    "focus": "Nur Immobilien und Bauzinsen",
    "ok": true,
    "items": [
+    {
+     "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
+     "date": "2026-12-27T15:43:27.000Z",
+     "text": "Nach dem Rekordjahr 2025 verzeichnet der spanische Aktienmarkt auch in diesem Jahr eine solide Wertentwicklung. Jetzt steht im Land ein Regierungswechsel an. Worauf es ankommt."
+    },
+    {
+     "title": "Vergesellschaftung: Vonovia-Chef will nicht mehr mit Linke sprechen",
+     "url": "https://www.handelsblatt.com/politik/deutschland/vergesellschaftung-vonovia-chef-will-nicht-mehr-mit-linke-sprechen/100280441.html",
+     "date": "2026-12-27T15:36:36.000Z",
+     "text": "Ein geplantes Gespräch über Berlins Wohnungspolitik platzte im Oktober kurzfristig. Nun lehnt Vonovia-Chef Luka Mucic weitere Gespräche mit der Linken vorerst ab."
+    },
+    {
+     "title": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
+     "date": "2026-12-27T15:16:22.000Z",
+     "text": "Weder Sorgen vor einem Ende des KI-Booms noch die hohe Staatsverschuldung schrecken Anleger ab, beobachtet Jakob Blume. Sie kaufen im großen Stil US-Wertpapiere – und stützen so den Dollar."
+    },
+    {
+     "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
+     "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
+     "date": "2026-12-27T15:02:14.000Z",
+     "text": "Straßenblockaden, Hisbollah-Proteste und israelische Luftangriffe: Der Libanon kommt nicht zur Ruhe. Droht eine weitere Eskalation?"
+    },
+    {
+     "title": "Immobilien: „Warum Mieten für Wohlhabende deckeln?“ – Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+     "url": "https://www.handelsblatt.com/politik/deutschland/immobilien-vonovia-chef-will-mieten-staerker-ans-einkommen-koppeln/100280436.html",
+     "date": "2026-12-27T14:50:54.000Z",
+     "text": "Luka Mucic spricht sich für eine umfassende Reform des Mietrechts zulasten von Gutverdienern aus. Diskussionen mit den Linken schließt der Vonovia-Chef dagegen vorerst aus."
+    },
+    {
+     "title": "Kommentar: Trumps riskantes Kuba-Kalkül",
+     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trumps-riskantes-kuba-kalkuel/100280423.html",
+     "date": "2026-12-27T14:48:11.000Z",
+     "text": "Die Anzeichen für eine US-Militäroperation auf Kuba verdichten sich. Wie so oft dürfte der US-Präsident die Folgen nicht zu Ende gedacht haben. Doch das macht sie nicht weniger riskant."
+    },
     {
      "title": "+++ Ukraine-Krieg +++: Ukraine – Tote und Verletzte nach russischen Angriffen",
      "url": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-tote-und-verletzte-nach-russischen-angriffen/27982126.html",
@@ -372,28 +405,10 @@
      "text": "Gelder von Privatkunden seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen."
     },
     {
-     "title": "Immobilien: Vonovia-Chef Mucic – Gespräche mit der Linken derzeit nicht sinnvoll",
-     "url": "https://www.handelsblatt.com/politik/deutschland/vonovia-chef-mucic-gespraeche-mit-der-linken-derzeit-nicht-sinnvoll/100280436.html",
-     "date": "2026-12-27T13:22:22.000Z",
-     "text": "Vonovia-Chef Luka Mucic will nicht weiter mit der Linken in Berlin über die Vergesellschaftung von Wohnungen verhandeln. Er wirft der Partei diffamierende Sprache vor."
-    },
-    {
-     "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
-     "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
-     "date": "2026-12-27T13:19:06.000Z",
-     "text": "Straßenblockaden, Hisbollah-Proteste und israelische Luftangriffe: Der Libanon kommt nicht zur Ruhe. Droht eine weitere Eskalation?"
-    },
-    {
      "title": "Geburtenrückgang: China altert weiter, doch Xi kann keine Geburten erzwingen",
      "url": "https://www.handelsblatt.com/politik/international/geburtenrueckgang-china-altert-weiter-doch-xi-kann-keine-geburten-erzwingen/100271161.html",
      "date": "2026-12-27T13:17:06.000Z",
      "text": "Chinas Bevölkerung schrumpft rasant, und die Staatsführung steht machtlos davor. Ihre Reformen wirken bisher kaum. Nun setzt Peking auf Technologie."
-    },
-    {
-     "title": "Vergesellschaftung: Bericht: Vonovia-Chef will nicht mehr mit Linke sprechen",
-     "url": "https://www.handelsblatt.com/politik/deutschland/vergesellschaftung-bericht-vonovia-chef-will-nicht-mehr-mit-linke-sprechen/100280441.html",
-     "date": "2026-12-27T13:15:52.000Z",
-     "text": "Ein geplantes Gespräch über Berlins Wohnungspolitik platzte im Oktober kurzfristig. Nun lehnt Vonovia-Chef Luka Mucic weitere Gespräche mit der Linken vorerst ab."
     },
     {
      "title": "Verbraucherstimmung: Studie: Mehrheit der Bundesbürger pessimistisch",
@@ -520,24 +535,6 @@
      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-wie-die-gen-z-geld-ausgibt-und-wie-anleger-davon-profitieren/100274351.html",
      "date": "2026-12-27T08:16:46.000Z",
      "text": "Die Gen Z wird kaufkräftiger und bestimmt die Trends der Zukunft. Was zu ihren Lieblingsausgaben zählt und welchen Unternehmen es besonders gut gelingt, die Zielgruppe zu erreichen."
-    },
-    {
-     "title": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
-     "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html",
-     "date": "2026-12-27T07:00:00.000Z",
-     "text": "Der Wohnimmobilienmarkt verliert aktuell an Schwung. Wie aber geht es im kommenden Jahr weiter? Diese grundlegenden Entwicklungen erwarten Experten."
-    },
-    {
-     "title": "Kampf um die Zukunft der EU: Superwahljahr 2027: Wohin steuert Europa?",
-     "url": "https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html",
-     "date": "2026-12-27T06:30:08.000Z",
-     "text": "Wahlen in Frankreich, Italien und Polen: Für Europa könnte 2027 zum Schicksalsjahr werden. Besonders viel steht für die von Russland angegriffene Ukraine auf dem Spiel."
-    },
-    {
-     "title": "Regierungsbildung: Berliner Koalitionsgespräche gehen in die Schlussphase",
-     "url": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-berliner-koalitionsgespraeche-gehen-in-die-schlussphase/100280393.html",
-     "date": "2026-12-27T06:01:05.000Z",
-     "text": "Linke, Grüne und SPD in Berlin haben nur noch wenige Tage, um sich auf den angekündigten Koalitionsvertrag zu einigen. Ob Rot-Grün-Rot tatsächlich regieren kann, steht noch auf einem anderen Blatt."
     }
    ]
   },
