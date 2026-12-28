@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T10:58:55.793Z",
+ "fetched": "2026-12-28T18:02:29.135Z",
  "hours": 80,
  "sources": [
   {
@@ -29,28 +29,14 @@
      "url": "https://www.iz.de/politik/news/-mein-highlight-2026die-bautraegerfalle-2000051797",
      "date": "2026-12-26T06:00:00.000Z",
      "text": "Wohnungskäufern drohen hohe Verluste, wenn Projekte ins Stocken geraten. Die Rechtslage lässt sie schutzlos dastehen, zugleich wachsen die Risiken. Statt über tragische Einzelfälle zu berichten, zeigen Harald Thomeczek und Monika Leykam in der Titelgeschichte „Die Bauträgerfalle” strukturelle Missstände auf."
-    },
-    {
-     "title": "Mein Highlight 2026: „Häuserkampf am Stadtrand Ost“",
-     "url": "https://www.iz.de/projekte/news/-mein-highlight-2026-haeuserkampf-am-stadtrand-ost-2000051651",
-     "date": "2026-12-25T06:00:00.000Z",
-     "text": "In ihrer Reportage „Häuserkampf am Stadtrand Ost“ beschreibt meine Kollegin Gabriela Keller den Protest der Bewohner des Berliner Bezirks Marzahn-Hellersdorf gegen die Nachverdichtung."
     }
    ]
   },
   {
    "name": "Immobilien Zeitung (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Mein Highlight 2026: Das Berlin-Experiment - Immobilien Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWtBNGR6TkZiZC1GVjY3OUtfQVY1WDMtZnJldkQzbzVFeG5fVXk0VDNybmpCQTBQaHFrRi13TnZCZEFLNlItbm1fckREaFp1RnpaVDlXVXBMQmhBeDVocGtnRkg2N3NGYXU0QUpacDlnS1JYYnY3QllzSmV3NmtYc0cwZUg4T1JyZzFNbg?oc=5",
-     "date": "2026-12-28T06:00:00.000Z",
-     "text": "Mein Highlight 2026: Das Berlin-Experiment Immobilien Zeitung",
-     "via": "Immobilien Zeitung"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Immobilien Manager",
@@ -69,34 +55,46 @@
    "ok": true,
    "items": [
     {
+     "title": "Hamburgs Finanzsenator Dressel kritisiert Bund wegen Steuerpolitik",
+     "url": "https://www.ndr.de/nachrichten/hamburg/hamburgs-finanzsenator-dressel-kritisiert-bund-wegen-steuerpolitik,steuer-204.html",
+     "date": "2026-12-28T15:35:35.000Z",
+     "text": "Der SPD-Politiker spricht von einem \"Armutszeugnis\", weil sich die schwarz-rote Bundesregierung bei der Reform der Einkommensteuer gegenseitig blockiere."
+    },
+    {
+     "title": "Sturz auf Oberleitung am Hauptbahnhof: Person lebensgefährlich verletzt",
+     "url": "https://www.ndr.de/nachrichten/hamburg/sturz-auf-oberleitung-am-hauptbahnhof-person-lebensgefaehrlich-verletzt,kurzehh-5284.html",
+     "date": "2026-12-28T17:58:58.000Z",
+     "text": "Die Person erlitt bei dem Sturz am Hamburger Hauptbahnhof schwere Schädelverletzungen. Es kommt weiterhin zu Behinderungen im Bahnverkehr."
+    },
+    {
      "title": "Straße von Hormus: So viele Attacken wie nie zuvor",
      "url": "https://www.ndr.de/nachrichten/hamburg/strasse-von-hormus-so-viele-attacken-wie-nie-zuvor,hormus-306.html",
      "date": "2026-12-28T09:36:39.000Z",
      "text": "Die Angriffe auf Handelsschiffe haben einen neuen Höchststand erreicht. Das zeigen Analysen der Marineschifffahrtleitung in Hamburg, die dem NDR vorliegen."
     },
     {
-     "title": "Leiterplatten aus Hamburg: \"Man rennt uns hier die Bude ein\"",
-     "url": "https://www.ndr.de/nachrichten/hamburg/leiterplatten-aus-hamburg-man-rennt-uns-hier-die-bude-ein,eilbekresearch-100.html",
-     "date": "2026-12-28T05:09:02.000Z",
-     "text": "Wie wird Europa unabhängiger von Tech-Konzernen aus den USA und China? Ein Startup aus Hamburg leistet seinen Beitrag."
+     "title": "Bezirk Hamburg-Mitte will gerechtere Flüchtlingsverteilung",
+     "url": "https://www.ndr.de/nachrichten/hamburg/bezirk-hamburg-mitte-will-gerechtere-fluechtlingsverteilung,gefluechtete-178.html",
+     "date": "2026-12-28T14:25:48.000Z",
+     "text": "Bei der Unterbringung von Geflüchteten übernehmen nicht alle Hamburger Bezirke gleich viel Verantwortung, kritisiert der Leiter des Bezirks Mitte."
     },
     {
-     "title": "Hamburg: Chaos Computer Club diskutiert über digitales Wallet \"d-you\"",
-     "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-chaos-computer-club-diskutiert-ueber-digitales-wallet-d-you,chaoscomputerclub-104.html",
-     "date": "2026-12-27T19:00:31.000Z",
-     "text": "Zum 40. Jahrestreffen in Hamburg haben sich mehrere Tausend Mitglieder der Hackerszene angemeldet. Das Treffen gilt als das größte in Europa."
+     "title": "Weihnachtsbaum-Abholung in Hamburg 2027: Termine für jeden Stadtteil",
+     "url": "https://www.ndr.de/nachrichten/hamburg/wann-werden-die-weihnachtsbaeume-in-hamburg-abgeholt,weihnachtsbaum-662.html",
+     "date": "2026-12-28T12:12:17.000Z",
+     "text": "Die Tannenbäume werden ab Montag eingesammelt und geschreddert. Für jeden Hamburger Stadtteil gibt es zwei Abholtermine."
     },
     {
-     "title": "SPD und Grüne in Hamburg wollen mehr Schutz vor überhöhten Mieten",
-     "url": "https://www.ndr.de/nachrichten/hamburg/spd-und-gruene-wollen-mehr-schutz-vor-ueberhoehten-mieten,mietrechthh-100.html",
-     "date": "2026-12-28T06:34:00.000Z",
-     "text": "In Hamburg wollen SPD und Grüne den Schutz vor überhöhten Mieten verbessern. Dazu fordern sie neue Regeln für die Untervermietung."
+     "title": "Mutmaßlicher IS-Sympathisant sitzt in Hamburg im Gefängnis",
+     "url": "https://www.ndr.de/nachrichten/hamburg/mutmasslicher-hamburger-is-sympathisant-festgenommen,kurzehh-5276.html",
+     "date": "2026-12-28T15:58:58.000Z",
+     "text": "Der Mann wurde in Gewahrsam genommen, weil von ihm eine Gefahr ausgehen könnte. Aktuell wird gegen ihn ermittelt."
     },
     {
-     "title": "Jahresrückblick 2026: Das hat Hamburg bewegt",
-     "url": "https://www.ndr.de/nachrichten/hamburg/jahresrueckblick-2026-das-hat-hamburg-bewegt,jahresrueckblick-2026-100.html",
-     "date": "2026-12-28T10:25:51.000Z",
-     "text": "Der Wintersturm in Hamburg, die Erneuerung der Sternbrücke und Hamburgs Ehrenbürger Udo Lindenberg wird 80 Jahre alt - das waren nur einige der Top-Themen des Jahres 2026 in Hamburg."
+     "title": "Fischstäbchen der Rewe-Eigenmarke \"Ja\" zurückgerufen",
+     "url": "https://www.ndr.de/nachrichten/hamburg/fischstaebchen-der-rewe-eigenmarke-ja-zurueckgerufen,kurzehh-5282.html",
+     "date": "2026-12-28T14:06:52.000Z",
+     "text": "Es könnten kleine Kunststoffteile enthalten sein, warnt der Hersteller. Bereits gekaufte Packungen können in den Supermärkten zurückgegeben werden."
     },
     {
      "title": "Othmarschen: Fahrerin übersieht beim Abbiegen Fußgänger",
@@ -109,12 +107,6 @@
      "url": "https://www.ndr.de/nachrichten/hamburg/messerangriff-in-hamburger-innenstadt-taeter-fluechtig,kurzehh-5278.html",
      "date": "2026-12-28T08:02:04.000Z",
      "text": "Bei einer Auseinandersetzung in der Hamburger Innenstadt ist ein Mann verletzt worden. Die Polizei fahndet nach den flüchtigen Tätern."
-    },
-    {
-     "title": "Mutmaßlicher Hamburger IS-Sympathisant festgenommen",
-     "url": "https://www.ndr.de/nachrichten/hamburg/mutmasslicher-hamburger-is-sympathisant-festgenommen,kurzehh-5276.html",
-     "date": "2026-12-27T19:49:11.000Z",
-     "text": "Der Mann wurde am Flughafen Amsterdam festgenommen, als er aus Afghanistan zurückkehren wollte."
     },
     {
      "title": "Hamburg damals: Der erste TV-Koch und sein tragisches Ende",
@@ -157,6 +149,30 @@
      "url": "https://www.ndr.de/903/udo-lindenberg-musiker-maler-rebell-und-hamburger-ehrenbuerger,audio-3669922.html",
      "date": "2026-12-25T16:00:05.000Z",
      "text": "Udo Lindenberg ist im Mai 80 Jahre alt geworden - und zum Ende dieses Jahres erinnert der Hafenkonzert-Podcast noch einmal daran. Geboren im westfälischen Gronau, kam Udo Lindenberg 1968 nach Hamburg, um zu bleiben: in eine Stadt, die ihm Glück bringt, wie er sagt. Hier lebte er in einer wilden WG mit Otto Waalkes und Marius Müller-Westernhagen, hier traf sich die Szene im Onkel Pö, hier begann er, Rock auf Deutsch zu singen. Heute wohnt er in seiner Suite im Hotel Atlantic und ist nach Johannes"
+    },
+    {
+     "title": "SPD und Grüne in Hamburg wollen mehr Schutz vor überhöhten Mieten",
+     "url": "https://www.ndr.de/nachrichten/hamburg/spd-und-gruene-wollen-mehr-schutz-vor-ueberhoehten-mieten,mietrechthh-100.html",
+     "date": "2026-12-28T06:34:00.000Z",
+     "text": "In Hamburg wollen SPD und Grüne den Schutz vor überhöhten Mieten verbessern. Dazu fordern sie neue Regeln für die Untervermietung."
+    },
+    {
+     "title": "Bewässerung von Straßenbäumen: Wiener Modell für Wandsbek?",
+     "url": "https://www.ndr.de/nachrichten/hamburg/bewaesserung-von-strassenbaeumen-wiener-modell-fuer-wandsbek,bewaesserung-140.html",
+     "date": "2026-12-28T13:39:26.000Z",
+     "text": "Um bei der Bewässerung von Straßenbäumen kostbares Trinkwasser zu sparen, will der Bezirk Wandsbek unterirdisch Regenwasser speichern."
+    },
+    {
+     "title": "Leiterplatten aus Hamburg: \"Man rennt uns hier die Bude ein\"",
+     "url": "https://www.ndr.de/nachrichten/hamburg/leiterplatten-aus-hamburg-man-rennt-uns-hier-die-bude-ein,eilbekresearch-100.html",
+     "date": "2026-12-28T05:09:02.000Z",
+     "text": "Wie wird Europa unabhängiger von Tech-Konzernen aus den USA und China? Ein Startup aus Hamburg leistet seinen Beitrag."
+    },
+    {
+     "title": "Hamburg: Chaos Computer Club diskutiert über digitales Wallet \"d-you\"",
+     "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-chaos-computer-club-diskutiert-ueber-digitales-wallet-d-you,chaoscomputerclub-104.html",
+     "date": "2026-12-27T19:00:31.000Z",
+     "text": "Zum 40. Jahrestreffen in Hamburg haben sich mehrere Tausend Mitglieder der Hackerszene angemeldet. Das Treffen gilt als das größte in Europa."
     },
     {
      "title": "Jenisch Haus schließt drei Jahre für barrierefreien Umbau",
@@ -202,8 +218,8 @@
     },
     {
      "title": "Souffleuse im Theater: Warum es um viel mehr geht als den Text",
-     "url": "https://www.ndr.de/kultur/buehne/portraets/souffleuse-im-theater-warum-es-um-viel-mehr-geht-als-text,souffleuse-104.html",
-     "date": "2026-12-27T11:14:36.000Z",
+     "url": "https://www.ndr.de/kultur/buehne/portraets/souffleuse-im-theater-warum-es-um-mehr-geht-als-den-text,souffleuse-104.html",
+     "date": "2026-12-28T11:34:10.000Z",
      "text": "Wann eingreifen, wann abwarten? Monika Kauffmann ist eine von drei Souffleusen am Deutschen Schauspielhaus in Hamburg."
     },
     {
@@ -217,30 +233,6 @@
      "url": "https://www.ndr.de/nachrichten/hamburg/bezirk-will-nutzung-von-ex-karstadt-gebaeude-in-harburg-vorantreiben,karstadt-264.html",
      "date": "2026-12-26T12:58:27.000Z",
      "text": "Am 4. Januar wird im Stadtentwickungssausschuss eine Machbarkeitsstudie dazu vorgestellt. Langfristig sind auch Wohnungen vorgesehen."
-    },
-    {
-     "title": "Ploß: Finanzierung für A26-Ost für den Hamburger Süden steht",
-     "url": "https://www.ndr.de/nachrichten/hamburg/ploss-finanzierung-fuer-a26-ost-fuer-hamburger-sueden-steht,a26-104.html",
-     "date": "2026-12-27T16:44:31.000Z",
-     "text": "Dem Bau der umstrittenen Hafenquerspange im Hamburger Süden steht zumindest finanziell laut Koordinator der Bundesregierung nichts mehr im Wege."
-    },
-    {
-     "title": "Hungerwinter 1946/47: \"Weißer Tod\" und \"schwarzer Hunger\"",
-     "url": "https://www.ndr.de/geschichte/chronologie/hungerwinter-1946-47-als-der-weisse-tod-umging,hungerwinter166.html",
-     "date": "2026-12-27T04:00:00.000Z",
-     "text": "Der Zweite Weltkrieg ist beendet, die Städte sind zerbombt. Ende 1946 bricht einer der kältesten Winter des Jahrhunderts an. Hunderttausende sterben."
-    },
-    {
-     "title": "Meistgeklickt: Beliebte Artikel und Videos in Hamburg",
-     "url": "https://www.ndr.de/nachrichten/hamburg/Meistgeklickt-Beliebte-Artikel-und-Videos-in-Hamburg,meistgelesen110.html",
-     "date": "2026-12-28T07:29:20.000Z",
-     "text": "Hier finden Sie die meistgelesenen Artikel des letzten Tages und die meistgesehenen Videos der letzten sieben Tage für Hamburg."
-    },
-    {
-     "title": "Weihnachtsmärkte 2026: Hier öffnen sie auch nach dem Fest",
-     "url": "https://www.ndr.de/ratgeber/reise/Weihnachtsmaerkte-2026-Hier-oeffnen-sie-auch-nach-dem-Fest,weihnachtsmaerkte145.html",
-     "date": "2026-12-27T05:51:57.000Z",
-     "text": "Vielerorts im Norden laden die Weihnachtsmärkte noch bis Ende Dezember ein, einige sogar bis Anfang Januar. Eine Auswahl."
     }
    ]
   },
@@ -250,184 +242,184 @@
    "ok": true,
    "items": [
     {
-     "title": "Altona 2027: Die wichtigen Projekte und Entwicklungen im Hamburger Westen",
-     "url": "https://www.abendblatt.de/hamburg/altona/article413858694/altona-2027-die-wichtigen-projekte-und-entwicklungen-im-hamburger-westen.html",
-     "date": "2026-12-28T06:00:00.000Z",
-     "text": "Mehr Jugendbeteiligung, weniger Stauirrsinn und neue Bauprojekte im Bezirk: Altonas Rathauschef blickt im Abendblatt auf das neue Jahr."
+     "title": "Terrorverdächtiger (23) aus Hamburg in Amsterdam festgenommen – Einzelhaft",
+     "url": "https://www.abendblatt.de/hamburg/politik/article414046063/terrorverdaechtiger-23-aus-hamburg-in-amsterdam-festgenommen-einzelhaft.html",
+     "date": "2026-12-28T13:30:00.000Z",
+     "text": "Mann soll den Hamburger Sicherheitsbehörden bereits als Gefährder bekannt gewesen sein. Plante der mutmaßliche IS-Sympathisant einen Anschlag?"
     },
     {
-     "title": "A380: So lange setzen Lufthansa, Emirates und Co. noch auf den Airbus-Riesen",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413923983/a380-so-lange-setzen-lufthansa-emirates-und-co-noch-auf-den-airbus-riesen-1.html",
-     "date": "2026-12-28T10:54:47.000Z",
-     "text": "Qantas fängt 2028 an, den Airbus-Riesen ausflotten. Andere Fluglinien investieren viel Geld in die Jets. Die Pläne aller A380-Betreiber."
+     "title": "Neue Bücher 2027 – auf diese acht Romane freuen wir uns besonders",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413899128/neue-buecher-2027-auf-diese-acht-romane-freuen-wir-uns-besonders.html",
+     "date": "2026-12-28T18:00:00.000Z",
+     "text": "Lektüre alle? Im neuen Jahr machen wir uns auf, ganz frisch erscheinende Bücher zu lesen: Hier gibt es die erste Vorschau vom Abendblatt."
     },
     {
-     "title": "Zu Weihnachten: Zwei Fahrgäste im Schlaf bestohlen – einer war betrunken",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414036625/hamburg-hauptbahnhof-zwei-fahrgaeste-zu-weihnachten-im-schlaf-bestohlen-einer-war-betrunken-1.html",
-     "date": "2026-12-28T10:51:25.000Z",
-     "text": "Bundespolizei überführt Kofferdieb auf gestohlenem Fahrrad. Auch in der S-Bahn wurde ein Mann zum Opfer. Zwei Tatverdächtige festgenommen."
+     "title": "Schicksale, Prozesse, Landespolitik: Unsere sieben emotionalsten Geschichten",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413946139/grosser-jahresrueckblick-das-waren-fuer-uns-die-spannendsten-geschichten-in-der-landespolitik.html",
+     "date": "2026-12-28T17:45:00.000Z",
+     "text": "Christina Block, Kostenexplosionen, Tod eines Kindes, Uni Hamburg – diese und andere Geschichten haben uns beim Schreiben sehr bewegt."
     },
     {
-     "title": "Frau findet vermissten Senior aus Poppenbüttel – Enkelin dankbar",
-     "url": "https://www.abendblatt.de/hamburg/wandsbek/article414039192/hamburger-vermisst-polizei-sucht-85-jaehrigen-aus-poppenbuettel.html",
-     "date": "2026-12-28T10:46:00.000Z",
-     "text": "Der Senior war am Freitag mit seinem Rad losgefahren. Er braucht dringend Hilfe. Jetzt wird die Bevölkerung gebeten, Hinweise zu geben."
+     "title": "Person stürzt auf Oberleitung im Hamburger Hauptbahnhof – Zugverkehr unterbrochen",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414049061/person-stuerzt-auf-oberleitung-im-hamburger-hauptbahnhof-lebensgefahr.html",
+     "date": "2026-12-28T17:30:00.000Z",
+     "text": "Mitten im Feierabendverkehr sind am Montagabend mehrere Gleise gesperrt. Die Feuerwehr und Rettungskräfte waren im Einsatz."
     },
     {
-     "title": "Dramatischer Appell: Verzichten Sie zu Silvester auch ohne Verbot auf Feuerwerk!",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414038670/naturschuetzer-rufen-zum-verzicht-auf-privates-feuerwerk-auf.html",
-     "date": "2026-12-28T10:30:52.000Z",
-     "text": "Umweltverbände: „Schöner Jahreswechsel braucht keine Knallerei.“ Zoll warnt eindringlich vor illegalen Böllern. Tipps für Umgang mit Haustieren."
+     "title": "Wichtige Verbindung im Hamburger Norden wird zwei Wochen lang zur Einbahnstraße",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414041640/wichtige-verbindung-i-hamburg-langenhorn-wird-zwei-wochen-lang-zur-einbahnstrasse.html",
+     "date": "2026-12-28T17:20:00.000Z",
+     "text": "Hamburger Energienetze erneuern die Stromleitungen in Langenhorn. Das hat Einfluss auf den Auto- und Busverkehr."
     },
     {
-     "title": "Zigarette kommt jungem Mann teuer zustehen – Kontrolle endet im Gefängnis",
-     "url": "https://www.abendblatt.de/hamburg/bergedorf/article414042733/bahnhof-bergedorf-zigarette-kommt-jungem-mann-18-teuer-zustehen-kontrolle-endet-im-gefaengnis.html",
-     "date": "2026-12-28T10:20:00.000Z",
-     "text": "Sicherheitsleute erwischen einen 18-Jährigen, wie er verbotenerweise am Bahnhof Bergedorf raucht. Als die Bundespolizei kommt, wird es ernst."
+     "title": "Insolvenz: Restaurant vom Gastro-Kritiker hochgelobt – jetzt ist es geschlossen",
+     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414003065/insolvenz-hochgelobtes-restaurant-deli-indo-in-hamburg-ist-jetzt-geschlossen.html",
+     "date": "2026-12-28T17:10:00.000Z",
+     "text": "Das Deli Indo war eines von wenigen indonesischen Restaurants in Hamburg. Es hielt sich keine drei Jahre, das Ende kam überraschend schnell."
     },
     {
-     "title": "Hilfe bei der Schulwahl: So unterscheiden sich Gymnasium und Stadteilschule",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413526790/schulwahl-in-hamburg-so-unterscheiden-sich-gymnasium-und-stadteilschule-1.html",
-     "date": "2026-12-28T10:16:00.000Z",
-     "text": "Abitur nach acht oder neun Jahren, kleinere oder größere Klassen: Diese Unterschiede der beiden Schulformen sollten Eltern kennen."
+     "title": "Nur 3,1 Punkte auf booking.com – kann man in diesem Hamburger Hotel schlafen?",
+     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413883089/schlechte-bewertungen-auf-bookingcom-kann-man-in-diesem-hamburger-hotel-gut-schlafen.html",
+     "date": "2026-12-28T17:00:00.000Z",
+     "text": "Die Liste der negativen Online-Bewertungen für das Hotel Fame ist lang. Das Abendblatt hat eingecheckt – und Überraschungen erlebt."
     },
     {
-     "title": "Toter Senior (98) in Luhmühlen gefunden: 31‑Jähriger steht unter Tatverdacht",
-     "url": "https://www.abendblatt.de/hamburg/harburg/article414042394/toter-senior-98-in-luhmuehlen-gefunden-mann-31-unter-tatverdacht.html",
-     "date": "2026-12-28T10:00:52.000Z",
-     "text": "Ein 98-jähriger Mann wird tot im Landkreis Harburg gefunden. Ein Bekannter gerät unter Verdacht. Die Polizei sucht den Skoda des Toten."
+     "title": "Rosa Hausboot von Gunter Gabriel: Was die Location im Binnenhafen bietet",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article413912031/fuehlt-sich-an-wie-nachhausekommen-gunter-gabriels-hausboot-zurueck-in-harburg-1.html",
+     "date": "2026-12-28T16:45:00.000Z",
+     "text": "Domizil des verstorbenen Country-Musikers liegt wieder im Binnenhafen. Es eignet sich für Partys und Tagungen, aber auch zum Übernachten. Ein Hausbesuch."
     },
     {
-     "title": "Wohin mit dem Weihnachtsbaum? Die Abholtermine für alle Hamburger Stadtteile",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414042070/wohin-bloss-mit-dem-weihnachtsbaum-die-abholtermine-fuer-alle-hamburger-stadtteile.html",
-     "date": "2026-12-28T09:41:30.000Z",
-     "text": "Jedes Jahr stellt sich in Hamburg die Frage nach der richtigen Entsorgung des Tannenbaums. Die Stadtreinigung listet alle Abholtermine auf."
+     "title": "Hund am Silvesterabend entlaufen: Hamburg liegt bundesweit auf Platz zwei",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414019744/hamburg-ist-silvester-die-zweitgefaehrlichste-stadt-fuer-hunde-in-ganz-1.html",
+     "date": "2026-12-28T16:40:00.000Z",
+     "text": "Hamburg ist am 31. Dezember die zweitgefährlichste Stadt für Hunde in ganz Deutschland. Das zeigt ein Ranking zu vermissten Hunden."
     },
     {
-     "title": "Mindestlohn steigt: Was Beschäftigte in Hamburg und Umland beachten sollten",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414025844/mindestlohn-steigt-was-beschaeftigte-in-hamburg-und-umland-beachten-sollten-1.html",
-     "date": "2026-12-28T09:39:00.000Z",
-     "text": "114.000 Menschen beziehen allein in der Hansestadt den Mindestlohn. Wer weniger bekommt, sollte handeln. Wo es Unterstützung gibt."
+     "title": "Dauerbaustelle an der A7: Wann endlich Autos durch den Altonaer Tunnel fahren",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413977004/a7-deckel-in-altona-baustellen-chef-verraet-den-genauen-zeitplan-2.html",
+     "date": "2026-12-28T16:34:00.000Z",
+     "text": "Seit 2021 wird der Lärmschutzdeckel gebaut. Der Projektleiter erklärt, wann die erste der beiden Röhren für den Verkehr geöffnet wird."
     },
     {
-     "title": "Unbekannte feuern Rakete in Hamburger Wohnung: Explosion neben schwangerer Frau",
-     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414039698/silvesterrakete-in-hamburger-wohnung-geschossen-schwangere-ist-raum-weiter-2.html",
-     "date": "2026-12-28T09:22:00.000Z",
-     "text": "Kurz vor Silvester landet ein Knallkörper in einer Wohnung an der Osterstraße und explodiert im Zimmer. Polizei hat Jugendliche im Visier."
+     "title": "Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413919810/hamburgs-kulturjahr-2026-unsere-tops-und-flops-und-das-aergernis-des-jahres.html",
+     "date": "2026-12-28T16:32:00.000Z",
+     "text": "Die tollsten Theaterpremieren, die besten Konzerte, Lesungen, Filme: Was war großartig, was ging voll daneben? Unsere ganz persönliche Rückschau."
     },
     {
-     "title": "Warum eine Dreifachmutter dem Schulsystem nicht ausweicht – und nicht vertraut",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413954752/warum-eine-dreifachmutter-dem-hamburger-schulsystem-ausweicht-und-nicht-vertraut-1.html",
-     "date": "2026-12-28T08:47:00.000Z",
-     "text": "Eine Hamburger Mutter erlebt, wie ihre Grundschulkinder kaum individuelle Förderung erhalten. Wo sie bei der Suche nach Alternativen fündig wurde."
+     "title": "Bau-Chef des Altonaer Deckels mag es gern sportlich – er liebt die Berge",
+     "url": "https://www.abendblatt.de/hamburg/altona/article414012382/vom-altonaer-deckel-zum-skifahren-in-den-bergen-bauchef-mag-es-gern-sportlich-2.html",
+     "date": "2026-12-28T16:31:00.000Z",
+     "text": "Der Bauingenieur leitet die große A7‑Baustelle. Sein Arbeitsalltag ist von Technik geprägt, in der Freizeit zieht es ihn in die Natur."
     },
     {
-     "title": "Gehalt im Fahrradhandel: Was Mechaniker und Verkäufer in Hamburg verdienen",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413964914/gehalt-im-fahrradhandel-was-mechaniker-und-verkaeufer-in-hamburg-verdienen-3.html",
-     "date": "2026-12-28T07:58:00.000Z",
-     "text": "Erstmals offenbaren Verbände Gehälter im Fahrradhandel. Eine bundesweite Auswertung zeigt, warum Hamburger Angestellte schlechter dastehen."
+     "title": "Vater von Hamburger ME/CFS‑Patient kämpft täglich für mehr Forschung",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413940001/mecfs-vater-von-hamburger-patient-kaempft-taeglich-fuer-mehr-forschung-2.html",
+     "date": "2026-12-28T16:17:05.000Z",
+     "text": "Der Sohn von Jörg Heydecke erkrankte noch vor Corona. Für den Vater wurde die Suche nach einer Therapie zur Lebensaufgabe."
     },
     {
-     "title": "Kassengesetz in Hamburg: Neue Pflichten für Gastronomie gegen Steuerhinterziehung",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414009682/kassengesetz-in-hamburg-neue-pflichten-fuer-gastronomie-gegen-steuerhinterziehung-1.html",
-     "date": "2026-12-28T07:55:00.000Z",
-     "text": "Hamburg verschärft den Kampf gegen Bargeld-Tricks in Kneipen und Imbissen. Behörden erhalten neue Befugnisse, Betrieben drohen Strafen."
+     "title": "Baum bohrt sich durch fahrendes Auto auf Elbchaussee – Straße voll gesperrt",
+     "url": "https://www.abendblatt.de/hamburg/altona/article414048055/baum-bohrt-sich-durch-fahrendes-auto-auf-elbchaussee-strasse-voll-gesperrt.html",
+     "date": "2026-12-28T15:47:00.000Z",
+     "text": "Die Insassen des Pkw hatten Glück im Unglück. Aktuell droht ein zweiter Baum zu stürzen. Die Feuerwehr ist vor Ort im Einsatz."
     },
     {
-     "title": "Immobilien-Auktion auf Sylt: Warum die Vogelkoje Rantum zum Ladenhüter wurde",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414023316/sylt-warum-die-vogelkoje-rantum-bei-immobilien-auktion-zum-ladenhueter-wurde-1.html",
-     "date": "2026-12-28T07:53:00.000Z",
-     "text": "Trotz 66 Voranfragen fand sich auf Sylt kein Käufer für ein 21.000-Quadratmeter-Areal. Der Eigentümer muss nun auf die Nachverkaufsphase hoffen."
+     "title": "Ausgezeichneter Fisch zu fairen Preisen: Gastro-Experte feiert dieses Bistro",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414001262/restaurant-hamburg-ausgezeichneter-fisch-zu-fairen-preisen-gastro-experte-feiert-dieses-bistro.html",
+     "date": "2026-12-28T15:45:38.000Z",
+     "text": "Ein Hamburger Bistro bringt erstmals kapverdische Küche in die Stadt. Fischgerichte und Tapas überzeugen – auch zum Teilen."
     },
     {
-     "title": "AIDA und Alltours: Was das neue Kombi-Modell für Urlauber bedeutet",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414025288/aida-und-alltours-was-das-neue-kombi-modell-fuer-urlauber-bedeutet-1.html",
-     "date": "2026-12-28T07:50:00.000Z",
-     "text": "Alltours-Chef Dennis Schrahe holt seinen Ex-Arbeitgeber AIDA an Bord. Urlauber können Kreuzfahrt und Hotel künftig kombiniert buchen."
+     "title": "Streit um Gesangbuch: „Ehrliche Kirchgänger rekrutiert man nicht durch Pop-Kultur“",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article414024805/streit-um-gesangbuch-ehrliche-kirchgaenger-rekrutiert-man-nicht-durch-pop-kultur.html",
+     "date": "2026-12-28T15:41:00.000Z",
+     "text": "Taylor-Swift-Gottesdienste nützen nichts, findet ein katholischer Kirchenmusiker. Seine Meinung zum neuen Evangelischen Gesangbuch ist deutlich."
     },
     {
-     "title": "Zwangsversteigerung droht: Warum Verkauf des Schlosses Tremsbüttel scheiterte",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413950485/schloss-tremsbuettel-vor-zwangsversteigerung-warum-der-verkauf-ueber-exporo-scheiterte-1.html",
-     "date": "2026-12-28T07:45:00.000Z",
-     "text": "Ein Käufer für Schloss Tremsbüttel war gefunden. Doch Plattform Exporo lehnte ab, während Kleinanleger nun um Millionen bangen müssen."
+     "title": "„Warum hast du nicht geschrien?“: Hamburger Musikerin singt gegen das Wegschauen",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413766622/warum-hast-du-nicht-geschrien-hamburger-musikerin-singt-gegen-das-wegschauen.html",
+     "date": "2026-12-28T15:20:00.000Z",
+     "text": "„Sechsmal Nein gesagt“: Antje Schomaker verarbeitet in neuen Songs sexualisierte Gewalt, die sie auch selbst bereits erfahren musste."
     },
     {
-     "title": "Hoffnung für junge Herzpatienten: Hamburger UKE holt Spezial-OP aus den USA",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413841833/hoffnung-fuer-junge-herzpatienten-hamburger-uke-holt-spezial-op-aus-den-usa-1.html",
-     "date": "2026-12-28T07:40:00.000Z",
-     "text": "Bisherige Herzklappen brachten jungen Patienten oft Nachteile. Ein Team am UKE setzt nun auf ein modernisiertes Spezialverfahren aus den USA."
+     "title": "Bau des Sparda-Campus in Ottensen startet: Jetzt auch Wohnungen geplant",
+     "url": "https://www.abendblatt.de/hamburg/altona/article414018968/sparda-campus-bau-in-ottensen-beginnt-nach-langem-warten-mit-ueberraschung-1.html",
+     "date": "2026-12-28T14:53:25.000Z",
+     "text": "Nach langem Warten sollen im Januar die Bauarbeiten für die neue Zentrale beginnen. Doch das Unternehmen hat überraschende Pläne."
     },
     {
-     "title": "Nach Transplantation am UKE Hamburg: Wie eine Mutter ohne Diabetes weiterlebt",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413977889/nach-transplantation-am-uke-hamburg-wie-eine-mutter-ohne-diabetes-weiterlebt-1.html",
-     "date": "2026-12-28T07:30:00.000Z",
-     "text": "Ein Anruf aus der Hamburger Klinik stellte das Leben einer jungen Mutter auf den Kopf. Nach schweren Wochen beginnt für sie ein neuer Alltag."
+     "title": "Kein Anschluss in Ohlstedt? CDU fordert bessere Taktung der S1",
+     "url": "https://www.abendblatt.de/hamburg/wandsbek/article414047344/kein-anschluss-in-ohlstedt-cdu-fordert-bessere-taktung-der-s1.html",
+     "date": "2026-12-28T14:53:05.000Z",
+     "text": "Fahrplanwechsel sorgt für Frust: Wegen knapper Umsteigezeiten fordern Politiker Verbesserungen für Pendler im Hamburger Norden."
     },
     {
-     "title": "Neuer Chefarzt am UKE: Wie ein Herzchirurg die Behandlung revolutioniert",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414014146/neuer-chefarzt-am-hamburger-uke-wie-ein-herzchirurg-die-behandlung-revolutioniert-1.html",
-     "date": "2026-12-28T07:27:00.000Z",
-     "text": "Prof. Evaldas Girdauskas leitet die Herzchirurgie am UKE. Für jüngere Patienten setzt der neue Klinikchef auf schonendere Behandlungsmethoden."
+     "title": "Für „Diener 2er Herren“: Ernst Deutsch Theater schenkt Besuchern die zweite Karte",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413778705/fuer-diener-2er-herren-ernst-deutsch-theater-schenkt-besuchern-die-zweite-karte.html",
+     "date": "2026-12-28T14:26:00.000Z",
+     "text": "Frei nach Goldoni zeigt Anton Pleva die Komödie „Diener 2er Herren“ mit Slapstick und Kapitalismus-Kritik. Gerade gibt es eine besondere Aktion."
     },
     {
-     "title": "Kritik an Bundeshaushalt 2027: Der Staat muss bei Personal und Schulden sparen",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413998223/kritik-an-bundeshaushalt-2027-der-staat-muss-bei-personal-und-schulden-sparen-1.html",
-     "date": "2026-12-28T07:15:00.000Z",
-     "text": "Finanzminister Lars Klingbeil plant Milliardenschulden für 2027. Ein Unternehmer warnt vor steigenden Zinsen und fordert strikte Einsparungen."
+     "title": "Polizei sucht nach dementer Frau aus Eimsbüttel – sie wird seit Sonntag vermisst",
+     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414046247/polizei-hamburg-sucht-nach-dementer-frau-83-aus-eimsbuettel-sie-wird-seit-sonntag-vermisst.html",
+     "date": "2026-12-28T13:54:17.000Z",
+     "text": "Die Polizei hofft auf Hinweise aus der Bevölkerung, um die 83 Jahre alte Seniorin schnell zu finden. Anhand welcher Merkmale sie zu erkennen ist."
     },
     {
-     "title": "Schilleroper: Stadt übernimmt Sicherung des Denkmals auf St. Pauli",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414024940/schilleroper-in-hamburg-stadt-uebernimmt-sicherung-des-denkmals-auf-st-pauli-1.html",
-     "date": "2026-12-28T07:08:00.000Z",
-     "text": "Weil die Eigentümerin das Gerüst der Schilleroper in Hamburg verfallen lässt, leitet die Kulturbehörde nun Schritte ein. Doch die Linke will mehr."
+     "title": "Mann zündet Müll in seiner Wohnung in Barmbek an – und kommt in die Psychiatrie",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414046116/mann-zuendet-muell-in-seiner-wohnung-in-barmbek-an-und-kommt-in-die-psychiatrie.html",
+     "date": "2026-12-28T13:53:00.000Z",
+     "text": "Feuerwehr kann die Flammen schnell löschen, niemand kommt zu Schaden. Den Bewohner nimmt die Polizei allerdings mit."
     },
     {
-     "title": "Steuergeld für Parteikampagnen? AfD stellt Bergedorfs Förderpraxis in Frage",
-     "url": "https://www.abendblatt.de/hamburg/bergedorf/article414000702/steuergeld-fuer-parteikampagnen-afd-stellt-bergedorfs-foerderpraxis-in-frage.html",
-     "date": "2026-12-28T05:00:00.000Z",
-     "text": "Rechtsaußen-Fraktion nimmt Bürgerhäuser wie das öffentlich geförderte Haus „brügge“ ins Visier. Was die anderen Parteien dazu sagen."
+     "title": "Nicht „Wetter“, nicht „Merz“: Das sind Hamburgs Google-Trends 2026",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413879850/google-suchtrends-2026-welche-themen-die-menschen-in-hamburg-besonders-bewegten-2.html",
+     "date": "2026-12-28T13:39:00.000Z",
+     "text": "Die Top 10 der Suchtrends bei Hamburgerinnen und Hamburger. Ein bestimmtes Virus und ein Meeressäuger prägten das Jahr 2026 besonders."
     },
     {
-     "title": "Harley Days und Co. – diese Hamburger Events wurden 2026 am häufigsten gegoogelt",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414000638/harley-days-und-co-diese-hamburger-events-wurden-2026-am-haeufigsten-gegoogelt.html",
-     "date": "2026-12-28T04:55:00.000Z",
-     "text": "Der Suchmaschinenanbieter Google hat exklusiv für das Abendblatt ein Ranking erstellt. Warum Platz zwei und drei überraschen."
+     "title": "Mann nach Tankstellenraub auf der Flucht – Mitarbeiterin (21) bedroht",
+     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414045778/polizei-hamburg-raub-auf-tankstelle-an-kieler-strasse-mitarbeitern-21-bedroht.html",
+     "date": "2026-12-28T13:15:00.000Z",
+     "text": "Schock am frühen Montagmorgen: Ein junger Mann überfällt eine Tankstelle in Eimsbüttel. Jetzt hofft die Polizei auf Zeugen."
     },
     {
-     "title": "Morde, Waffen, „White Tiger“: Das war das Blaulicht-Jahr in Hamburg",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414003578/schuesse-in-der-stadt-gen-z-demo-white-tiger-das-blaulicht-jahr-in-hamburg.html",
-     "date": "2026-12-28T04:45:00.000Z",
-     "text": "Gefühlt ist selten zuvor so oft auf offener Straße geschossen worden wie 2026. Welche Fälle unsere Reporter sonst noch bewegt haben."
+     "title": "Polizisten kontrollieren Mann (63) mit auffälligen Tüten in Hamburg – Festnahme",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article414045200/polizisten-kontrollieren-mann-63-mit-auffaelligen-tueten-in-hamburg-festnahme.html",
+     "date": "2026-12-28T13:01:00.000Z",
+     "text": "Beamten der Bundespolizei fällt merkwürdiges Gepäck auf. Kontrolle zeigt, dass sie einen richtigen Riecher hatten. Was in den Tüten gefunden wurde."
     },
     {
-     "title": "Sturmflut von 1962 würde heute 80 Zentimeter höher ausfallen",
-     "url": "https://www.abendblatt.de/hamburg/bergedorf/article413886426/sturmflut-von-1962-wuerde-heute-80-zentimeter-hoeher-ausfallen.html",
-     "date": "2026-12-28T04:30:00.000Z",
-     "text": "Forscherinnen des Helmholtz-Zentrums Hereon simulieren Flutkatastrophe unter heutigen und künftigen Bedingungen. Wie das funktioniert."
+     "title": "„Es wird uns fehlen“: Naturkost Sass in Groß Flottbek schließt nach 40 Jahren",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413981029/es-wird-uns-fehlen-naturkost-sass-in-gross-flottbek-schliesst-nach-40-jahren-2.html",
+     "date": "2026-12-28T12:17:00.000Z",
+     "text": "Die Dauerbaustelle auf der Waitzstraße brachte empfindliche Einbußen für die Umsätze des Ladens. Was die Betreiber jetzt vorhaben."
     },
     {
-     "title": "Verletzungen im Brustbereich: Mann vor Hotel in Hamburger City verletzt",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414040375/verletzungen-im-brustbereich-mann-vor-hotel-in-hamburger-city-verletzt.html",
-     "date": "2026-12-27T22:06:20.000Z",
-     "text": "Hamburger Polizei vor Courtyard by Marriott in St. Georg im Einsatz. Ein Mann wird verletzt gefunden. Was bisher bekannt ist."
+     "title": "„Deutliche Verschlechterung“: Ärger über die verkürzte Buslinie 15 in Altona",
+     "url": "https://www.abendblatt.de/hamburg/altona/article414014747/deutliche-verschlechterung-aerger-ueber-die-verkuerzte-buslinie-15-in-altona-1.html",
+     "date": "2026-12-28T12:09:00.000Z",
+     "text": "Für die Metrobuslinie 15 ist mittlerweile am Bahnhof Altona Schluss. Wer weiter in den Westen möchte, muss umsteigen und warten."
     },
     {
-     "title": "Chef Lieben-Seutter nach zehn Jahren Elbphilharmonie: Aufhören? „Nein.“",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413482121/elbphilharmonie-chef-lieben-seutter-zieht-bilanz-aufhoeren-nein.html",
-     "date": "2026-12-27T18:34:32.000Z",
-     "text": "Vor dem runden Elbphilharmonie-Geburtstag: Generalintendant Christoph Lieben-Seutter über Ticketpreise, Plaza-Besucher und nicht nur seine Zukunft."
+     "title": "Für die Kinder auf Ausgleich und Wertschätzung setzen, nicht auf Konfrontation",
+     "url": "https://www.abendblatt.de/ratgeber-wissen/article413971638/trennung-und-scheidung-eltern-sollten-der-kinder-zuliebe-auf-ausgleich-und-wertschaetzung-setzen.html",
+     "date": "2026-12-28T12:04:00.000Z",
+     "text": "Anwältin Dr. Andrea Nehl hält in Entfremdungsfällen Kooperation für unverzichtbar und wünscht sich mutigere Entscheidungen von Gerichten."
     },
     {
-     "title": "Gesagt, gemeint, gelacht: Hamburgs politisches Jahr in 36 Zitaten",
-     "url": "https://www.abendblatt.de/hamburg/politik/article413947610/gesagt-gemeint-gelacht-hamburgs-politisches-jahr-in-zitaten.html",
-     "date": "2026-12-27T17:30:00.000Z",
-     "text": "Wintereinbruch, Olympia-Aus, Elbtower und das große Sparen – diese Sätze aus der Hamburger Politik haben uns 2026 bewegt oder amüsiert."
+     "title": "Nach Bergedorfs blutiger Silvesternacht 2025/26: Grüne wollen Böllerverbot",
+     "url": "https://www.abendblatt.de/hamburg/bergedorf/article414039009/nach-bergedorfs-blutiger-silvesternacht-202526-gruene-wollen-boellerverbot.html",
+     "date": "2026-12-28T12:00:00.000Z",
+     "text": "Vor einem Jahr mussten Bethesda Krankenhaus und Unfallklinik Boberg 41 Menschen mit Verletzungen durch Feuerwerkskörper behandeln."
     },
     {
-     "title": "Philipp Poisel: In der Elbphilharmonie singt er über die Qual unerfüllter Liebe",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413955387/philipp-poisel-in-der-elbphilharmonie-singt-er-ueber-die-qual-unerfuellter-liebe-1.html",
-     "date": "2026-12-27T16:45:00.000Z",
-     "text": "Wie authentisch ist Liedermacher Philipp Poisel? Mit brüchiger Stimme berührt er im Großen Saal mit Liedern über Sehnsucht – sieben Zugaben."
+     "title": "Brille vergessen – Senior (87) prallt mit Auto gegen Eingang des Lessingtunnels",
+     "url": "https://www.abendblatt.de/hamburg/altona/article414044195/brille-vergessen-senior-87-prallt-mit-auto-gegen-eingang-des-lessingtunnels.html",
+     "date": "2026-12-28T11:55:00.000Z",
+     "text": "An dem historischen Bahntunnel kracht am Morgen ein Auto gegen die Mauer. Verletzt wird niemand. Welche Folgen der Unfall für den Fahrer hat."
     }
    ]
   },
@@ -437,184 +429,184 @@
    "ok": true,
    "items": [
     {
-     "title": "Reaktion des Außenministeriums: Kuba verurteilt US-Luftangriffe als völkerrechtswidrig",
-     "url": "https://www.handelsblatt.com/politik/international/reaktion-des-aussenministeriums-kuba-verurteilt-us-luftangriffe-als-voelkerrechtswidrig/100280556.html",
-     "date": "2026-12-28T10:54:15.000Z",
-     "text": "Das Außenministerium in Havanna spricht nach dem US-Angriff von einer ungerechtfertigten Aggression. Kuba stelle keine Bedrohung für die USA dar."
+     "title": "Soziale Medien: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+     "url": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html",
+     "date": "2026-12-28T17:53:11.000Z",
+     "text": "Die Verbraucherschützer bemängeln fehlenden Datenschutz sowie Transparenz. Dabei geht es neben einem fehlenden Impressum auch um weitreichende Rechte der Nutzer, die sie an Meta abgeben."
     },
     {
-     "title": "Perfektion: Wir sind gut genug – Ein Plädoyer für das Unvollkommene",
-     "url": "https://www.handelsblatt.com/arts_und_style/mensch-warum-wir-aufhoeren-sollten-nach-perfektion-zu-streben/100278955.html",
-     "date": "2026-12-28T10:51:00.000Z",
-     "text": "Je unsicherer die Welt, desto höher ist der Anspruch an die Perfektion. Dabei braucht Fortschritt immer Unvollkommenheit. Ein Essay über den Mut, wieder mehr Mensch als Maschine zu sein."
+     "title": "US-Bombardement: Angriff auf Kuba: „Man legt sich schlafen und weiß nicht, ob man wieder aufwacht“",
+     "url": "https://www.handelsblatt.com/politik/international/kuba-man-legt-sich-schlafen-und-weiss-nicht-ob-man-wieder-aufwacht/100280678.html",
+     "date": "2026-12-28T17:52:08.000Z",
+     "text": "Die meisten Menschen auf der Karibikinsel haben erst aus den sozialen Netzwerken vom nächtlichen Bombardement erfahren. Eine Einwohnerin Havannas berichtet."
     },
     {
-     "title": "Raketen auf Havanna: Trump bestätigt Militärschlag: USA haben Kuba angegriffen",
-     "url": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-     "date": "2026-12-28T10:50:21.000Z",
-     "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Die Gründe, die er nennt, stellen Sicherheitsexperten infrage."
+     "title": "Kritik an Nutzungsbedingungen: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+     "url": "https://www.handelsblatt.com/technik/it-internet/kritik-an-nutzungsbedingungen-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280697.html",
+     "date": "2026-12-28T17:40:53.000Z",
+     "text": "Unklare Regeln zu persönlichen Inhalten und mögliche rückwirkende Gebühren? Die Verbraucherzentrale Niedersachsen beanstandet Metas Nutzungsbedingungen für „Muse“ – und sieht weitere Mängel."
     },
     {
-     "title": "KI-Agenten: KI sollte für mich arbeiten – jetzt spricht sie mit meinem Kind",
-     "url": "https://www.handelsblatt.com/technik/ki/ki-warum-ich-meinem-digitalen-assistenten-bewusst-grenzen-setze/100273690.html",
-     "date": "2026-12-28T10:50:00.000Z",
-     "text": "Mit Open Claw wollte ich meinen Alltag organisieren. Heute liest mein Sohn einem Assistenten vor, den ich für ihn gebaut habe. Dass Meta Muse nach Deutschland bringt, macht mir aber Angst."
+     "title": "Geoengineering: Ein Start-up aus Israel will die Erde technisch abkühlen",
+     "url": "https://www.handelsblatt.com/politik/deutschland/klimaschutz-ein-start-up-aus-israel-will-die-erde-technisch-abkuehlen/100275460.html",
+     "date": "2026-12-28T17:35:38.000Z",
+     "text": "Forschende diskutieren seit Jahrzehnten, wie sich Sonnenlicht von der Erde abweisen lässt. Nun treibt ein Unternehmen aus Israel die umstrittene Idee voran. Wo liegen die Chancen und Risiken?"
     },
     {
-     "title": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
-     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-wie-eltern-bei-der-uebertragung-von-immobilien-steuern-sparen-koennen/100171196.html",
-     "date": "2026-12-28T10:49:00.000Z",
-     "text": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein."
+     "title": "Kommentar: Der Bitcoin steckt in einer existenziellen Krise",
+     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-bitcoin-steckt-in-einer-existenziellen-krise/100280566.html",
+     "date": "2026-12-28T17:22:46.000Z",
+     "text": "Die größte Kryptowährung hat ein rabenschwarzes Jahr hinter sich. Die Verwerfungen sind so heftig, dass sich die Frage stellt, ob sich der Markt noch einmal erholen kann."
     },
     {
-     "title": "Autobauer: Michael Leiters steht bei Porsche vor dem härtesten Jahr seiner Sanierung",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/porsche-michael-leiters-steht-vor-dem-haertesten-jahr-seiner-sanierung/100272969.html",
-     "date": "2026-12-28T10:48:51.000Z",
-     "text": "2027 soll der Porsche-Chef so viel einsparen wie in keinem anderen Jahr des Komplettumbaus. Trotzdem dürfte die Marge des Sportwagenbauers weiter sinken."
-    },
-    {
-     "title": "Immobilien: Neuer Energieausweis kommt: Was Hauseigentümer wissen sollten",
-     "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-eigentuemer-ab-2027-beim-energieausweis-beachten-muessen/100274393.html",
-     "date": "2026-12-28T10:47:00.000Z",
-     "text": "Ab dem 1. Januar gelten neue Regeln für Energieausweise: Es sind mehr Pflichtangaben nötig. Zudem müssen sie häufiger vorgelegt werden. Was sich im Detail ändert – und wann ein Bußgeld droht."
-    },
-    {
-     "title": "+++ Newsblog USA +++: Hegseth zu Kuba: „Die USA werden solche Waffen in Reichweite unserer Küsten nicht dulden“",
-     "url": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
-     "date": "2026-12-28T10:30:00.000Z",
-     "text": "Kubas Verteidigungsrat berät über Reaktion +++ Kubas Staatsmedien bestätigen US-Militärschlag +++ Kuba ist laut Trump „bereit für Gespräche“ +++ Der Newsblog."
-    },
-    {
-     "title": "Gastkommentar: Was die Lebenshaltungskosten trotz multipler Krisen senkt",
-     "url": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-was-die-lebenshaltungskosten-trotz-multipler-krisen-senkt/100277108.html",
-     "date": "2026-12-28T10:27:01.000Z",
-     "text": "Bezahlbarkeit ist das große Thema rund um den Globus. Minouche Shafik, ehemalige Präsidentin der London School of Economics, analysiert, was Politik und Notenbanken dafür tun können."
-    },
-    {
-     "title": "Weniger Elektroschrott: Recht auf Reparatur vielen noch unbekannt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/weniger-elektroschrott-recht-auf-reparatur-vielen-noch-unbekannt/100280605.html",
-     "date": "2026-12-28T10:26:24.000Z",
-     "text": "Ein gutes halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Was ist wichtig, damit das Angebot auch genutzt wird?"
-    },
-    {
-     "title": "Golden Visa: Griechenland lockt Immobilienkäufer aus der Türkei mit Reisefreiheit im Schengenraum",
-     "url": "https://www.handelsblatt.com/politik/international/migration-warum-immer-mehr-tuerken-in-griechische-immobilien-investieren/100277182.html",
-     "date": "2026-12-28T10:06:00.000Z",
-     "text": "Immer mehr wohlhabende Türken investieren in griechische Immobilien und sichern sich eine Hintertür nach Europa. Der Boom eröffnet Griechenland Chancen – und weckt zugleich Ängste."
-    },
-    {
-     "title": "China: BYD rüstet Fahrassistenten in Millionen Autos kostenlos auf",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/china-byd-ruestet-fahrassistenten-in-millionen-autos-kostenlos-auf/100280595.html",
-     "date": "2026-12-28T10:05:50.000Z",
-     "text": "Im harten Wettbewerb auf Chinas Automarkt legt BYD nach. Millionen Autos sollen künftig auch im Stadtverkehr automatisch die Spur wechseln oder Kreisverkehre durchfahren können."
-    },
-    {
-     "title": "Zahnpasta: Wie ein Tiroler Kieferchirurg Colgate herausfordern will – mit Silber in der Tube",
-     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/start-up-wie-improic-mit-einer-neuen-zahnpasta-den-markt-erobern-will/100266621.html",
-     "date": "2026-12-28T10:05:00.000Z",
-     "text": "Ein Kieferchirurg aus Innsbruck hat eine Zahnpasta mit Mikrosilber entwickelt. Das Start-up Improic wächst ohne Wagniskapital – nun soll der deutsche Handel folgen."
-    },
-    {
-     "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
-     "url": "https://www.handelsblatt.com/technik/ki/technologie-in-diesen-berufen-sind-bewerber-mit-ki-skills-besonders-gefragt/100251207.html",
-     "date": "2026-12-28T10:00:00.000Z",
-     "text": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?"
-    },
-    {
-     "title": "Gehaltsrechner: Wie viel verdienen Sie im Vergleich zu anderen Führungskräften?",
-     "url": "https://www.handelsblatt.com/karriere/fuehrungskraefte-in-diesen-branchen-und-regionen-sind-die-gehaelter-am-hoechsten/100248227.html",
-     "date": "2026-12-28T09:59:00.000Z",
-     "text": "Branche, Unternehmensgröße und Standort beeinflussen maßgeblich die Gehälter – das gilt auch für Chefs. Mit unserem interaktiven Rechner sehen Sie, wo Sie im Verhältnis zu anderen stehen."
-    },
-    {
-     "title": "Arbeitszeit: Teuer und ineffizient? So viel hat Ihr letztes Meeting gekostet",
-     "url": "https://www.handelsblatt.com/karriere/arbeitszeit-wie-viel-geld-unternehmen-durch-ineffiziente-meetings-verlieren/100245523.html",
-     "date": "2026-12-28T09:58:00.000Z",
-     "text": "Corporate Deutschland sitzt und redet. Doch viele Meetings liefern wenig Output. Der Handelsblatt-Rechner hilft Ihnen, Kosten von Meetings besser zu schätzen – und diese effizienter zu führen."
-    },
-    {
-     "title": "Rentnerparadies: Rente im Ausland: Dieses Tool zeigt, wohin Sie auswandern sollten",
-     "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/ruhestand-mit-diesem-tool-finden-sie-das-passende-land-zum-auswandern/100168299.html",
-     "date": "2026-12-28T09:55:00.000Z",
-     "text": "Den Lebensabend im Ausland verbringen, davon träumen viele. Doch wie finden Sie zum Beispiel heraus, in welchem Land am Meer es sonnig und sicher ist? Das Handelsblatt hilft bei der Auswahl."
-    },
-    {
-     "title": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot",
-     "url": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-was-sie-zum-start-des-altersvorsorgedepot-2027-wissen-muessen/100265976.html",
-     "date": "2026-12-28T09:52:00.000Z",
-     "text": "Das Altersvorsorgedepot ersetzt ab 2027 die Riester-Rente und lockt mit staatlicher Förderung. Das sorgt bei vielen Fachleuten für Begeisterung. Doch die neue Förderrente ist nicht in allen Belangen spitze."
-    },
-    {
-     "title": "USA: Trump: US-Militär greift Ziele in Kuba an",
-     "url": "https://www.handelsblatt.com/video/politik/usa-trump-us-militaer-greift-ziele-in-kuba-an/100280589.html",
-     "date": "2026-12-28T09:39:46.000Z",
-     "text": "Die USA haben nach Angaben des US-Präsidenten die kubanische Hauptstadt Havanna angegriffen. Trump sprach am Montag von einem Präzisionsschlag, bei dem eine Militäreinrichtung und eine Marinewerft zerstört worden seien."
-    },
-    {
-     "title": "Umsteiger des Jahres: Mit Herz und Hirn – Wie Ugur Sahin und Özlem Türeci ihre nächste Karriere planen",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/biontech-gruender-so-planen-ugur-sahin-und-oezlem-tuereci-die-naechste-karriere/100275612.html",
-     "date": "2026-12-28T09:30:00.000Z",
-     "text": "Die Gründer verlassen nach 18 Jahren Biontech und bauen mit Arife ein neues Krebs-Start-up auf. Eine Milliarde Euro will das Ehepaar einsammeln – und seinen Erfolg wiederholen."
-    },
-    {
-     "title": "Cloudanbieter: Singapur erhebt Anklage gegen Megaspeed wegen Nvidia-Chips",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/cloudanbieter-singapur-erhebt-anklage-gegen-megaspeed-wegen-nvidia-chips/100280532.html",
-     "date": "2026-12-28T09:29:24.000Z",
-     "text": "Der Firma wird vorgeworfen, beim Schmuggel von hochmodernen Chips des US-Herstellers Nvidia nach China geholfen zu haben. Im Falle einer Verurteilung droht Megaspeed eine Geldstrafe."
-    },
-    {
-     "title": "US-Angriffe auf Karibikstaat: Fünf Dinge, die man über Kuba wissen sollte",
-     "url": "https://www.handelsblatt.com/politik/international/us-angriffe-auf-karibikstaat-fuenf-dinge-die-man-ueber-kuba-wissen-sollte/100280586.html",
-     "date": "2026-12-28T09:14:38.000Z",
-     "text": "Im Kalten Krieg war die Karibikinsel der äußerste Vorposten der Kommunisten, die Raketenkrise brachte die Welt an den Rand eines Atomkriegs. Nun greifen die USA in Kuba an."
-    },
-    {
-     "title": "Ex-Premierministerin: Bangladesch verweigert ehemaliger Premierministerin Sheikh Hasina die Rückkehr",
-     "url": "https://www.handelsblatt.com/politik/international/ex-premier-bangladesch-verweigert-sheikh-hasina-die-rueckkehr/100280574.html",
-     "date": "2026-12-28T09:03:06.000Z",
-     "text": "Nach ihrer Flucht nach Indien steht Sheikh Hasina an der Grenze zu Bangladesch – doch die Rückkehr bleibt ihr verwehrt. Sie will es erneut versuchen."
-    },
-    {
-     "title": "Baustelle Bahn: Bahn schwört auf harte Zeiten ein: Zwei Jahre Geduldsprobe",
-     "url": "https://www.handelsblatt.com/politik/deutschland/baustelle-bahn-bahn-schwoert-auf-harte-zeiten-ein-zwei-jahre-geduldsprobe/100280495.html",
-     "date": "2026-12-28T08:52:38.000Z",
-     "text": "Von den „Reparaturjahren des deutschen Schienennetzes“ spricht Bahn-Manager Philipp Nagl. Denn die Bahn baut so viel wie nie. Das bedeutet 24 weitere Monate „Geduldsprobe“."
-    },
-    {
-     "title": "Raumfahrtpläne: Raumfahrt 2027: Heizt sich das Rennen zum Mond weiter auf?",
-     "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrtplaene-raumfahrt-2027-heizt-sich-das-rennen-zum-mond-weiter-auf/100280521.html",
-     "date": "2026-12-28T08:47:58.000Z",
-     "text": "Erstmals seit mehr als 50 Jahren waren in diesem Jahr wieder Menschen in der Nähe des Mondes - aber noch ohne Landung. Wie geht der Wettlauf der Raumfahrtnationen im kommenden Jahr weiter?"
-    },
-    {
-     "title": "Dax aktuell: Sechster Gewinntag in Folge? Dax startet erneut im Plus",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-startet-erneut-im-plus/100280554.html",
-     "date": "2026-12-28T08:46:18.000Z",
-     "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Doch zunächst setzt der Dax seine Gewinnserie fort."
-    },
-    {
-     "title": "Finanzamt: Das ändert sich 2027 bei der Steuer",
-     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/finanzamt-diese-steueraenderungen-sollten-sie-fuer-2027-kennen/100267240.html",
-     "date": "2026-12-28T08:46:00.000Z",
-     "text": "Gerade rechtzeitig vor Weihnachten hat der Bundesrat einigen Steuergesetzen zugestimmt, die schon ab Januar gelten sollen. Neben einigen Verschärfungen gibt es auch Steuervorteile."
-    },
-    {
-     "title": "Cybersicherheit: Gemeinsamer Dienstleister – Sicherheitsvorfälle bei GLS Bank und Banker-Gewerkschaft",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-sicherheitsvorfaelle-bei-gls-bank-und-banker-gewerkschaft/100280564.html",
-     "date": "2026-12-28T08:39:54.000Z",
-     "text": "Über die Weihnachtsfeiertage gab es bei der GLS Bank Sicherheitsvorfälle. Auch eine Gewerkschaft ist betroffen. Sie hatten offenbar jeweils mit einem externen Dienstleister zu tun."
-    },
-    {
-     "title": "Gehaltsvergleich: Verdienen Sie genug? Berechnen Sie es!",
-     "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-wo-stehen-sie-mit-ihrem-gehalt-im-vergleich/100272003.html",
-     "date": "2026-12-28T08:39:00.000Z",
-     "text": "Ab einem Gehalt von etwa 70.000 Euro zählt man in Deutschland zu den bestverdienenden 30 Prozent. Finden Sie mit unserem Rechner heraus, wie Sie im Vergleich zu anderen Gutverdienern dastehen."
+     "title": "Märkte Insight: Was Anleger aus den Kurszielen für den S&P 500 lernen können",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktien-was-anleger-aus-den-kurszielen-von-analysten-lernen-koennen/100279073.html",
+     "date": "2026-12-28T17:12:35.000Z",
+     "text": "Analysten erwarten, dass die US-Börsen 2027 wieder besonders gut laufen. Doch diese Prognosen sind mit Vorsicht zu genießen, meint Handelsblatt-Redakteur Andreas Neuhaus."
     },
     {
      "title": "Konflikt in der Karibik: Trumps nächste Front: Was wollen die USA in Kuba erreichen?",
      "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-naechste-front-was-wollen-die-usa-in-kuba-erreichen/100280570.html",
-     "date": "2026-12-28T08:31:45.000Z",
+     "date": "2026-12-28T17:02:49.000Z",
      "text": "Erst Venezuela, dann der Iran - und jetzt Kuba: Die USA nehmen die Führung in Havanna nun auch militärisch in die Mangel. Was über die Absichten der Trump-Regierung bekannt ist."
+    },
+    {
+     "title": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
+     "date": "2026-12-28T16:50:00.000Z",
+     "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz aus Washington: Zum Wochenstart gab es viele geopolitische Unsicherheitsfaktoren. Der Dax aber zeigte sich unbeirrt."
+    },
+    {
+     "title": "Cybersicherheit: Karten und Online-Zugänge teils gesperrt: Hackerangriffe auf Finanzfirmen sorgen weiter für Störungen",
+     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html",
+     "date": "2026-12-28T16:35:58.000Z",
+     "text": "Mehrere Banken und Finanzdienstleister sind um die Weihnachtsfeiertage Opfer von Cyberkriminellen geworden. In einigen Fällen dauern die Störungen auch nach den Feiertagen noch an."
+    },
+    {
+     "title": "Militärschlag: Nach US-Angriff: Trump kündigt Gespräche mit Kuba an",
+     "url": "https://www.handelsblatt.com/politik/international/militaerschlag-nach-us-angriff-trump-kuendigt-gespraeche-mit-kuba-an/100280556.html",
+     "date": "2026-12-28T16:33:29.000Z",
+     "text": "US-Kampfjets haben kubanische Militäreinrichtungen angegriffen. Havanna spricht von einem Völkerrechtsverstoß. US-Präsident Donald Trump warnt den Inselstaat vor einem Gegenschlag."
+    },
+    {
+     "title": "Dow, S&P 500, Nasdaq: Kuba und Chipgesetz – US-Börsen notieren im Minus",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-notieren-im-minus/100280659.html",
+     "date": "2026-12-28T16:20:18.000Z",
+     "text": "In der vergangenen Woche standen noch alle Zeichen auf Jahresendrally. Doch zwei geopolitische Ereignisse drücken die Wall Street wieder ins Minus."
+    },
+    {
+     "title": "PDF: Handelsblatt vom 29. Dezember 2026",
+     "url": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-29.-dezember-2026/100280691.html",
+     "date": "2026-12-28T16:20:12.000Z",
+     "text": ""
+    },
+    {
+     "title": "Handelsblatt Live: US-Börsenexperte Koch: Kuba-Angriff bewegt Wall Street kaum",
+     "url": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-kuba-angriff-bewegt-wall-street-kaum/100280690.html",
+     "date": "2026-12-28T16:17:21.000Z",
+     "text": "Die USA haben am Montag den Inselstadt in der Karibik attackiert. Zwar startete die Wall Street mit einem Minus in die letzte Handelswoche des Jahres, das liegt laut Markus Koch jedoch an schwachen Techwerten."
+    },
+    {
+     "title": "Gründer: Bund verdoppelt Förderobergrenze für Start-up-Investoren",
+     "url": "https://www.handelsblatt.com/politik/deutschland/gruender-bund-verdoppelt-foerderobergrenze-fuer-start-up-investoren/100280686.html",
+     "date": "2026-12-28T16:16:28.000Z",
+     "text": "Über ein Förderprogramm erhalten Privatpersonen Steuervergünstigungen, wenn sie in junge Unternehmen investieren. Das Wirtschaftsministerium sieht einen großen Erfolg in dem Programm."
+    },
+    {
+     "title": "Attacke auf Havanna: Trumps Raketenangriff auf Kuba – die Rückkehr des Imperialismus",
+     "url": "https://www.handelsblatt.com/politik/international/kuba-trumps-raketenangriff-auf-havanna-die-rueckkehr-des-imperialismus/100280615.html",
+     "date": "2026-12-28T16:14:21.000Z",
+     "text": "Der US-Präsident brüstet sich mit einem „erfolgreichen Präzisionsschlag“. Experten warnen vor einer Welt, in der souveräne Staaten zur Beute von Großmächten werden."
+    },
+    {
+     "title": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
+     "url": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+     "date": "2026-12-28T15:44:51.000Z",
+     "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff."
+    },
+    {
+     "title": "+++ Newsblog USA +++: Trump erklärt Ziele für erreicht – Rubio soll nun zügig Gespräche mit Kubas Regierung führen",
+     "url": "https://www.handelsblatt.com/politik/international/usa-trump-erklaert-militaerische-ziele-in-kuba-fuer-erreicht/29669594.html",
+     "date": "2026-12-28T15:36:00.000Z",
+     "text": "Kuba beantragt UN-Dringlichkeitssitzungen +++ EU-Spitzen fordern Deeskalation nach US-Angriff auf Kuba +++ Kuba bricht diplomatische Beziehungen zu USA ab +++ Der Newsblog."
+    },
+    {
+     "title": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
+     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
+     "date": "2026-12-28T15:21:22.000Z",
+     "text": "Im Machtkampf mit Unicredit wehrt sich der Commerzbank-Aufsichtsrat gegen seine geplante Ablösung. Er fürchtet einen zu großen Einfluss der italienischen Großbank."
+    },
+    {
+     "title": "Hilfen für Arme: Sozialverbände kritisieren Nullrunden bei der Grundsicherung",
+     "url": "https://www.handelsblatt.com/politik/deutschland/hilfen-fuer-arme-sozialverbaende-kritisieren-nullrunden-bei-der-grundsicherung/100280645.html",
+     "date": "2026-12-28T15:05:09.000Z",
+     "text": "Kurz vor Weihnachten beschloss das Bundeskabinett ein Gesetz, mit dem die Regelsätze bis Mitte 2028 eingefroren werden. Der Paritätische Gesamtverband erhebt Vorwürfe."
+    },
+    {
+     "title": "Krise zwischen USA und Kuba: Kubas Außenminister: Kuba ist Freund des US-Volks",
+     "url": "https://www.handelsblatt.com/politik/international/krise-zwischen-usa-und-kuba-kubas-aussenminister-kuba-ist-freund-des-us-volks/100280528.html",
+     "date": "2026-12-28T15:02:48.000Z",
+     "text": "US-Präsident Trump warnt vor dem Raketen- und Drohnenarsenal Kubas. Der Außenminister des Inselstaats bestreitet die Vorwürfe - und weist auf fatale Folgen im Falle eines US-Angriffs hin."
+    },
+    {
+     "title": "Gerichtsurteil: Ex-Vorstandschef von Fresenius erringt Etappensieg im Streit um Millionen-Boni",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/fresenius-ex-vorstandschef-erringt-etappensieg-im-streit-um-millionen-boni/100280600.html",
+     "date": "2026-12-28T14:58:45.000Z",
+     "text": "Fresenius wirft dem früheren Vorstand Stephan Sturm Pflichtverletzungen vor und behält Prämien ein. Nun gewinnt Sturm mit dem ersten Urteil. Das Unternehmen geht in Berufung."
+    },
+    {
+     "title": "Altersvorsorge: Die Tücken des Altersvorsorgedepots im Erbfall",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-was-erben-beim-neuen-altersvorsorgedepot-beachten-muessen/100267569.html",
+     "date": "2026-12-28T14:55:00.000Z",
+     "text": "Ab 2027 fördert der Staat die Geldanlage am Kapitalmarkt mit dem Altersvorsorgedepot. Stirbt der Inhaber, bleibt für Kinder und andere Erben von dem Geld aber mitunter nicht mehr viel übrig."
+    },
+    {
+     "title": "Gehaltsreport 2026: 1,3 Millionen Gehaltsdaten im Vergleich: Gehören Sie zu den Besserverdienern in Deutschland?",
+     "url": "https://www.handelsblatt.com/karriere/gehalt-in-welchen-berufen-und-branchen-sie-in-deutschland-am-meisten-verdienen/100179922.html",
+     "date": "2026-12-28T14:54:00.000Z",
+     "text": "Das Gehalt gehört nach wie vor zu den Tabuthemen in Deutschland. Finden Sie heraus, wie gut Sie im Vergleich in einzelnen Berufen, Branchen und Bundesländern verdienen."
+    },
+    {
+     "title": "Aufenthaltsrecht: Niedrige Steuern, hohe Lebensqualität – Diese Länder sind attraktiv für Auswanderer",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern-welche-laender-fuer-auswanderer-steuerlich-besonders-attraktiv-sind/100133033.html",
+     "date": "2026-12-28T14:51:00.000Z",
+     "text": "Wer Deutschland verlässt, kann oft viel Geld sparen – zumindest, wenn er weiß, wohin. Einige Länder bieten clevere Sonderregeln für Zuwanderer – und ein Leben mit mehr Netto vom Brutto."
+    },
+    {
+     "title": "Stellenabbau: So vermeiden Führungskräfte die teuersten Fehler bei der Abfindung",
+     "url": "https://www.handelsblatt.com/karriere/fuehrungskraefte-so-koennen-manager-bei-einer-abfindung-mehr-geld-rausholen/100252136.html",
+     "date": "2026-12-28T14:49:00.000Z",
+     "text": "Freistellung, Bonus, Dienstwagen: Bei der Verhandlung zählt jedes Detail – Manager verschenken leicht einen fünf- bis sechsstelligen Betrag. Eine Checkliste und Beispielrechnungen zeigen, worauf es ankommt."
+    },
+    {
+     "title": "Führungskräfte: Das hilft gegen auffällig häufige Krankmeldungen im Team",
+     "url": "https://www.handelsblatt.com/karriere/unternehmen-wie-ein-einfacher-brief-kurze-fehlzeiten-reduzieren-kann/100197584.html",
+     "date": "2026-12-28T14:48:00.000Z",
+     "text": "Niemand darf Beschäftigten unterstellen, dass sie blaumachen. Was aber tun, wenn Teammitglieder auffällig oft fehlen? Ein Experiment zeigt, welche überraschend simple Methode hilft."
+    },
+    {
+     "title": "Nach der vorgezogenen Wahl: Spaniens König beginnt Gespräche zur Regierungsbildung",
+     "url": "https://www.handelsblatt.com/politik/international/nach-der-vorgezogenen-wahl-spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung/100280674.html",
+     "date": "2026-12-28T14:47:14.000Z",
+     "text": "Nach dem Wahlsieg der Konservativen steht Spanien vor einem Machtwechsel. Doch eine entscheidende Frage ist noch offen: Welche Rolle werden die Rechtspopulisten künftig spielen?"
+    },
+    {
+     "title": "Dax-Sentiment: Die Weihnachtsrally hat die Marktstimmung komplett gedreht",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-die-weihnachtsrally-hat-die-marktstimmung-komplett-gedreht/100278383.html",
+     "date": "2026-12-28T14:45:40.000Z",
+     "text": "Der deutsche Aktienmarkt legt zum Jahresabschluss zu. Allerdings gibt es kaum Absicherungen gegen fallende Kurse. Das könnte in der aktuellen Weltlage ein Problem werden."
+    },
+    {
+     "title": "Zurückweisung: Gericht: Rückführung von Mutter trotz UN-Appells rechtmäßig",
+     "url": "https://www.handelsblatt.com/politik/deutschland/zurueckweisung-gericht-rueckfuehrung-von-mutter-trotz-un-appells-rechtmaessig/100280672.html",
+     "date": "2026-12-28T14:44:46.000Z",
+     "text": "Eine syrische Mutter und ihre kleine Tochter wurden trotz eines UN-Appells nach Damaskus zurückgebracht. Das Verwaltungsgericht München hat nun erklärt, warum es die Rückführung für rechtmäßig hält."
+    },
+    {
+     "title": "USA: Trumps Angriff auf Kuba – Was Daten zum Schiffs- und Flugverkehr über seine Ziele verraten",
+     "url": "https://www.handelsblatt.com/politik/international/kuba-diese-karten-zeigen-die-brisanz-der-situation/100280588.html",
+     "date": "2026-12-28T14:42:40.000Z",
+     "text": "Die Attacke gegen den Inselstaat kam nicht überraschend. Dennoch bleibt die entscheidende Frage offen: Warum geht US-Präsident Trump dieses Wagnis ein? Eine Annäherung in drei Karten."
     }
    ]
   },
@@ -649,11 +641,11 @@
    "ok": true,
    "items": [
     {
-     "title": "Immobilien in Dubai kaufen: Wo jetzt noch hohe Renditen locken - WirtschaftsWoche",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGhlM3Q1U1Q2VGlES293ZHlleXBUZXlaY19pMFJudHhTVnBWSE9zOHZkUGtlYzg3MmtydXdOR0tqMHo4Y2hCS19nRTBWNnJCbGNkSDJpOHlVaDdMM1RvVVJQdjI1YWZ4QTJDN1NJUnR5N3c4TkdwdXFtSjE2dWtxal9mNi0zX0JKOFU5Y053S0dLZ0FBZGhXX0EtV01CWGsyVUtqN0xhaDhIZkRGc0tKenNkU1Nhbzg?oc=5",
-     "date": "2026-12-28T05:40:13.000Z",
-     "text": "Immobilien in Dubai kaufen: Wo jetzt noch hohe Renditen locken WirtschaftsWoche",
-     "via": "WirtschaftsWoche"
+     "title": "Immobilienmarkt in Deutschland: Kaufchancen trotz hoher Bauzinsen - FAZ",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdU5YRGdoRUJKamVFeFhteUtlY3AzS1E1MUNQWnRDcGlfc3gtX3dzZTFDZmFBeE55OC1sYW8yTjYyUXZITFVYMVlpOUVxa3dMRURsMjFhN2wxNXBGd1puNVlCUFdwVHc5RVlXSWN6eEswR3FnVFpkUVlDN00yLWxmNC14a3VQVS1IZHc2LWpidFlzY2daSW1udk5yandKTnpnZ0JvWHJmRndBMGwtZlRQcmY0d0hDYmxQTFNWQUYtZkhkcnFYdk9KT09Zd0Jwa3R1aTRpOVZhM3I1bjR2V2gzQklWSQ?oc=5",
+     "date": "2026-12-28T16:27:49.000Z",
+     "text": "Immobilienmarkt in Deutschland: Kaufchancen trotz hoher Bauzinsen FAZ",
+     "via": "FAZ"
     },
     {
      "title": "Immobilien im Kreis Ebersberg: Wo Wohnen am teuersten ist – und warum die Kreisstadt überrascht - Merkur.de",
@@ -663,11 +655,25 @@
      "via": "Merkur.de"
     },
     {
+     "title": "Immobilien in Dubai kaufen: Wo jetzt noch hohe Renditen locken - WirtschaftsWoche",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGhlM3Q1U1Q2VGlES293ZHlleXBUZXlaY19pMFJudHhTVnBWSE9zOHZkUGtlYzg3MmtydXdOR0tqMHo4Y2hCS19nRTBWNnJCbGNkSDJpOHlVaDdMM1RvVVJQdjI1YWZ4QTJDN1NJUnR5N3c4TkdwdXFtSjE2dWtxal9mNi0zX0JKOFU5Y053S0dLZ0FBZGhXX0EtV01CWGsyVUtqN0xhaDhIZkRGc0tKenNkU1Nhbzg?oc=5",
+     "date": "2026-12-27T08:00:00.000Z",
+     "text": "Immobilien in Dubai kaufen: Wo jetzt noch hohe Renditen locken WirtschaftsWoche",
+     "via": "WirtschaftsWoche"
+    },
+    {
      "title": "DIHK warnt: Enteignungen könnten Folgen für ganz Deutschland haben - Berliner Morgenpost",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSmtSMWlITUxGeV9YSXduX0NkNTJqOE9BUmlWTmh5UWxjUHl2RVBhdVpxQl9kRlVMN21qNEoxS3lkR1RFMG84NlA3bU8zcndVOHZ0S2UxdzZmOThqdXZMR3dlVnhEaXdMdzNGelhKWTJtWmJhZ0d0N0RMekplTFUzUDRFNmdDMkNON1poZFhjeDdYSm9IYzhTRW5GeGFIUm05M3ZHSjRpeW9XcXdHUlA5TFBxaVZQSzVNMng5Z3BpRVU0clllRnZINXhpRkVBd3VjUlJ6OGhwWQ?oc=5",
      "date": "2026-12-27T12:40:57.000Z",
      "text": "DIHK warnt: Enteignungen könnten Folgen für ganz Deutschland haben Berliner Morgenpost",
      "via": "Berliner Morgenpost"
+    },
+    {
+     "title": "\"Preiseinbrüche von rund 30 Prozent\": Welche Häuser massiv an Wert verlieren - WEB.DE",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXhmN1dHam4xWENXNWo5bVF6MEJsOWxuYmNWSUpJNDJOZzdXWFRXVGhreV95d202alhBS0lhYTk0N1Z1WGhjeU9OeUt0Q3J3T2Y5dDRTMFRTc1RVdE9IbDJmRlplaXJVOS10SG5kVE1ZbDg4NHRyQ21GdmNqR1V3X3JhYzJvSFNyLVFHVTBybHZXZEJTOEJBX0lNdTdtSEk?oc=5",
+     "date": "2026-12-25T16:01:57.000Z",
+     "text": "\"Preiseinbrüche von rund 30 Prozent\": Welche Häuser massiv an Wert verlieren WEB.DE",
+     "via": "WEB.DE"
     },
     {
      "title": "Globale Immobilienpreise verzeichnen die längste Verlustserie seit 2008 - aktien.news",
@@ -682,7 +688,15 @@
    "name": "Google News: Makler-Berichte Hamburg",
    "focus": "Marktberichte großer Makler zu Hamburg (Büro, Wohnen, Investment). Reicht 14 Tage zurück; nur Berichte, keine Werbung.",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Colliers verlegt Hamburger Standort ins Springer Quartier - it boltwise",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOemlOX1NHakRNQmNsZmhYd1JXN3JuekNwTWJ5cWNsUXdPYmFKV1N5N3BYY2lIdGdyNlBZQmJjb0UxVm1HLV85aFVBdkY4emR5VGZheXZ4Zm9aRktDMTJIWENDVG9mMzhmQ0Z6ZEZQQVVFNUNHWVZUMWZjQUN0S0d3dzdiNmc2alp6S1o1akQ2Zl9DQzg?oc=5",
+     "date": "2026-12-15T15:44:12.000Z",
+     "text": "Colliers verlegt Hamburger Standort ins Springer Quartier it boltwise",
+     "via": "it boltwise"
+    }
+   ]
   }
  ]
 }
