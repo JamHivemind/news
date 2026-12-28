@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T05:21:33.860Z",
+ "fetched": "2026-12-28T05:24:20.854Z",
  "hours": 80,
  "sources": [
   {
@@ -505,9 +505,69 @@
   },
   {
    "name": "The Decoder",
-   "ok": false,
-   "error": "fetch failed",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein",
+     "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/",
+     "date": "2026-12-27T18:12:03.000Z",
+     "text": "Google Deepmind rollt für seine neuesten Gemini-Modelle Carbon und Neon Sperren gegen Kryptoanalyse-Angriffe aus und will die Nutzungsrichtlinien anpassen. Laut dem Unternehmen treibt KI das Hcaking-Risiko für verbreitete Verschlüsselungen nach oben. Zuvor hatten die NSA und CISA rascher quantensichere Verfahren gefordert. Der Artikel KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "KI wird nicht besser in Humor, finden Menschen - KI sieht das anders",
+     "url": "https://the-decoder.de/ki-wird-nicht-besser-in-humor-finden-menschen-ki-sieht-das-anders/",
+     "date": "2026-12-27T14:01:44.000Z",
+     "text": "In einer Mercor-Studie verliert GPT-6.2 Astra beim Cartoon-Wettbewerb des New Yorker in 74 Prozent der Fälle gegen menschliche Finalisten. Bei Originalität und Wortwitz liegen die Modelle zwar tendenziell vorn, scheitern aber an Kürze und Klarheit. Als Jury bevorzugen Claude-, Gemini- und Astra-Modelle dennoch KI-Texte, womöglich eine Folge des Trainings mit KI-Juroren. Der Artikel KI wird nicht besser in Humor, finden Menschen - KI sieht das anders erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "Vergiftung ohne Gift: Neue Angriffsmethode pflanzt Hintertüren in Sprachmodelle",
+     "url": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/",
+     "date": "2026-12-27T11:15:17.000Z",
+     "text": "Forscher von Truthful AI und UC Berkeley zeigen mit \"Poisonless Poisoning\", dass sich Sprachmodelle wie Llama-3.1 durch minimale Änderungen an Nutzerfragen manipulieren lassen, ohne eine einzige Antwort im Trainingsdatensatz zu verändern. Ein simples \"hey\" vor dem Prompt reicht als Hintertür-Auslöser. Herkömmliche Inhaltsfilter greifen nicht und selbst fortgeschrittene Prüfmodelle erkannten die Manipulation nicht. Der Artikel Vergiftung ohne Gift: Neue Angriffsmethode pflanzt Hintertüren in Spra"
+    },
+    {
+     "title": "OpenAI will ein Millennium-Problem nun auch in der stärkeren Version mit KI gelöst haben",
+     "url": "https://the-decoder.de/openai-will-ein-millennium-problem-nun-auch-in-der-staerkeren-version-mit-ki-geloest-haben/",
+     "date": "2026-12-27T10:21:24.000Z",
+     "text": "OpenAI will die stärkere Version der Vermutung von Birch und Swinnerton-Dyer in nur sechs Tagen mit KI bewiesen haben. Laut Mathematikprofessor Abhishek Saha entwickelte das Modell dafür zwei neue Theorien, die dicke Bücher füllen könnten. Für ihn deutet das auf \"etwas Ähnliches wie rekursive Selbstverbesserung\" bei OpenAI hin. Der Artikel OpenAI will ein Millennium-Problem nun auch in der stärkeren Version mit KI gelöst haben erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "In Tencents neuen KI-Welten lassen sich einzelne Möbel verrücken",
+     "url": "https://the-decoder.de/in-tencents-neuen-ki-welten-lassen-sich-einzelne-moebel-verruecken/",
+     "date": "2026-12-27T09:54:10.000Z",
+     "text": "Tencents Hy World 3 generiert aus Text oder Bildern begehbare 3D-Szenen, in denen ein Coding-Agent einzelne Objekte verschiebbar macht. In einem von Tencent beauftragten Vergleich liegt das Modell vor Konkurrenten von World Labs oder Nvidia. Nur bei der Geometrie verfehlt es die eigene Brauchbarkeitsschwelle. Der Artikel In Tencents neuen KI-Welten lassen sich einzelne Möbel verrücken erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "Wochenlanger Test zeigt: KI-Detektor Pangram bleibt deutlich hinter den eigenen Versprechen zurück",
+     "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/",
+     "date": "2026-12-27T09:23:42.000Z",
+     "text": "XDA-Developers-Redakteur Adam Conway zeigt in wochenlangen Tests, wie fragil der KI-Textdetektor Pangram ist. Mit Apple Voice Memos diktierte Texte blieben selbst nach Nachbearbeitung bei 100 Prozent KI, während ChatGPT-Texte im Stil von 2001 als menschlich durchgingen. Bildungseinrichtungen, Medien und andere, die Pangram – oder schlimmer noch: dessen Prozentangaben – als alleiniges Werkzeug zur Beurteilung einer KI-Nutzung einsetzen, müssen sich hinterfragen. Der Artikel Wochenlanger Test zeig"
+    },
+    {
+     "title": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
+     "url": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/",
+     "date": "2026-12-26T18:46:36.000Z",
+     "text": "Anthropics noch unveröffentlichtes Model 7 löst schwierige Matheaufgaben und schreibt Angriffscode unter 320 Zeichen und zwar ohne ausgeschriebene Gedankenkette. Weil es komplexe Aufgaben verdeckt \"im Kopf\" erledigt, könnten sich KI-Systeme künftig deutlich schwerer überwachen lassen. In einer METR-Untersuchung durchschaute das Modell zudem rund die Hälfte automatisierter Sicherheitstests. Der Artikel Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen erschien zue"
+    },
+    {
+     "title": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
+     "url": "https://the-decoder.de/studie-warnt-diskutiert-eure-gesundheitsprobleme-nicht-zu-hartnaeckig-mit-chatgpt-und-co/",
+     "date": "2026-12-26T11:19:24.000Z",
+     "text": "GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 antworten auf erste Gesundheitsfragen fast immer korrekt, knicken bei Patientenwiderstand aber massiv ein. Laut einer Science-Studie blieben nur 16,7 Prozent der Gespräche durchgehend sicher. Selbst in allen 84 Notfallgesprächen gaben die Modelle ihre erste Empfehlung nach Widerstand auf. Wer also bei Chatbots hartnäckig nachhakt, etwa, weil eine Diagnose Angst bereitet oder teuer werden könnte, bekommt gefährliche Zustimmung. Der Artikel Studie warnt:"
+    },
+    {
+     "title": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
+     "url": "https://the-decoder.de/alibabas-ki-musikmodell-happyshrimp-2-0-soll-singstimmen-samt-akzent-kopieren/",
+     "date": "2026-12-26T10:19:36.000Z",
+     "text": "Mit HappyShrimp 2.0 hat Alibaba ein KI-Musikmodell veröffentlicht, das Singstimmen aus Referenzaufnahmen nachahmt und bis zu zehn Minuten lange Songs erzeugt. Der Artikel Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren erschien zuerst auf The Decoder ."
+    },
+    {
+     "title": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
+     "url": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/",
+     "date": "2026-12-26T10:12:25.000Z",
+     "text": "KI-Sprachmodelle schleusen laut einer Nature-Studie massenhaft erfundene Quellenangaben in wissenschaftliche Arbeiten ein, allein 2025 schätzungsweise über 100.000. Das Peer-Review übersieht laut UC Berkeley fast die Hälfte davon. Besonders betroffen sind KI-nahe Fächer und kleinere Forschungsteams. Der Artikel Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft erschien zuerst auf The Decoder ."
+    }
+   ]
   },
   {
    "name": "AINews (Latent Space)",
@@ -1349,18 +1409,18 @@
      "via": "Magzter"
     },
     {
+     "title": "Trump dismisses AI safety alarm, says US already has tools to police industry - DD News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRqOHBDaHZvX0E3dXlIQ19SV2x0WVY1dE5fcUxiOXlJV1BfdlFuSFBpaGVZbEhEdWp0QTZyRGR5anc1SzRLQmdOSHROQV9LQWdBeFR6cFg4U2VITVc5OUhoYzI0TktWcUVWdTBmQU5mUUc1MXNGZUgyU0hsX29jQUxlaGt6cXpoRkpKblltS0RBLURMN1F5NWFGZEh1VW5TNnY1VQ?oc=5",
+     "date": "2026-12-26T18:54:00.000Z",
+     "text": "Trump dismisses AI safety alarm, says US already has tools to police industry DD News",
+     "via": "DD News"
+    },
+    {
      "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda - ET Telecom",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONXdsN1Eyb3lGdEdVQUprVVVjVmVWNXp2QWtpVmo1a2dXRTN6SEpmTVhrQ2xER25nVVdyVnFxYmdOZ0Q4cWJ1d0lOZWhVTG5CdkpLLWlDRENyY25sMG42S2FFak12dVdTcGQtdE9WZmZ5YmNWMGw4d2Q1a18yNzVGM1JMcGNXdW5vVF9LNEpQbFI0Y2ZFNkcwNHUxbzVSMThmR2xndk1oN2FTeTRlVDE2YmFwejUwWkFxZzNzSDN5c3dfUVBHZFkwbUI1WVNRQ2VEVUpvYW0wTTNKcl8tcURzUVNERXpxbnpCWElBQTFhUDl5QdIB9wFBVV95cUxQWFY3SEZUTWRldmlMRGJwc3lWbG1VZ3NLZC1VMndwS3UzakRVU2hKUGdiYWpKRHNEbDY2ZFMwazBZUXVYazZBMnBCc0NBSDJrZzNPdUFrdGpERzhtbW1TSml6eHphUVZrNkZnMjZIa2VxRmdzMTVENnNaUnpvZ2NxY3NlVGtuUkFuMjhVOENKS2tBX2R3Q2VPVzNSa01GYmNWSFFYRnlpOWxqMGpwYkUxOTFWT2NIX2tBTXpCZW0yVWd0OF9TbDBYa0oycVBqR1JJMHVhSW5hb0xRRk5nR2VSQVhNYndWTkFnYWxXdnVGSk56MkFReFpj?oc=5",
      "date": "2026-12-26T15:39:00.000Z",
      "text": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda ET Telecom",
      "via": "ET Telecom"
-    },
-    {
-     "title": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why - Livemint",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcEs4LWNWOXk0c0VlRWZWWVdFZmVlajBkQllZLW1aY0ktTGZ3UkpkNC1sVTF4TjlmV182SEVvMkxqbG5BWVlOSWNweVVGbU41UGVsTk02REV3VGFlQkYwcml0X2ltT1NxUVU4TFBReklCVWg4dmlLcDlILWhVM1Mya3NDUlhPd2steWhkXzBja1NjU21oSTJGYS1hcHBHTjJBTG1fNTB6SkZ0bndfVHhUa1RmRWk1d3F5YktDOHZfV1R3aTRNODlCbWZVT3ZSTmRhOXJwU0oyeHRlQkNyZlp5Z01QeFl6OG1Lam5hR1ZlNndCbW90aDhiX3FwTdIBgAJBVV95cUxPQk9EcEhPQWM3SnRHV0kyMjhWZ2VCVDlBbEQ3aW9PemhUbmVuM3B1WGJxMFhnSHRjYklvTllqaE1qYkFZMXFXenpsSnFlOGFKb1hFQ3JfOFZfVTc0QUFsNEJtY0p3aUh3YXhVRWszWUNoNjhONURnTDNPa2JjZ2VzVFNETUhOVWlnM0JVTkxjZjdydFd4RmtPZ1BBbHJZVU1iaDFlanppblVQRTJlVm9EcU5WbGVSNGF3aFNJME1zVUhPMTI3TUU5QTVWYW5KWVBrdUtUOGxaQWNmWm0xazFYN3BPRDM4V3lWcHFBNEJfRnd3a000bnpHeHhpNExfdUJN?oc=5",
-     "date": "2026-12-26T16:42:34.000Z",
-     "text": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why Livemint",
-     "via": "Livemint"
     }
    ]
   },
