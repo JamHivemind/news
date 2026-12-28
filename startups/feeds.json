@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T18:02:51.800Z",
+ "fetched": "2026-12-28T20:02:17.342Z",
  "hours": 80,
  "sources": [
   {
@@ -22,8 +22,8 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
