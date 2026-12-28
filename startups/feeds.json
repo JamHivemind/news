@@ -1,10 +1,11 @@
 {
- "fetched": "2026-12-28T05:17:32.357Z",
+ "fetched": "2026-12-28T05:21:54.195Z",
  "hours": 80,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 520",
    "items": []
   },
   {
