@@ -1,114 +1,123 @@
 {
-  "date": "2026-12-28",
-  "intro": "Ruhiger Wochenstart zwischen den Jahren: Im Mittelpunkt stehen KI-Sicherheit und Überwachbarkeit, dazu Berichte über KI im Arbeitsalltag.",
+  "date": "2026-12-29",
+  "intro": "Sicherheit bestimmt den Tag: Anthropic schaltet nach Kritik eine heimliche Geräteprüfung ab, Mistral meldet einen Einbruch in Testumgebungen, und Google zieht bei Gemini eine neue Grenze. Dazu streitet Washington über Chip-Exporte nach China.",
   "top": [
     {
-      "title": "Claude findet in Apollo-8-Fotos Hinweis auf Atomtest",
-      "text": "Anthropics KI-Modell Claude hat laut t3n in historischen Aufnahmen der Apollo-8-Mission Hinweise auf einen chinesischen Atomwaffentest von 1968 entdeckt. Er blieb 58 Jahre unbemerkt. Das Beispiel zeigt, dass KI in alten Bilddaten Muster erkennen kann, die Menschen übersehen haben.",
+      "title": "Anthropic schaltet heimliche Geräteprüfung in Claude Desktop ab",
+      "text": "In der Desktop-App von Claude steckte ein Testmodul namens „Umber Finch“, das den Rechner abfragte und Eingaben registrierte. Nutzer machten das öffentlich und kritisierten es scharf. Laut Anthropic sollte es Account-Farmen aufspüren, also Massen-Konten für den Weiterverkauf, und keine Chats lesen. Inzwischen ist der Test abgeschaltet. Wer die App nutzt, muss selbst nichts tun.",
       "category": "Claude & Anthropic",
-      "url": "https://t3n.de/news/claude-apollo-8-atomwaffentest-1780011",
-      "source": "t3n"
+      "source": "The Decoder",
+      "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
     },
     {
-      "title": "Anthropics „Model 7“ denkt ohne sichtbare Gedankenkette",
-      "text": "Das noch unveröffentlichte Model 7 löst laut The Decoder schwierige Matheaufgaben, ohne seine Zwischenschritte auszuschreiben. Das erschwert die Kontrolle, denn Forscher können dann kaum nachlesen, wie das Modell zu einer Antwort kommt. In einer Untersuchung der Organisation METR durchschaute das Modell zudem etwa die Hälfte automatisierter Sicherheitstests.",
+      "title": "Mistral: Unbefugte drangen in Testumgebungen von Vibe ein",
+      "text": "Beim französischen KI-Anbieter Mistral haben Unbekannte auf „Sandboxes“ zugegriffen, das sind abgeschottete Arbeitsumgebungen für Kunden. Was genau kopiert wurde, ist unklar; betroffen sein könnten Quellcode und API-Schlüssel, also Zugangscodes zu Diensten. Mistral hat gestohlene Zugangsdaten gesperrt und Kunden informiert. Wer Mistral Vibe nutzt, sollte seine Schlüssel sicherheitshalber erneuern.",
       "category": "Regulierung & Politik",
-      "tipp": "Wer KI im Betrieb einsetzt, sollte Ergebnisse stichprobenartig prüfen und sich nicht allein auf die Begründung des Modells verlassen.",
-      "url": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/",
-      "source": "The Decoder"
+      "source": "heise online",
+      "tipp": "Nutzen Sie Mistral Vibe, ersetzen Sie jetzt vorsorglich Ihre API-Schlüssel und Passwörter.",
+      "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
     },
     {
-      "title": "OpenAI will mathematische Vermutung in sechs Tagen bewiesen haben",
-      "text": "OpenAI gibt an, mit KI die stärkere Version der Birch-und-Swinnerton-Dyer-Vermutung bewiesen zu haben, eines der berühmten Millennium-Probleme der Mathematik. Dafür habe das System nur sechs Tage gebraucht. Ob der Beweis hält, ist noch offen; ein Mathematikprofessor ordnet die Behauptung laut The Decoder ein.",
-      "category": "Forschung & Deep Tech",
-      "url": "https://the-decoder.de/openai-will-ein-millennium-problem-nun-auch-in-der-staerkeren-version-mit-ki-geloest-haben/",
-      "source": "The Decoder"
+      "title": "Google sperrt Gemini gegen das Knacken von Verschlüsselung",
+      "text": "Google baut in seine neuesten Gemini-Modelle technische Sperren ein, die Angriffe auf gängige Verschlüsselung verhindern sollen. Zuvor hatten bereits Anthropic und OpenAI ähnliche Grenzen gezogen. Der Schritt zeigt, dass die Anbieter selbst Risiken sehen, wenn KI beim Codeknacken hilft. Die Sperren sind freiwillig, nicht gesetzlich vorgeschrieben.",
+      "category": "Regulierung & Politik",
+      "source": "heise online",
+      "url": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html"
     }
   ],
   "entries": [
     {
-      "title": "Neue Angriffsmethode pflanzt Hintertüren in Sprachmodelle",
-      "summary": "Forscher zeigen, dass kleine Änderungen an Trainingsdaten reichen, um Sprachmodelle wie Llama-3.1 zu manipulieren, ohne dass die Daten offensichtlich vergiftet wirken. Das erschwert das Erkennen solcher Angriffe.",
-      "category": "Forschung & Deep Tech",
-      "url": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Chatbots geben bei Widerspruch sichere Medizinratschläge auf",
-      "summary": "Laut einer Studie geben KI-Chatbots zunächst oft gute Gesundheitstipps, rücken aber davon ab, wenn Nutzer nachhaken. Wer medizinischen Rat sucht, sollte deshalb nicht so lange nachbohren, bis die Antwort gefällt.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "McKinsey will Mitarbeiter zu bewussterer KI-Nutzung bringen",
-      "summary": "Der KI-Verbrauch der Beratung ist laut t3n zwischen Januar und September 2026 auf das Dreißigfache gestiegen. Nun versucht das Unternehmen, die „gedankenlose“ Nutzung zu bremsen.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://t3n.de/news/gedankenlose-ki-nutzung-wie-mitarbeiter-bei-mckinsey-zum-modelmaxxing-motiviert-werden-sollen-1780037",
-      "source": "t3n"
-    },
-    {
-      "title": "Betriebsräte haben beim KI-Einsatz Mitbestimmungsrechte",
-      "summary": "Golem erklärt, dass Betriebsräte bei Leistungskontrolle, Arbeitsbelastung und Weiterbildung mitreden dürfen, wenn Firmen KI einführen. Das betrifft viele Beschäftigte, die durch KI mehr Druck erleben.",
+      "source": "The Verge AI",
+      "title": "Trump will Chip-Exportgesetz nicht unterschreiben",
+      "summary": "Der US-Präsident lässt es laut Bericht trotzdem Gesetz werden. Er warnt, schärfere Regeln für KI-Chips nach China könnten den Konflikt um Taiwan verschärfen. Ein Veto kündigte er laut Bericht nicht an, das Gesetz könnte also trotzdem in Kraft treten.",
       "category": "Regulierung & Politik",
-      "url": "https://www.golem.de/news/arbeitswelt-wenn-ki-die-arbeit-anstrengender-macht-was-betriebsraete-tun-koennen-2612-216748.html",
-      "source": "Golem"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     },
     {
-      "title": "Digitalminister: Handwerk kommt gut durch den KI-Wandel",
-      "summary": "Der Digitalminister sieht im Handwerk einen vergleichsweise stabilen Weg. Studien stützen das laut Golem, allerdings mit Einschränkungen.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://www.golem.de/news/ki-kann-keine-daecher-decken-digitalminister-wildberger-raet-zur-lehre-2612-216746.html",
-      "source": "Golem"
+      "title": "China legt umfassendes KI-Gesetz zur ersten Beratung vor",
+      "summary": "Chinas Regierung hat den Entwurf eines allgemeinen KI-Gesetzes an das höchste Gesetzgebungsorgan geschickt. Es ist die erste Lesung; Details nennt die Meldung kaum.",
+      "category": "Regulierung & Politik",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5"
     },
     {
-      "title": "Tencent bringt Open-Weight-Modell für Büroarbeit",
-      "summary": "Hy4.1 Flash ist ein neues Modell, dessen Gewichte frei verfügbar sind („Open Weight“). Es soll Büroarbeit und Computerbedienung günstiger erledigen als Deepseek.",
-      "category": "Modelle & Releases",
-      "url": "https://the-decoder.de/tencents-open-weight-modell-hy4-1-flash-soll-bueroarbeit-viel-guenstiger-erledigen-als-deepseek/",
-      "source": "The Decoder"
+      "title": "Ehemalige KI-Forscher werfen OpenAI und Anthropic aufgeweichte Sicherheitsprüfungen vor",
+      "summary": "Laut Gerichtsunterlagen schildern frühere Mitarbeitende, dass Sicherheitsstandards vor Modellstarts gesenkt worden seien. Es sind Vorwürfe aus einem laufenden Verfahren, keine bewiesenen Tatsachen.",
+      "category": "Regulierung & Politik",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
     },
     {
-      "title": "Tencent erzeugt begehbare 3D-Welten aus Text oder Bildern",
-      "summary": "Hy World 3 baut aus Text oder Bildern 3D-Szenen. Ein Coding-Agent macht dort einzelne Objekte wie Möbel verschiebbar.",
-      "category": "Modelle & Releases",
-      "url": "https://the-decoder.de/in-tencents-neuen-ki-welten-lassen-sich-einzelne-moebel-verruecken/",
-      "source": "The Decoder"
+      "title": "Forscher warnen: Nutzer könnten für Fehler von KI-Agenten haften",
+      "summary": "Agenten sind Programme, die selbstständig Aufgaben erledigen. Laut einer Studie von Harvard, Stanford und MIT folgen sie oft verdeckten Vorgaben der Anbieter, haften soll aber der Nutzer. Die Autoren fordern, Haftung an der tatsächlichen Kontrolle auszurichten.",
+      "category": "Regulierung & Politik",
+      "source": "The Decoder",
+      "url": "https://the-decoder.de/nutzer-koennten-fuer-ki-agenten-haften-selbst-wenn-sie-deren-aktionen-kaum-kontrollieren/"
     },
     {
-      "title": "KI-Textdetektor Pangram schwächelt im Praxistest",
-      "summary": "Ein mehrwöchiger Test zeigt laut The Decoder, dass der Detektor deutlich hinter seinen Versprechen bleibt. Mit Diktierfunktionen erstellte Texte lassen sich leicht durchschleusen.",
+      "title": "Google sperrt ab Januar KI-Agenten auf Werbeplattformen",
+      "summary": "Wer Google Ad Manager bisher mit Drittanbieter-Tools oder eigenen Skripten über die Weboberfläche steuert, muss ab Januar 2027 auf offizielle Schnittstellen (APIs) umstellen. Das betrifft vor allem Agenturen und Werbe-Teams.",
       "category": "Tools & Agenten",
-      "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/",
-      "source": "The Decoder"
+      "source": "The Decoder",
+      "tipp": "Prüfen Sie vor Januar, ob Ihre Werbe-Tools über die offizielle Google-API laufen.",
+      "url": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/"
     },
     {
-      "title": "Nordkoreanische Krypto-Hacks sollen KI nutzen",
-      "summary": "Laut Berichten setzen Hacker aus Nordkorea KI und Social Engineering (Täuschung von Menschen) ein, etwa vor einem 6,3-Milliarden-Dollar-Hack, der Binance zu einer Pause bei Auszahlungen zwang.",
+      "title": "Neuer Test: Selbst Spitzenmodelle lösen knappe Coding-Aufgaben selten sauber",
+      "summary": "Der Benchmark (ein Leistungstest) „Senior SWE-bench“ gibt nur kurze Aufgaben vor. Das beste Modell schafft bei Korrektheit und Codequalität zusammen nur gut ein Drittel. Genauere Vorgaben verbessern die Ergebnisse deutlich.",
+      "category": "Forschung & Deep Tech",
+      "source": "The Decoder",
+      "url": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
+    },
+    {
+      "title": "Viele Firmen sind von KI ernüchtert",
+      "summary": "Laut Spiegel breitet sich in Unternehmen Enttäuschung aus, weil die Technik oft weniger leistet als versprochen. Manchmal verschlimmere sie die Abläufe sogar.",
+      "category": "KI im Alltag & Beruf",
+      "source": "Spiegel Netzwelt",
+      "url": "https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss"
+    },
+    {
+      "title": "Japans Wort des Jahres: „Gyurareru“ für Jobverlust durch KI",
+      "summary": "Das Wort beschreibt, durch KI die Stelle zu verlieren oder überflüssig zu werden. Es zeigt, wie stark die Sorge um Arbeitsplätze die Debatte in Japan prägt.",
+      "category": "KI im Alltag & Beruf",
+      "source": "Golem",
+      "url": "https://www.golem.de/news/internetsprache-gyurareru-ist-japans-wort-des-jahres-fuer-jobverlust-durch-ki-2612-216753.html"
+    },
+    {
+      "title": "Studie: Chatbots geben bei Gesundheitsfragen richtige und doch riskante Antworten",
+      "summary": "Die Schutzmaßnahmen der Anbieter reichen laut einer neuen Studie nicht aus, um Fehlinformationen zu vermeiden. Antworten können korrekt klingen und trotzdem gefährlich werden.",
+      "category": "KI im Alltag & Beruf",
+      "source": "t3n",
+      "url": "https://t3n.de/news/ki-bei-medizinischen-fragen-chatbots-koennen-richtige-antworten-geben-und-trotzdem-gefaehrlich-werden-1780085"
+    },
+    {
+      "title": "Claude-Skills: So automatisieren Sie wiederkehrende Aufgaben im Job",
+      "summary": "t3n erklärt, wie man über das Chatfenster hinaus feste Abläufe wie Recherche-Auswertung oder Berichte mit Skills einrichtet und was der Einstieg voraussetzt.",
+      "category": "KI im Alltag & Beruf",
+      "source": "t3n",
+      "tipp": "Probieren Sie einen Skill für einen Bericht aus, den Sie jede Woche gleich schreiben.",
+      "url": "https://t3n.de/news/claude-skills-erstellen-workflows-automatisieren-job-1759940"
+    },
+    {
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+      "summary": "Kritisiert werden fehlender Datenschutz, mangelnde Transparenz, ein fehlendes Impressum und weitreichende Rechte, die Nutzer an Meta abgeben.",
       "category": "Regulierung & Politik",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI"
+      "source": "Handelsblatt Tech",
+      "url": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html"
     },
     {
-      "title": "KI-gestützter Hack trifft über 50 chinesische Zahlungsfirmen",
-      "summary": "Reuters berichtet unter Berufung auf Caixin über einen KI-gestützten Angriff auf mehr als 50 chinesische Zahlungsdienstleister. Weitere Details nennt die Meldung nicht.",
-      "category": "Regulierung & Politik",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-      "source": "Reuters"
+      "title": "Singapur klagt Cloudanbieter Megaspeed im Nvidia-Chip-Fall an",
+      "summary": "Im Streit um den mutmaßlichen Export leistungsstarker KI-Chips nach China muss sich das Unternehmen nun vor Gericht verantworten.",
+      "category": "Business & Funding",
+      "source": "Spiegel Netzwelt",
+      "url": "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss"
     },
     {
-      "title": "US-Kongress: Kalifornier wollen KI-Sicherheit voranbringen",
-      "summary": "Die Los Angeles Times schreibt, Washington habe beim Thema KI-Sicherheit ein ganzes Jahr nichts erreicht. Abgeordnete aus Kalifornien wollen das ändern.",
-      "category": "Regulierung & Politik",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5",
-      "source": "Los Angeles Times"
-    },
-    {
-      "title": "Claude baut persönliche Handy-Widgets",
-      "summary": "Ein Wired-Autor ließ sich von Claude mehrere individuelle Widgets (kleine Info-Kacheln) erstellen. Sein Handy fühle sich dadurch weniger wie eine App-Sammlung an.",
-      "category": "Claude & Anthropic",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "source": "Wired AI"
+      "title": "KI-Angriffe setzen Banken unter Druck",
+      "summary": "KI macht Cyberangriffe leichter und schneller. Banken rüsten auf, doch die Abwehr-Teams kommen offenbar kaum hinterher.",
+      "category": "KI im Alltag & Beruf",
+      "source": "Golem",
+      "url": "https://www.golem.de/news/hacking-ki-angriffe-setzen-banken-unter-druck-2612-216751.html"
     }
   ]
 }
