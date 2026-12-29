@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-28T20:02:17.342Z",
- "hours": 80,
+ "fetched": "2026-12-29T05:17:39.889Z",
+ "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
@@ -22,8 +22,8 @@
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
    "items": []
   },
   {
@@ -64,13 +64,26 @@
   {
    "name": "Sifted",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "The most active acquirers of European startups in 2026",
+     "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+     "date": "2026-12-29T05:00:38.000Z",
+     "text": ""
+    }
+   ]
   },
   {
    "name": "TechCrunch Startups",
    "focus": "Nur Europa-Bezug oder sehr große Runden",
    "ok": true,
    "items": [
+    {
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "date": "2026-12-28T20:33:01.000Z",
+     "text": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
     {
      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
@@ -94,24 +107,6 @@
      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
      "date": "2026-12-27T15:00:00.000Z",
      "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special."
-    },
-    {
-     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-     "date": "2026-12-26T16:00:00.000Z",
-     "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
-    },
-    {
-     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-     "date": "2026-12-26T15:00:00.000Z",
-     "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories."
-    },
-    {
-     "title": "A look back at the European unicorns of 2026",
-     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-     "date": "2026-12-25T23:45:00.000Z",
-     "text": "57 new unicorns were born out of Europe in 2026 — more than one a week."
     }
    ]
   },
@@ -133,13 +128,6 @@
      "date": "2026-12-26T09:11:08.000Z",
      "text": "A 26 Ost in Hamburg: Finanzierung für wichtige Autobahnverbindung steht WELT",
      "via": "WELT"
-    },
-    {
-     "title": "Food Innovation Camp 2027 Hamburg: Termin, Stände - Gründerfreunde",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lSmY2N3BOeDNHV0s0UHlRc0NSeTZkWEdEWE9KdmM3ZUEzT2FOc0x6b3ZxNXhybGRDUnpPZU5qal9KN0RXX2IzZFN5QWYtQWxPZ3RLSWdoMDg5MF9JWS1KWjhqWWJnT2MxWmZn?oc=5",
-     "date": "2026-12-21T21:09:04.000Z",
-     "text": "Food Innovation Camp 2027 Hamburg: Termin, Stände Gründerfreunde",
-     "via": "Gründerfreunde"
     }
    ]
   },
@@ -147,7 +135,15 @@
    "name": "Google News: Finanzierungsrunden DE",
    "focus": "Finanzierungsrunden deutscher Startups mit Betrag",
    "ok": true,
-   "items": []
+   "items": [
+    {
+     "title": "Stablecoin-Startup ZAR sammelt 12,9 Millionen Dollar in Finanzierungsrunde unter der Leitung von a16z - WEEX",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWVzZm10cnY4MUNRXzNQM1ZHZk9vMVhKRlY3VmxaQ3Z6cmQwOWlWTTRNcngzYnhTeGJiMU5XcF9CWndmWHR6aUJ3TW03LXJlQmhESTI5MHNROGlNY0I4Tm5tcFJqVG0wQlV6aWNsQ2Y5am9uYkktTjIzdXh5eTRGd2hTSG9jc2I2RkViZjZ6R1NtNmo2OVFGRlZXc2U0MWFZcm41REpTQ1NVTEQtT1pILTh2VQ?oc=5",
+     "date": "2026-12-28T11:25:25.000Z",
+     "text": "Stablecoin-Startup ZAR sammelt 12,9 Millionen Dollar in Finanzierungsrunde unter der Leitung von a16z WEEX",
+     "via": "WEEX"
+    }
+   ]
   }
  ]
 }
