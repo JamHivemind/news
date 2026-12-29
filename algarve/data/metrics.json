@@ -1,32 +1,32 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-29T10:35:53.484Z",
+   "stand": "2026-12-29T15:56:35.494Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-29T10:30",
-     "temp": 14.3,
-     "gefuehlt": 13.4,
-     "wind": 6.6,
-     "boeen": 19.1,
-     "code": 2,
-     "meer": 15.7,
-     "wellen": 0.36,
+     "zeit": "2026-12-29T15:45",
+     "temp": 16.7,
+     "gefuehlt": 15.6,
+     "wind": 8.4,
+     "boeen": 16.9,
+     "code": 3,
+     "meer": 15.8,
+     "wellen": 0.4,
      "tage": [
       {
        "d": "2026-12-29",
        "code": 3,
-       "max": 16.7,
+       "max": 16.9,
        "min": 8.8,
        "regen": 0,
-       "boeen": 23.4
+       "boeen": 22.7
       },
       {
        "d": "2026-12-30",
        "code": 3,
-       "max": 16.5,
-       "min": 12.1,
+       "max": 16.6,
+       "min": 12,
        "regen": 0,
        "boeen": 20.5
       },
@@ -74,19 +74,19 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-29T10:30",
-     "temp": 15,
-     "gefuehlt": 13.5,
-     "wind": 11.1,
-     "boeen": 17.3,
-     "code": 2,
-     "meer": 16.2,
-     "wellen": 2.02,
+     "zeit": "2026-12-29T15:45",
+     "temp": 16.4,
+     "gefuehlt": 15.1,
+     "wind": 10.2,
+     "boeen": 16.6,
+     "code": 3,
+     "meer": 16.3,
+     "wellen": 1.98,
      "tage": [
       {
        "d": "2026-12-29",
        "code": 3,
-       "max": 16.1,
+       "max": 16.4,
        "min": 13.8,
        "regen": 0,
        "boeen": 19.1
@@ -94,8 +94,8 @@
       {
        "d": "2026-12-30",
        "code": 3,
-       "max": 15.8,
-       "min": 14.3,
+       "max": 15.7,
+       "min": 13.9,
        "regen": 0,
        "boeen": 23.8
       },
@@ -144,11 +144,19 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-29T10:35:54.339Z",
-   "liste": []
+   "stand": "2026-12-29T15:56:36.209Z",
+   "liste": [
+    {
+     "typ": "Hoher Seegang",
+     "level": "yellow",
+     "von": "2026-12-31T18:00:00",
+     "bis": "2027-01-01T12:00:00",
+     "text": "Na costa ocidental: ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
+    }
+   ]
   },
   "risiko": {
-   "stand": "2026-12-29T10:35:54.681Z",
+   "stand": "2026-12-29T15:56:36.473Z",
    "d0": {
     "datum": "2026-12-29",
     "kreise": {
@@ -193,9 +201,20 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-29T05:18:13.534Z",
-   "liste": []
+   "stand": "2026-12-29T15:56:37.511Z",
+   "liste": [
+    {
+     "ort": "Faro, Monchique, Monchique",
+     "kreis": "Monchique",
+     "status": "Conclusão",
+     "natur": "Queima",
+     "seit": "29-12-2026 14:54",
+     "leute": 7,
+     "fahrzeuge": 3,
+     "luft": 0
+    }
+   ]
   }
  },
- "updated": "2026-12-29T10:35:54.721Z"
+ "updated": "2026-12-29T15:56:37.511Z"
 }
