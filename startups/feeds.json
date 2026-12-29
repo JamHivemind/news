@@ -1,24 +1,12 @@
 {
- "fetched": "2026-12-29T05:25:53.428Z",
+ "fetched": "2026-12-29T08:46:16.680Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": true,
-   "items": [
-    {
-     "title": "#Brandneu - 5 neue Startups: Arbinomos, collatio, Solid Labs, Skalvar Technologies, kivenio",
-     "url": "https://www.deutsche-startups.de/2026/12/28/5-neue-startups-arbinomos-collatio-solid-labs-skalvar-technologies-kivenio/",
-     "date": "2026-12-28T12:55:00.000Z",
-     "text": "Erneut bereichern vielversprechende Neugründungen die Startup-Szene. Im Folgenden stellen wir diese jungen Unternehmen vor: Arbinomos, collatio, Solid Labs, Skalvar Technologies und kivenio."
-    },
-    {
-     "title": "#StartupsToWatch - SportsTech-Startups, die alle kennen sollten",
-     "url": "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten/",
-     "date": "2026-12-28T10:55:00.000Z",
-     "text": "Fußball, Padel, Bouldern oder Laufevents: In der SportsTech-Szene tut sich gerade einiges. Neue Startups digitalisieren den Sport, bauen moderne Sportstätten und setzen auf neue Sporterlebnisse. Hier sind einige SportsTech-Startups, die uns zuletzt aufgefallen sind."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 520",
+   "items": []
   },
   {
    "name": "deutsche-startups.de (Google News)",
@@ -41,6 +29,12 @@
    "name": "EU-Startups",
    "ok": true,
    "items": [
+    {
+     "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+     "url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+     "date": "2026-12-29T07:46:58.000Z",
+     "text": "Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Agreement for Future Equity (SAFE). Venture capital firms Twelve Below and blisce led the SAFE. In […] The post UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target appe"
+    },
     {
      "title": "OPINION: Customers who love you aren’t proof of product-market fit",
      "url": "https://www.eu-startups.com/2026/12/opinion-customers-who-love-you-arent-proof-of-product-market-fit/",
@@ -115,6 +109,13 @@
    "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
    "ok": true,
    "items": [
+    {
+     "title": "Das war das Hamburger Startup-Jahr 2026 – Juli bis Dezember - Hamburg Startups",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmFuV2lzVVRxWWNvTmR5VHQ4UzJmV3NGWkZIN0stMWwtbmttdzVreU95akhYMzlSOVJ2WFdyZk9WblhaOGJoNTFpa2JMMU93aWJsVGpNVUFSUFZpb0tTTDRQRVhQRzBHTU9WTlI4WUtvU1gzZjhvU3A1a253Q0FXbW5tZFluYlNKTm1RYjR1bUg5a3h2dFE?oc=5",
+     "date": "2026-12-29T08:30:19.000Z",
+     "text": "Das war das Hamburger Startup-Jahr 2026 – Juli bis Dezember Hamburg Startups",
+     "via": "Hamburg Startups"
+    },
     {
      "title": "Leiterplatten aus Hamburg: \"Man rennt uns hier die Bude ein\" - NDR.de",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMktMVlhXZnZkMzRLOElaOXhuOFRoVGVreHhZZXdkWnl1b0FwMHhFNmVKdERmODM5c3VKNGhFeG5DVGVlRjBtSHRjbUFQbVdnT0U1ZDJ0N1FEd1Bkbi01MF92ZjNnOV9CMWZGWEVxb0dyNWcyQnktMDRKcE5ZWWlfVm9fS0dsMm5YdjdjVGNYLXdwbUsydm4zRHlpZVgxcGhBcUp0WkxoV2JqZFRMU2hzSWZEbnM4TnFmdnZIcg?oc=5",
