@@ -1,23 +1,23 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-29T15:56:35.494Z",
+   "stand": "2026-12-29T17:17:42.854Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-29T15:45",
-     "temp": 16.7,
-     "gefuehlt": 15.6,
-     "wind": 8.4,
-     "boeen": 16.9,
-     "code": 3,
+     "zeit": "2026-12-29T17:15",
+     "temp": 16,
+     "gefuehlt": 15.3,
+     "wind": 6.3,
+     "boeen": 12.2,
+     "code": 2,
      "meer": 15.8,
-     "wellen": 0.4,
+     "wellen": 0.38,
      "tage": [
       {
        "d": "2026-12-29",
        "code": 3,
-       "max": 16.9,
+       "max": 17.1,
        "min": 8.8,
        "regen": 0,
        "boeen": 22.7
@@ -25,38 +25,38 @@
       {
        "d": "2026-12-30",
        "code": 3,
-       "max": 16.6,
+       "max": 16.7,
        "min": 12,
        "regen": 0,
-       "boeen": 20.5
+       "boeen": 17.3
       },
       {
        "d": "2026-12-31",
        "code": 3,
-       "max": 16.1,
-       "min": 10.1,
+       "max": 16,
+       "min": 9.9,
        "regen": 0,
        "boeen": 39.2
       },
       {
        "d": "2027-01-01",
-       "code": 1,
-       "max": 16.5,
-       "min": 8.6,
+       "code": 2,
+       "max": 16,
+       "min": 6.7,
        "regen": 0,
-       "boeen": 28.4
+       "boeen": 27.4
       },
       {
        "d": "2027-01-02",
        "code": 3,
-       "max": 17.2,
-       "min": 9.8,
+       "max": 17.4,
+       "min": 9.6,
        "regen": 0,
-       "boeen": 30.2
+       "boeen": 41.8
       },
       {
        "d": "2027-01-03",
-       "code": 2,
+       "code": 3,
        "max": 18.9,
        "min": 9.2,
        "regen": 0,
@@ -74,19 +74,19 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-29T15:45",
-     "temp": 16.4,
-     "gefuehlt": 15.1,
-     "wind": 10.2,
-     "boeen": 16.6,
+     "zeit": "2026-12-29T17:15",
+     "temp": 16,
+     "gefuehlt": 15.7,
+     "wind": 4,
+     "boeen": 7.9,
      "code": 3,
      "meer": 16.3,
-     "wellen": 1.98,
+     "wellen": 1.94,
      "tage": [
       {
        "d": "2026-12-29",
        "code": 3,
-       "max": 16.4,
+       "max": 16.6,
        "min": 13.8,
        "regen": 0,
        "boeen": 19.1
@@ -94,15 +94,15 @@
       {
        "d": "2026-12-30",
        "code": 3,
-       "max": 15.7,
-       "min": 13.9,
+       "max": 15.8,
+       "min": 13.7,
        "regen": 0,
-       "boeen": 23.8
+       "boeen": 22.3
       },
       {
        "d": "2026-12-31",
        "code": 3,
-       "max": 15.3,
+       "max": 15.1,
        "min": 12.6,
        "regen": 0,
        "boeen": 46.4
@@ -110,18 +110,18 @@
       {
        "d": "2027-01-01",
        "code": 3,
-       "max": 14.7,
-       "min": 11.9,
+       "max": 14.8,
+       "min": 11.5,
        "regen": 0,
-       "boeen": 29.5
+       "boeen": 35.3
       },
       {
        "d": "2027-01-02",
        "code": 3,
-       "max": 16.2,
-       "min": 14.6,
+       "max": 16.5,
+       "min": 14.7,
        "regen": 0,
-       "boeen": 27.7
+       "boeen": 36
       },
       {
        "d": "2027-01-03",
@@ -144,7 +144,7 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-29T15:56:36.209Z",
+   "stand": "2026-12-29T17:17:43.648Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
@@ -156,7 +156,7 @@
    ]
   },
   "risiko": {
-   "stand": "2026-12-29T15:56:36.473Z",
+   "stand": "2026-12-29T17:17:43.960Z",
    "d0": {
     "datum": "2026-12-29",
     "kreise": {
@@ -201,20 +201,9 @@
    }
   },
   "feuer": {
-   "stand": "2026-12-29T15:56:37.511Z",
-   "liste": [
-    {
-     "ort": "Faro, Monchique, Monchique",
-     "kreis": "Monchique",
-     "status": "Conclusão",
-     "natur": "Queima",
-     "seit": "29-12-2026 14:54",
-     "leute": 7,
-     "fahrzeuge": 3,
-     "luft": 0
-    }
-   ]
+   "stand": "2026-12-29T17:17:44.861Z",
+   "liste": []
   }
  },
- "updated": "2026-12-29T15:56:37.511Z"
+ "updated": "2026-12-29T17:17:44.861Z"
 }
