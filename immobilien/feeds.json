@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T08:45:53.158Z",
+ "fetched": "2026-12-29T10:35:00.840Z",
  "hours": 48,
  "sources": [
   {
@@ -22,9 +22,24 @@
   },
   {
    "name": "Immobilien Zeitung (Google News)",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Mein Highlight 2026: „Die fetten Jahre dauern an“ - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUFPcThCOHdCRldLMjA2Xy13cEJpQzdTSFhkbFAtVTdvSGJrSHBEM19zUERhZ1Y2eEFaRjVZVXNORklRakI3OC02SXBwT0tfWkhFM3NRQ1RVV05xNzhLRlpibUFuakRQdTJKNVJzTldjNVVvSncwVlRELWJJTUk4cGM3LVpYUnM4cmRTODN4ZF9Qd0U?oc=5",
+     "date": "2026-12-29T06:00:00.000Z",
+     "text": "Mein Highlight 2026: „Die fetten Jahre dauern an“ Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    },
+    {
+     "title": "Mein Highlight 2026: Das Berlin-Experiment - Immobilien Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWtBNGR6TkZiZC1GVjY3OUtfQVY1WDMtZnJldkQzbzVFeG5fVXk0VDNybmpCQTBQaHFrRi13TnZCZEFLNlItbm1fckREaFp1RnpaVDlXVXBMQmhBeDVocGtnRkg2N3NGYXU0QUpacDlnS1JYYnY3QllzSmV3NmtYc0cwZUg4T1JyZzFNbg?oc=5",
+     "date": "2026-12-28T06:00:00.000Z",
+     "text": "Mein Highlight 2026: Das Berlin-Experiment Immobilien Zeitung",
+     "via": "Immobilien Zeitung"
+    }
+   ]
   },
   {
    "name": "Immobilien Manager",
@@ -43,9 +58,15 @@
    "ok": true,
    "items": [
     {
-     "title": "Feuerwerksverkauf in Hamburg startet - Polizei warnt vor illegalen Böllern",
+     "title": "Fördergelder da: Startet Umbau des Hamburger Fernsehturms bald?",
+     "url": "https://www.ndr.de/nachrichten/hamburg/foerdergelder-da-startet-umbau-des-hamburger-fernsehturms-bald,fernsehturm-198.html",
+     "date": "2026-12-29T10:29:59.000Z",
+     "text": "Die gesperrte Aussichtsplattform soll saniert werden, zudem ein Restaurant gebaut werden. Nun hat der Bund 18,6 Millionen Euro zur Verfügung gestellt."
+    },
+    {
+     "title": "Feuerwerksverkauf in Hamburg gestartet - Polizei warnt vor illegalen Böllern",
      "url": "https://www.ndr.de/nachrichten/hamburg/feuerwerksverkauf-in-hamburg-startet-polizei-warnt-vor-illegalen-boellern,feuerwerk-362.html",
-     "date": "2026-12-29T06:10:09.000Z",
+     "date": "2026-12-29T10:10:41.000Z",
      "text": "Außerdem rufen Naturschützer zum freiwilligen Verzicht auf Feuerwerk auf und die Hamburger CDU fordert mehr Kontrollen gegen illegales Böllern."
     },
     {
@@ -59,12 +80,6 @@
      "url": "https://www.ndr.de/nachrichten/hamburg/hamburgs-finanzsenator-dressel-kritisiert-bund-wegen-steuerpolitik,steuer-204.html",
      "date": "2026-12-29T05:22:16.000Z",
      "text": "Der SPD-Politiker spricht von einem \"Armutszeugnis\", weil sich die schwarz-rote Bundesregierung bei der Reform der Einkommensteuer gegenseitig blockiere."
-    },
-    {
-     "title": "Sturz auf Oberleitung am Hauptbahnhof: Person lebensgefährlich verletzt",
-     "url": "https://www.ndr.de/nachrichten/hamburg/sturz-auf-oberleitung-am-hauptbahnhof-person-lebensgefaehrlich-verletzt,kurzehh-5284.html",
-     "date": "2026-12-28T19:06:20.000Z",
-     "text": "Die Person erlitt bei dem Sturz am Hamburger Hauptbahnhof schwere Schädelverletzungen. Es kam zu Behinderungen im Bahnverkehr."
     },
     {
      "title": "Das sind die beliebtesten Vornamen im Norden 2026",
@@ -121,10 +136,16 @@
      "text": "Lange stand das 50 Quadratmeter große Bild verborgen hinter einer Wand, erst seit 2020 ist es wieder sichtbar."
     },
     {
+     "title": "Sturz auf Oberleitung am Hauptbahnhof: Person lebensgefährlich verletzt",
+     "url": "https://www.ndr.de/nachrichten/hamburg/sturz-auf-oberleitung-am-hauptbahnhof-person-lebensgefaehrlich-verletzt,kurzehh-5284.html",
+     "date": "2026-12-28T19:06:20.000Z",
+     "text": "Die Person erlitt bei dem Sturz am Hamburger Hauptbahnhof schwere Schädelverletzungen. Es kam zu Behinderungen im Bahnverkehr."
+    },
+    {
      "title": "U 434 in Hamburg: Russisches U-Boot am St. Pauli-Fischmarkt",
      "url": "https://www.ndr.de/geschichte/orte/u-434-was-macht-ein-russisches-u-boot-am-hamburger-fischmarkt,uboot-168.html",
      "date": "2026-12-29T04:00:00.000Z",
-     "text": "Einst war das U-Boot für die sowjetische Marine im Einsatz. Doch heute taucht es nicht mehr, es ist ein schwimmendes Museum und TV-Drehort."
+     "text": "Einst war das U-Boot für die sowjetische Marine im Einsatz. Am 29. Dezember 1976 wurde es in Dienst gestellt. Heute ist es ein schwimmendes Museum und TV-Drehort."
     },
     {
      "title": "Bezirk Hamburg-Mitte will gerechtere Flüchtlingsverteilung",
@@ -165,7 +186,7 @@
     {
      "title": "Leiterplatten aus Hamburg: \"Man rennt uns hier die Bude ein\"",
      "url": "https://www.ndr.de/nachrichten/hamburg/leiterplatten-aus-hamburg-man-rennt-uns-hier-die-bude-ein,eilbekresearch-100.html",
-     "date": "2026-12-28T05:09:02.000Z",
+     "date": "2026-12-29T09:53:37.000Z",
      "text": "Wie wird Europa unabhängiger von Tech-Konzernen aus den USA und China? Ein Startup aus Hamburg leistet seinen Beitrag."
     },
     {
@@ -212,16 +233,88 @@
      "text": "Seit mehr als zwei Jahren hört Aline Misterek ein nervendes Geräusch. Bezirksamt misst tieffrequente Töne. Doch was ist die Ursache?"
     },
     {
-     "title": "Hamburger legt fast 52 km auf einem E-Scooter zurück – bei einer einzigen Fahrt",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414047514/e-scooter-hamburg-2026-bilanz-nutzung-fahrten-voi-lime.html",
-     "date": "2026-12-28T18:22:00.000Z",
-     "text": "Leihroller-Bilanz: Die Anbieter Voi und Lime schlüsseln auf, wie oft, wie lange und wo Hamburger 2026 besonders häufig fuhren."
+     "title": "Hamburgs Baustellen 2027: Welche Maßnahmen gehen ins Ziel, welche kommen hinzu?",
+     "url": "https://www.abendblatt.de/hamburg/politik/article413835062/diese-baustellen-kommen-2027-auf-hamburg-zu.html",
+     "date": "2026-12-29T10:30:00.000Z",
+     "text": "Straßen, Brücken und Radwege: Stadtweit starten Projekte, andere Großmaßnahmen gehen in die letzte Phase. Die Übersicht der wichtigsten Vorhaben."
+    },
+    {
+     "title": "Räumungsverkauf bei Schweizer Uhrenmarke in Hamburg – „alles muss raus“",
+     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414006690/alles-muss-raus-schweizer-uhrenmarke-macht-raeumungsverkauf-in-hamburg-1.html",
+     "date": "2026-12-29T10:18:00.000Z",
+     "text": "Im Tudor-Geschäft an der Poststraße gibt es noch bis Silvester Preisnachlässe auf Luxusuhren. Diese Pläne hat der Betreiber für 2027."
+    },
+    {
+     "title": "„Hier schmeckt alles“: Louis-C.-Jacob-Chefin verrät ihre 5 Lieblingsrestaurants",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414008783/einfach-sensationell-louis-c-jacob-chefin-verraet-ihre-5-lieblingsrestaurants-in-hamburg-1.html",
+     "date": "2026-12-29T10:14:00.000Z",
+     "text": "Judith Fuchs-Eckhoff besucht Lokale in ihrer Nachbarschaft in Harvestehude, genießt Essen mit Blick auf den Hafen und mag Pasta."
+    },
+    {
+     "title": "Her mit dem Böllerverbot! Was den einen Spaß macht, ist für andere eine Qual",
+     "url": "https://www.abendblatt.de/hamburg/altona/article413845026/der-spass-hoert-auf-wo-die-angst-beginnt-her-mit-dem-boellerverbot-2.html",
+     "date": "2026-12-29T10:11:00.000Z",
+     "text": "Feuerwerk gehört in Profihände, das haben einige Nachbarländer längst erkannt. Der private Gebrauch ist gefährlich und überflüssig."
+    },
+    {
+     "title": "Lärm und Licht gegen das alte Jahr – ein Plädoyer für das Silvesterfeuerwerk",
+     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article413840316/auf-das-knallen-verzichten-niemals-ein-plaedoyer-fuer-das-silvesterfeuerwerk-3.html",
+     "date": "2026-12-29T10:10:00.000Z",
+     "text": "Ein generelles Verbot geht zu weit. Einmal im Jahr darf es laut knallen. Denn das Feuerwerk bringt auch Menschen zusammen."
+    },
+    {
+     "title": "„Großes finanzielles Minus“: Hamburger Musikclub Molotow startet Spendenaufruf",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414030197/dramatischer-appell-vom-molotow-hamburger-club-bittet-um-spenden-1.html",
+     "date": "2026-12-29T10:08:00.000Z",
+     "text": "Noch heute kämpft Betreiber Andreas Schmidt mit den Kosten des Umzugs an die Reeperbahn Ende 2024. Wie viel bislang gespendet wurde."
+    },
+    {
+     "title": "Trotz Crashrettung: Autofahrerin stirbt bei Verkehrsunfall in der Nordheide",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article414051624/frontal-gegen-baum-autofahrerin-stirbt-bei-verkehrsunfall-in-nordheide.html",
+     "date": "2026-12-29T09:48:00.000Z",
+     "text": "Auf der Kreisstraße von Buchholz nach Klecken kollidiert der Pkw einer Frau mit einem Baum. Trotz sofortiger Hilfe kommt jede Rettung zu spät."
+    },
+    {
+     "title": "Seit 2024 herrschte Leerstand: Abriss des Tonton-Gebäudes jetzt genehmigt",
+     "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414022810/nach-50-jahren-tonton-ecke-in-hoheluft-jetzt-ist-der-abriss-genehmigt-1.html",
+     "date": "2026-12-29T09:43:00.000Z",
+     "text": "50 Jahre wurden in dem Flachbau Blumen verkauft, bis das Geschäft auszog. Jetzt kommt wieder Bewegung in die Sache. Was bekannt ist."
+    },
+    {
+     "title": "Elbphilharmonie im Januar: Sieben Konzerte, für die es noch Karten gibt",
+     "url": "https://www.abendblatt.de/hamburg/kultur/article413831896/sieben-elbphilharmonie-konzerte-im-januar-fuer-die-es-noch-karten-gibt.html",
+     "date": "2026-12-29T09:41:00.000Z",
+     "text": "Unsere Tipps: Ivo Pogorelich spielt Chopin mit Streichquartett, Asmik Grigorian singt für Litauen, John Adams dirigiert John Adams."
+    },
+    {
+     "title": "Anklage gegen Dariusch F. erhoben: Hamburger Hells-Angels-Boss weiter in U-Haft",
+     "url": "https://www.abendblatt.de/hamburg/politik/article414051170/anklage-gegen-dariusch-f-erhoben-hamburger-hells-angels-boss-weiter-in-u-haft.html",
+     "date": "2026-12-29T09:23:00.000Z",
+     "text": "Der Hamburger Höllenengel wurde mit einer scharfen Glock erwischt. Seitdem befindet er sich im Gefängnis. Jetzt kommt Bewegung in die Sache."
+    },
+    {
+     "title": "Mit Alsterblick: Neue Bar in Hingucker-Glaskubus direkt am Wasser eröffnet",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413973520/beliebte-hamburger-beachbar-an-der-alster-waechst-neue-bar-in-hingucker-glaskubus-eroeffnet-1.html",
+     "date": "2026-12-29T09:23:00.000Z",
+     "text": "Im spektakulären Glashaus an der Alster hat mit dem Currents eine neue Bar eröffnet. Was die Betreiber vorhaben."
+    },
+    {
+     "title": "Hamburgs bewegende Schicksale 2026: Erinnerungen an Menschen und einen Wolf",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article413897505/hamburgs-schicksale-2026-welche-geschichten-uns-besonders-bewegt-haben-1.html",
+     "date": "2026-12-29T09:07:00.000Z",
+     "text": "Kim Flints Krebstod, Asals Tod in der U-Bahn, ein Kampf um ein Pflegekind und ein Wolf: Begegnungen, die Abendblatt-Redakteure bewegt haben."
+    },
+    {
+     "title": "„Meilenstein“ für Fernsehturm-Öffnung: Bund bewilligt 18,6 Millionen Euro",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414048047/meilenstein-fuer-hamburgs-fernsehturm-oeffnung-bund-bewilligt-186-millionen-euro.html",
+     "date": "2026-12-29T09:00:00.000Z",
+     "text": "Mit dieser Zuwendung kann die ins Stocken geratene Sanierung von Hamburgs Wahrzeichen wieder vorangetrieben werden. So geht es weiter."
     },
     {
      "title": "Wolken, Regen, Gewitter und ein Sturmtief? Eins ist sicher – das Jahr endet grau",
      "url": "https://www.abendblatt.de/hamburg/article414050541/wetter-hamburg-wolken-regen-gewitter-und-ein-sturmtief-eins-ist-sicher-das-jahr-endet-grau.html",
      "date": "2026-12-29T08:08:00.000Z",
-     "text": "Gemütlich geht anders. An der Nordsee könnte es an Silvester stürmen. Meteorologe rät Reisenden nach Neujahr, auf Wetterwarnungen zu achten."
+     "text": "Gemütlich geht anders. An der Nordsee könnte es zu Silvester stürmen. Meteorologe rät Reisenden nach Neujahr, auf Wetterwarnungen zu achten."
     },
     {
      "title": "Barclays-Arena-Chef über teure Tickets: „Preisniveau nicht weiter ausreizen“",
@@ -260,16 +353,10 @@
      "text": "Frischer Wind und neue Ideen beleben die Marktfläche am Sand. Neue Obleute wollen jüngere Generationen begeistern – und wünschen sich mehr Parkplätze."
     },
     {
-     "title": "Selbst in Ottensen müssen Immobilienverkäufer 25 Prozent Abschlag hinnehmen",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414001409/immobilien-hamburg-selbst-in-ottensen-muessen-verkaeufer-25-prozent-abschlag-hinnehmen.html",
-     "date": "2026-12-29T05:00:00.000Z",
-     "text": "Aktuell ist Hamburg ein Käufermarkt, sogar in besonders beliebten Stadtteilen. Welche Gründe dahinterstecken, wie die Preisprognosen sind."
-    },
-    {
-     "title": "Nach der neunten Elbvertiefung: „Die Tideelbe ist außer Kontrolle geraten“",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413923155/nach-der-neunten-elbvertiefung-in-hamburg-die-tideelbe-ist-ausser-kontrolle-geraten.html",
-     "date": "2026-12-29T04:56:00.000Z",
-     "text": "Versprochene Tiefgänge sind immer noch nicht erreicht. Weitere Arbeiten sind notwendig. Umweltschützer kritisieren Senat. Der hält dagegen."
+     "title": "Diese Vornamen haben es 2026 in Hamburg und im Norden an die Spitze geschafft",
+     "url": "https://www.abendblatt.de/hamburg/article414050226/das-waren-2026-die-beliebtesten-vornamen-in-hamburg-und-im-norden.html",
+     "date": "2026-12-29T08:30:00.000Z",
+     "text": "Bielefelder Experte veröffentlicht Ranking. Bei den Jungs gibt es einen unangefochtenen Spitzenreiter, bei den Mädchen hat sich was geändert."
     },
     {
      "title": "Silvester mit „bestem Blick über Hamburg“: Für das Top-Lokal gibt es noch Karten",
@@ -318,72 +405,6 @@
      "url": "https://www.abendblatt.de/hamburg/eimsbuettel/article414041443/nachfolger-fuer-hamburgs-pekingentenhaus-steht-fest-spezielles-konzept-geplant.html",
      "date": "2026-12-29T04:24:00.000Z",
      "text": "Kürzlich musste die Institution mit chinesischer Küche schließen. Nun eröffnen erfolgreiche Gastronomen hier ihren zweiten Standort."
-    },
-    {
-     "title": "Seltener Einblick: Hotels in Bunker, Elbphilharmonie und Co. laden Hamburger ein",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414039532/open-hotel-days.html",
-     "date": "2026-12-29T04:15:00.000Z",
-     "text": "Bei den Open Hotel Days öffnen rund 50 Häuser ihre Türen. Mit dabei sind auch das The Westin und das Reverb by Hard Rock."
-    },
-    {
-     "title": "Bau der U5, Drohnenabwehr und neue Wohnungen: Das sind Hamburgs Pläne für 2027",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414026654/hamburgs-plaene-fuer-2027-bau-der-u5-drohnenabwehr-und-neue-wohnungen.html",
-     "date": "2026-12-29T04:14:00.000Z",
-     "text": "Fußfessel soll bei häuslicher Gewalt möglich werden. Neue Leitstellen von Polizei und Feuerwehr starten Betrieb. Was Hamburgs Behörden vorhaben."
-    },
-    {
-     "title": "Diese Vornamen haben es 2026 in Hamburg und im Norden an die Spitze geschafft",
-     "url": "https://www.abendblatt.de/hamburg/article414050226/das-waren-2026-die-beliebtesten-vornamen-in-hamburg-und-im-norden.html",
-     "date": "2026-12-29T08:30:00.000Z",
-     "text": "Bielefelder Experte veröffentlicht Ranking. Bei den Jungs gibt es einen unangefochtenen Spitzenreiter, bei den Mädchen hat sich was geändert."
-    },
-    {
-     "title": "Überraschendes Ranking: Wandsbeker Billardcafé unter den Top 100 weltweit",
-     "url": "https://www.abendblatt.de/hamburg/wandsbek/article414043967/ueberraschendes-ranking-wandsbeker-billardcafC3A9-unter-den-top-100-weltweit.html",
-     "date": "2026-12-29T03:46:00.000Z",
-     "text": "Für Manager Marc Feichtinger kommt die herausragende Bewertung völlig unerwartet. Wie er sich den Erfolg der Bar erklärt."
-    },
-    {
-     "title": "Überraschend viele Teilnehmer bei Demo in Hamburg gegen US-Angriff auf Kuba",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414049278/ueberraschend-viele-teilnehmer-bei-demo-in-hamburg-gegen-us-angriff-auf-kuba.html",
-     "date": "2026-12-28T19:09:00.000Z",
-     "text": "Nachdem die USA Ziele in Kuba angegriffen haben, gehen Menschen in Hamburg auf die Straße. Es kommen wesentlich mehr als angemeldet."
-    },
-    {
-     "title": "Immobilie verkaufen: Eine Steuer entfällt – und der Finanzsenator begrüßt es",
-     "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414045290/immobilie-in-hamburg-verkaufen-eine-steuer-entfaellt-2027-und-der-finanzsenator-begruesst-es.html",
-     "date": "2026-12-28T18:44:00.000Z",
-     "text": "Von Hausverkauf bis Hundesteuer: Das ändert sich 2027 in Hamburg. Ein Gesetz vermisst Andreas Dressel und spricht von „Armutszeugnis“."
-    },
-    {
-     "title": "Baum bohrt sich durch fahrendes Auto auf Elbchaussee – mehrstündige Sperrung",
-     "url": "https://www.abendblatt.de/hamburg/altona/article414048055/baum-bohrt-sich-durch-fahrendes-auto-auf-elbchaussee-strasse-voll-gesperrt.html",
-     "date": "2026-12-28T18:33:00.000Z",
-     "text": "Die Insassen des Pkw hatten Glück im Unglück. Dann drohte ein zweiter Baum zu stürzen. Die Feuerwehr war bis zum Abend im Einsatz."
-    },
-    {
-     "title": "Böller-Opfer erzählt von furchtbarem Unfall – „könnte meine ganze Hand ab haben“",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414046184/boeller-opfer-erzaehlt-von-furchtbarem-unfall-koennte-meine-ganze-hand-ab-haben.html",
-     "date": "2026-12-28T18:31:00.000Z",
-     "text": "Mit einem hochemotionalen Video auf ihren Social-Media-Kanälen warnt die Polizei vor gefährlichem Feuerwerk. Ein 13-Jähriger über die Folgen."
-    },
-    {
-     "title": "Rauch in der Tiefgarage – Feuerwehreinsatz beim Billstedt Center",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414049224/rauch-in-der-tiefgarage-feuerwehreinsatz-bei-billstedt-center.html",
-     "date": "2026-12-28T18:26:00.000Z",
-     "text": "Zunächst war von einem brennenden Fahrzeug die Rede, vor Ort bot sich ein anderes Bild. Straße beim ZOB Billstedt gesperrt."
-    },
-    {
-     "title": "Kupferkubus und andere Bauten der Energienetze werden 7,7 Millionen Euro teurer",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414041452/kupferkubus-und-andere-bauten-der-energienetze-werden-77-millionen-euro-teurer.html",
-     "date": "2026-12-28T18:11:00.000Z",
-     "text": "Zunächst wollte das Unternehmen die Kostenexplosion unter Nebenkosten verbuchen. Aber dann gab es wohl eine Ansage der Umweltbehörde."
-    },
-    {
-     "title": "Neue Bücher 2027 – auf diese acht Romane freuen wir uns besonders",
-     "url": "https://www.abendblatt.de/hamburg/kultur/article413899128/neue-buecher-2027-auf-diese-acht-romane-freuen-wir-uns-besonders.html",
-     "date": "2026-12-28T18:00:00.000Z",
-     "text": "Lektüre alle? Im neuen Jahr machen wir uns auf, ganz frisch erscheinende Bücher zu lesen: Hier gibt es die erste Vorschau vom Abendblatt."
     }
    ]
   },
@@ -393,184 +414,184 @@
    "ok": true,
    "items": [
     {
-     "title": "Lohnuntergrenze: Mindestlohn steigt - Minister erwartet Impulse",
-     "url": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse/100280788.html",
-     "date": "2026-12-29T08:31:54.000Z",
-     "text": "Wer zum Mindestlohn arbeitet, bekommt ab Neujahr 70 Cent mehr pro Stunde. Der Arbeitsminister erwartet Auswirkungen über den Geldbeutel der betroffenen Beschäftigten hinaus."
+     "title": "Immobilien: Zinsen rauf, Preise runter – das Eigenheim wird erschwinglicher",
+     "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wo-der-immobilienkauf-jetzt-wieder-in-reichweite-rueckt/100279792.html",
+     "date": "2026-12-29T10:21:00.000Z",
+     "text": "Der Erschwinglichkeitsindex von Interhyp und IW überrascht mit guten Aussichten für Kaufinteressierte. Zwischen den einzelnen Regionen gibt es aber erhebliche Unterschiede."
     },
     {
-     "title": "Dax aktuell: Dax setzt seine Weihnachtsrally fort – beste Serie seit Juni",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-steigt-weiter-beste-serie-seit-juni/100280791.html",
-     "date": "2026-12-29T08:30:26.000Z",
-     "text": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure treiben den Dax den siebten Tag in Folge an."
+     "title": "Versorgung: Praxistest für das Sparpaket - werden Termine knapper?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-praxistest-fuer-das-sparpaket-werden-termine-knapper/100280745.html",
+     "date": "2026-12-29T10:19:37.000Z",
+     "text": "Damit die Krankenversicherung nicht noch teurer wird, kommt 2027 eine harte Ausgabenbremse. Nach vielen Warnungen muss sich jetzt zeigen, ob das Folgen hat - auch fürs Warten auf Behandlungen."
     },
     {
-     "title": "Börsen: Wo dürften die Zinsen 2027 weiter steigen – und wo nicht?",
-     "url": "https://www.handelsblatt.com/finanzen/geldpolitik/boersen-wo-duerften-die-zinsen-2027-weiter-steigen-und-wo-nicht-01/100274415.html",
-     "date": "2026-12-29T08:22:00.000Z",
-     "text": "An den Märkten rechnen viele Experten auch im neuen Jahr mit entschlossenen Notenbanken. Gehen EZB, Fed und Co. im Gleichschritt vor oder driftet das globale Zinsgefüge auseinander?"
-    },
-    {
-     "title": "Steigender Mindestlohn: Arbeitsminister Schweitzer erwartet vom Mindestlohn positive Impulse für Wirtschaft",
-     "url": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-mindestlohn-steigt-schweitzer-erwartet-impulse-fuer-wirtschaft/100280793.html",
-     "date": "2026-12-29T08:20:34.000Z",
-     "text": "Wer zum Mindestlohn arbeitet, bekommt ab Neujahr 70 Cent mehr pro Stunde. Der Arbeitsminister erwartet Auswirkungen über den Geldbeutel der betroffenen Beschäftigten hinaus."
-    },
-    {
-     "title": "Berufliche Zukunft gestalten: Neugier statt Frust: Das hilft bei der Jobsuche mit 50 plus",
-     "url": "https://www.handelsblatt.com/politik/deutschland/berufliche-zukunft-gestalten-neugier-statt-frust-das-hilft-bei-der-jobsuche-mit-50-plus/100280794.html",
-     "date": "2026-12-29T08:15:04.000Z",
-     "text": "Über 50 und aus dem Job entlassen? Sich in dem Alter noch mal neu auf die Suche zu machen, ist mühsam, aber nicht aussichtslos. Welche innere Einstellung dabei helfen kann."
-    },
-    {
-     "title": "Geldanlage: Wie Gutverdiener ihr Altersvorsorgedepot noch besser machen",
-     "url": "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/geldanlage-wie-gutverdiener-vom-neuen-altersvorsorgedepot-profitieren-koennen/100256477.html",
-     "date": "2026-12-29T08:09:00.000Z",
-     "text": "Der Riester-Nachfolger bietet neben der Förderung Steuervorteile. Das klingt für Gutverdiener verlockend. Doch es gibt Alternativen – auch ein Produkt, das früher umstritten war, zählt dazu."
-    },
-    {
-     "title": "Millennials: „Sie haben ihre Boomer-Chefs erlebt und sich gesagt: Ich mache es anders“",
-     "url": "https://www.handelsblatt.com/unternehmen/management/millennials-junge-menschen-wollen-arbeiten-aber-nicht-um-jeden-preis/100255043.html",
-     "date": "2026-12-29T08:09:00.000Z",
-     "text": "Millennials sind 32 bis 45, gut ausgebildet, oft Führungskräfte – und hinterfragen zunehmend ihr Leben. Warum? Und was unterscheidet sie von der Gen Z? Eine Expertin gibt Antworten."
-    },
-    {
-     "title": "Künstliche Intelligenz: Trotz hoher Ausgaben kaum Gewinne? Warum KI-Effekte oft verpuffen",
-     "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-warum-unternehmen-das-potenzial-von-ki-oft-nicht-ausschoepfen/100273703.html",
-     "date": "2026-12-29T08:05:00.000Z",
-     "text": "Unternehmen investieren viel Geld in KI, doch der Produktivitätsschub bleibt oft aus. Zu selten passen sie Rollen und Aufgaben an neue Technologie an. Siemens, BMW und MSG wollen das ändern."
-    },
-    {
-     "title": "Arbeiten: Immer mit der Ruhe! Warum Langsamkeit für uns wieder wichtiger wird",
-     "url": "https://www.handelsblatt.com/karriere/karriere-warum-schnelles-arbeiten-im-ki-zeitalter-an-bedeutung-verliert/100277934.html",
-     "date": "2026-12-29T08:04:00.000Z",
-     "text": "Schnelligkeit galt traditionell als Ausweis besonderer Kompetenz. Doch künstliche Intelligenz könnte eine bislang unterschätzte Fähigkeit aufwerten: etwas auch langsam tun zu können."
-    },
-    {
-     "title": "China-: BYD rüstet Fahrassistenten in Millionen Autos kostenlos auf",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-byd-ruestet-fahrassistenten-in-millionen-autos-kostenlos-auf/100280595.html",
-     "date": "2026-12-29T08:01:00.000Z",
-     "text": "Im harten Wettbewerb auf Chinas Automarkt legt BYD nach. Millionen Autos sollen künftig auch im Stadtverkehr automatisch die Spur wechseln oder Kreisverkehre durchfahren können."
+     "title": "Warenhäuser: Galeria vertagt Entscheidung über Investor in das nächste Jahr",
+     "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/warenhaeuser-galeria-vertagt-entscheidung-ueber-investor-in-das-naechste-jahr/100280548.html",
+     "date": "2026-12-29T10:14:28.000Z",
+     "text": "Eigentlich wollte der Insolvenzverwalter vor Weihnachten Klarheit über die Zukunft des Warenhausbetreibers geschaffen haben. Nun liegen erste Angebote vor – doch viele Fragen bleiben offen."
     },
     {
      "title": "Konflikt in der Karibik: Trumps riskantes Spiel um Kuba",
      "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html",
-     "date": "2026-12-29T07:55:33.000Z",
+     "date": "2026-12-29T10:09:52.000Z",
      "text": "Trump versprach im Wahlkampf, keine Kriege mehr zu beginnen - und ordnet nun erneut Luftangriffe an. Der Militärschlag auf Kuba bringt ihm viel Kritik ein. Ein Gefolgsmann schweigt jedoch auffällig."
-    },
-    {
-     "title": "Gehaltsvergleich: Verdienen Sie genug? Berechnen Sie es!",
-     "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-dieser-gehaltsrechner-zeigt-wie-sie-im-vergleich-abschneiden/100272003.html",
-     "date": "2026-12-29T07:55:00.000Z",
-     "text": "Ab einem Gehalt von etwa 70.000 Euro zählt man in Deutschland zu den bestverdienenden 30 Prozent. Finden Sie mit unserem Rechner heraus, wie Sie im Vergleich zu anderen Gutverdienern dastehen."
-    },
-    {
-     "title": "Branchenausblick: Unternehmen gehen optimistischer in das neue Jahr",
-     "url": "https://www.handelsblatt.com/unternehmen/branchen-2027-warum-deutsche-unternehmen-optimistischer-in-das-neue-jahr-gehen/100267369.html",
-     "date": "2026-12-29T07:53:00.000Z",
-     "text": "Eine breite Umfrage des IW zeigt, dass sich die Stimmung in der Wirtschaft bessert. Unternehmen aus immer mehr Branchen rechnen mit einer höheren Produktion. Ihnen hilft ein Megatrend."
-    },
-    {
-     "title": "Goldpreis: So könnte Gold 2027 performen",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/gold-was-nach-dem-preisrueckgang-fuer-ein-comeback-2027-spricht/100273677.html",
-     "date": "2026-12-29T07:52:00.000Z",
-     "text": "Das Edelmetall hat das schlechteste Jahr seit mehr als einem Jahrzehnt hinter sich. 2027 jedoch ändern sich manche Faktoren, die den Preis beeinflussen. Was Analysten prognostizieren."
-    },
-    {
-     "title": "Aktienmärkte: Warum EZB und FED vor Kursverlusten im neuen Jahr warnen",
-     "url": "https://www.handelsblatt.com/unternehmen/aktienmaerkte-warum-ezb-und-fed-vor-kursverlusten-im-neuen-jahr-warnen/100277646.html",
-     "date": "2026-12-29T07:50:44.000Z",
-     "text": "Mehrere Faktoren sprechen für eine Neubewertung am Aktien- und Anleihemarkt im neuen Jahr. Für Anleger hätte das weitreichende Folgen."
-    },
-    {
-     "title": "Altersvorsorge: Die Tücken des Altersvorsorgedepots im Erbfall",
-     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-das-sollten-erben-beim-neuen-altersvorsorgedepot-beachten/100267569.html",
-     "date": "2026-12-29T07:45:00.000Z",
-     "text": "Ab 2027 fördert der Staat die Geldanlage am Kapitalmarkt mit dem Altersvorsorgedepot. Stirbt der Inhaber, bleibt für Kinder und andere Erben von dem Geld aber mitunter nicht mehr viel übrig."
-    },
-    {
-     "title": "Verteidigung: Wehrbeauftragter warnt: Bundeswehr muss schneller wachsen",
-     "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-wehrbeauftragter-warnt-bundeswehr-muss-schneller-wachsen/100280783.html",
-     "date": "2026-12-29T07:19:10.000Z",
-     "text": "„Fight Tonight!“ – dieser Slogan meint eine sofortige Einsatzfähigkeit des Militärs. Er sollte aus Sicht des Wehrbeauftragten Handlungsmaxime der Bundeswehr sein."
-    },
-    {
-     "title": "Immobilien: Zinsen rauf, Preise runter – das Eigenheim wird erschwinglicher",
-     "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-zinsen-rauf-preise-runter-das-eigenheim-wird-erschwinglicher/100279792.html",
-     "date": "2026-12-29T07:17:19.000Z",
-     "text": "Der Erschwinglichkeitsindex von Interhyp und IW überrascht mit guten Aussichten für Kaufinteressierte. Zwischen den einzelnen Regionen gibt es aber erhebliche Unterschiede."
-    },
-    {
-     "title": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
-     "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-worauf-sich-kaeufer-eigentuemer-und-mieter-2027-einstellen-muessen/100272267.html",
-     "date": "2026-12-29T07:10:00.000Z",
-     "text": "Der Wohnimmobilienmarkt verliert aktuell an Schwung. Wie aber geht es im kommenden Jahr weiter? Diese grundlegenden Entwicklungen erwarten Experten."
-    },
-    {
-     "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien-welche-chancen-und-risiken-erwarten-anleger-2027-an-den-us-boersen/100274495.html",
-     "date": "2026-12-29T07:08:00.000Z",
-     "text": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S&P 500 Ende 2027 sehen."
-    },
-    {
-     "title": "Steuertipp: Geldwerten Vorteil mindern: Wie Dienstwagen-Fahrer 2027 am meisten Steuern sparen",
-     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/finanzamt-so-koennen-sie-2027-bei-ihrem-dienstwagen-steuern-sparen/100093893.html",
-     "date": "2026-12-29T07:07:00.000Z",
-     "text": "Ein Dienstwagen kann schnell zum teuren Gehaltsextra werden. Doch wer die Regeln kennt, kann Hunderte Euro sparen. Wann sich ein Wechsel der Besteuerungsmethode lohnt."
-    },
-    {
-     "title": "ePA: Was sich bei der elektronischen Patientenakte im neuen Jahr ändert",
-     "url": "https://www.handelsblatt.com/politik/deutschland/epa-was-sich-bei-der-elektronischen-patientenakte-2027-aendert/100279832.html",
-     "date": "2026-12-29T07:02:00.000Z",
-     "text": "Wann muss ich welche Medikamente einnehmen, welche Impfung steht als Nächstes an? Das soll künftig in der elektronischen Patientenakte stehen. Und es gibt noch weitere relevante Neuerungen."
-    },
-    {
-     "title": "Exporte: GTAI: Deutschland 2026 mit Rekorddefizit im Handel mit China von 122 Milliarden Euro",
-     "url": "https://www.handelsblatt.com/politik/konjunktur/exporte-deutschland-2026-mit-rekorddefizit-im-handel-mit-china/100280780.html",
-     "date": "2026-12-29T06:58:12.000Z",
-     "text": "Die Importe aus der Volksrepublik dürften die Warenexporte dorthin um rund 122 Milliarden Euro übertreffen. Ein Grund dafür: China ist technologisch deutlich unabhängiger geworden."
-    },
-    {
-     "title": "Finanzamt: Das ändert sich 2027 bei der Steuer",
-     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/finanzamt-diese-steueraenderungen-sollten-sie-fuer-2027-kennen-01/100267240.html",
-     "date": "2026-12-29T06:50:00.000Z",
-     "text": "Gerade rechtzeitig vor Weihnachten hat der Bundesrat einigen Steuergesetzen zugestimmt, die schon ab Januar gelten sollen. Neben einigen Verschärfungen gibt es auch Steuervorteile."
-    },
-    {
-     "title": "Kommentar: Die wichtigste Frage im KI-Rennen stellt kaum jemand",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-wichtigste-frage-im-ki-rennen-stellt-kaum-jemand-02/100278549.html",
-     "date": "2026-12-29T06:48:00.000Z",
-     "text": "Unternehmen setzen Künstliche Intelligenz oftmals ein, weil es möglich ist, nicht weil es ein Problem löst. Warum der Jahreswechsel der richtige Moment zum Innehalten ist."
-    },
-    {
-     "title": "Kommentar: Trump hat die USA mit seinem Angriff auf Kuba lächerlich gemacht",
-     "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html",
-     "date": "2026-12-29T06:45:35.000Z",
-     "text": "Hobby-Drohnen als Gefahr für die größte Militärmacht der Welt? Die Außenpolitik des Präsidenten wird immer grotesker und schadet dem Ansehen der USA."
-    },
-    {
-     "title": "Halbleiter: Von schwarzer Liste der USA gestrichen – Chinas Chipriese CXMT erzielt Teilerfolg",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/cxmt-von-us-liste-gestrichen-chinas-chipriese-erzielt-teilerfolg/100280778.html",
-     "date": "2026-12-29T06:35:04.000Z",
-     "text": "CXMT, Hersteller von DRAM-Chips, war zeitweise das wertvollste Unternehmen in China. Das Pentagon hat nun eine der wichtigsten Tochterfirmen von seiner schwarzen Liste genommen."
-    },
-    {
-     "title": "Naturgefahren: Versicherer schätzen Schäden durch Unwetter auf 4,2 Milliarden Euro",
-     "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/naturgefahren-versicherer-schaetzen-schaeden-durch-unwetter-auf-42-milliarden-euro/100280775.html",
-     "date": "2026-12-29T06:12:53.000Z",
-     "text": "Nach einem vergleichsweise ruhigen Vorjahr steigen die erwarteten Unwetterschäden 2026 deutlich. Besonders das zweite Halbjahr treibt die Schätzung der Versicherer."
-    },
-    {
-     "title": "+++ Bundespolitik +++: Fast jeder zweite Bürger rechnet 2027 mit einem Kanzlerwechsel",
-     "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
-     "date": "2026-12-29T06:05:58.000Z",
-     "text": "SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen +++ Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“ +++ Klüssendorf kündigt Wende in SPD-Außen- und Sicherheitspolitik an +++ Der Newsblog."
     },
     {
      "title": "+++ Newsblog USA +++: Bundesregierung erlässt Reisewarnung für Kuba – Demokraten laden Rubio vor US-Kongress",
      "url": "https://www.handelsblatt.com/politik/international/usa-reisewarnung-fuer-kuba-rubio-vor-us-kongress-geladen/29669594.html",
-     "date": "2026-12-29T06:02:00.000Z",
-     "text": "US-Außenminister soll Ende Januar vor dem Auswärtigen Ausschuss des Senats aussagen +++ Kuba beantragt UN-Dringlichkeitssitzungen +++ EU-Spitzen fordern Deeskalation +++ Der Newsblog."
+     "date": "2026-12-29T10:01:00.000Z",
+     "text": "Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen US-Angriffe gehen weiter +++ US-Außenminister soll vor dem Auswärtigen Ausschuss des Senats aussagen +++ Der Newsblog."
+    },
+    {
+     "title": "Steuern: Wie Sie Ihre Erbschaft anzeigen müssen und wann Strafen drohen",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/finanzamt-vermeiden-sie-diese-fehler-bei-der-erbschaftsteuer/100233322.html",
+     "date": "2026-12-29T09:56:00.000Z",
+     "text": "Schon um die Frage, wann man eine Erbschaftsteuererklärung erstellen muss, gibt es viel Unsicherheit. Komplex kann es mit Immobilien werden. Diese zehn Fehler sollten Sie vermeiden."
+    },
+    {
+     "title": "Vermögen: Risiko Pflegeheim – wann Sie für Ihre Eltern zahlen müssen",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/pflegekosten-wann-muessen-kinder-fuer-ihre-pflegebeduerftigen-eltern-zahlen/100246311.html",
+     "date": "2026-12-29T09:55:00.000Z",
+     "text": "Zahlt das Sozialamt das Pflegeheim, werden Kinder in Regress genommen. Doch die Rechte des Amts sind begrenzt und ein neues Urteil gibt für die Rückforderung von Geldschenkungen weniger Zeit."
+    },
+    {
+     "title": "USA: Bundesregierung äußert sich vorsichtig zum Kuba-Angriff",
+     "url": "https://www.handelsblatt.com/video/politik/usa-bundesregierung-aeussert-sich-vorsichtig-zum-kuba-angriff/100280805.html",
+     "date": "2026-12-29T09:54:50.000Z",
+     "text": "Die deutsche Regierung hat klare Kritik an dem US-Militäranschlag auf die kubanische Hauptstadt vermieden. Die Regierung gehe davon aus, dass die USA ihren Partnern die Hintergründe darlegen würden, erklärte Regierungssprecher Stefan Kornelius."
+    },
+    {
+     "title": "Übernahmekampf: Commerzbank-Aufsichtsrat warnt vor Unicredit-Übermacht",
+     "url": "https://www.handelsblatt.com/politik/deutschland/uebernahmekampf-commerzbank-aufsichtsrat-warnt-vor-unicredit-uebermacht/100280808.html",
+     "date": "2026-12-29T09:54:04.000Z",
+     "text": "Die Unicredit will fast die Hälfte des Commerzbank-Aufsichtsrates vorzeitig austauschen. Die Kontrolleure wehren sich. Und haben Zweifel, dass die Vorschläge der Italiener ausgewogen sind."
+    },
+    {
+     "title": "Vermögen: Wann sich ein Ehevertrag lohnt – und was er kostet",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-was-ein-ehevertrag-kostet-und-welche-vorteile-er-bietet/100224359.html",
+     "date": "2026-12-29T09:54:00.000Z",
+     "text": "Ein Ehevertrag gilt als unromantisch. Doch ohne Vertrag gelten starre Regeln. Für Unternehmer, Immobilienbesitzer und Paare mit Kindern kann das teuer werden."
+    },
+    {
+     "title": "Altersvorsorge: Wie sich der Riester-Nachfolger für Gutverdiener lohnen kann",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/rente-lohnt-sich-das-altersvorsorgedepot-fuer-gutverdiener/100222434.html",
+     "date": "2026-12-29T09:50:00.000Z",
+     "text": "In das Altersvorsorgedepot kann mehr eingezahlt werden, als für die Förderung notwendig ist. Im Ruhestand sind dann die Steuersätze niedrig – mitunter werden sie aber teuer bezahlt."
+    },
+    {
+     "title": "Geldanlage: Die häufigsten Fehler beim Sparen mit ETFs – und wie Sie sie vermeiden",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-diese-acht-fehler-koennen-etf-sparer-viel-rendite-kosten/100154021.html",
+     "date": "2026-12-29T09:50:00.000Z",
+     "text": "Aus dem Handelsblatt-Archiv: ETFs gelten als einfach, günstig und hochrentabel. Damit die Geldanlage mit den Indexfonds entsprechend gelingt, sollten Sparer acht teure Fehler vermeiden."
+    },
+    {
+     "title": "Lars Feld: Was macht für 2027 zuversichtlich?",
+     "url": "https://www.handelsblatt.com/meinung/wirtschaftsforum/lars-felds-ordnungsruf-was-macht-fuer-2027-zuversichtlich/100280580.html",
+     "date": "2026-12-29T09:46:45.000Z",
+     "text": "Wie das Beispiel Kuba zeigt, wird auch das kommende Jahr im Zeichen der Geopolitik stehen. Wie sich die EU in einem solchen Umfeld behaupten kann, ist die entscheidende Frage."
+    },
+    {
+     "title": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
+     "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-so-koennen-eltern-bei-der-uebertragung-von-immobilien-steuern-sparen/100171196.html",
+     "date": "2026-12-29T09:46:00.000Z",
+     "text": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein."
+    },
+    {
+     "title": "Geldanlage: So entsteht ein ETF-Portfolio, das wenig Arbeit macht",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-so-bauen-sie-in-vier-schritten-ein-langfristiges-etf-portfolio-auf/100263502.html",
+     "date": "2026-12-29T09:45:00.000Z",
+     "text": "Ein bis zwei ETFs – und das Depot ist fertig? Das funktioniert. Eine Anleitung in vier Schritten, mit welchen ETFs das gelingt und welcher bekannte Indexfonds außen vor bleiben sollte."
+    },
+    {
+     "title": "Geldanlage: Aktien, Anleihen, ETFs, Optionen: So klappt es mit dem Nebenverdienst ohne Arbeit",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wie-viel-vermoegen-sie-fuer-ein-passives-einkommen-benoetigen/100188789.html",
+     "date": "2026-12-29T09:45:00.000Z",
+     "text": "Nichts tun und das Geld fließt trotzdem: Damit die Verheißung vom passiven Einkommen wahr werden kann, gilt es, häufige Fehler zu vermeiden – und sich von einer Illusion zu verabschieden."
+    },
+    {
+     "title": "Italien: Wie Rom Genehmigungszeiten von Jahren auf Monate verkürzt",
+     "url": "https://www.handelsblatt.com/politik/international/italien-wie-meloni-mit-buerokratieabbau-milliarden-investitionen-anlockt/100272093.html",
+     "date": "2026-12-29T09:43:00.000Z",
+     "text": "Meloni bewirbt Italiens Sonderwirtschaftszone als Vorbild. Das Rezept: eine Anlaufstelle, ein Antrag, und Schweigen der Behörden gilt als Zustimmung. Nun kommt das Modell auch in den Norden."
+    },
+    {
+     "title": "Reform: Wie viel Netto bleibt Ihnen 2027 vom Gehalt?",
+     "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-so-wird-sich-ihr-nettogehalt-durch-das-reformpaket-2027-veraendern/100260104.html",
+     "date": "2026-12-29T09:42:00.000Z",
+     "text": "Profitieren Sie vom Reformpaket der Bundesregierung, oder stehen Sie schlechter da als vorher? Das Handelsblatt zeigt für Singles, Ehepaare und Eltern, wie sich das Nettogehalt 2027 verändert."
+    },
+    {
+     "title": "Exporte: GTAI: Deutschland 2026 mit Rekorddefizit im Handel mit China von 122 Milliarden Euro",
+     "url": "https://www.handelsblatt.com/politik/konjunktur/exporte-deutschland-2026-mit-rekorddefizit-im-handel-mit-china/100280780.html",
+     "date": "2026-12-29T09:34:08.000Z",
+     "text": "Die Importe aus der Volksrepublik dürften die Warenexporte dorthin um rund 122 Milliarden Euro übertreffen. Ein Grund dafür: China ist technologisch deutlich unabhängiger geworden."
+    },
+    {
+     "title": "+++ Ukraine-Krieg +++: Ukraine: Stromausfälle in neun Regionen nach russischen Angriffen",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-stromausfaelle-in-neun-regionen-nach-russischen-angriffen/27982126.html",
+     "date": "2026-12-29T09:26:00.000Z",
+     "text": "Drei Tote bei russischem Angriff auf Saporischschja +++ Russland meldet Angriffe auf Hafen und Schiff in der Ukraine +++ Russland will an Neujahrs-Waffenruhe festhalten +++ Der Newsblog."
+    },
+    {
+     "title": "Geldanlage: Passives Einkommen mit Anleihen: Mit diesen ETFs bekommen Sie acht Mal im Jahr Zinsen",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-mit-diesen-anleihe-etfs-bekommen-sie-achtmal-im-jahr-zinsen/100229874.html",
+     "date": "2026-12-29T09:14:00.000Z",
+     "text": "Aus dem Handelsblatt-Archiv: Mit Laufzeitfonds von zwei Anbietern können sich Anleger ein Anleihe-Portfolio mit regelmäßigen Einnahmen zusammenstellen. Kursschwankungen spielen dabei kaum eine Rolle."
+    },
+    {
+     "title": "Immobilien: „Warum Mieten für Wohlhabende deckeln?“ – Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+     "url": "https://www.handelsblatt.com/politik/deutschland/immobilien-wie-der-vonovia-chef-den-deutschen-mietmarkt-reformieren-will/100280436.html",
+     "date": "2026-12-29T09:02:00.000Z",
+     "text": "Luka Mucic spricht sich für eine umfassende Reform des Mietrechts zulasten von Gutverdienern aus. Diskussionen mit den Linken schließt der Vonovia-Chef dagegen vorerst aus."
+    },
+    {
+     "title": "Aktien: Wie die Gen Z Geld ausgibt – und wie Anleger davon profitieren können",
+     "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-wie-anleger-vom-kaufverhalten-der-gen-z-profitieren-koennen/100274351.html",
+     "date": "2026-12-29T09:01:00.000Z",
+     "text": "Die Gen Z wird kaufkräftiger und bestimmt die Trends der Zukunft. Was zu ihren Lieblingsausgaben zählt und welchen Unternehmen es besonders gut gelingt, die Zielgruppe zu erreichen."
+    },
+    {
+     "title": "Güterverkehr: 120.000 Lkw-Fahrer fehlen – Warum der Transportmarkt die Konjunktur ausbremsen könnte",
+     "url": "https://www.handelsblatt.com/politik/deutschland/gueterverkehr-mehr-als-120.000-lkw-fahrer-fehlen-logistikverband-warnt/100280798.html",
+     "date": "2026-12-29T09:00:16.000Z",
+     "text": "Weil die Wirtschaft in Osteuropas stärker wächst, zieht es ausländische Fahrer dort hin. Der BGL warnt vor Engpässen, sollte die Konjunktur anspringen."
+    },
+    {
+     "title": "Geburtenrückgang: China altert weiter, doch Xi kann keine Geburten erzwingen",
+     "url": "https://www.handelsblatt.com/politik/international/china-wie-peking-mit-robotern-auf-den-demografischen-wandel-reagiert/100271161.html",
+     "date": "2026-12-29T08:59:00.000Z",
+     "text": "Chinas Bevölkerung schrumpft rasant, und die Staatsführung steht machtlos davor. Ihre Reformen wirken bisher kaum. Nun setzt Peking auf Technologie."
+    },
+    {
+     "title": "Golden Visa: Griechenland lockt Immobilienkäufer aus der Türkei mit Reisefreiheit im Schengenraum",
+     "url": "https://www.handelsblatt.com/politik/international/migration-wie-griechenland-mit-golden-visa-tuerkische-investoren-anlockt/100277182.html",
+     "date": "2026-12-29T08:58:00.000Z",
+     "text": "Immer mehr wohlhabende Türken investieren in griechische Immobilien und sichern sich eine Hintertür nach Europa. Der Boom eröffnet Griechenland Chancen – und weckt zugleich Ängste."
+    },
+    {
+     "title": "Autobauer: Michael Leiters steht bei Porsche vor dem härtesten Jahr seiner Sanierung",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/porsche-warum-2027-fuer-michael-leiters-zum-entscheidenden-jahr-wird/100272969.html",
+     "date": "2026-12-29T08:55:00.000Z",
+     "text": "2027 soll der Porsche-Chef so viel einsparen wie in keinem anderen Jahr des Komplettumbaus. Trotzdem dürfte die Marge des Sportwagenbauers weiter sinken."
+    },
+    {
+     "title": "Grundversorgungstarife: So dürfte sich Energie 2027 entwickeln",
+     "url": "https://www.handelsblatt.com/politik/deutschland/energie-wie-sich-die-strom-und-gaspreise-2027-entwickeln-duerften/100280545.html",
+     "date": "2026-12-29T08:54:00.000Z",
+     "text": "Zum Jahreswechsel zahlen Haushalte in der Grundversorgung im Schnitt weniger für Strom, aber mehr für Gas. Was hinter der gegensätzlichen Preisentwicklung steckt."
+    },
+    {
+     "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html",
+     "date": "2026-12-29T08:42:28.000Z",
+     "text": "Der Konflikt zwischen Kuba und den USA beschäftigt auch Investoren in Asien. Bei den Einzelwerten gewannen allerdings vor allem Aktien aus dem Bereich Cybersicherheit."
+    },
+    {
+     "title": "Lohnuntergrenze: Mindestlohn steigt - Minister erwartet Impulse",
+     "url": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse/100280788.html",
+     "date": "2026-12-29T08:31:54.000Z",
+     "text": "Wer zum Mindestlohn arbeitet, bekommt ab Neujahr 70 Cent mehr pro Stunde. Der Arbeitsminister erwartet Auswirkungen über den Geldbeutel der betroffenen Beschäftigten hinaus."
     }
    ]
   },
