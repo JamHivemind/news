@@ -1,164 +1,48 @@
 {
-  "date": "2026-12-29",
-  "intro": "Der US-Angriff auf Kuba beherrscht die Lage, dazu gibt es Streit im UN-Sicherheitsrat und scharfe Kritik in Europa. Zugleich bleibt es angespannt: Russland räumt nach dem Raketenvorfall in Finnland einen „Fehler“ ein, und im Iran-Konflikt gibt es keine Gespräche.",
+  "date": "2026-12-30",
+  "intro": "Der US-Angriff auf Kuba bestimmt weiter die Weltlage: Der UN-Sicherheitsrat berät, viele Staaten kritisieren Washington, Zweifel an der Begründung wachsen. Daneben bleibt die Lage rund um die Ukraine angespannt, und Trump sorgt mit einer Aussage zu Taiwan für Unruhe.",
   "regionen": {
-    "Europa": "Putin bedauert den russischen Marschflugkörper über Finnland, und Serbien bekommt einen Präsidenten aus der Studentenbewegung.",
-    "Nahost": "Israel tötet den Generalstabschef der Hisbollah und kündigt weitere Schläge an; Iran sieht keinen Anlass zu Gesprächen mit den USA.",
-    "Asien": "Ex-Regierungschefin Hasina scheitert an der Grenze zu Bangladesch; im Himalaya drohen nach Rekordschnee und -regen Lawinen und Erdrutsche.",
-    "Amerika": "Nach dem US-Angriff auf Havanna tagt der UN-Sicherheitsrat, und im US-Kongress wächst der Druck auf Trump.",
-    "Afrika": "In Kamerun sterben bei einer Massenpanik auf einem Konzert 21 Menschen, in Nordmosambik werden bei einem Angriff auf eine Kirche 34 Christen getötet."
+    "Europa": "Russland und die Ukraine wollen bis Neujahr je 1.400 Gefangene austauschen; Finnland und Polen rüsten nach russischen Luftraumverletzungen auf, in Spanien steht ein Regierungswechsel an, und Serbien hat einen neuen Präsidenten.",
+    "Nahost": "Israels neuer Regierungschef Eisenkot setzt eine Untersuchung zum 7. Oktober ein, Iran lehnt Gespräche mit den USA ohne Ende von Sanktionen und Blockade ab, im Jemen gab es viele Tote bei einem Angriff auf eine Hafenstadt.",
+    "Asien": "Trump nennt Taiwan Teil Chinas, Taipeh widerspricht; in Bangladesch wurde der früheren Regierungschefin Hasina die Einreise verweigert.",
+    "Amerika": "Nach den US-Angriffen auf Kuba gibt es Proteste und scharfe Kritik der UNO; Trump kündigt zudem Einsätze gegen Drogenkartelle an Land an.",
+    "Afrika": "Der UN-Sicherheitsrat kann sich im Konflikt zwischen Sudan und Äthiopien nicht auf eine Linie einigen; in Kamerun starben bei einer Massenpanik auf einem Konzert mehr als 20 Menschen."
   },
   "top": [
     {
-      "title": "USA greifen Ziele in Kuba an – UN-Sicherheitsrat tagt",
-      "text": "Die USA haben in der Nacht Ziele im Hafen von Havanna bombardiert. Präsident Trump spricht von einem „vollen Erfolg“ und begründet es mit einer Bedrohung durch kubanische Drohnen. Kuba nennt den Angriff einen Bruch des Völkerrechts, Präsident Díaz-Canel lehnt Gespräche unter Zwang ab. Russland und China haben eine Sondersitzung des UN-Sicherheitsrats erreicht. Die Bundesregierung zweifelt an der Rechtmäßigkeit des Angriffs.",
-      "category": "Krieg & Konflikte",
-      "source": "tagesschau",
-      "art": "konflikt",
+      "title": "UN-Sicherheitsrat berät über US-Angriff auf Kuba",
+      "text": "Im Sicherheitsrat stehen die USA unter scharfer Kritik. UN-Generalsekretär Guterres warnt vor einer Eskalation, China und Russland fordern die Rückkehr zur Diplomatie. Kubas Präsident schließt Gespräche unter Zwang aus. Experten zweifeln an der US-Begründung einer unmittelbaren Bedrohung durch Kubas Drohnen.",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
         "name": "Kuba",
-        "lat": 23.13,
-        "lon": -82.38
+        "lat": 23.11,
+        "lon": -82.37
       },
-      "hamburg": "Das Auswärtige Amt hat eine Reisewarnung für Kuba ausgesprochen; in Hamburg demonstrierten mehrere Hundert Menschen gegen den Angriff.",
-      "stimmen": [
-        {
-          "source": "taz",
-          "richtung": "links",
-          "url": "https://taz.de/US-Angriff-auf-Kuba/!6235541/"
-        },
-        {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b320c6bd4ca574e749cbab4/kuba-trump-meldet-praezisionsangriff-auf-inselstaat-waffen-und-marinewerft-zerstoert.html"
-        }
-      ],
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
-    },
-    {
-      "title": "Putin räumt Luftraumverletzung über Finnland ein",
-      "text": "Finnland hatte kurz vor Weihnachten einen russischen Marschflugkörper über seinem Gebiet abgeschossen. In einem Telefonat mit Präsident Stubb sprach Putin laut Berichten von einem „technischen Fehler“ und äußerte Bedauern. Finnland ist Nato-Mitglied; solche Vorfälle erhöhen die Sorge vor einer Ausweitung des Krieges.",
-      "category": "Europa",
-      "source": "Spiegel",
-      "art": "konflikt",
-      "ort": {
-        "name": "Finnland",
-        "lat": 60.17,
-        "lon": 24.94
-      },
-      "hamburg": "Die Nato-Ostflanke betrifft auch Deutschland, das Teil des Bündnisses ist.",
+      "hamburg": "In Hamburg gingen rund 1.000 Menschen gegen die US-Angriffe auf die Straße.",
       "stimmen": [
         {
           "source": "tagesschau",
           "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+          "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
         },
         {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/ein-russischer-marschflugkoerper-mit-sprengstoff-dringt-in-den-finnischen-luftraum-ein-das-ist-ueber-den-vorfall-bekannt-ld.10101603"
+          "source": "BBC",
+          "richtung": "mitte",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Bild",
+          "source": "NIUS",
           "richtung": "rechts",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQnlBQWNfRnZwQUIybDJXeXBTX05iSXhRaU5aQWVyUlNMeGk0Uy1ndGhPdEJDb2RNM1Q4a1YwT05rWWdDZEVCS0llLXQ2c0VYS2FwTXNiZ2VVWlNPY3Rhck9nNnBleGRFSXdMeFg2cGJnb3RyX1V0cGp4OE5LRERnMUwwRHpuOU82cVpLMVJlaVZ5d2x6RWNHYV9yMG5PS0ZENVMxcGhZcFprSXRMY0lSZ19TWHF3SEE0ODF2NDFVSFpiMFVITFBXaGlNaWhicC1VRXMxUF9DRDNKb2dHWkdTRV9n?oc=5"
+          "url": "https://nius.de/analyse/beim-us-militaerschlag-auf-havanna-testet-trump-die-chancen-fuer-ein-kuba-ohne-kommunisten"
         }
       ],
-      "url": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss"
-    },
-    {
-      "title": "Iran sieht keinen Anlass für Gespräche mit den USA",
-      "text": "Iran hat nach eigenen Angaben eine Botschaft aus Washington erhalten, hält sie aber für irrelevant. Die USA wollten weder über ein Ende der Seeblockade noch über Sanktionen verhandeln, sagt der Sprecher des Außenministeriums. Die NZZ berichtet, Teheran bereite sich auf eine neue Kriegsrunde vor.",
-      "category": "Krieg & Konflikte",
-      "source": "Spiegel",
-      "art": "konflikt",
-      "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      },
-      "hamburg": "Der Konflikt um die Straße von Hormus betrifft Schifffahrt und Energiepreise, wovon auch der Hamburger Hafen und Spritpreise abhängen.",
-      "stimmen": [
-        {
-          "source": "NZZ",
-          "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/iran-usa-wollen-direkt-verhandeln-teheran-lehnt-ab-ld.10102699"
-        },
-        {
-          "source": "FAZ",
-          "richtung": "rechts",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-nachricht-der-usa-zu-verhandlungen-ueber-kriegsende-erhalten-faz-200583539.html"
-        },
-        {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
-        }
-      ],
-      "url": "https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss"
-    }
-  ],
-  "entries": [
-    {
-      "title": "Serbien: Kandidat der Studentenliste gewinnt Präsidentenwahl",
-      "summary": "Radomir Saičić kam laut vorläufigen Daten auf 83,7 Prozent. Nach der Parlamentswahl im Oktober hat die Studentenbewegung damit auch das höchste Amt erobert.",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Serbien",
-        "lat": 44.79,
-        "lon": 20.46
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC"
-    },
-    {
-      "title": "Hisbollah bestätigt Tod ihres Generalstabschefs",
-      "summary": "Er starb bei einem israelischen Angriff, dem ersten seit Monaten und dem ersten unter Premier Eisenkot. Israel kündigt weitere Schläge in der Bekaa-Ebene an.",
-      "category": "Krieg & Konflikte",
-      "source": "tagesschau",
-      "art": "konflikt",
-      "ort": {
-        "name": "Libanon",
-        "lat": 33.89,
-        "lon": 35.5
-      },
-      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
-    },
-    {
-      "title": "Hasina scheitert mit Rückkehr nach Bangladesch",
-      "summary": "Der früheren Regierungschefin, der dort die Todesstrafe droht, wurde die Einreise an der Grenze verweigert. Sie lebt im indischen Exil.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Bangladesch",
-        "lat": 23.81,
-        "lon": 90.41
-      },
-      "url": "https://www.spiegel.de/ausland/bangladesch-ex-regierungschefin-sheikh-hasina-scheitert-mit-rueckkehr-in-heimatland-a-b58db175-6751-49ab-a21c-9abebf1a41db#ref=rss",
+      "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
       "source": "Spiegel"
     },
     {
-      "title": "Trump will KI-Chip-Gesetz nicht unterschreiben, aber auch kein Veto",
-      "summary": "Das Gesetz begrenzt den Export von KI-Chips nach China. Trump warnt, es könne den Konflikt um Taiwan verschärfen, lässt es aber ohne seine Unterschrift in Kraft treten.",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Washington",
-        "lat": 38.9,
-        "lon": -77.04
-      },
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenNWbzgzVWhnY1ljMmU5MFVpRzJVOW9OY1JZSzJrZnY4TG1vbHBSLWdlQVVFcE8zRFNtNkVLeVE3TnZ2ZWJlWThpaGFVeGR5OE42TmlXUUpBZE1OaFI0UkpNOXcxTWhrQ24tYXpFeGF5Nnl4RG9mQkt3ekFSZXZpa09BdElpNlNtS3NUVTZ4NGVlRUJoSy1Va2VqZmMyeUk2b3B2dW56Zm9XbWFT?oc=5",
-      "source": "The Telegraph"
-    },
-    {
-      "title": "Ukraine setzt erstmals eigene ballistische Raketen ein",
-      "summary": "Eine Rakete vom Typ FP-7 soll Ende Dezember ein russisches Ziel zerstört haben. Die Ukraine wird unabhängiger von Lieferungen, das Projekt steht laut NZZ aber noch am Anfang.",
+      "title": "Russland und Ukraine vereinbaren weiteren Gefangenenaustausch",
+      "text": "Mitte Dezember ließen beide Seiten je 1.000 Kriegsgefangene frei. Nun sollen bis Neujahr jeweils 1.400 Soldaten nach Hause kommen. Vermittelt haben die USA. Gleichzeitig warnt Präsident Selenskyj vor neuen russischen Großangriffen auf die Energieversorgung.",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
@@ -166,101 +50,245 @@
         "lat": 50.45,
         "lon": 30.52
       },
-      "url": "https://www.nzz.ch/international/die-ukraine-setzt-erstmals-eigene-ballistische-raketen-ein-was-bedeutet-das-fuer-den-krieg-ld.10101089",
-      "source": "NZZ"
+      "stimmen": [
+        {
+          "source": "Fox News",
+          "richtung": "rechts",
+          "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+        },
+        {
+          "source": "Spiegel",
+          "richtung": "links",
+          "url": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss"
+        }
+      ],
+      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+      "source": "tagesschau"
     },
     {
-      "title": "Kamerun: 21 Tote bei Massenpanik auf Konzert",
-      "summary": "Weit mehr Besucher als zugelassen kamen in ein Militärstadion. Die Veranstalter wurden festgenommen.",
+      "title": "Trump nennt Taiwan Teil Chinas",
+      "text": "US-Präsident Trump hat in einem Beitrag in sozialen Medien Taiwan als Teil Chinas bezeichnet. Die Regierung in Taipeh weist das zurück und nennt die Äußerung nicht hilfreich. Für die Inselrepublik ist das ein heikles Signal, weil sie auf den Rückhalt der USA angewiesen ist.",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Taiwan",
+        "lat": 25.03,
+        "lon": 121.57
+      },
+      "stimmen": [
+        {
+          "source": "taz",
+          "richtung": "links",
+          "url": "https://taz.de/Taiwan-die-USA-und-China/!6241736/"
+        },
+        {
+          "source": "Focus",
+          "richtung": "mitte",
+          "url": "https://www.focus.de/politik/us-politiker-warnen-vor-moeglichen-china-angriffen-auf-taiwan_f5835ba5-4981-4ad5-8262-c22841a38f59.html"
+        }
+      ],
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+      "source": "Reuters"
+    }
+  ],
+  "entries": [
+    {
+      "title": "Spanien vor Machtwechsel: Feijóo soll Regierung bilden",
+      "summary": "König Felipe VI. hat den Chef der konservativen Volkspartei beauftragt. Offen ist, ob die rechte Vox ihn nur unterstützt oder mitregiert.",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Spanien",
+        "lat": 40.42,
+        "lon": -3.7
+      },
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+      "source": "tagesschau"
+    },
+    {
+      "title": "Serbien: Studentenkandidat Saičić wird Präsident",
+      "summary": "Nach dem Sieg bei der Parlamentswahl gewinnt die Studentenliste auch das Präsidentenamt, mit dem Traditionalisten Radomir Saičić.",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Serbien",
+        "lat": 44.79,
+        "lon": 20.45
+      },
+      "url": "https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss",
+      "source": "Spiegel"
+    },
+    {
+      "title": "Finnland baut Drohnenabwehr nach russischem Marschflugkörper aus",
+      "summary": "Kurz vor Weihnachten hatte Finnland einen russischen Marschflugkörper abgeschossen. Helsinki stärkt nun seine Radarabwehr.",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Finnland",
+        "lat": 60.17,
+        "lon": 24.94
+      },
+      "url": "https://www.spiegel.de/ausland/finnland-regierung-reagiert-mit-radarsystem-auf-russische-luftraumverstoesse-a-787ce78f-7bfd-4580-9075-8507910f80c8#ref=rss",
+      "source": "Spiegel"
+    },
+    {
+      "title": "Polen: Abgestürzte Drohne war russisch",
+      "summary": "Ermittler haben die Drohne als russisch identifiziert. Regierungschef Tusk will dem Kreml Beweise übermitteln, Putin hatte das bestritten.",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Polen",
+        "lat": 52.23,
+        "lon": 21.01
+      },
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-drohne-russland-putin-tusk-li.3597521",
+      "source": "Süddeutsche Zeitung"
+    },
+    {
+      "title": "Russland soll GPS von 2.000 Flügen gestört haben",
+      "summary": "Bei sechs britischen Airlines wurden binnen eines Jahres 2.355 mutmaßliche GPS-Täuschungen registriert; sie werden Russland zugeschrieben. Ein gezielter Angriff auf Passagiermaschinen ist nicht belegt.",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "url": "https://www.focus.de/politik/ausland/russland-hackt-das-gps-von-2-000-fluegen-systeme-der-sechs-groessten-britischen-fluggesellschaften-in-ruecksichtslosen-angriffen-manipuliert_93ceef71-e48b-47cc-9b7c-ebb0fa98732b.html",
+      "source": "Focus"
+    },
+    {
+      "title": "EU verbietet russisches Flüssiggas ab Januar",
+      "summary": "Der Berliner Gasimporteur Sefe setzt deshalb seinen Yamal-Liefervertrag aus und beruft sich auf höhere Gewalt. Ab Januar endet die Abnahme von russischem LNG.",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "hamburg": "Für Deutschland ändert sich damit die Gasbeschaffung; wie stark Preise reagieren, sagt die Meldung nicht.",
+      "url": "https://www.berliner-zeitung.de/article/eu-verbietet-russlands-lng-ab-januar-berliner-gasimporteur-sefe-setzt-yamal-vertrag-aus-10742378",
+      "source": "Berliner Zeitung"
+    },
+    {
+      "title": "China prüft Exportstopp für Seltene Erden",
+      "summary": "Peking erwägt, Seltene Erden nicht mehr auszuführen. Deutschen Autobauern könnten dadurch Bauteile fehlen.",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "China",
+        "lat": 39.9,
+        "lon": 116.41
+      },
+      "hamburg": "Betroffen wäre die deutsche Autoindustrie, die auf diese Rohstoffe angewiesen ist.",
+      "url": "https://www.berliner-zeitung.de/article/usa-exportkontrollen-chipmaschinen-wartung-europa-10742628",
+      "source": "Berliner Zeitung"
+    },
+    {
+      "title": "Spritpreise: Bis zu 30 Cent Aufschlag im Januar erwartet",
+      "summary": "Ein Experte rechnet damit, dass Benzin und Diesel zum Jahresanfang deutlich teurer werden.",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "hamburg": "In Hamburg läuft der Tankrabatt am 31. Dezember aus; der ADAC rät, vorher noch einmal zu tanken.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYjgxWjMydXRqMW9NU2lYX1dpdnJyaVYxS0V1NGczLVM0X2pmalpsZzRWM0RSaFd1RUlONHlPTXBQb1ZyMHlnWVk2LUYwdXBzNmVidXZrWl9aejJjNVl5dVRCS2pYckpibHlxdFliOUo5U190aEprZkdsQmRQb0FNWXZQNDBJS2cyQWY1dXE2STNfSEItWkFaOEN1LUdXZUppOFZKSDN4UElkY1VLZHEwMG8tOWp3YTBvQXpHdzduTEc?oc=5",
+      "source": "BILD"
+    },
+    {
+      "title": "Börsen unter Druck nach US-Angriff auf Kuba",
+      "summary": "Weltweit geben Aktien nach, der Dollar gewinnt laut Reuters an Wert.",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "Reuters"
+    },
+    {
+      "title": "Iran lehnt Gespräche mit den USA ohne Ende von Sanktionen und Blockade ab",
+      "summary": "Teheran verlangt vorab die Aufhebung der Sanktionen und das Ende der Seeblockade.",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Iran",
+        "lat": 35.69,
+        "lon": 51.39
+      },
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "source": "Reuters"
+    },
+    {
+      "title": "Israel: Eisenkot setzt Untersuchung zum 7. Oktober ein",
+      "summary": "Der neue Ministerpräsident hat eine Kommission gebildet, die klären soll, wie das Hamas-Massaker 2023 möglich war. Die Familien der Opfer warteten lange darauf.",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Israel",
+        "lat": 31.77,
+        "lon": 35.21
+      },
+      "url": "https://www.sueddeutsche.de/politik/israel-hamas-7-oktober-2023-untersuchungsausschuss-gaza-li.3598068",
+      "source": "Süddeutsche Zeitung"
+    },
+    {
+      "title": "Jemen: Viele Tote bei Angriff auf Hafenstadt",
+      "summary": "Süddeutsche Zeitung meldet viele Tote bei einem Angriff auf eine Hafenstadt im Bürgerkriegsland. Weitere Details nennt die Meldung nicht.",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Jemen",
+        "lat": 15.35,
+        "lon": 44.21
+      },
+      "url": "https://www.sueddeutsche.de/politik/buergerkrieg-viele-tote-bei-angriff-auf-hafenstadt-in-jemen-li.3602605",
+      "source": "Süddeutsche Zeitung"
+    },
+    {
+      "title": "UN-Sicherheitsrat uneins im Konflikt zwischen Sudan und Äthiopien",
+      "summary": "Das Gremium tagte zur militärischen Konfrontation beider Länder, fand aber keine gemeinsame Linie.",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Sudan",
+        "lat": 15.5,
+        "lon": 32.56
+      },
+      "url": "https://taz.de/Konflikt-zwischen-Sudan-und-Aethiopien/!6241735/",
+      "source": "taz"
+    },
+    {
+      "title": "Bangladesch verweigert Ex-Regierungschefin Hasina die Einreise",
+      "summary": "Bei Zusammenstößen starben laut Hasina sieben Menschen. Sie sagt, ihr sei die Einreise verwehrt worden.",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Bangladesch",
+        "lat": 23.81,
+        "lon": 90.41
+      },
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+      "source": "Reuters"
+    },
+    {
+      "title": "Kamerun: Mehr als 20 Tote bei Massenpanik auf Rap-Konzert",
+      "summary": "Der Andrang in der Hauptstadt wurde unterschätzt. Die Zahl der Opfer könnte noch steigen.",
       "category": "Katastrophen & Klima",
       "art": "katastrophe",
       "ort": {
         "name": "Kamerun",
-        "lat": 3.85,
-        "lon": 11.5
+        "lat": 3.87,
+        "lon": 11.52
       },
-      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC"
+      "url": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+      "source": "tagesschau"
     },
     {
-      "title": "Mosambik: 34 Christen bei Angriff auf Kirche getötet",
-      "summary": "Im Norden des Landes greifen islamistische Terroristen immer wieder an; Hunderttausende sind auf der Flucht.",
-      "category": "Krieg & Konflikte",
-      "source": "tagesschau",
-      "art": "konflikt",
-      "ort": {
-        "name": "Mosambik",
-        "lat": -12.97,
-        "lon": 40.52
-      },
-      "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html"
-    },
-    {
-      "title": "Bolivien: Hitzewelle mit El Niño fordert 13 Tote",
-      "summary": "Bei bis zu 40 Grad starben nach Angaben von Präsident Paz mindestens 13 Menschen.",
+      "title": "Klimabedingte Katastrophen kosteten 2026 über 136 Milliarden Dollar",
+      "summary": "Die direkten Schäden durch Extremwetter zeigen laut taz nur einen Teil der Folgen der Klimakrise.",
       "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Bolivien",
-        "lat": -16.5,
-        "lon": -68.15
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC"
+      "url": "https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671/",
+      "source": "taz"
     },
     {
-      "title": "Himalaya: Rekordschnee und Regen, Lawinengefahr",
-      "summary": "Mindestens zwölf Menschen starben in zwei Tagen. Experten sehen einen Zusammenhang mit El Niño.",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
+      "title": "Trump kündigt Einsätze gegen Drogenkartelle an Land an",
+      "summary": "Ob das auch Einsätze auf mexikanischem Boden bedeutet, ließ der US-Präsident offen.",
+      "category": "Weltpolitik",
+      "art": "politik",
       "ort": {
-        "name": "Himalaya",
-        "lat": 28,
-        "lon": 85
+        "name": "Mexiko",
+        "lat": 19.43,
+        "lon": -99.13
       },
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC"
-    },
-    {
-      "title": "US-Truppen zerstören iranische Seedrohne in der Straße von Hormus",
-      "summary": "Das US-Zentralkommando veröffentlichte ein Video. Die Drohne soll versucht haben, Minen zu legen.",
-      "category": "Hafen & Schifffahrt",
-      "art": "konflikt",
-      "ort": {
-        "name": "Straße von Hormus",
-        "lat": 26.57,
-        "lon": 56.25
-      },
-      "hamburg": "Gefahr für Handelsschiffe auf dieser Route trifft auch Reedereien und Häfen wie Hamburg.",
-      "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
-      "source": "Fox News"
-    },
-    {
-      "title": "Hafenquerspange: Finanzierung von 2,6 Milliarden steht, Klagen offen",
-      "summary": "Für die geplante Autobahnverbindung im Hamburger Hafen ist das Geld gesichert. Ob geklagt wird und wann gebaut wird, ist laut NDR offen.",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Hamburg",
-        "lat": 53.55,
-        "lon": 9.99
-      },
-      "hamburg": "Die Straße soll den Hafen besser anbinden; Bau und mögliche Klagen entscheiden über den Zeitplan.",
-      "source": "NDR",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkJpVUk2eDNvaHNVd1BkRU5OV1JpcUdCd0VQZVhaZEFjTDUxNnUwbHctUUxNY29OcWJMMUxZTlVTMkpDOVpFTFpCbWF6NFd0ak4zT1FxU2FhMWpBdFZDZV9IOHdXdV94SVhzTFB4STZRTlRBWXFMM2MtendPZEQ0dXpWaFZVb0E4aXRuemdjdVJaOHVMSUstcVJrTFZPWHNTMmVnRUZpZFZEdmlUemdzbA?oc=5"
-    },
-    {
-      "title": "HHLA bekommt neue Finanzvorständin – die dritte in fünf Jahren",
-      "summary": "Der Hamburger Hafenkonzern wechselt erneut an der Finanzspitze.",
-      "category": "Hafen & Schifffahrt",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "Hamburg",
-        "lat": 53.55,
-        "lon": 9.99
-      },
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUkxRV0FxZzkxQU0zOFQ1eWFGYmJJOVA0cDllbEdkOWJWRk5IRnRLaF9LQTFpVGFtQTk5NkRrM3ZPV3ZUTkpteloyM05wTFpPYnRuWmdLOE9xOTA4NUVTb3lOUEZrMmdoS29kOGFOdlpqVFNLRURuRUVIeEFOVllfa1Q2MmU1LUs5d2xzbzliVm5sM0xQVTBpaF9paV91RHJCRnVLbm1KemF1eWlIYXNrOW5vT2FqYTJ6M1FBeksxdF85R3lrUDdjdG1DNmFPSDhKUnFlcGV3?oc=5",
-      "source": "Hamburger Abendblatt"
+      "url": "https://www.focus.de/politik/ausland/trump-kuendigt-einsaetze-gegen-mexikanische-drogenkartelle-an-land-an-ob-us-truppen-dafuer-nach-mexiko-gehen-sollen-liess-der-us-praesident-offen_97de1e61-bc63-4a3c-be8f-ddd89aca189a.html",
+      "source": "Focus"
     }
   ]
 }
