@@ -1,121 +1,114 @@
 {
-  "date": "2026-12-29",
-  "intro": "Zum Jahreswechsel kommen mehrere Preis- und Regeländerungen auf Verbraucher zu, vor allem bei Sprit und Energie. Die Börse zeigt sich trotz US-Angriff auf Kuba robust, am Arbeitsmarkt bleibt es 2027 laut Prognosen angespannt.",
+  "date": "2026-12-30",
+  "intro": "Zum Jahreswechsel rücken Geldthemen in den Mittelpunkt: Neue Regeln für Altersvorsorge und Mindestlohn kommen, Sprit könnte teurer werden. Der Arbeitsmarkt bleibt schwach, und deutsche Konzerne verlieren an der Börse an Boden.",
   "top": [
     {
-      "title": "Tankrabatt endet: Sprit könnte um bis zu 17 Cent teurer werden",
-      "text": "Der Tankrabatt läuft aus. Der ADAC rät Autofahrern deshalb, vor Silvester noch einmal vollzutanken, weil der Liter bis zu 17 Cent mehr kosten könnte. Kartellamtspräsident Mundt erwartet am 1. Januar einen sehr starken Preisanstieg und sagt, auch mit dem geplanten Preisdeckel werde es sprunghafte Anstiege geben. Für Pendler heißt das: höhere Kosten schon im Januar.",
-      "category": "Energie",
-      "source": "NIUS",
-      "tipp": "Wer ohnehin bald tanken muss, tankt besser noch vor dem Jahreswechsel.",
-      "url": "https://nius.de/nachrichten/tankrabatt-endet-adac-raet-vollzutanken"
-    },
-    {
-      "title": "Arbeitsmarkt bleibt 2027 angespannt",
-      "text": "Die Chefin der Bundesagentur für Arbeit, Andrea Nahles, rechnet auch 2027 mit einem schwierigen Jahr. Gründe sind der Stellenabbau in der Industrie und zu wenige Ausbildungsplätze. Die Agentur erwartet drei Millionen Arbeitssuchende. Für Beschäftigte in der Industrie bedeutet das weniger sichere Jobs, für Berufseinsteiger schwierigere Ausbildungssuche.",
+      "title": "Ab 2027 fördert der Staat das Aktiensparen",
+      "text": "Ab Januar unterstützt der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Sie sollen die Riester-Rente ersetzen. Für wen sich das lohnt und was zu beachten ist, erklärt die tagesschau. Wer bisher privat vorsorgt, sollte prüfen, ob der Wechsel zu einem solchen Sparplan passt.",
       "category": "Arbeit & Soziales",
-      "source": "tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
+      "tipp": "Bestehende Riester-Verträge und Sparpläne vor dem Jahreswechsel prüfen und Konditionen vergleichen.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
+      "source": "tagesschau Wirtschaft"
     },
     {
-      "title": "DAX steigt trotz US-Angriffs auf Kuba auf höchsten Stand seit November",
-      "text": "Der Angriff der USA auf Kuba und neue Spannungen im Chipstreit mit China verunsichern die Märkte. Der DAX, der Index der 40 größten deutschen Börsenfirmen, steigt dennoch auf den höchsten Wert seit Mitte November. Für Sparer mit Fonds oder Aktien heißt das: Die Jahresendrally hält vorerst, die Lage bleibt aber politisch unsicher.",
-      "category": "Börse & Märkte",
-      "source": "tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html"
+      "title": "Arbeitslosigkeit kostet fast 85 Milliarden Euro",
+      "text": "Die Kosten der Arbeitslosigkeit steigen um mehr als zehn Prozent. Die Rücklagen der Bundesagentur für Arbeit sind aufgebraucht. Behördenchefin Andrea Nahles rechnet auch 2027 mit rund drei Millionen Arbeitslosen und warnt vor einer anhaltenden Krise in der Industrie. Für Beschäftigte heißt das: Der Arbeitsmarkt bleibt angespannt.",
+      "category": "Arbeit & Soziales",
+      "url": "https://www.welt.de/wirtschaft/article6b33606fa4f50cb842f6b866/hoechster-stand-seit-2005-anstieg-um-mehr-als-zehn-prozent-arbeitslosigkeit-kostet-deutschland-fast-85-milliarden-euro.html",
+      "source": "WELT Wirtschaft"
+    },
+    {
+      "title": "Sprit könnte ab Neujahr um 30 Cent teurer werden",
+      "text": "Nach Einschätzung eines Branchenverbands können Diesel und Benzin zum Jahreswechsel deutlich teurer werden, weil mehrere politische Vorgaben zusammenkommen. Wie stark der Effekt an der Zapfsäule wirklich ist, ist offen. Wer viel fährt, kann vor Silvester noch einmal tanken.",
+      "category": "Energie",
+      "url": "https://www.handelsblatt.com/politik/deutschland/autofahren-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden/100280916.html",
+      "source": "Handelsblatt"
     }
   ],
   "entries": [
     {
-      "title": "Spritpreisdeckel soll laut Tankstellenverband deutlich über zwei Euro liegen",
-      "summary": "Der für Anfang Januar geplante Deckel wird nach Berechnung des Bundesverbands Freier Tankstellen bei maximal 2,38 Euro je Liter liegen. Er bremst also nur sehr hohe Preise.",
-      "category": "Energie",
-      "source": "Focus Finanzen",
-      "url": "https://www.focus.de/finanzen/spritpreisdeckel-darf-laut-bft-bei-maximal-2-38-euro-liegen_d25664bb-911f-4033-8b33-f0a72ca26a38.html"
+      "title": "Verbände erwarten 2027 mehr Produktion, aber weniger Jobs",
+      "summary": "Eine Umfrage des Forschungsinstituts IW zeigt eine überwiegend positive Stimmung in der Wirtschaft. Zugleich rechnen die Verbände mit weniger Investitionen und Arbeitsplätzen.",
+      "category": "Konjunktur",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
+      "source": "tagesschau Wirtschaft"
     },
     {
-      "title": "Zum Jahreswechsel: Strom wird günstiger, Gas teurer",
-      "summary": "In der Grundversorgung zahlen Haushalte im Schnitt weniger für Strom, aber mehr für Gas. Die FAZ erklärt, was hinter den gegensätzlichen Entwicklungen steckt.",
-      "category": "Energie",
-      "source": "FAZ Wirtschaft",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/energiepreise-zum-jahreswechsel-strom-wird-guenstiger-gas-teurer-accg-201808780.html"
+      "title": "Deutschlands Handelsdefizit mit China erreicht Rekord",
+      "summary": "Das Defizit hat sich laut Spiegel binnen zehn Jahren fast verdoppelt. Der chinesische Exportrekord ist aber nicht nur ein Zeichen der Stärke.",
+      "category": "Politik & Handel",
+      "url": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss",
+      "source": "Spiegel Wirtschaft"
     },
     {
-      "title": "Zweite Auktion für neue Gaskraftwerke endet",
-      "summary": "Kurz vor Silvester enden die Gebote für zusätzliche Gaskraftwerke. Offen ist, ob wieder Bieter mit alten Anlagen zum Zug kommen.",
-      "category": "Energie",
-      "source": "WirtschaftsWoche",
-      "url": "https://www.wiwo.de/unternehmen/energie/rwe-uniper-co.-energiekonzerne-kaempfen-um-neue-gaskraftwerke/100272187.html"
+      "title": "Wohnungen und Häuser sind überwiegend günstiger als vor einem Jahr",
+      "summary": "Trotz höherer Zinsen, die Kredite verteuern, sind Immobilien in den Metropolen und im Osten wieder erschwinglicher geworden.",
+      "category": "Konjunktur",
+      "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss",
+      "source": "Spiegel Wirtschaft"
     },
     {
-      "title": "Minijobs: Verdienstgrenze steigt ab Januar auf 633 Euro",
-      "summary": "Ab 2027 ändern sich die Regeln für Minijobber. Wichtigster Punkt: Die monatliche Verdienstgrenze liegt dann bei 633 Euro.",
+      "title": "KI-Boom treibt US-Konzerne, Europa fällt zurück",
+      "summary": "Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europäische und auch deutsche Konzerne verlieren an Börsenwert.",
+      "category": "Börse & Märkte",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
+      "source": "tagesschau Wirtschaft"
+    },
+    {
+      "title": "Galeria-Insolvenzverfahren beginnt am 1. Januar",
+      "summary": "Klarheit über die Zukunft der Standorte soll nun im Januar kommen. Erste Übernahmeangebote von Investoren werden geprüft.",
+      "category": "Unternehmen",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
+      "source": "tagesschau Wirtschaft"
+    },
+    {
+      "title": "Lufthansa: Flugbegleiter lehnen Tarifpaket ab",
+      "summary": "Nur gut ein Drittel der Mitglieder der Kabinengewerkschaft Ufo stimmte für das ausgehandelte Paket. Die Gewerkschaft prüft nun weitere Schritte.",
       "category": "Arbeit & Soziales",
-      "source": "Spiegel Wirtschaft",
-      "url": "https://www.spiegel.de/wirtschaft/arbeitsmarkt-was-sich-2027-fuer-minijobber-aendert-a-58e0d27d-c6e6-43c5-9fe6-258b03c4dac7#ref=rss"
+      "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss",
+      "source": "Spiegel Wirtschaft"
     },
     {
-      "title": "Jeder vierte Industriebetrieb will Jobs abbauen",
-      "summary": "Laut Industrie- und Handelskammertag sind in sieben Jahren 600.000 Jobs verloren gegangen. Für 2027 sieht der Verband keine Trendwende; als Gründe nennt er Energiepreise, Lieferengpässe und Zölle.",
-      "category": "Arbeit & Soziales",
-      "source": "WELT Wirtschaft",
-      "url": "https://www.welt.de/wirtschaft/article6b30c9815a25007e0a36cac5/konjunkturumfrage-jeder-vierte-industriebetrieb-will-jobs-abbauen-dihk-sieht-fuer-2027-keine-trendwende.html"
-    },
-    {
-      "title": "Verspätete Einkommensteuerreform: Mehraufwand bei 46 Millionen Lohnabrechnungen",
-      "summary": "Die Steuer-Gewerkschaft rechnet damit, dass Arbeitgeber im Frühjahr sehr viele Abrechnungen neu erstellen müssen. Grund ist die verzögerte Reform.",
-      "category": "Arbeit & Soziales",
-      "source": "Focus Finanzen",
-      "url": "https://www.focus.de/finanzen/news/46-millionen-lohnabrechnungen-muessen-neu-erstellt-werden_418934e7-462a-43d6-b599-5c38e8f30175.html"
+      "title": "Familien müssen 2027 mit bis zu 61 Euro mehr im Monat rechnen",
+      "summary": "Eine Modellrechnung zeigt steigende Kosten für Heizen, Sprit, Strom und Mobilität. Das Beispiel bezieht sich auf typische Familien.",
+      "category": "Energie",
+      "url": "https://www.focus.de/finanzen/familien-muessen-2027-mit-bis-zu-61-euro-mehrausgaben-pro-monat-rechnen_f0842307-1c1b-4792-87ca-552d649cceab.html",
+      "source": "Focus Finanzen"
     },
     {
       "title": "Steuerfreie Überstundenzuschläge kommen vorerst nicht",
-      "summary": "Die Bundesregierung wollte Zuschläge für Überstunden steuerfrei stellen. Die Pläne liegen aber auf Eis. Eine Studie zeigt, wer überhaupt profitieren würde.",
-      "category": "Politik & Handel",
-      "source": "Focus Finanzen",
-      "url": "https://www.focus.de/finanzen/steuerfreie-ueberstundenzuschlaege-kommen-vorerst-nicht_563f185c-4e6d-4e0c-be38-8f8ef954740b.html"
-    },
-    {
-      "title": "Grundsicherung: Regelsätze bleiben bis Mitte 2028 eingefroren",
-      "summary": "Das Kabinett hat kurz vor Weihnachten beschlossen, die Regelsätze nicht zu erhöhen. Sozialverbände wie der Paritätische kritisieren das.",
+      "summary": "Die Bundesregierung wollte Zuschläge für Überstunden steuerfrei stellen, doch die Pläne liegen laut Focus auf Eis. Arbeitnehmer zahlen weiter Steuern darauf.",
       "category": "Arbeit & Soziales",
-      "source": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/hilfen-fuer-arme-sozialverbaende-kritisieren-nullrunden-bei-der-grundsicherung/100280645.html"
+      "url": "https://www.focus.de/finanzen/steuerfreie-ueberstundenzuschlaege-kommen-nicht-arbeitnehmer-zahlen-weiter_563f185c-4e6d-4e0c-be38-8f8ef954740b.html",
+      "source": "Focus Finanzen"
     },
     {
-      "title": "Rentenreform: Kommissionschef warnt vor Versagen",
-      "summary": "Die Koalition wollte die Reform vor Weihnachten durchs Kabinett bringen, der Zeitplan geriet ins Stocken. Nun wächst die Sorge, dass die Reform scheitert.",
+      "title": "Merz schließt höhere Mehrwertsteuer nicht mehr aus",
+      "summary": "Im Gespräch sind 21 Prozent. Das würde den Staat entlasten, aber Verbraucher belasten.",
       "category": "Politik & Handel",
-      "source": "Spiegel Wirtschaft",
-      "url": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086#ref=rss"
+      "url": "https://www.focus.de/finanzen/friedrich-merz-schliesst-eine-hoehere-mehrwertsteuer-nicht-mehr-aus-die-aber-verbraucher-belasten-wuerde_895c3507-3aaa-4aa6-b49d-7639a3bb51a2.html",
+      "source": "Focus Finanzen"
     },
     {
-      "title": "Lufthansa: Flugbegleiter lehnen Tarifkompromiss ab",
-      "summary": "Nur gut ein Drittel der UFO-Mitglieder stimmte dem Paket zu. Nun drohen neue Verhandlungen und womöglich weitere Streiks.",
-      "category": "Unternehmen",
-      "source": "tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+      "title": "Mindestlohn steigt: Minister erwartet Impulse",
+      "summary": "Der Mindestlohn steigt zum Jahreswechsel. Der zuständige Minister erwartet davon positive Effekte für die Wirtschaft.",
+      "category": "Arbeit & Soziales",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQU5MSHJEWWJxVUptdUNzQ0M2R0xOeUlMOFRqazU0MjBYa2E0bDBmejFKVHFIanltM2ZJcXlKX3VmYVVzd05qRWhIZkFTeDVfMTFsMFNqR28tSHRXb0h6T1c2M3BqR2U2ZGtBUjRGNlZCeWJFaTBiZUFrVkJfelh6VkVTLWsweDlRNjlpME9BajNTS0k0a0xVU09IcmxIR1k2RTRtbnJ5b0wwYjJFMFZvVUphUjlNY04wNzhFSw?oc=5",
+      "source": "Allgemeine Zeitung"
     },
     {
-      "title": "Nahverkehr wird teurer, auch das Deutschlandticket",
-      "summary": "Vielerorts sind Tickets schon im Dezember teurer geworden. Ab Januar steigt auch der Preis des Deutschlandtickets.",
-      "category": "Politik & Handel",
-      "source": "WELT Wirtschaft",
-      "url": "https://www.welt.de/wirtschaft/article6b30dfd1af4ae44d7fcffd41/nahverkehr-deutschlandticket-wird-teurer-auch-in-diesen-staedten-steigen-die-preise-fuer-bus-und-bahn.html"
+      "title": "Dax legt sieben Tage in Folge zu",
+      "summary": "Das ist die längste Gewinnserie seit einem Jahr. Viele Anleger haben ihre Bücher für 2026 schon geschlossen, die übrigen treiben den Index weiter nach oben.",
+      "category": "Börse & Märkte",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
+      "source": "Handelsblatt"
     },
     {
-      "title": "Rüstungsexporte erreichen Rekord von 20,71 Milliarden Euro",
-      "summary": "Die Bundesregierung hat 2026 so viele Ausfuhren genehmigt wie nie. Größter Empfänger ist die Ukraine; die Lieferungen nach Israel sind umstritten.",
-      "category": "Politik & Handel",
-      "source": "tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
-    },
-    {
-      "title": "Hackerangriffe auf Finanzfirmen: Karten und Zugänge teils weiter gesperrt",
-      "summary": "Mehrere Banken und Finanzdienstleister wurden um Weihnachten angegriffen. Bei einigen dauern die Störungen noch an.",
-      "category": "Unternehmen",
-      "source": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html"
+      "title": "Jeder zweite Ukrainer hat nach 42 Monaten einen festen Job",
+      "summary": "Laut IAB integrieren sich Ukrainer schneller in den deutschen Arbeitsmarkt als die Geflüchteten von 2015. Viele arbeiten aber unter ihren Möglichkeiten.",
+      "category": "Arbeit & Soziales",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ukrainer-am-deutschen-arbeitsmarkt-jeder-zweite-hat-einen-festen-job-201812272.html",
+      "source": "FAZ Wirtschaft"
     }
   ]
 }
