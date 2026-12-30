@@ -51,10 +51,14 @@
     {
      "datum": "2026-12-24",
      "anzahl": 0
+    },
+    {
+     "datum": "2026-12-30",
+     "anzahl": 0
     }
    ],
    "hamburg": {
-    "datum": "2026-12-24",
+    "datum": "2026-12-30",
     "angebote": [
      {
       "haendler": "DAVID Finest Sports Cars",
@@ -190,10 +194,20 @@
      "min": 56500,
      "max": 195000,
      "kmMedian": 126200
+    },
+    {
+     "datum": "2026-12-30",
+     "anzahl": 60,
+     "median": 84993,
+     "p25": 77888,
+     "p75": 98447,
+     "min": 56500,
+     "max": 195000,
+     "kmMedian": 126200
     }
    ],
    "hamburg": {
-    "datum": "2026-12-24",
+    "datum": "2026-12-30",
     "angebote": [
      {
       "haendler": "Fineeleven",
@@ -329,10 +343,20 @@
      "min": 47800,
      "max": 125000,
      "kmMedian": 108457
+    },
+    {
+     "datum": "2026-12-30",
+     "anzahl": 29,
+     "median": 68997,
+     "p25": 59900,
+     "p75": 78800,
+     "min": 47800,
+     "max": 125000,
+     "kmMedian": 109914
     }
    ],
    "hamburg": {
-    "datum": "2026-12-24",
+    "datum": "2026-12-30",
     "angebote": [
      {
       "haendler": "SN Heritage Automobile GmbH",
@@ -350,7 +374,7 @@
       "titel": "Porsche 911 Carrera 4S Cabriolet",
       "jahr": "2006",
       "km": 61535,
-      "preis": 62890,
+      "preis": 61890,
       "url": "https://www.autoscout24.de/angebote/porsche-911-911-997-carrera-4s-cabrio-schiefermetallic-benzin-grau-cat_ma57gr100070ge286va2953mt15311tr480682-4573822e-8e7d-48d8-ba83-93740fdfae95",
       "quelle": "AutoScout24"
      }
@@ -438,10 +462,20 @@
      "min": 63500,
      "max": 120000,
      "kmMedian": 46000
+    },
+    {
+     "datum": "2026-12-30",
+     "anzahl": 32,
+     "median": 84490,
+     "p25": 79650,
+     "p75": 92624,
+     "min": 63500,
+     "max": 120000,
+     "kmMedian": 44900
     }
    ],
    "hamburg": {
-    "datum": "2026-12-24",
+    "datum": "2026-12-30",
     "angebote": [
      {
       "haendler": "Blue Carline GmbH",
@@ -557,10 +591,20 @@
      "min": 5999,
      "max": 118500,
      "kmMedian": 135000
+    },
+    {
+     "datum": "2026-12-30",
+     "anzahl": 257,
+     "median": 32900,
+     "p25": 25000,
+     "p75": 43990,
+     "min": 5999,
+     "max": 118500,
+     "kmMedian": 135236
     }
    ],
    "hamburg": {
-    "datum": "2026-12-24",
+    "datum": "2026-12-30",
     "angebote": [
      {
       "haendler": "Classic Youngtimer",
@@ -656,5 +700,5 @@
    }
   }
  },
- "abgerufen": "2026-12-24"
+ "abgerufen": "2026-12-30"
 }
