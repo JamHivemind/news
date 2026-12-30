@@ -255,7 +255,7 @@
    ],
    [
     "2026-12-30",
-    85.28
+    85.01
    ]
   ],
   "GC=F": [
@@ -513,7 +513,7 @@
    ],
    [
     "2026-12-30",
-    3559.6
+    3559.3
    ]
   ],
   "^GDAXI": [
@@ -771,7 +771,7 @@
    ],
    [
     "2026-12-30",
-    26595.2
+    26585.06
    ]
   ]
  },
@@ -923,11 +923,20 @@
    ],
    [
     "2026-12",
-    1.066
+    1.06
    ]
   ]
  },
- "quakes": [],
+ "quakes": [
+  {
+   "mag": 6,
+   "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+   "time": "2026-12-30T13:08:41.538Z",
+   "lon": -66.7402,
+   "lat": -23.9806,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+  }
+ ],
  "gdacs": [
   {
    "type": "EQ",
@@ -954,5 +963,5 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
   }
  ],
- "updated": "2026-12-30T10:26:53.794Z"
+ "updated": "2026-12-30T15:28:02.819Z"
 }
