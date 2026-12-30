@@ -1,15 +1,15 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-30T15:27:42.205Z",
+   "stand": "2026-12-30T17:01:19.638Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-30T15:15",
-     "temp": 17.1,
-     "gefuehlt": 15.8,
-     "wind": 7.8,
-     "boeen": 18.4,
+     "zeit": "2026-12-30T17:00",
+     "temp": 16.3,
+     "gefuehlt": 14.7,
+     "wind": 9,
+     "boeen": 19.4,
      "code": 3,
      "meer": 15.8,
      "wellen": 0.12,
@@ -74,11 +74,11 @@
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-30T15:15",
-     "temp": 15.7,
-     "gefuehlt": 14.5,
-     "wind": 13,
-     "boeen": 23.4,
+     "zeit": "2026-12-30T17:00",
+     "temp": 15.5,
+     "gefuehlt": 13.8,
+     "wind": 13.9,
+     "boeen": 23.8,
      "code": 3,
      "meer": 16.3,
      "wellen": 1.58,
@@ -144,7 +144,7 @@
    ]
   },
   "warnungen": {
-   "stand": "2026-12-30T15:27:42.929Z",
+   "stand": "2026-12-30T17:01:20.255Z",
    "liste": [
     {
      "typ": "Hoher Seegang",
@@ -156,7 +156,7 @@
    ]
   },
   "risiko": {
-   "stand": "2026-12-30T15:27:43.169Z",
+   "stand": "2026-12-30T17:01:20.450Z",
    "d0": {
     "datum": "2026-12-30",
     "kreise": {
@@ -205,5 +205,5 @@
    "liste": []
   }
  },
- "updated": "2026-12-30T15:27:44.173Z"
+ "updated": "2026-12-30T17:01:20.586Z"
 }
