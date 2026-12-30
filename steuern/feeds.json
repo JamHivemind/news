@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T05:24:22.209Z",
+ "fetched": "2026-12-30T05:27:07.335Z",
  "hours": 48,
  "sources": [
   {
@@ -129,21 +129,15 @@
   },
   {
    "name": "Google News: Steuergesetze",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 429",
    "items": []
   },
   {
    "name": "LTO (Google News)",
-   "ok": true,
-   "items": [
-    {
-     "title": "Antrag zu AfD ohne Frak­ti­ons­zwang? / Ams­ter­damer Gericht ver­bietet KI-Brillen / Kli­ma­schutz­ur­teil in Neu­see­land - LTO.de",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeWI1elhTLXdFN2ktN0FDaWh4OTk1OVFuQnFXMFBmTGdxeVROLTlaNzhTY01yS2Z3Tms2Z0JXckFWNGk0WjZVblhtWEhIejRpNXZPWU9yaFBoTDZrWDBTN3ROcUxyemNoNjhfR2ZVdzdqSzEyTWNJRG5HVHYxeG1Gdk5HZnVGTGpKUFJfYV9UaVRQeHdFbHV6ZHk0THlKMFpncW9meWE2VGNUSVNrUXF1WUFEZEtGSTA?oc=5",
-     "date": "2026-12-28T06:25:00.000Z",
-     "text": "Antrag zu AfD ohne Frak­ti­ons­zwang? / Ams­ter­damer Gericht ver­bietet KI-Brillen / Kli­ma­schutz­ur­teil in Neu­see­land LTO.de",
-     "via": "LTO.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 429",
+   "items": []
   },
   {
    "name": "Haufe Steuern (Google News)",
