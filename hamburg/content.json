@@ -1,115 +1,121 @@
 {
-  "date": "2026-12-30",
-  "intro": "Zum Jahreswechsel steht in Hamburg vieles an: Höhere HVV-Preise ab Januar, das Ende des Tankrabatts und Silvester-Feuerwerk. Dazu gibt es Geld für den Fernsehturm und Pläne gegen überteuerte Untermieten.",
+  "date": "2026-12-31",
+  "intro": "Zum Jahreswechsel beschäftigen Hamburg ein Cyberangriff auf die Hanseatic Bank, Neuerungen für 2027 und die Silvester-Vorbereitungen von Polizei und Feuerwehr.",
   "top": [
     {
-      "title": "Rot-Grün will gegen überteuerte Untermiete vorgehen",
-      "text": "Die Regierungsparteien in Hamburg wollen überteuerte Untermieten und den Entzug von Wohnraum durch Kurzzeitvermietung eindämmen. Dafür braucht es laut Morgenpost aber auch den Bund. Für Mieter könnte das mehr Schutz vor überhöhten Preisen bedeuten; noch ist es ein Vorhaben, kein beschlossenes Gesetz.",
-      "category": "Bauen & Wohnen",
-      "url": "https://www.mopo.de/hamburg/politik/ueberteuerte-untermiete-und-wohnen-auf-zeit-hamburg-will-miet-abzocke-stoppen/5157890",
-      "source": "Hamburger Morgenpost"
+      "title": "Hanseatic Bank: Hacker erbeuten Kundendaten, Onlinebanking bleibt aus",
+      "text": "Nach einem Cyberangriff ist das Onlinebanking der Hamburger Hanseatic Bank weiter abgeschaltet. Die Bank hat Daten eines Teils ihrer Kundschaft eingeräumt als gestohlen; einen finanziellen Schaden gebe es nach Bankangaben bisher nicht. Betroffen ist eine Bank mit rund einer Million Kunden, auch die Schwesterbank ging offline.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/hanseatic-bank-ist-opfer-eines-hackerangriffs-geworden,kurzehh-5296.html",
+      "source": "NDR Hamburg",
+      "category": "Wirtschaft & Hafen",
+      "tipp": "Betroffene Kunden sollten Kontoauszüge prüfen und auf Phishing-Mails im Namen der Bank achten."
     },
     {
-      "title": "Fernsehturm: Bund gibt 18,6 Millionen Euro für den Umbau",
-      "text": "Die gesperrte Aussichtsplattform des Hamburger Fernsehturms soll saniert und um ein Restaurant ergänzt werden. Der Bund hat dafür 18,6 Millionen Euro bereitgestellt. Damit ist eine wichtige Hürde genommen; wann gebaut wird, ist laut NDR noch offen.",
-      "category": "Bauen & Wohnen",
-      "url": "https://www.ndr.de/nachrichten/hamburg/foerdergelder-da-startet-umbau-des-hamburger-fernsehturms-bald,fernsehturm-198.html",
-      "source": "NDR Hamburg"
+      "title": "Was sich 2027 in Hamburg ändert",
+      "text": "Die Morgenpost listet 27 Änderungen zum Jahreswechsel, unter anderem mehr Lohn, teurere Tickets und neue Steuern. Hamburger zahlen also in einigen Bereichen künftig mehr. Details stehen in der verlinkten Übersicht; die NDR-Übersicht zu bundesweiten Neuerungen nennt etwa das Altersvorsorgedepot und den Spritpreisdeckel.",
+      "url": "https://www.mopo.de/hamburg/mehr-lohn-teurere-tickets-neue-steuern-27-dinge-die-sich-2027-in-hamburg-aendern/5156371",
+      "source": "Hamburger Morgenpost",
+      "category": "Stadt & Politik"
     },
     {
-      "title": "HVV-Preise steigen im Januar: So sparen Pendler",
-      "text": "Ab Januar werden die Fahrpreise teurer. Das Abendblatt zeigt anhand von Beispielen, für wen sich ein Abo lohnt und wer mit Einzeltickets günstiger fährt. Wer täglich fährt, sollte nachrechnen, ob Deutschlandticket oder Jobticket besser passt.",
-      "category": "Verkehr",
-      "tipp": "Vor dem Jahreswechsel prüfen, ob Abo, Deutschlandticket oder Jobticket günstiger ist als Einzeltickets.",
-      "url": "https://www.abendblatt.de/hamburg/politik/article414041937/deutschlandticket-jobticket-hvv-ticket-was-lohnt-sich-2027-wirklich.html",
-      "source": "Hamburger Abendblatt"
+      "title": "Hamburgs Wirtschaft wächst stärker als der Bund",
+      "text": "Laut NDR landet Hamburg im Länder-Vergleich auf Platz drei: Die Wirtschaft wächst stärker als im Bundesdurchschnitt, die Stadt punktet als Gründerstandort, und die Reallöhne legen deutlich zu. Beschäftigte profitieren damit spürbar.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/platz-drei-fuer-hamburger-wirtschaft-staerkeres-wachstum-als-im-bund,wirtschafthh-100.html",
+      "source": "NDR Hamburg",
+      "category": "Wirtschaft & Hafen"
     }
   ],
   "entries": [
     {
-      "title": "Tankrabatt endet am 31. Dezember: Ansturm auf Tankstellen",
-      "summary": "Der ADAC rät, vor dem Jahreswechsel noch einmal vollzutanken, weil die Preise danach steigen dürften.",
-      "category": "Verkehr",
-      "tipp": "Wer sparen will, tankt noch vor Silvester.",
-      "url": "https://www.ndr.de/nachrichten/info/hamburg-tankrabatt-ende-sorgt-fuer-ansturm-auf-tankstellen,ndrinfo-21154.html",
-      "source": "NDR Hamburg"
+      "title": "Senat beschließt härtere Klimamaßnahmen im Verkehr",
+      "summary": "Hamburg will mehr Quartiersparken und eine Lkw-Maut einführen, um die Klimaziele zu erreichen. Der Senat hat dazu Maßnahmen beschlossen, vor allem für den Verkehr.",
+      "url": "https://www.abendblatt.de/hamburg/politik/article414049436/mehr-quartiersparken-und-lkw-maut-hamburgs-verkehr-soll-klimagerechter-werden.html",
+      "source": "Hamburger Abendblatt",
+      "category": "Verkehr"
     },
     {
-      "title": "Fünf Jahre nach der Elbvertiefung: volle Tiefe weiter nicht nutzbar",
-      "summary": "Schlick und Sand rutschen immer wieder nach. Deshalb können Schiffe die volle Tiefe der Elbe bis heute nicht nutzen.",
-      "category": "Wirtschaft & Hafen",
-      "url": "https://www.ndr.de/nachrichten/hamburg/fuenf-jahre-nach-elbvertiefung-in-hamburg-volle-tiefe-weiter-nicht-nutzbar,elbvertiefung-152.html",
-      "source": "NDR Hamburg"
+      "title": "Weniger Elektro-Autos beim Carsharing",
+      "summary": "Neue Senatsdaten zeigen: Bei Anbietern wie Miles fahren immer weniger Carsharing-Autos elektrisch. Die Linke kritisiert das, die Verkehrsbehörde reagiert.",
+      "url": "https://www.abendblatt.de/hamburg/politik/article414046217/miles-und-co-immer-weniger-car-sharing-autos-fahren-in-hamburg-elektrisch.html",
+      "source": "Hamburger Abendblatt",
+      "category": "Verkehr"
     },
     {
-      "title": "Taxifahren in Hamburg wird teils bis zu 20 Prozent billiger",
-      "summary": "Bei Festpreisfahrten gibt es ab 1. Februar einen Rabatt. Fahrten zwischen Flughafen und City kosten einen Einheitspreis.",
-      "category": "Verkehr",
-      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413953717/taxifahrt-in-hamburg-wird-teurer-und-manchmal-vielleicht-billiger-1.html",
-      "source": "Hamburger Abendblatt"
+      "title": "Lokstedt: Zwei weitere Schulstraßen für 2027 geplant",
+      "summary": "Der Bezirk Eimsbüttel will im Frühjahr zwei Schulstraßen einrichten. Die Rellinger Straße ist seit Mai 2026 schon vor einer Grundschule gesperrt.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/bezirk-eimsbuettel-will-2027-zwei-schulstrassen-in-lokstedt-einrichten,kurzehh-5298.html",
+      "source": "NDR Hamburg",
+      "category": "Verkehr"
     },
     {
-      "title": "Hamburgs Baustellen 2027",
-      "summary": "Straßen, Brücken und Radwege werden saniert, einige Großprojekte gehen ins Ziel. Das Abendblatt gibt einen Überblick der wichtigsten Vorhaben.",
-      "category": "Verkehr",
-      "url": "https://www.abendblatt.de/hamburg/politik/article413835062/diese-baustellen-kommen-2027-auf-hamburg-zu.html",
-      "source": "Hamburger Abendblatt"
+      "title": "Zum Jahreswechsel entfällt die 12-Uhr-Regel an Tankstellen",
+      "summary": "Auch der Tankrabatt läuft aus. Deshalb bilden sich Schlangen an den Zapfsäulen, viele wollen noch günstig tanken.",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/neue-tankstellenregeln-sorgen-fuer-schlangen-an-der-zapfsaeule,hamj-17840.html",
+      "source": "NDR Hamburg",
+      "category": "Verkehr"
     },
     {
-      "title": "Junge Menschen finden kaum noch ein WG-Zimmer",
-      "summary": "Immer mehr Berufstätige weichen auf WGs aus. Für Studierende unter 20 Jahren ist ein Zimmer laut NDR kaum noch zu bekommen.",
-      "category": "Bauen & Wohnen",
-      "url": "https://www.ndr.de/nachrichten/hamburg/junge-menschen-haben-kaum-noch-chancen-auf-wg-zimmer-in-hamburg,mieten-wg-100.html",
-      "source": "NDR Hamburg"
+      "title": "Harburg: 7,3 Millionen Euro für die Fußgängerzone",
+      "summary": "Die Stadtentwicklungsbehörde unterstützt die Aufwertung von Innenstadt und Wilstorf, Schwerpunkt ist die Lüneburger Straße mit einem Wasserspiel am Lüneburger Tor.",
+      "url": "https://www.abendblatt.de/hamburg/harburg/article414061043/wasserspiel-lueneburger-strasse-fussgaengerzone-harburg-soll-sich-veraendern.html",
+      "source": "Hamburger Abendblatt",
+      "category": "Bauen & Wohnen"
     },
     {
-      "title": "Altona plant Hamburgs erste Fahrradbibliothek",
-      "summary": "Erst ausprobieren, dann kaufen: Der Bezirk Altona plant ein neues Mobilitätskonzept, bei dem man Räder leihen kann.",
-      "category": "Verkehr",
-      "url": "https://www.mopo.de/hamburg/politik/hamburg-plant-seine-erste-fahrradbibliothek-das-steckt-dahinter/5157848",
-      "source": "Hamburger Morgenpost"
+      "title": "Hamburg ist ein Käufermarkt",
+      "summary": "Selbst in beliebten Vierteln wie Ottensen müssen Verkäufer von Immobilien laut Abendblatt rund 25 Prozent Abschlag hinnehmen.",
+      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article414001409/immobilien-hamburg-selbst-in-ottensen-muessen-verkaeufer-25-prozent-abschlag-hinnehmen-1.html",
+      "source": "Hamburger Abendblatt",
+      "category": "Bauen & Wohnen"
     },
     {
-      "title": "HHLA bekommt neue Finanzvorständin – die dritte in fünf Jahren",
-      "summary": "Beim Hafenkonzern HHLA wechselt erneut die Spitze der Finanzen. Das berichtet das Abendblatt.",
-      "category": "Wirtschaft & Hafen",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUkxRV0FxZzkxQU0zOFQ1eWFGYmJJOVA0cDllbEdkOWJWRk5IRnRLaF9LQTFpVGFtQTk5NkRrM3ZPV3ZUTkpteloyM05wTFpPYnRuWmdLOE9xOTA4NUVTb3lOUEZrMmdoS29kOGFOdlpqVFNLRURuRUVIeEFOVllfa1Q2MmU1LUs5d2xzbzliVm5sM0xQVTBpaF9paV91RHJCRnVLbm1KemF1eWlIYXNrOW5vT2FqYTJ6M1FBeksxdF85R3lrUDdjdG1DNmFPSDhKUnFlcGV3?oc=5",
-      "source": "Hamburger Abendblatt"
+      "title": "Luxushotel am Elbtower: Droht die nächste Bauruine?",
+      "summary": "Aus Hamburgs einst größtem Flüchtlingshotel sollte ein Luxushotel werden. Der geplante Eröffnungstermin ist verstrichen, die Zukunft ist ungewiss.",
+      "url": "https://www.mopo.de/hamburg/verwaistes-luxushotel-gegenueber-vom-elbtower-droht-hamburg-die-naechste-bauruine/5159290",
+      "source": "Hamburger Morgenpost",
+      "category": "Bauen & Wohnen"
     },
     {
-      "title": "Grippewelle in Hamburg deutlich schwächer als im Vorjahr",
-      "summary": "Laut Hamburger Institut für Hygiene und Umwelt gibt es bisher deutlich weniger Fälle als in der letzten Saison.",
-      "category": "Stadt & Politik",
-      "url": "https://www.ndr.de/nachrichten/hamburg/grippewelle-in-hamburg-deutlich-weniger-faelle-als-letzte-saison,infektionsbilanz-100.html",
-      "source": "NDR Hamburg"
+      "title": "Harburger Flüchtlingshotel wird wieder für Touristen buchbar",
+      "summary": "Das Hotel „The niu Quay“ im Binnenhafen war für Menschen aus der Ukraine angemietet. Für Februar sind wieder Zimmer buchbar.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/harburger-fluechtlingshotel-bald-wieder-fuer-touristen-verfuegbar,hotel-harburg-106.html",
+      "source": "NDR Hamburg",
+      "category": "Bauen & Wohnen"
     },
     {
-      "title": "Bezirk Hamburg-Mitte will gerechtere Flüchtlingsverteilung",
-      "summary": "Der Bezirk fordert laut NDR eine fairere Verteilung von Geflüchteten in der Stadt.",
-      "category": "Stadt & Politik",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUEVKRXlCTlBoVldrRHhveDdWOGcwc1Y1QkJJcktLZDRWM1lxQ0hjb2tJTk1BQjdXaWlNeUZxRnNuamtoeVlDN0wzZUpaOVNLOVdXb0lXOGV0MVhydE8teGhudUlfVk1iMGRBeXQ4dXFCVF9iWm90ZXRENXNTbjhOWmctUHhrUTVkYmRtTjE3aTBWTnF0NTBBZ0tQSElBYVYtZVRWMHd5cnBpRE52WFZmelRDcmphUVZBMkFweg?oc=5",
-      "source": "NDR.de"
+      "title": "Elbvertiefung: Volle Tiefe weiter nicht nutzbar",
+      "summary": "Fünf Jahre nach der letzten Elbvertiefung rutschen unter Wasser Schlick und Sand nach. Umweltverbände üben weiter Kritik.",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal_1800/zwischenbilanz-elbvertiefung-volle-tiefe-weiterhin-nicht-nutzbar,hamj-17826.html",
+      "source": "NDR Hamburg",
+      "category": "Wirtschaft & Hafen"
     },
     {
-      "title": "Apotheken: Neuerungen ab 1. Januar 2027",
-      "summary": "Künftig kann in Apotheken zum Beispiel geimpft werden. Die Zuzahlung für Medikamente steigt.",
-      "category": "Stadt & Politik",
-      "url": "https://www.ndr.de/nachrichten/info/neuerungen-fuer-apotheken-ab-1-januar-2027,ndrinfo-21158.html",
-      "source": "NDR Hamburg"
+      "title": "Bund gibt knapp 19 Millionen Euro für den Fernsehturm",
+      "summary": "Das Geld ist für die Sanierung des Hamburger Fernsehturms bewilligt worden, teilte die Kulturbehörde mit.",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal_1800/bund-bewilligt-foerderanteil-fuer-hamburger-fernsehturm,hamj-17824.html",
+      "source": "NDR Hamburg",
+      "category": "Stadt & Politik"
     },
     {
-      "title": "Feuerwerksverkauf gestartet: Polizei warnt vor illegalen Böllern",
-      "summary": "Der Verkauf hat begonnen. Naturschützer rufen zum Verzicht auf, die CDU fordert mehr Kontrollen gegen illegale Böller.",
-      "category": "Polizei & Sicherheit",
-      "url": "https://www.ndr.de/nachrichten/hamburg/feuerwerksverkauf-in-hamburg-startet-polizei-warnt-vor-illegalen-boellern,feuerwerk-362.html",
-      "source": "NDR Hamburg"
+      "title": "Volksinitiativen sammeln 10.000 Unterschriften gegen höhere Hürden",
+      "summary": "Zwei Volksinitiativen fordern in Hamburg mehr Mitsprache und faire Regeln bei Volksentscheiden.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/10000-unterschriften-gegen-hoehere-huerden-fuer-volksentscheide,kurzehh-5300.html",
+      "source": "NDR Hamburg",
+      "category": "Stadt & Politik"
     },
     {
-      "title": "Zwölfjährige aus Alsterdorf seit Weihnachten vermisst",
-      "summary": "Das Mädchen hat am ersten Weihnachtsfeiertag ihr Zuhause verlassen, seitdem fehlt jede Spur. Die Polizei bittet um Hinweise.",
-      "category": "Polizei & Sicherheit",
-      "url": "https://www.abendblatt.de/hamburg/hamburg-nord/article414056982/polizei-zwoelfjaehrige-aus-hamburg-alsterdorf-seit-weihnachten-vermisst.html",
-      "source": "Hamburger Abendblatt"
+      "title": "Silvester: mehrere Böllerverbotszonen, 150 zusätzliche Kräfte",
+      "summary": "Die Polizei richtet Verbotszonen ein, die Feuerwehr setzt zusätzlich 150 Kräfte ein. Naturschützer rufen zum freiwilligen Verzicht auf Feuerwerk auf.",
+      "url": "https://www.ndr.de/nachrichten/hamburg/polizei-bereitet-sich-auf-silvester-vor-mehrere-boellerverbotszonen,feuerwerk-362.html",
+      "source": "NDR Hamburg",
+      "category": "Polizei & Sicherheit"
+    },
+    {
+      "title": "Weihnachtsbäume: Abholung erst im Januar",
+      "summary": "Die Stadtreinigung will rund 200.000 ausgediente Bäume einsammeln, doch nicht jeder Baum wird mitgenommen.",
+      "url": "https://www.mopo.de/hamburg/wer-den-weihnachtsbaum-loswerden-will-muss-noch-warten-und-einige-regeln-beachten/5156222",
+      "source": "Hamburger Morgenpost",
+      "category": "Stadt & Politik"
     }
   ]
 }
