@@ -255,7 +255,11 @@
    ],
    [
     "2026-12-30",
-    84.88
+    87.03
+   ],
+   [
+    "2026-12-31",
+    87.27
    ]
   ],
   "GC=F": [
@@ -513,7 +517,11 @@
    ],
    [
     "2026-12-30",
-    3543.7
+    3533.6
+   ],
+   [
+    "2026-12-31",
+    3588
    ]
   ],
   "^GDAXI": [
@@ -778,10 +786,6 @@
  "ecb": {
   "EXR.D.USD.EUR.SP00.A": [
    [
-    "2023-12",
-    1.105
-   ],
-   [
     "2024-01",
     1.084
    ],
@@ -930,6 +934,14 @@
  "quakes": [
   {
    "mag": 6,
+   "place": "144 km S of Boyolangu, Indonesia",
+   "time": "2026-12-31T02:17:00.127Z",
+   "lon": 111.8264,
+   "lat": -9.4194,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
+  },
+  {
+   "mag": 6,
    "place": "50 km WNW of San Antonio de los Cobres, Argentina",
    "time": "2026-12-30T13:08:41.538Z",
    "lon": -66.7402,
@@ -963,5 +975,5 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
   }
  ],
- "updated": "2026-12-30T17:01:55.165Z"
+ "updated": "2026-12-31T05:18:49.414Z"
 }

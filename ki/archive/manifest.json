@@ -1,6 +1,28 @@
 {
   "briefs": [
     {
+      "date": "2026-12-31",
+      "file": "2026-12-31.html",
+      "headline": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, FBI ermittelt",
+      "count": 17,
+      "sources": 10,
+      "cats": {
+        "Regulierung & Politik": 3,
+        "Claude & Anthropic": 3,
+        "Business & Funding": 2,
+        "KI im Alltag & Beruf": 4,
+        "Modelle & Releases": 2,
+        "Forschung & Deep Tech": 3
+      },
+      "ents": {
+        "Google": 3,
+        "Anthropic": 4,
+        "xAI": 1,
+        "Microsoft": 1,
+        "Alibaba/Qwen": 1
+      }
+    },
+    {
       "date": "2026-12-30",
       "file": "2026-12-30.html",
       "headline": "Anthropic entschuldigt sich für verdeckte Datensammlung in Claude",
