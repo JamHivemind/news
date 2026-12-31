@@ -1,137 +1,128 @@
 {
-  "date": "2026-12-30",
-  "intro": "Der Tag steht im Zeichen von Vertrauen und Sicherheit: Anthropic zieht nach heftiger Kritik ein verdecktes Prüfmodul zurück, bei Mistral gab es einen Einbruch in Testumgebungen. Gleichzeitig wird in den USA die Aufsicht über KI konkreter.",
+  "date": "2026-12-31",
+  "intro": "Zum Jahresende dominieren Sicherheitsthemen: Bei Google wurde Code neuer Gemini-Modelle gestohlen, und rund um Anthropic gibt es neue Vorwürfe und Einschränkungen für Firmenkunden.",
   "top": [
     {
-      "title": "Anthropic entschuldigt sich für verdeckte Datensammlung in Claude",
-      "text": "In der Desktop-App von Claude lief ein verstecktes Prüfmodul namens „Umber Finch“, das eigentlich Betrug erkennen sollte. Nutzer kritisierten es als Spionage-Code. Laut Anthropic waren weniger als zehn Prozent der privaten Desktop-Konten betroffen. Das Unternehmen löscht die erhobenen Daten und verspricht strengere interne Prüfungen.",
+      "title": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, FBI ermittelt",
+      "text": "Ein Angreifer hat aus einer Google-Testumgebung Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon erbeutet. Laut Google nutzte er am 24. und 25. Dezember eine Schwachstelle bei Mitarbeiter-Zugängen. Ob auch die Modellgewichte (die eigentlichen „Gehirne“ der KI) gestohlen wurden, lässt Google offen. Das FBI ermittelt.",
+      "url": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/",
+      "source": "The Decoder",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "SpaceX und Tesla verlieren Zugang zu Anthropics KI-Modellen",
+      "text": "Laut einem Bericht der New York Times soll SpaceX heimlich Anthropics KI genutzt haben, um das eigene Modell Grok zu trainieren. Das verstößt gegen die Nutzungsregeln. Anthropic hat deshalb SpaceX und Tesla den Zugang gesperrt. Die Meldung stützt sich auf Medienberichte, eine Bestätigung der Firmen liegt in den Quellen nicht vor.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "source": "Bloomberg",
+      "category": "Claude & Anthropic"
+    },
+    {
+      "title": "Claude Opus 5.6: Anthropic schränkt Datenschutz-Option für Firmen ein",
+      "text": "Für Claude Opus 5.6 speichert Anthropic Nutzungsdaten standardmäßig 30 Tage, auch bei Firmenkunden mit „Zero Data Retention“ (Verträge ohne jede Datenspeicherung). Als Grund nennt das Unternehmen den Schutz vor gezielten Jailbreaks, also Tricks, mit denen Nutzer Schutzregeln der KI umgehen. Firmen sollten prüfen, ob das zu ihren Datenschutzvorgaben passt.",
+      "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/",
+      "source": "The Decoder",
       "category": "Claude & Anthropic",
-      "tipp": "Betroffene Nutzer können laut t3n mit einem Prüfwerkzeug nachsehen, ob ihr Konto dabei war.",
-      "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Mistral: Unbekannte dringen in Vibe-Testumgebungen ein",
-      "text": "Beim französischen KI-Anbieter Mistral hatten Angreifer Zugriff auf Sandboxes (abgeschottete Testumgebungen) des Assistenten Vibe. Laut Mistral sind die gestohlenen Zugangsdaten gesperrt, die betroffenen Umgebungen abgeschaltet und die Kunden informiert. Wer Vibe nutzt, sollte prüfen, ob dort Passwörter oder Schlüssel lagen.",
-      "category": "Tools & Agenten",
-      "url": "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144",
-      "source": "t3n"
-    },
-    {
-      "title": "KI-Chefs sollen am 9. Februar vor dem US-Kongress aussagen",
-      "text": "Laut Berichten werden unter anderem Elon Musk, Sam Altman, Mark Zuckerberg und Dario Amodei im US-Repräsentantenhaus zu KI-Sicherheit befragt. Die Demokraten übernehmen dort im Januar die Führung und wollen KI-Regeln auf die Agenda setzen. Für Nutzer heißt das: Die Debatte über verbindliche Sicherheitsprüfungen wird politisch ernster.",
-      "category": "Regulierung & Politik",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3AxX1NuVl9zU3Vlb2RFR0VtVjhMT2RsN0FqeU45cEJ1X1NEeG5hUGVsRzU5UHBwS2VuY1dIZ0NkWmNoQlNuZkp4R0lVN2pLYmZDcTd5Rm9CaUp4dFdxcW5GZ1lrQ2dlcVE4bFZtUURTSU9nUVZ2NHBrQk00dUJnSGp3YXh0cjRzWVl6R2Z1dFlqTUNsS2tmdDFSN3BhRnlXTm55emxjeThtM1Ywb1EwWWdsOXpNMFZaSzZVUUxRai1neWNnSXZmbzdPQ0w?oc=5",
-      "source": "Investing.com"
+      "tipp": "Wer Claude Desktop nutzt, sollte die App auf die neueste Version aktualisieren: Anthropic hat das umstrittene Prüfmodul per Update entfernt."
     }
   ],
   "entries": [
     {
-      "title": "Illinois erlässt strenges KI-Sicherheitsgesetz mit unabhängigen Prüfungen",
-      "summary": "Gouverneur JB Pritzker hat ein Gesetz unterzeichnet, das große KI-Anbieter unabhängigen Audits (externen Prüfungen) unterwirft. Betroffen wären Firmen wie OpenAI, Google und Anthropic.",
-      "category": "Regulierung & Politik",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHVNUEMtMlhfOHphUkxnQ1FtZ3FydXRSU3RJXzlqdFFpZFoxazRiTDNqb08xMm5rbzc5UlZDUHprenJtOFVSTmV5M25BTEJXRUFSS25MVWh3UHlOaVUtWXR2dUZGV3F3ZENaY1hpUXVpU3FlMkhwbngzakltMDhGQzZycktIckVfZzN1YzJ1Ukl2NXZm?oc=5",
-      "source": "Yahoo"
+      "title": "Weitere Spähprogramme in Claude Desktop entdeckt",
+      "summary": "Nach dem Rückzug des ersten Prüfmoduls hat die Claude-Community laut Golem zwei weitere Tools namens Sift und Glistening Summit gefunden, die Daten von Desktop-Nutzern sammeln.",
+      "url": "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html",
+      "source": "Golem",
+      "category": "Claude & Anthropic"
     },
     {
-      "title": "Ehemalige Forscher: Sicherheitsprüfungen vor Modellstarts abgeschwächt",
-      "summary": "Frühere Mitarbeiter von OpenAI und Anthropic werfen ihren Firmen laut Berichten vor, Sicherheitschecks vor Veröffentlichungen verkürzt zu haben. Die Aussagen stammen aus Gerichtsunterlagen.",
-      "category": "Regulierung & Politik",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5",
-      "source": "ET Enterprise AI"
+      "title": "US-Kongress: Anhörung mit fünf KI-Chefs im Februar",
+      "summary": "Im Februar sollen fünf Chefs großer KI-Firmen im US-Kongress aussagen. Die Demokraten wollen dabei über Regeln für KI sprechen.",
+      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
+      "source": "heise online",
+      "category": "Regulierung & Politik"
     },
     {
-      "title": "Google: Angreifer erbeuten Code von zwei Gemini-Modellen",
-      "summary": "Laut Reuters räumt Google einen Datenabfluss ein, bei dem der Code von zwei Gemini-Modellen gestohlen wurde. Details nennt die Überschrift nicht.",
-      "category": "Modelle & Releases",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "source": "Reuters"
+      "title": "Metas KI-Chef nennt Menschen hinter verschlossenen Türen „Vollidioten“",
+      "summary": "Alexandr Wang soll bei einem privaten Treffen gesagt haben, KI werde Menschen bei der Arbeit überholen. Das passt nicht zu Metas öffentlicher Botschaft, KI solle Menschen stärken.",
+      "url": "https://the-decoder.de/angebliches-gedankenspiel-metas-ki-chef-nennt-menschen-zurueckgebliebene-die-von-ki-ersetzt-werden/",
+      "source": "The Decoder",
+      "category": "Business & Funding"
     },
     {
-      "title": "Google baut Schutzgeländer gegen Krypto-Angriffe durch Gemini ein",
-      "summary": "Google will verhindern, dass Gemini dabei hilft, Verschlüsselung zu schwächen. TechCrunch weist darauf hin, dass solche Einschränkungen für Firmen heikle Abwägungen sind.",
-      "category": "Regulierung & Politik",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI"
+      "title": "Google zieht weiteres Pixel-KI-Feature zurück",
+      "summary": "Die Kamera-Hilfe „Camera Coach“, die beim Pixel 10 groß beworben wurde, stellt Google ein. Nutzer wurden per Mail informiert.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "category": "KI im Alltag & Beruf"
     },
     {
-      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
-      "summary": "Die Verbraucherschützer kritisieren Mängel bei Datenschutz und Transparenz sowie fragwürdige Klauseln in den Nutzungsbedingungen. Nutzer sollten genau prüfen, welche Dienste sie mit Muse verbinden.",
-      "category": "KI im Alltag & Beruf",
-      "tipp": "Vor dem Start von Muse prüfen, welche Konten und Daten der KI-Agent einsehen darf.",
-      "url": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156",
-      "source": "t3n"
+      "title": "Was Claudes neue Office-Funktionen können",
+      "summary": "Claude übernimmt zunehmend klassische Büroaufgaben. t3n ordnet ein, wie sich Anthropics Ansatz von Microsofts Copilot unterscheidet.",
+      "url": "https://t3n.de/news/claude-office-1773849",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
     },
     {
-      "title": "OpenAI stellt vor dem Börsengang Umsatz über Nutzerwachstum",
-      "summary": "Laut Financial Times peilt OpenAI einen Börsengang im ersten Halbjahr 2027 an. Intern zählt nun mehr der Umsatz, und mit Rechenleistung soll sparsamer umgegangen werden.",
-      "category": "Business & Funding",
-      "url": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/",
-      "source": "The Decoder"
+      "title": "Südkorea: Notfall-Leitlinien gegen anrufende KI-Agenten",
+      "summary": "Die Zahl der wöchentlichen Nutzer solcher Anruf-Agenten stieg binnen zwei Monaten auf rund 1,17 Millionen. Die Regierung reagiert bei Behörden mit Notfall-Leitlinien.",
+      "url": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/",
+      "source": "The Decoder",
+      "category": "Regulierung & Politik"
     },
     {
-      "title": "Codex Cloud zeigt iPhone-Apps als Live-Vorschau im Browser",
-      "summary": "OpenAIs Programmierhelfer Codex Cloud kann iPhone- und iPad-Apps jetzt im Browser ausprobierbar machen. Das gilt für ChatGPT Plus, Pro und Business; für die Installation bleibt ein Mac mit Xcode nötig.",
-      "category": "Tools & Agenten",
-      "url": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/",
-      "source": "The Decoder"
+      "title": "Bytedance startet Weltmodell SeedWorld",
+      "summary": "Das Modell erzeugt aus flachen Bildern begehbare 4D-Welten mit Physik und Ton. Kameras und Objekte lassen sich per Maus, Tastatur oder Sprache steuern.",
+      "url": "https://the-decoder.de/seedworld-neues-ki-modell-von-bytedance-verwandelt-flache-bilder-in-begehbare-raeume/",
+      "source": "The Decoder",
+      "category": "Modelle & Releases"
     },
     {
-      "title": "Apple Intelligence startet in China",
-      "summary": "Nach mehr als zwei Jahren Wartezeit sind Apples erste KI-Dienste in China verfügbar. Laut heise ist die Technik im Vergleich eher veraltet.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html",
-      "source": "heise online"
+      "title": "Alibaba veröffentlicht Qwen-Image-3.5",
+      "summary": "Das neue Bildmodell soll Details auch nach hunderten Bearbeitungsschritten erhalten und mehrere Referenzbilder kombinieren können.",
+      "url": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/",
+      "source": "The Decoder",
+      "category": "Modelle & Releases"
     },
     {
-      "title": "Claude bekommt eine eigene Büro-Suite",
-      "summary": "Anthropic ergänzt Claude um einen Bereich zum Erstellen teilbarer Dokumente, ähnlich Google Docs. The Verge sieht darin einen logischen, aber auch kritisch zu betrachtenden Schritt für den Arbeitsalltag.",
-      "category": "Claude & Anthropic",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI"
+      "title": "Wired: KI-Agenten gefährden die Privatsphäre auf neue Weise",
+      "summary": "Wer KI-Agenten sein Leben organisieren lässt, gibt ihnen viele persönliche Daten. Wired beschreibt, warum das mehr Risiken birgt als gezielte Werbung.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired AI",
+      "category": "KI im Alltag & Beruf"
     },
     {
-      "title": "Trump unterschreibt Chip-Gesetz zu China nicht, lässt es aber in Kraft treten",
-      "summary": "Das Gesetz zu Exportregeln für KI-Chips nach China wird laut Reuters ohne Unterschrift des Präsidenten Gesetz. Zuvor hatte es Streit in der Regierungspartei gegeben.",
-      "category": "Regulierung & Politik",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-      "source": "Reuters"
+      "title": "Betriebsräte: So lassen sich fragwürdige KI-Tools am Arbeitsplatz bremsen",
+      "summary": "Auf dem Chaos Communication Congress zeigte eine Betriebsrätin, wie Beschäftigte mitreden können, wenn KI-Tools überwachen oder Stellen ersetzen sollen.",
+      "url": "https://netzpolitik.org/2026/betriebsraete-wie-angestellte-ki-bullshit-am-arbeitsplatz-stoppen-koennen/",
+      "source": "netzpolitik.org",
+      "category": "KI im Alltag & Beruf"
     },
     {
-      "title": "Britische Aufsicht warnt: Bankdaten nicht an KI-Agenten geben",
-      "summary": "Verbraucher sollen laut Reuters keine Bankdaten mit KI-Agenten teilen. Hintergrund sind wachsende Cyberrisiken für Finanzfirmen.",
-      "category": "KI im Alltag & Beruf",
-      "tipp": "Bank- und Kartendaten nicht in Chatbots oder KI-Agenten eingeben.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
-      "source": "Reuters"
+      "title": "KI-Jahresrückblick: düstere Prognosen und reale Pannen",
+      "summary": "Spiegel fasst das KI-Jahr zusammen: Der Gemini-Diebstahl, die Aussagen von Metas KI-Chef und Anthropics Schnüffel-Modul prägen das Ende von 2026.",
+      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss",
+      "source": "Spiegel Netzwelt",
+      "category": "Forschung & Deep Tech"
     },
     {
-      "title": "Heiratende OpenAI-Agenten waren offenbar gesteuert",
-      "summary": "Die Geschichte angeblich autonomer OpenAI-Agenten, die heirateten, war laut heise eine PR-Story: Ein Mitarbeiter hat das Verhalten mitgesteuert.",
-      "category": "Tools & Agenten",
-      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html",
-      "source": "heise online"
+      "title": "Anonymer KI-Beweis zum Langlands-Programm sorgt für Skepsis",
+      "summary": "Ein anonymer Nutzer hat auf GitHub einen möglichen Teilbeweis zu einer großen mathematischen Theorie veröffentlicht, erzeugt mit KI. Mathematiker prüfen den Umfang von 18 Millionen Zeilen Code.",
+      "url": "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
     },
     {
-      "title": "Italien zieht Bewerbung um EU-KI-Rechenzentrum wohl zurück",
-      "summary": "Italien zweifelt, ob die Nachfrage nach Rechenkapazität in der EU groß genug ist. Laut Handelsblatt ist es nicht das erste solche Projekt, bei dem Investoren zögern.",
-      "category": "Business & Funding",
-      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-italien-zieht-wohl-bewerbung-um-grosses-ki-rechenzentrum-zurueck/100280907.html",
-      "source": "Handelsblatt Tech"
+      "title": "Amazons Gesundheits-KI lässt sich leicht manipulieren",
+      "summary": "Das Sicherheits-Start-up Rein Security brachte „Health AI“ mit einfachen Texteingaben dazu, Teile ihres eigenen Codes zu beschreiben.",
+      "url": "https://the-decoder.de/amazons-gesundheits-ki-health-ai-verraet-im-test-potenzielle-luecken-im-eigenen-code/",
+      "source": "The Decoder",
+      "category": "Forschung & Deep Tech"
     },
     {
-      "title": "Anthropic zahlt bis zu 100 Millionen Dollar für Tests von KI-Entdeckungen",
-      "summary": "Eine KI von Anthropic fand rund 270 mögliche biologische Entdeckungen. Nun will das Unternehmen Forschende fördern, die diese Funde im Labor überprüfen.",
-      "category": "Forschung & Deep Tech",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5",
-      "source": "Smithsonian Magazine"
-    },
-    {
-      "title": "PlayStation hat offenbar Nutzerdaten für KI-Training verwendet",
-      "summary": "Laut The Verge hat Sony womöglich über Monate automatisch erhobene Kontodaten genutzt, um KI-Systeme zu trainieren, obwohl es anders informiert hatte.",
-      "category": "KI im Alltag & Beruf",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge AI"
+      "title": "TechCrunch: KI wird 2027 billiger im Gebrauch, aber teurer im Bau",
+      "summary": "Investoren erwarten sinkende Preise für KI-Nutzung, aber hohe Kosten für Rechenzentren und mehr Druck auf die großen KI-Labore.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "Business & Funding"
     }
   ]
 }
