@@ -1,48 +1,50 @@
 {
-  "date": "2026-12-30",
-  "intro": "Der US-Angriff auf Kuba bestimmt weiter die Weltlage: Der UN-Sicherheitsrat berät, viele Staaten kritisieren Washington, Zweifel an der Begründung wachsen. Daneben bleibt die Lage rund um die Ukraine angespannt, und Trump sorgt mit einer Aussage zu Taiwan für Unruhe.",
+  "date": "2026-12-31",
+  "intro": "Der US-Angriff auf Kuba beschäftigt weiter die Welt, vom UN-Sicherheitsrat bis zu den Nachbarn in Lateinamerika. In der Ukraine gilt zum Jahreswechsel eine kurze Waffenruhe, und Washington prüft laut Medien neue Schläge gegen den Iran.",
   "regionen": {
-    "Europa": "Russland und die Ukraine wollen bis Neujahr je 1.400 Gefangene austauschen; Finnland und Polen rüsten nach russischen Luftraumverletzungen auf, in Spanien steht ein Regierungswechsel an, und Serbien hat einen neuen Präsidenten.",
-    "Nahost": "Israels neuer Regierungschef Eisenkot setzt eine Untersuchung zum 7. Oktober ein, Iran lehnt Gespräche mit den USA ohne Ende von Sanktionen und Blockade ab, im Jemen gab es viele Tote bei einem Angriff auf eine Hafenstadt.",
-    "Asien": "Trump nennt Taiwan Teil Chinas, Taipeh widerspricht; in Bangladesch wurde der früheren Regierungschefin Hasina die Einreise verweigert.",
-    "Amerika": "Nach den US-Angriffen auf Kuba gibt es Proteste und scharfe Kritik der UNO; Trump kündigt zudem Einsätze gegen Drogenkartelle an Land an.",
-    "Afrika": "Der UN-Sicherheitsrat kann sich im Konflikt zwischen Sudan und Äthiopien nicht auf eine Linie einigen; in Kamerun starben bei einer Massenpanik auf einem Konzert mehr als 20 Menschen."
+    "Europa": "In der Ukraine gilt eine zweite 48-Stunden-Waffenruhe, begleitet von einem Austausch von 1.400 Kriegsgefangenen. Frankreich meldet Cyberangriffe von „beispielloser Intensität“, und die EU stoppt ab 1. Januar russisches Flüssiggas.",
+    "Nahost": "Israel greift im Libanon einen Bus mit mutmaßlichem Waffennachschub für die Hisbollah an, einen Tag vor dem Ende der UN-Mission Unifil. Die USA beraten über mögliche größere Angriffe auf den Iran.",
+    "Asien": "Taiwan blickt besorgt auf Aussagen von Präsident Trump, die dem chinesischen Standpunkt nahekommen. In Nordindien fordern Schneestürme mindestens 28 Todesopfer.",
+    "Amerika": "Nach dem US-Militärschlag gegen Kuba verlangen Kritiker im UN-Sicherheitsrat Aufklärung, Havanna bestreitet einen formellen Dialog mit Washington. In Kalifornien zwingt ein Wintersturm zur ersten Absage der Rose Parade.",
+    "Afrika": "Im Sudan wird ein Al-Jazeera-Kameramann bei einem Drohnenangriff auf ein Hotel getötet. In Mosambik sollen laut einem Bischof mehr als 30 Christen enthauptet worden sein."
   },
   "top": [
     {
-      "title": "UN-Sicherheitsrat berät über US-Angriff auf Kuba",
-      "text": "Im Sicherheitsrat stehen die USA unter scharfer Kritik. UN-Generalsekretär Guterres warnt vor einer Eskalation, China und Russland fordern die Rückkehr zur Diplomatie. Kubas Präsident schließt Gespräche unter Zwang aus. Experten zweifeln an der US-Begründung einer unmittelbaren Bedrohung durch Kubas Drohnen.",
+      "title": "Kuba bestreitet Dialog mit Washington – UN-Rat streitet über US-Angriff",
+      "text": "Nach dem US-Militärschlag gegen Kuba spricht Präsident Trump von täglichen Kontakten mit Havanna. Kubas Regierung bestreitet formelle Verhandlungen. Im UN-Sicherheitsrat blieben die USA bei ihrer Darstellung, Kuba habe ein gefährliches Arsenal aufgebaut. China und Russland kritisierten das scharf. Menschenrechtler berichten von härterem Vorgehen gegen Dissidenten, einer von ihnen ist verschwunden.",
+      "url": "https://www.welt.de/politik/ausland/article6b35a06ea11b8fcd3184fc2e/nach-us-militaerschlag-kuba-bestreitet-formellen-dialog-mit-washington-schicksal-von-regierungskritiker-unklar.html",
+      "source": "WELT",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
         "name": "Kuba",
-        "lat": 23.11,
-        "lon": -82.37
+        "lat": 23.13,
+        "lon": -82.38
       },
-      "hamburg": "In Hamburg gingen rund 1.000 Menschen gegen die US-Angriffe auf die Straße.",
+      "hamburg": "Das Wirtschaftsministerium sieht laut Handelsblatt bisher keine Folgen der Kuba-Krise für die deutsche Gasversorgung.",
       "stimmen": [
+        {
+          "source": "taz",
+          "richtung": "links",
+          "url": "https://taz.de/Nach-dem-US-Militaerschlag-gegen-Kuba/!6241946/"
+        },
         {
           "source": "tagesschau",
           "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
         },
         {
-          "source": "BBC",
-          "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NIUS",
+          "source": "NZZ",
           "richtung": "rechts",
-          "url": "https://nius.de/analyse/beim-us-militaerschlag-auf-havanna-testet-trump-die-chancen-fuer-ein-kuba-ohne-kommunisten"
+          "url": "https://www.nzz.ch/international/die-usa-stehen-weitgehend-allein-da-ld.10103618"
         }
-      ],
-      "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "source": "Spiegel"
+      ]
     },
     {
-      "title": "Russland und Ukraine vereinbaren weiteren Gefangenenaustausch",
-      "text": "Mitte Dezember ließen beide Seiten je 1.000 Kriegsgefangene frei. Nun sollen bis Neujahr jeweils 1.400 Soldaten nach Hause kommen. Vermittelt haben die USA. Gleichzeitig warnt Präsident Selenskyj vor neuen russischen Großangriffen auf die Energieversorgung.",
+      "title": "Ukraine: zweite Waffenruhe beginnt nach schweren Angriffen",
+      "text": "Zum Jahreswechsel schweigen die Waffen für 48 Stunden. Kurz davor griff Russland die Ukraine massiv an, große Teile von Kyjiw saßen im Dunkeln. Gleichzeitig tauschen beide Seiten 1.400 Kriegsgefangene aus. Es ist die zweite von drei vereinbarten kurzen Feuerpausen.",
+      "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
+      "source": "Spiegel",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
@@ -52,22 +54,60 @@
       },
       "stimmen": [
         {
-          "source": "Fox News",
-          "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+          "source": "BBC",
+          "richtung": "mitte",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html"
+        },
+        {
+          "source": "taz",
+          "richtung": "links",
+          "url": "https://taz.de/Russische-Luftangriffe-auf-die-Ukraine/!6241944/"
+        }
+      ]
+    },
+    {
+      "title": "USA erwägen offenbar neue Angriffe gegen den Iran",
+      "text": "Laut Medienberichten berät die US-Regierung über das weitere Vorgehen gegenüber dem Iran, auch größere Angriffe stehen zur Debatte. Bisher beschränkte sich das US-Militär auf einzelne Schläge. Eine Entscheidung steht noch aus. Hintergrund sind laut Spiegel wiederholte Angriffe auf Schiffe in der Straße von Hormus.",
+      "url": "https://www.welt.de/politik/ausland/article6b35af06a11b8fcd3184fc47/medienberichte-trump-regierung-erwaegt-offenbar-neue-angriffe-gegen-den-iran.html",
+      "source": "WELT",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Iran",
+        "lat": 35.69,
+        "lon": 51.39
+      },
+      "hamburg": "Angriffe auf Handelsschiffe in der Straße von Hormus können Energiepreise und Seewege betreffen, auf die Deutschland als Exportland angewiesen ist.",
+      "stimmen": [
         {
           "source": "Spiegel",
           "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss"
+          "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss"
+        },
+        {
+          "source": "Focus",
+          "richtung": "mitte",
+          "url": "https://www.focus.de/politik/ausland/berichte-trump-regierung-beraet-ueber-vorgehen-im-iran_f17e7796-8a4e-49fb-8d6e-f1c25b9de4c8.html"
+        },
+        {
+          "source": "Fox News",
+          "richtung": "rechts",
+          "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
         }
-      ],
-      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-      "source": "tagesschau"
-    },
+      ]
+    }
+  ],
+  "entries": [
     {
-      "title": "Trump nennt Taiwan Teil Chinas",
-      "text": "US-Präsident Trump hat in einem Beitrag in sozialen Medien Taiwan als Teil Chinas bezeichnet. Die Regierung in Taipeh weist das zurück und nennt die Äußerung nicht hilfreich. Für die Inselrepublik ist das ein heikles Signal, weil sie auf den Rückhalt der USA angewiesen ist.",
+      "title": "Trump zu Taiwan: Kurswechsel der USA?",
+      "summary": "Trump sagte mehrfach, Taiwan gehöre zu China. Die NZZ fragt, ob die USA ihre jahrzehntelang offene Haltung aufgeben. Taiwan ist besorgt.",
+      "url": "https://www.nzz.ch/international/vollzieht-trump-in-der-taiwan-politik-einen-kurswechsel-ld.10102649",
+      "source": "NZZ",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
@@ -75,220 +115,174 @@
         "lat": 25.03,
         "lon": 121.57
       },
-      "stimmen": [
-        {
-          "source": "taz",
-          "richtung": "links",
-          "url": "https://taz.de/Taiwan-die-USA-und-China/!6241736/"
-        },
-        {
-          "source": "Focus",
-          "richtung": "mitte",
-          "url": "https://www.focus.de/politik/us-politiker-warnen-vor-moeglichen-china-angriffen-auf-taiwan_f5835ba5-4981-4ad5-8262-c22841a38f59.html"
-        }
-      ],
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-      "source": "Reuters"
-    }
-  ],
-  "entries": [
-    {
-      "title": "Spanien vor Machtwechsel: Feijóo soll Regierung bilden",
-      "summary": "König Felipe VI. hat den Chef der konservativen Volkspartei beauftragt. Offen ist, ob die rechte Vox ihn nur unterstützt oder mitregiert.",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Spanien",
-        "lat": 40.42,
-        "lon": -3.7
-      },
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
-      "source": "tagesschau"
+      "hamburg": "Eine Blockade Taiwans würde laut Militärexperte Carlo Masala die Weltwirtschaft schwer erschüttern, was auch das Exportland Deutschland treffen würde."
     },
     {
-      "title": "Serbien: Studentenkandidat Saičić wird Präsident",
-      "summary": "Nach dem Sieg bei der Parlamentswahl gewinnt die Studentenliste auch das Präsidentenamt, mit dem Traditionalisten Radomir Saičić.",
-      "category": "Europa",
-      "art": "politik",
+      "title": "Libanon: Israel greift Bus an, Unifil-Mission endet",
+      "summary": "Eine israelische Drohne beschoss nahe Tripoli einen Bus mit mutmaßlichen Waffen für die Hisbollah. An Silvester endet nach fast 50 Jahren der Einsatz der UN-Friedenstruppe Unifil.",
+      "url": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070#ref=rss",
+      "source": "Spiegel",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Libanon",
+        "lat": 33.89,
+        "lon": 35.5
+      }
+    },
+    {
+      "title": "Serbien: 21 Tote nach Explosionen in Sprengstoffwerk",
+      "summary": "Fast 200 Häuser wurden vollständig zerstört. Die Zahl der Toten ist auf 21 gestiegen.",
+      "url": "https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18#ref=rss",
+      "source": "Spiegel",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
       "ort": {
         "name": "Serbien",
         "lat": 44.79,
         "lon": 20.45
-      },
-      "url": "https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss",
-      "source": "Spiegel"
+      }
     },
     {
-      "title": "Finnland baut Drohnenabwehr nach russischem Marschflugkörper aus",
-      "summary": "Kurz vor Weihnachten hatte Finnland einen russischen Marschflugkörper abgeschossen. Helsinki stärkt nun seine Radarabwehr.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Finnland",
-        "lat": 60.17,
-        "lon": 24.94
-      },
-      "url": "https://www.spiegel.de/ausland/finnland-regierung-reagiert-mit-radarsystem-auf-russische-luftraumverstoesse-a-787ce78f-7bfd-4580-9075-8507910f80c8#ref=rss",
-      "source": "Spiegel"
-    },
-    {
-      "title": "Polen: Abgestürzte Drohne war russisch",
-      "summary": "Ermittler haben die Drohne als russisch identifiziert. Regierungschef Tusk will dem Kreml Beweise übermitteln, Putin hatte das bestritten.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Polen",
-        "lat": 52.23,
-        "lon": 21.01
-      },
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-drohne-russland-putin-tusk-li.3597521",
-      "source": "Süddeutsche Zeitung"
-    },
-    {
-      "title": "Russland soll GPS von 2.000 Flügen gestört haben",
-      "summary": "Bei sechs britischen Airlines wurden binnen eines Jahres 2.355 mutmaßliche GPS-Täuschungen registriert; sie werden Russland zugeschrieben. Ein gezielter Angriff auf Passagiermaschinen ist nicht belegt.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "url": "https://www.focus.de/politik/ausland/russland-hackt-das-gps-von-2-000-fluegen-systeme-der-sechs-groessten-britischen-fluggesellschaften-in-ruecksichtslosen-angriffen-manipuliert_93ceef71-e48b-47cc-9b7c-ebb0fa98732b.html",
-      "source": "Focus"
-    },
-    {
-      "title": "EU verbietet russisches Flüssiggas ab Januar",
-      "summary": "Der Berliner Gasimporteur Sefe setzt deshalb seinen Yamal-Liefervertrag aus und beruft sich auf höhere Gewalt. Ab Januar endet die Abnahme von russischem LNG.",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "hamburg": "Für Deutschland ändert sich damit die Gasbeschaffung; wie stark Preise reagieren, sagt die Meldung nicht.",
-      "url": "https://www.berliner-zeitung.de/article/eu-verbietet-russlands-lng-ab-januar-berliner-gasimporteur-sefe-setzt-yamal-vertrag-aus-10742378",
-      "source": "Berliner Zeitung"
-    },
-    {
-      "title": "China prüft Exportstopp für Seltene Erden",
-      "summary": "Peking erwägt, Seltene Erden nicht mehr auszuführen. Deutschen Autobauern könnten dadurch Bauteile fehlen.",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "ort": {
-        "name": "China",
-        "lat": 39.9,
-        "lon": 116.41
-      },
-      "hamburg": "Betroffen wäre die deutsche Autoindustrie, die auf diese Rohstoffe angewiesen ist.",
-      "url": "https://www.berliner-zeitung.de/article/usa-exportkontrollen-chipmaschinen-wartung-europa-10742628",
-      "source": "Berliner Zeitung"
-    },
-    {
-      "title": "Spritpreise: Bis zu 30 Cent Aufschlag im Januar erwartet",
-      "summary": "Ein Experte rechnet damit, dass Benzin und Diesel zum Jahresanfang deutlich teurer werden.",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "hamburg": "In Hamburg läuft der Tankrabatt am 31. Dezember aus; der ADAC rät, vorher noch einmal zu tanken.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYjgxWjMydXRqMW9NU2lYX1dpdnJyaVYxS0V1NGczLVM0X2pmalpsZzRWM0RSaFd1RUlONHlPTXBQb1ZyMHlnWVk2LUYwdXBzNmVidXZrWl9aejJjNVl5dVRCS2pYckpibHlxdFliOUo5U190aEprZkdsQmRQb0FNWXZQNDBJS2cyQWY1dXE2STNfSEItWkFaOEN1LUdXZUppOFZKSDN4UElkY1VLZHEwMG8tOWp3YTBvQXpHdzduTEc?oc=5",
-      "source": "BILD"
-    },
-    {
-      "title": "Börsen unter Druck nach US-Angriff auf Kuba",
-      "summary": "Weltweit geben Aktien nach, der Dollar gewinnt laut Reuters an Wert.",
-      "category": "Wirtschaft & Handel",
-      "art": "wirtschaft",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title": "Iran lehnt Gespräche mit den USA ohne Ende von Sanktionen und Blockade ab",
-      "summary": "Teheran verlangt vorab die Aufhebung der Sanktionen und das Ende der Seeblockade.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Iran",
-        "lat": 35.69,
-        "lon": 51.39
-      },
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title": "Israel: Eisenkot setzt Untersuchung zum 7. Oktober ein",
-      "summary": "Der neue Ministerpräsident hat eine Kommission gebildet, die klären soll, wie das Hamas-Massaker 2023 möglich war. Die Familien der Opfer warteten lange darauf.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Israel",
-        "lat": 31.77,
-        "lon": 35.21
-      },
-      "url": "https://www.sueddeutsche.de/politik/israel-hamas-7-oktober-2023-untersuchungsausschuss-gaza-li.3598068",
-      "source": "Süddeutsche Zeitung"
-    },
-    {
-      "title": "Jemen: Viele Tote bei Angriff auf Hafenstadt",
-      "summary": "Süddeutsche Zeitung meldet viele Tote bei einem Angriff auf eine Hafenstadt im Bürgerkriegsland. Weitere Details nennt die Meldung nicht.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Jemen",
-        "lat": 15.35,
-        "lon": 44.21
-      },
-      "url": "https://www.sueddeutsche.de/politik/buergerkrieg-viele-tote-bei-angriff-auf-hafenstadt-in-jemen-li.3602605",
-      "source": "Süddeutsche Zeitung"
-    },
-    {
-      "title": "UN-Sicherheitsrat uneins im Konflikt zwischen Sudan und Äthiopien",
-      "summary": "Das Gremium tagte zur militärischen Konfrontation beider Länder, fand aber keine gemeinsame Linie.",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Sudan",
-        "lat": 15.5,
-        "lon": 32.56
-      },
-      "url": "https://taz.de/Konflikt-zwischen-Sudan-und-Aethiopien/!6241735/",
-      "source": "taz"
-    },
-    {
-      "title": "Bangladesch verweigert Ex-Regierungschefin Hasina die Einreise",
-      "summary": "Bei Zusammenstößen starben laut Hasina sieben Menschen. Sie sagt, ihr sei die Einreise verwehrt worden.",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Bangladesch",
-        "lat": 23.81,
-        "lon": 90.41
-      },
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title": "Kamerun: Mehr als 20 Tote bei Massenpanik auf Rap-Konzert",
-      "summary": "Der Andrang in der Hauptstadt wurde unterschätzt. Die Zahl der Opfer könnte noch steigen.",
+      "title": "Nordindien: Schneestürme fordern 28 Tote",
+      "summary": "Lawinen und Erdrutsche nach tagelangem Schneefall. Mehr als 1.000 Urlauber mussten in Sicherheit gebracht werden.",
+      "url": "https://www.spiegel.de/ausland/indien-schneestuerme-im-norden-fordern-28-tote-urlauber-evakuiert-a-aa556105-aff2-49da-b6b7-8761b856fef2#ref=rss",
+      "source": "Spiegel",
       "category": "Katastrophen & Klima",
       "art": "katastrophe",
       "ort": {
-        "name": "Kamerun",
-        "lat": 3.87,
-        "lon": 11.52
-      },
-      "url": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
-      "source": "tagesschau"
+        "name": "Indien",
+        "lat": 28.61,
+        "lon": 77.21
+      }
     },
     {
-      "title": "Klimabedingte Katastrophen kosteten 2026 über 136 Milliarden Dollar",
-      "summary": "Die direkten Schäden durch Extremwetter zeigen laut taz nur einen Teil der Folgen der Klimakrise.",
+      "title": "Kalifornien: Sturm zwingt zur ersten Absage der Rose Parade",
+      "summary": "Die traditionsreiche Neujahrsparade in Pasadena wird wegen anhaltender Unwetter erstmals verschoben.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "category": "Katastrophen & Klima",
-      "url": "https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671/",
-      "source": "taz"
+      "art": "katastrophe",
+      "ort": {
+        "name": "Pasadena",
+        "lat": 34.15,
+        "lon": -118.14
+      }
     },
     {
-      "title": "Trump kündigt Einsätze gegen Drogenkartelle an Land an",
-      "summary": "Ob das auch Einsätze auf mexikanischem Boden bedeutet, ließ der US-Präsident offen.",
+      "title": "Sudan: Al-Jazeera-Kameramann bei Drohnenangriff getötet",
+      "summary": "Der Journalist starb laut Al Jazeera bei einem Angriff auf ein Hotel in Gedaref, aus der Stadt wurden mehrere Explosionen gemeldet.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Gedaref",
+        "lat": 14.03,
+        "lon": 35.38
+      }
+    },
+    {
+      "title": "Mosambik: Bischof meldet mehr als 30 enthauptete Christen",
+      "summary": "Die Angriffe lösten Verurteilung aus vielen Ländern aus. Die Zahl stammt von einem Bischof.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Mosambik",
+        "lat": -25.97,
+        "lon": 32.57
+      }
+    },
+    {
+      "title": "Trump verbietet chinesische Autos auf dem US-Markt",
+      "summary": "Trump unterzeichnete ein Gesetz, das chinesische Autos vom US-Markt ausschließt. Es ist laut BBC eine der größten Maßnahmen gegen die Autobranche seit Jahrzehnten, begründet mit Sicherheit und Jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "Washington",
+        "lat": 38.9,
+        "lon": -77.04
+      }
+    },
+    {
+      "title": "EU verbannt russisches Flüssiggas zum 1. Januar",
+      "summary": "Umweltschützer warnen, dass ein Gasmangel in Europa Ausnahmen begünstigen könnte.",
+      "url": "https://taz.de/Sanktionen-gegen-Russland/!6241740/",
+      "source": "taz",
+      "category": "Europa",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "Brüssel",
+        "lat": 50.85,
+        "lon": 4.35
+      },
+      "hamburg": "Deutschlands Gasspeicher sind laut Handelsblatt ungewöhnlich leer, das Ministerium beobachtet die Lieferwege genau."
+    },
+    {
+      "title": "Bundesanwaltschaft ermittelt zu Anschlagsplan in Südbaden",
+      "summary": "Zwei Männer sollen einen Brandanschlag auf ein Rüstungsunternehmen vorbereitet haben. Der Verdacht richtet sich laut Berichten gegen Russland als Auftraggeber.",
+      "url": "https://taz.de/Deutsche-Ruestungsfirma-im-Visier/!6242255/",
+      "source": "taz",
+      "category": "Europa",
+      "art": "konflikt",
+      "ort": {
+        "name": "Freiburg",
+        "lat": 47.99,
+        "lon": 7.85
+      },
+      "hamburg": "Der mutmaßliche Sabotageplan zeigt, dass Rüstungsfirmen in Deutschland im Fokus stehen."
+    },
+    {
+      "title": "Türkei bringt russisches S-400-System außer Landes",
+      "summary": "Die Türkei will seit Jahren F-35-Kampfjets aus den USA kaufen, was Washington bisher ablehnte. Nun ist laut FAZ der Weg frei.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html",
+      "source": "FAZ",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
-        "name": "Mexiko",
-        "lat": 19.43,
-        "lon": -99.13
-      },
-      "url": "https://www.focus.de/politik/ausland/trump-kuendigt-einsaetze-gegen-mexikanische-drogenkartelle-an-land-an-ob-us-truppen-dafuer-nach-mexiko-gehen-sollen-liess-der-us-praesident-offen_97de1e61-bc63-4a3c-be8f-ddd89aca189a.html",
-      "source": "Focus"
+        "name": "Ankara",
+        "lat": 39.93,
+        "lon": 32.86
+      }
+    },
+    {
+      "title": "Frankreich: Cyberangriffe von „beispielloser Intensität“",
+      "summary": "Premier Lecornu warnt, nachdem ein Hackerangriff staatliche Dienste getroffen hat, darunter die Website der Nationalversammlung.",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+      "source": "tagesschau",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Paris",
+        "lat": 48.86,
+        "lon": 2.35
+      }
+    },
+    {
+      "title": "UN: Mindestens 4.400 Tote und Vermisste auf Fluchtrouten über das Meer",
+      "summary": "Die Zahl gilt für 2026 auf den sechs größten Meeresrouten, besonders gefährlich bleibt das Mittelmeer.",
+      "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+      "source": "tagesschau",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "hamburg": "Das Mittelmeer ist eine der Hauptrouten nach Europa, Deutschland ist ein Zielland."
+    },
+    {
+      "title": "Nordkoreas Kim sichert Putin weitere Unterstützung zu",
+      "summary": "Nordkorea hat Russland im Krieg gegen die Ukraine bereits mit Soldaten unterstützt.",
+      "url": "https://www.focus.de/politik/ausland/nordkoreas-kim-sichert-putin-weitere-unterstuetzung-zu_c83dec57-a4a1-45df-9042-b803ded78e88.html",
+      "source": "Focus",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Pjöngjang",
+        "lat": 39.04,
+        "lon": 125.76
+      }
     }
   ]
 }
