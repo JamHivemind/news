@@ -1,36 +1,12 @@
 {
- "fetched": "2026-12-31T08:30:07.071Z",
+ "fetched": "2026-12-31T10:23:44.989Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": true,
-   "items": [
-    {
-     "title": "#Brandneu - 5 neue Startups: Screenless, Starforge, Elsterbot, Sheforms, Feeds",
-     "url": "https://www.deutsche-startups.de/2026/12/30/5-neue-startups-screenless-starforge-elsterbot-sheforms-feeds/",
-     "date": "2026-12-30T12:55:00.000Z",
-     "text": "Es ist wieder soweit – neue Startups stehen in den Startlöchern! Hier sind einige spannende junge Unternehmen, die man kennen sollte. Heute werfen wir einen Blick auf diese Neugründungen: Screenless, Starforge, Elsterbot, Sheforms und Feeds."
-    },
-    {
-     "title": "#Gastbeitrag - Wenn Gründer:innen plötzlich nicht mehr dasselbe wollen",
-     "url": "https://www.deutsche-startups.de/2026/12/30/wenn-gruenderinnen-ploetzlich-nicht-mehr-dasselbe-wollen/",
-     "date": "2026-12-30T10:55:00.000Z",
-     "text": "Ein Investor bietet 5 Millionen Euro. Ein Gründer will zugreifen, der andere nicht. Plötzlich steht die gemeinsame Zukunft auf dem Spiel. Unternehmer Maximilian Krä erklärt, warum solche Konflikte oft lange vorher entstehen – und wie Gründer sie rechtzeitig erkennen."
-    },
-    {
-     "title": "#Brandneu - 5 neue Startups: KlarBeats, ohrheld, Compi, GetTeddy, AriaFlow",
-     "url": "https://www.deutsche-startups.de/2026/12/29/5-neue-startups-klarbeats-ohrheld-compi-getteddy-movein24/",
-     "date": "2026-12-29T12:55:00.000Z",
-     "text": "Neue Gründerinnen und Gründer machen sich auf den Weg! Wir präsentieren heute folgende Auswahl frischer Startups, die man kennen sollte: KlarBeats, ohrheld, Compi, GetTeddy und AriaFlow."
-    },
-    {
-     "title": "#StartupsToWatch - 11 Kölner Startups, die zuletzt bei VCs punkten konnten",
-     "url": "https://www.deutsche-startups.de/2026/12/29/11-koelner-startups-die-zuletzt-bei-vcs-punkten-konnten/",
-     "date": "2026-12-29T10:55:00.000Z",
-     "text": "Auch 2026 flossen etliche Millionen in die Kölner Startup-Szene. Besonders Jupus, eternal.ag und foodforecast konnten mit ihren Finanzierungsrunden auf sich aufmerksam machen. Insgesamt sammelten allein die elf hier vorgestellten Unternehmen mehr als 57 Millionen ein."
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 520",
+   "items": []
   },
   {
    "name": "deutsche-startups.de (Google News)",
@@ -40,9 +16,21 @@
   },
   {
    "name": "Gründerszene",
-   "ok": false,
-   "error": "HTTP 403",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "MyPoster-Gründer: Wie mich das Fasten aus dem Burnout brachte",
+     "url": "https://www.businessinsider.de/gruenderszene/perspektive/myposter-gruender-wie-mich-das-fasten-aus-dem-burnout-brachte/",
+     "date": "2026-12-30T10:18:30.000Z",
+     "text": "2011 hat René Ruhland gemeinsam mit seinem Bruder Marc das E-Commerce-Unternehmen My Poster gegründet, das er bis heute als CEO führt. Besonders die ersten Jahre waren hart für den Gründer. 2014 rutschte Ruhland schließlich in ein Burnout und erlebte eine Art Teufelskreis von körperlichen und psychischen Reaktionen seines Körpers. Einen Ausweg fand er über das sogenannte Nullfasten. Dabei verbringt der Gründer mehrere Tage in einem abgeschiedenen Hotel – ohne feste Nahrung und ohne Fernseher ode"
+    },
+    {
+     "title": "„Das wird ihr Jahr“: Diese Startups haben laut Top-Investoren 2027 das Zeug zum Unicorn",
+     "url": "https://www.businessinsider.de/gruenderszene/die-unicorns-von-morgen-auf-diese-9-deutschen-startups-setzen-top-investoren-fuer-2027/65nfz38/",
+     "date": "2026-12-30T10:00:00.000Z",
+     "text": "Einhörner sind in der deutschen Startup-Szene rar. 2026 haben es dennoch zwölf Unternehmen aus dem Ökosystem geschafft, die Marke von einer Milliarde Dollar Bewertung zu knacken. Im Jahr zuvor waren es gerade einmal fünf. Für viele Gründerinnen und Gründer ist der Unicorn-Status ein wichtiger Meilenstein – und für Investoren ein Zeichen, dass aus einem Startup ein großes Unternehmen werden könnte."
+    }
+   ]
   },
   {
    "name": "Gründerszene (Google News)",
@@ -77,6 +65,12 @@
    "ok": true,
    "items": [
     {
+     "title": "Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX",
+     "url": "https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/",
+     "date": "2026-12-31T09:45:38.000Z",
+     "text": "SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had raised €2.3 million in March 2025, will continue to operate from Cologne, with founders Nick Stodt and Georg […] The post Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX appeared first on EU-Startups ."
+    },
+    {
      "title": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
      "url": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
      "date": "2026-12-31T08:01:09.000Z",
@@ -95,10 +89,10 @@
      "text": "Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation. While the full list of participating investors remains undisclosed, reporting identifies US venture capital […] The post Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples appeared first on EU-Star"
     },
     {
-     "title": "“I could not ship something that I would not be willing myself to stand behind,” says Gui Wainwright, co-founder and CEO of Occam Industries",
+     "title": "“I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright",
      "url": "https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/",
      "date": "2026-12-30T13:32:08.000Z",
-     "text": "Key points: Frontline testing reveals requirements no office environment can: value and utility are judged instantly, with no grading on a scale. A conversation with Sir Alex Younger reframed the mission and led, through his connections, to the company’s first work with Brave1. Brave1 works because it is close to the frontline and moves quickly, […] The post “I could not ship something that I would not be willing myself to stand behind,” says Gui Wainwright, co-founder and CEO of Occam Industrie"
+     "text": "Key points: Frontline testing reveals requirements no office environment can: value and utility are judged instantly, with no grading on a scale. A conversation with Sir Alex Younger reframed the mission and led, through his connections, to the company’s first work with Brave1. Brave1 works because it is close to the frontline and moves quickly, […] The post “I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright appeared fir"
     },
     {
      "title": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
@@ -129,12 +123,6 @@
      "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
      "date": "2026-12-30T07:28:52.000Z",
      "text": "System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, while CVC Funds, which has backed the company for the past six years, will remain the majority […] The post UK-based System C brings in Carlyle as investor, with CVC keeping majority stake appeared first on EU-Startups ."
-    },
-    {
-     "title": "Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities",
-     "url": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/",
-     "date": "2026-12-29T13:22:38.000Z",
-     "text": "IndraMind, Indra Group’s sovereign AI business, has agreed to acquire the technological assets of Graphext, a Madrid-based developer of AI-powered data analysis and visualisation tools. This is an asset deal rather than a purchase of the whole company, and the companies have not disclosed the financial terms or completion date. According to the announcement, four […] The post Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities appeared fir"
     }
    ]
   },
