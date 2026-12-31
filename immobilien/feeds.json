@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T15:36:48.502Z",
+ "fetched": "2026-12-31T17:16:44.574Z",
  "hours": 48,
  "sources": [
   {
@@ -28,24 +28,9 @@
   },
   {
    "name": "Immobilien Zeitung (Google News)",
-   "focus": "Ersatzweg, falls der direkte Feed der Immobilien Zeitung ausfällt. Doppelte mit dem direkten Feed nur einmal nehmen.",
-   "ok": true,
-   "items": [
-    {
-     "title": "Taipei 101 im Silvesterrau(s)ch - Immobilien Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU2lWZVUzcldPSi1RR1VyYjFyX3FaS2NSR2RWdldWUWNvTXI0b3lwUUl2SS1ZZDlFSTBIbDJHNlZCNFd5c2JXTHVOSnJiNFJTMDdwQnNNS180X3R2cVBYTmVxT0ViWUVJb0d1NVhmUlVONDhqR2tHdTBjYUZKNFYyZjNTbnZ4QQ?oc=5",
-     "date": "2026-12-31T06:02:29.000Z",
-     "text": "Taipei 101 im Silvesterrau(s)ch Immobilien Zeitung",
-     "via": "Immobilien Zeitung"
-    },
-    {
-     "title": "Die meistgelesenen Artikel des Jahres 2026 - Immobilien Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUIwVVhHZUtIYVBSVGhQN2NFc1ZLX0hVVU9uWTVtNG5Cb2pHMGpENE1oWDNRczl2R3k3VXF0X1dNdXg2WmQ1WDFTX29ja3FxeFhXTHdLQnBycG9udWY4T3I3N3dVcG1GZF9PNk1GQUhISVctcEhvZHozc0h4X3UtUlNTY1lSLTc1MllzT003dw?oc=5",
-     "date": "2026-12-31T06:56:00.000Z",
-     "text": "Die meistgelesenen Artikel des Jahres 2026 Immobilien Zeitung",
-     "via": "Immobilien Zeitung"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Immobilien Manager",
@@ -91,7 +76,7 @@
     {
      "title": "Polizei bereitet sich auf Silvester vor: Mehrere Böllerverbotszonen",
      "url": "https://www.ndr.de/nachrichten/hamburg/polizei-bereitet-sich-auf-silvester-vor-mehrere-boellerverbotszonen,feuerwerk-362.html",
-     "date": "2026-12-31T12:55:39.000Z",
+     "date": "2026-12-31T16:26:06.000Z",
      "text": "Außerdem rufen Naturschützer zum freiwilligen Verzicht auf Feuerwerk auf. Die Hamburger CDU fordert mehr Kontrollen gegen illegales Böllern."
     },
     {
@@ -101,10 +86,10 @@
      "text": "Die marode Köhlbrandbrücke wird als Negativ-Beispiel für schlechte Rahmenbedingungen in der Hansestadt genannt."
     },
     {
-     "title": "Letzte \"Gen Z regelt\"-Demo dieses Jahr an Silvester in Hamburg",
-     "url": "https://www.ndr.de/nachrichten/hamburg/letzte-gen-z-regelt-demo-dieses-jahr-an-silvester-in-hamburg,genz-324.html",
-     "date": "2026-12-31T15:23:44.000Z",
-     "text": "Ein Bündnis aus verschiedenen linken Gruppen hat zum Protest aufgerufen. Aktuell haben sich wenige hundert Menschen an den Landungsbrücken versammelt."
+     "title": "\"Gen Z regelt\"-Demo an Silvester in Hamburg zu Ende gegangen",
+     "url": "https://www.ndr.de/nachrichten/hamburg/gen-z-regelt-demo-an-silvester-in-hamburg-gestartet,genz-324.html",
+     "date": "2026-12-31T17:05:06.000Z",
+     "text": "Ein Bündnis aus verschiedenen linken Gruppen hatte zum Protest aufgerufen. Sie verlief weitestgehend friedlich."
     },
     {
      "title": "A7 in Altona: Verkehr soll 2027 durch Lärmschutztunnel rollen",
@@ -239,12 +224,6 @@
      "text": "Altervorsorgedepot, Spritpreisdeckel, Führerschein: Das neue Jahr bringt viele Neuerungen. Wichtige Änderungen im Überblick."
     },
     {
-     "title": "Junge Menschen haben kaum noch Chancen auf WG-Zimmer in Hamburg",
-     "url": "https://www.ndr.de/nachrichten/hamburg/junge-menschen-haben-kaum-noch-chancen-auf-wg-zimmer-in-hamburg,mieten-wg-100.html",
-     "date": "2026-12-29T16:37:28.000Z",
-     "text": "Immer mehr Berufstätige weichen in Hamburg auf WGs aus. Für Studierende unter 20 Jahren ist es kaum noch möglich, ein WG-Zimmer zu bekommen."
-    },
-    {
      "title": "Böllern an Silvester verbieten - oder als Kulturgut erhalten?",
      "url": "https://www.ndr.de/nachrichten/info/boellern-an-silvester-verbieten-oder-als-kulturgut-erhalten,boellerverbot-154.html",
      "date": "2026-12-29T17:49:35.000Z",
@@ -282,9 +261,15 @@
      "text": "Bei der „Versammlung Ehrbarer Kaufleute“ zu Silvester findet Vizepräses Kathrin Haug vor allem mit Blick auf die Infrastruktur deutliche Worte."
     },
     {
-     "title": "Grote besucht Hamburger Feuerwehrwache – 150 zusätzliche Kräfte im Einsatz",
-     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414051253/silvester-2026-hamburg-live-blog-feuerwehr-polizei-einsaetze-feuerwerk-boeller-2.html",
-     "date": "2026-12-31T13:43:00.000Z",
+     "title": "Bei Heimfeld: A7 nach Unfall voll gesperrt – zwei Menschen verletzt",
+     "url": "https://www.abendblatt.de/hamburg/harburg/article414070614/bei-heimfeld-a7-nach-unfall-voll-gesperrt-zwei-menschen-verletzt-1.html",
+     "date": "2026-12-31T17:06:00.000Z",
+     "text": "Autobahn in Richtung Süden voll gesperrt. Ein 16-Jähriger und ein 18-Jähriger wurden verletzt. In der Nähe kam es zu einem weiteren Vorfall."
+    },
+    {
+     "title": "500 Menschen bei Silvester-Demo auf St. Pauli: Böller und Raketen aus Demo-Zug",
+     "url": "https://www.abendblatt.de/hamburg/hamburg-mitte/article414051253/silvester-2026-hamburg-live-blog-feuerwehr-polizei-einsaetze-feuerwerk-boeller-5.html",
+     "date": "2026-12-31T16:22:00.000Z",
      "text": "Der Countdown für den Jahreswechsel läuft, Polizei und Feuerwehr stellen sich auf zahlreiche Einsätze ein. Alle Entwicklungen hier im Liveblog."
     },
     {
@@ -448,12 +433,6 @@
      "url": "https://www.abendblatt.de/hamburg/bergedorf/article414027264/angst-bei-looki-vor-silvester-alles-verrammeln-damit-es-keine-toten-tiere-gibt1.html",
      "date": "2026-12-31T05:48:00.000Z",
      "text": "Silvesterfeuerwerk bringt Tiere in der Hamburger Wildtierstation in Lebensgefahr. Mit Notfallplänen versucht das Team, weitere Verluste zu verhindern."
-    },
-    {
-     "title": "Corona und Grippe: Die Infektwelle rollt zum Jahreswechsel richtig los",
-     "url": "https://www.abendblatt.de/hamburg/politik/article414061377/corona-und-grippe-in-hamburg-die-infektwelle-rollt-zum-jahreswechsel-richtig-los.html",
-     "date": "2026-12-31T05:35:00.000Z",
-     "text": "Praxen in Hamburg sind voll mit Patienten. Grippe forderte erste Todesopfer – jeder dritte Erkrankte in der Klinik. Was eine Hausärztin rät."
     }
    ]
   },
@@ -462,6 +441,30 @@
    "focus": "Nur Immobilien und Bauzinsen",
    "ok": true,
    "items": [
+    {
+     "title": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
+     "url": "https://www.handelsblatt.com/politik/deutschland/neujahrsansprache-siegmund-bittet-geben-sie-uns-eine-faire-chance/100281265.html",
+     "date": "2026-12-31T16:23:35.000Z",
+     "text": "Eine desaströse Finanzlage und ein tief gespaltenes Land: Ministerpräsident Siegmund kündigt in seiner ersten Neujahrsansprache einen Kurswechsel für Sachsen-Anhalt an und bittet um eine Chance."
+    },
+    {
+     "title": "Standort: „Deutschland kann Industrie, Innovation und Technologie“: Zwölf Topmanager blicken auf 2026 zurück",
+     "url": "https://www.handelsblatt.com/unternehmen/manager-rueckblick-2026-deutschland-kann-industrie-innovation-und-technologie/100273111.html",
+     "date": "2026-12-31T15:57:58.000Z",
+     "text": "Sie haben dieses Jahr in Rekordtempo Gebäude errichtet, waren mit dem Kanzler auf Reisen und erklommen verschneite Berggipfel. Ihr Fazit: In Deutschland steckt mehr Kraft, als viele denken."
+    },
+    {
+     "title": "Dow, S&P 500, Nasdaq: Wall Street startet schwächer in letzten Handelstag des Jahres",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-startet-schwaecher-in-letzten-handelstag-des-jahres/100281282.html",
+     "date": "2026-12-31T15:57:23.000Z",
+     "text": "Aufgrund von Unsicherheiten bezüglich Künstlicher Intelligenz und einer restriktiveren Geldpolitik verzeichnet die Wall Street in den letzten vier Jahren den niedrigsten Jahresgewinn."
+    },
+    {
+     "title": "Benzin und Diesel: Tankrabatt endet - „Chaos“ an Tankstellen",
+     "url": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-tankrabatt-endet-chaos-an-tankstellen/100281268.html",
+     "date": "2026-12-31T15:50:47.000Z",
+     "text": "Um Mitternacht endet der Tankrabatt. An Tankstellen bilden sich lange Schlangen. Noch ist unklar, wie stark sich die Spritpreise rund um den Jahreswechsel erhöhen."
+    },
     {
      "title": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
      "url": "https://www.handelsblatt.com/politik/international/minderheiten-nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet/100281248.html",
@@ -511,12 +514,6 @@
      "text": "Um Mitternacht endet der Tankrabatt. An Tankstellen bilden sich lange Schlangen. Noch ist unklar, wie stark sich die Spritpreise rund um den Jahreswechsel erhöhen."
     },
     {
-     "title": "Benzin und Diesel: Tankrabatt endet - „Chaos“ an Tankstellen",
-     "url": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-tankrabatt-endet-chaos-an-tankstellen/100281268.html",
-     "date": "2026-12-31T14:08:42.000Z",
-     "text": "Um Mitternacht endet der Tankrabatt. An Tankstellen bilden sich lange Schlangen. Noch ist unklar, wie stark sich die Spritpreise rund um den Jahreswechsel erhöhen."
-    },
-    {
      "title": "EU: Schengen-Visa: Welche Länder Russlands Touristen noch hereinlassen und warum",
      "url": "https://www.handelsblatt.com/politik/eu-welche-laender-russlands-touristen-noch-hereinlassen-und-warum/100278019.html",
      "date": "2026-12-31T14:00:22.000Z",
@@ -545,12 +542,6 @@
      "url": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
      "date": "2026-12-31T13:10:48.000Z",
      "text": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
-    },
-    {
-     "title": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
-     "url": "https://www.handelsblatt.com/politik/deutschland/neujahrsansprache-siegmund-bittet-geben-sie-uns-eine-faire-chance/100281265.html",
-     "date": "2026-12-31T13:02:16.000Z",
-     "text": "Eine desaströse Finanzlage und ein tief gespaltenes Land: Ministerpräsident Siegmund kündigt in seiner ersten Neujahrsansprache einen Kurswechsel für Sachsen-Anhalt an und bittet um eine Chance."
     },
     {
      "title": "Drogen: Das Kokain-Paradox: Warum die Preise in Europa plötzlich wieder steigen",
@@ -629,92 +620,31 @@
      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
      "date": "2026-12-31T08:00:00.000Z",
      "text": "Bettina Orlopp kämpft für die Sache, nicht für sich selbst. Die Aufsichtsrätin Clara Streit kennt sie seit 1995 und hat sie nie anders erlebt. Eine Würdigung."
-    },
-    {
-     "title": "Handelsstreit: China protestiert gegen neues US-Autogesetz",
-     "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-china-protestiert-gegen-neues-us-autogesetz/100281238.html",
-     "date": "2026-12-31T07:58:55.000Z",
-     "text": "Der Handelsstreit zwischen den USA und China heizt sich zum Jahreswechsel wieder auf. Neben dem Autogesetz sorgen auch geplante Exportbeschränkungen für KI-Chips in Peking für Ärger."
-    },
-    {
-     "title": "Krypto: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-bitcoin-ueber-50.000-dollar-hoffnung-auf-quantenschutz/100281236.html",
-     "date": "2026-12-31T07:47:17.000Z",
-     "text": "Nach Warnungen vor Quantencomputern war der Bitcoin Anfang Dezember deutlich gefallen. Nun steigt der Kurs wieder – welche Rolle spielt der geplante Schutz des Netzwerks?"
     }
    ]
   },
   {
    "name": "Google News: Wohnungsmarkt Hamburg",
-   "ok": true,
-   "items": [
-    {
-     "title": "Streit in Lokstedt: Anwohner wehren sich gegen Neubau mit sechs Geschossen - Hamburger Abendblatt",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLTYtMGJpRXRVZmRCNjFEanI4dlpDLUFVVWluMkFDTkYxYVJfSFh5XzRPWXhKOWlhZWQzTXYxV0xUU0RPNHRleFdJbzBNVVlIWGdDM3RwOTBjZWVlZ0lqM2piRFZ0Tzh6T2c1bEd1T1FKVjFsT0hhRGdIWW5rc2IwN0RvTmxBUTkyLU9SMkRGUEdWczF5VUdKVEZpeWY2MU5HVFE2UDhxWEYzRjdoZHJWU0RIVW8zbnFpZl84QlJXc1B1RFFaekp5SlZwNFNmMkk3Nzh0TURhdEtwN0QxcEE?oc=5",
-     "date": "2026-12-31T04:38:00.000Z",
-     "text": "Streit in Lokstedt: Anwohner wehren sich gegen Neubau mit sechs Geschossen Hamburger Abendblatt",
-     "via": "Hamburger Abendblatt"
-    },
-    {
-     "title": "(+) 1500 Mietwucher-Verdachtsfälle in Hamburg – doch Bußgelder bleiben aus - MOPO",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEdzSmVJZElSUDdyWVdQYkJJNFU0dUZmeGNGQmFiMEF0SUFmNWVFcW5fR3BBa3UzSlE2RS1wWGF5Tnp2YmxrSjFtLTU0cUZrODZIWGdwMHNJc0lDUy1xenBNQ3Joci0tODQxWFg0NGFSRjVsNTBLajRLX2pjM2VVaVVPdkotR0xxc0NxX012TFRvUmJTeDJjYzJyRk84Yks2N0sxMU1FSGRQMVl1VHlITVZucFRXZw?oc=5",
-     "date": "2026-12-29T18:57:41.000Z",
-     "text": "(+) 1500 Mietwucher-Verdachtsfälle in Hamburg – doch Bußgelder bleiben aus MOPO",
-     "via": "MOPO"
-    },
-    {
-     "title": "Junge Studierende bekommen kaum noch ein WG-Zimmer in Hamburg - NDR.de",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdF9xdERUa3JWbFhGZ0p1MVZTREVnWHNPMWhnZDlkcXVGNjhBdHlySjFhcEtCQVM4NVFCbW0wSWxiYU1uMGpranZSNm5TSzh6SmZnRldjUklQTGhKd0gzLU84QkdpMTRkdkxPN1RIQklUelpqU0tfS2d6SHBQYVZvR3RWQU8wbUJTMnJRSDlrdnZZTXd6LUtaa1JKUVh2d2M2TzN3NjUxRTdMWWRzWUtId2otbjRSVkM0VllFb1lB?oc=5",
-     "date": "2026-12-29T16:23:51.000Z",
-     "text": "Junge Studierende bekommen kaum noch ein WG-Zimmer in Hamburg NDR.de",
-     "via": "NDR.de"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Google News: Büromarkt Hamburg",
-   "focus": "Büromarkt Hamburg. Reicht 7 Tage zurück, weil Marktberichte selten erscheinen.",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   },
   {
    "name": "Google News: Immobilienmarkt Deutschland",
-   "ok": true,
-   "items": [
-    {
-     "title": "Zweistellige Teuerung: Höhenflug der Immobilienpreise auf Mallorca auch 2026 kaum zu bremsen - Mallorca Magazin",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbkhSb1hKRUFXWWpvS1NSV3dKRXVxYnVYMklxTzRfckxRY0ZDVzJmM2NRQm9uWWNEbk5UdnZaWFFSR2wxOExmbTE3NE9Nd3poVU1Cekt5dU9Na3JZODVsbW1qOHIxdjkzb0wyc0pkdUluT1Y5WnFyMmdRRllNbzZlVDdfSzZ6ME5Fb3dWVzFPLVZ3Z1FJcjJRT192UnlhWkttcFJWNnl6UjhSblNESXdncTcyc2MyOGJINkhVd1YxMUJzdGl2el9jWlB4TlJ2SktDU19adzNoZG80LWExSElKaE94WTR6bjYwakJLbEFtYkl5RWJBeFFlczh30gH6AUFVX3lxTE1MTkNZc3F0c3ZCVk9sVldMMDRoUGpOdTRJd2U0MFNPNjc0TC1lZENXbnpoTlFOanVrallqdi1JMzZrQXpjWE9JZ09aRTRKNWpYN0hOU0Q0SmozbmhoZkJnQXZDVE9JVHBhZzlDZV9Va0luVHl6alZXYlQyVzVheVNpLUtrdzk5ME9RUXphQXA1NkVZcjREc2doWmpRWUwyMjIzR2FvcTNyRHpfVjFUSFBmc3c1ZG5pRDNEOGg4eFdvblpaTXZrZXBvZnNOUzFJaGt5WTBtM2hKY3dVNVJYM1ZmUmJCaG12NDRUcktXZFNYWmdkLXFzbkkzY2c?oc=5",
-     "date": "2026-12-31T07:37:00.000Z",
-     "text": "Zweistellige Teuerung: Höhenflug der Immobilienpreise auf Mallorca auch 2026 kaum zu bremsen Mallorca Magazin",
-     "via": "Mallorca Magazin"
-    },
-    {
-     "title": "Bauzinsen steigen, Immobilien bleiben teuer: DIW dämpft Hoffnung auf günstige Häuser - Berliner Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlVYZ0plSUdOYkRFZHkzQ2ZEa21Iek4xQVZkS0JqZE1nS3hQYTRmOGNBSWFiUzJ0X0NRaTJmaDZYazZQcFgzaXpWS3VzUjZuZnJxZnR1Q2pnQmtKYmdDTEI5bUc4Vk13akItVkFMU08xTk5SX29iX0dNaDF5NWd4cjVjRkV4NWhGRDVzbkhmVjFRTWZqbUYyUWU5LVkwcVF0WXJiNVh1bkdsbGNpd3Z0US1jby1RaVY1b1BzaER6RFBqRkkxYnBmbkRpVVNTY0k?oc=5",
-     "date": "2026-12-29T16:26:54.000Z",
-     "text": "Bauzinsen steigen, Immobilien bleiben teuer: DIW dämpft Hoffnung auf günstige Häuser Berliner Zeitung",
-     "via": "Berliner Zeitung"
-    },
-    {
-     "title": "Bauzinsen-Prognose 2027: Wie viel Spielraum Experten nach unten sehen - Berliner Morgenpost",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ1FIVmx4S0JYenBhZ3ZPVTVUMEx1WjFOOXFzUjB2ZWlES2hKTEwzdEdZYUh2aW5nMzdxT2o5N1hRdlZBTk9CUmFEaHFaMF9mVU9fY3NLVTJ3SUlPYTVhbHFVQ0tzV3VSV0ZnZlg0cjBha2N6c1RFZkZIZzRyellxYk03TWZldlBVdzhNakJwai1PXzJIOGFqcnpmbjdDaDJ3NkhweGI5RWVXVEVGZGxMakhCM3VnTnlfT2xTOEFNQUZkbGQ3azJ5Rk5Mb3lNZjlXZVJ3ZFVnbVM?oc=5",
-     "date": "2026-12-30T06:37:00.000Z",
-     "text": "Bauzinsen-Prognose 2027: Wie viel Spielraum Experten nach unten sehen Berliner Morgenpost",
-     "via": "Berliner Morgenpost"
-    },
-    {
-     "title": "Immobilienpreise in Großbritannien sinken. Wohnungen werden im Verhältnis zu Häusern immer günstiger - CEO Magazyn",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3plZ05waV9vcTB3RXRCZ3p3REZGbFVSLWkzSG9JY1V2dXhOekdaVW85amZBdGxteGdkeEhjUU81cXJPZmJlWnpxZXRMaE9sTzJfQTRqNm1BQWxLSl9kdnU3dHU0QWhVTTF1MUhsOE9rc3BVY2ZFeWcyWG5sX0JfT3dhSkF6SFE?oc=5",
-     "date": "2026-12-30T14:23:39.000Z",
-     "text": "Immobilienpreise in Großbritannien sinken. Wohnungen werden im Verhältnis zu Häusern immer günstiger CEO Magazyn",
-     "via": "CEO Magazyn"
-    }
-   ]
+   "ok": false,
+   "error": "HTTP 503",
+   "items": []
   },
   {
    "name": "Google News: Makler-Berichte Hamburg",
-   "focus": "Marktberichte großer Makler zu Hamburg (Büro, Wohnen, Investment). Reicht 14 Tage zurück; nur Berichte, keine Werbung.",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP 503",
    "items": []
   }
  ]
