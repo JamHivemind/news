@@ -1,162 +1,154 @@
 {
  "lameiro": {
   "wetter": {
-   "stand": "2026-12-31T17:21:47.411Z",
+   "stand": "2027-01-01T05:17:48.705Z",
    "orte": [
     {
      "name": "Quarteira",
-     "zeit": "2026-12-31T17:15",
-     "temp": 14.1,
-     "gefuehlt": 10.9,
-     "wind": 14.5,
-     "boeen": 29.5,
-     "code": 1,
-     "meer": 15.7,
-     "wellen": 0.34,
+     "zeit": "2027-01-01T05:15",
+     "temp": 8.7,
+     "gefuehlt": 6.1,
+     "wind": 10.7,
+     "boeen": 21.2,
+     "code": 0,
+     "meer": 15.5,
+     "wellen": 0.18,
      "tage": [
-      {
-       "d": "2026-12-31",
-       "code": 2,
-       "max": 16.1,
-       "min": 10,
-       "regen": 0,
-       "boeen": 42.1
-      },
       {
        "d": "2027-01-01",
        "code": 3,
        "max": 15.9,
-       "min": 9.3,
+       "min": 8.6,
        "regen": 0,
-       "boeen": 29.2
+       "boeen": 29.9
       },
       {
        "d": "2027-01-02",
-       "code": 61,
-       "max": 16.7,
-       "min": 9.9,
-       "regen": 0.1,
-       "boeen": 41.8
+       "code": 3,
+       "max": 17,
+       "min": 9.1,
+       "regen": 0,
+       "boeen": 42.1
       },
       {
        "d": "2027-01-03",
        "code": 3,
-       "max": 18,
-       "min": 14.2,
+       "max": 18.4,
+       "min": 14.4,
        "regen": 0,
-       "boeen": 31
+       "boeen": 38.9
       },
       {
        "d": "2027-01-04",
        "code": 3,
-       "max": 18,
-       "min": 14.7,
+       "max": 18.2,
+       "min": 14.3,
        "regen": 0,
-       "boeen": 37.8
+       "boeen": 41.8
       },
       {
        "d": "2027-01-05",
        "code": 2,
-       "max": 20.9,
-       "min": 11.6,
+       "max": 20.3,
+       "min": 13.5,
        "regen": 0,
-       "boeen": 19.4
+       "boeen": 27
       },
       {
        "d": "2027-01-06",
-       "code": 0,
-       "max": 22.1,
-       "min": 12.8,
+       "code": 3,
+       "max": 20.9,
+       "min": 10.8,
        "regen": 0,
-       "boeen": 28.4
+       "boeen": 30.2
+      },
+      {
+       "d": "2027-01-07",
+       "code": 3,
+       "max": 21,
+       "min": 9.8,
+       "regen": 0,
+       "boeen": 27.4
       }
      ]
     },
     {
      "name": "Ende der Welt",
-     "zeit": "2026-12-31T17:15",
-     "temp": 14.2,
-     "gefuehlt": 10.1,
-     "wind": 24.9,
-     "boeen": 41.4,
+     "zeit": "2027-01-01T05:15",
+     "temp": 12,
+     "gefuehlt": 9.6,
+     "wind": 15,
+     "boeen": 25.2,
      "code": 1,
-     "meer": 16.3,
-     "wellen": 2.68,
+     "meer": 16.2,
+     "wellen": 3.64,
      "tage": [
-      {
-       "d": "2026-12-31",
-       "code": 3,
-       "max": 15,
-       "min": 12.6,
-       "regen": 0,
-       "boeen": 47.5
-      },
       {
        "d": "2027-01-01",
        "code": 3,
-       "max": 15,
-       "min": 11.7,
+       "max": 14.8,
+       "min": 11.8,
        "regen": 0,
-       "boeen": 32.8
+       "boeen": 34.2
       },
       {
        "d": "2027-01-02",
-       "code": 3,
+       "code": 61,
        "max": 16.7,
        "min": 14.6,
-       "regen": 0.2,
-       "boeen": 48.2
+       "regen": 0.1,
+       "boeen": 43.6
       },
       {
        "d": "2027-01-03",
-       "code": 3,
-       "max": 17,
-       "min": 16.2,
+       "code": 61,
+       "max": 16.9,
+       "min": 15.9,
        "regen": 0.1,
-       "boeen": 41.4
+       "boeen": 49.3
       },
       {
        "d": "2027-01-04",
        "code": 3,
-       "max": 16.7,
-       "min": 15.5,
+       "max": 16.4,
+       "min": 15.2,
        "regen": 0,
-       "boeen": 45
+       "boeen": 46.4
       },
       {
        "d": "2027-01-05",
        "code": 2,
-       "max": 19.3,
-       "min": 12.1,
+       "max": 16.9,
+       "min": 13.2,
        "regen": 0,
-       "boeen": 32.8
+       "boeen": 38.5
       },
       {
        "d": "2027-01-06",
-       "code": 45,
-       "max": 22.5,
-       "min": 9.9,
+       "code": 3,
+       "max": 21.7,
+       "min": 9.6,
        "regen": 0,
-       "boeen": 10.1
+       "boeen": 12.2
+      },
+      {
+       "d": "2027-01-07",
+       "code": 3,
+       "max": 21.7,
+       "min": 8,
+       "regen": 0,
+       "boeen": 11.9
       }
      ]
     }
    ]
   },
   "warnungen": {
-   "stand": "2026-12-31T17:21:48.269Z",
-   "liste": [
-    {
-     "typ": "Hoher Seegang",
-     "level": "yellow",
-     "von": "2026-12-31T18:00:00",
-     "bis": "2027-01-01T18:00:00",
-     "text": "Na costa ocidental: ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-    }
-   ]
+   "stand": "2027-01-01T05:17:49.248Z",
+   "liste": []
   },
   "risiko": {
-   "stand": "2026-12-31T17:21:48.613Z",
+   "stand": "2027-01-01T05:17:49.430Z",
    "d0": {
     "datum": "2026-12-31",
     "kreise": {
@@ -205,5 +197,5 @@
    "liste": []
   }
  },
- "updated": "2026-12-31T17:21:48.668Z"
+ "updated": "2027-01-01T05:17:49.492Z"
 }

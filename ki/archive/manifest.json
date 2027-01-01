@@ -1,6 +1,28 @@
 {
   "briefs": [
     {
+      "date": "2027-01-01",
+      "file": "2027-01-01.html",
+      "headline": "Hacker erbeuten Code von zwei Gemini-Modellen",
+      "count": 15,
+      "sources": 9,
+      "cats": {
+        "Regulierung & Politik": 4,
+        "Claude & Anthropic": 2,
+        "KI im Alltag & Beruf": 3,
+        "Business & Funding": 3,
+        "Modelle & Releases": 1,
+        "Forschung & Deep Tech": 2
+      },
+      "ents": {
+        "Google": 3,
+        "Anthropic": 4,
+        "Meta": 1,
+        "Nvidia": 1,
+        "Alibaba/Qwen": 1
+      }
+    },
+    {
       "date": "2026-12-31",
       "file": "2026-12-31.html",
       "headline": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, FBI ermittelt",

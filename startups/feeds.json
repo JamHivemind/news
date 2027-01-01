@@ -1,18 +1,38 @@
 {
- "fetched": "2026-12-31T17:19:10.610Z",
+ "fetched": "2027-01-01T05:17:21.190Z",
  "hours": 48,
  "sources": [
   {
    "name": "deutsche-startups.de",
-   "ok": false,
-   "error": "HTTP 520",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "#Brandneu - 5 neue Startups: Screenless, Starforge, Elsterbot, Sheforms, Feeds",
+     "url": "https://www.deutsche-startups.de/2026/12/30/5-neue-startups-screenless-starforge-elsterbot-sheforms-feeds/",
+     "date": "2026-12-30T12:55:00.000Z",
+     "text": "Es ist wieder soweit – neue Startups stehen in den Startlöchern! Hier sind einige spannende junge Unternehmen, die man kennen sollte. Heute werfen wir einen Blick auf diese Neugründungen: Screenless, Starforge, Elsterbot, Sheforms und Feeds."
+    },
+    {
+     "title": "#Gastbeitrag - Wenn Gründer:innen plötzlich nicht mehr dasselbe wollen",
+     "url": "https://www.deutsche-startups.de/2026/12/30/wenn-gruenderinnen-ploetzlich-nicht-mehr-dasselbe-wollen/",
+     "date": "2026-12-30T10:55:00.000Z",
+     "text": "Ein Investor bietet 5 Millionen Euro. Ein Gründer will zugreifen, der andere nicht. Plötzlich steht die gemeinsame Zukunft auf dem Spiel. Unternehmer Maximilian Krä erklärt, warum solche Konflikte oft lange vorher entstehen – und wie Gründer sie rechtzeitig erkennen."
+    }
+   ]
   },
   {
    "name": "deutsche-startups.de (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server). Doppelte nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Glossybox baut massiv Stellen ab und schließt Auslandstöchter - deutsche-startups.de",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdXJyOFpGdFFvM3l6OWVFUVZsZm1HZWk4eUFuWUhGOTB3cFJrd1h2amRwRG5yaHVSSTR3STAtdXcxNlIwTVg4ZXJpS29pTGdHenF6dVdB?oc=5",
+     "date": "2026-12-30T10:57:12.000Z",
+     "text": "Glossybox baut massiv Stellen ab und schließt Auslandstöchter deutsche-startups.de",
+     "via": "deutsche-startups.de"
+    }
+   ]
   },
   {
    "name": "Gründerszene",
@@ -40,9 +60,38 @@
   },
   {
    "name": "Gründerszene (Google News)",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Ersatzweg, falls der direkte Feed ausfällt (sperrt GitHub-Server zeitweise). Doppelte nur einmal nehmen.",
+   "ok": true,
+   "items": [
+    {
+     "title": "„Das wird ihr Jahr“: Diese Startups haben laut Top-Investoren 2027 das Zeug zum Unicorn - Business Insider Deutschland",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQm4tNVFaUmdxWHl2UW0wWHJadUlkNXJPNmlKMlFuWXB4eUs4amc1TzRQX1MwUUFtQnBlbm15NzRtZFNGTnBvQ2ZpYklsMjJtbGxVSWg5NzBhSklRNGxpa0R5UE1RT1VLdG5mSlk2MFo2bktGOGhIMWxPaHRTbDNGRlBZbTZLa3l6Nkc3ZmpZcmJQRHJwZk1vdWswT08wTlNGY1YtaGZ3OXo2WnJDaFExSmoyLXFkYm1VblQ5WXplNXhTeFVkd09jVE5HVEJPQVJhOXptcFV4OA?oc=5",
+     "date": "2026-12-30T10:00:00.000Z",
+     "text": "„Das wird ihr Jahr“: Diese Startups haben laut Top-Investoren 2027 das Zeug zum Unicorn Business Insider Deutschland",
+     "via": "Business Insider Deutschland"
+    },
+    {
+     "title": "Paläste der Superreichen: Was aus New Yorks prächtigsten Villen wurde - Business Insider Deutschland",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOExWRUZjNWxpZVZ6MDBIZjQyLTMxbWZ5UDdsUWk0dHFmLXhGV0c4VGRhNGFjR2MwQUVGeVRLQ09OakdmTW5WYmNDSDZyQmhFNU1VTGZacGwxdzRibjhaM01xZGpFXzZQNjFMWEtka1R4blA3ME14Ym4zN0R2cEh5VnlVN2g0ellsSktDSERFMUJUWFU1a2hSQmRKQ0FvdkVBNGpFWHFFQllDMUdHTk95am5wQUtwNW5YLVhMZnBaeDVYY0xmUjNmMUl3?oc=5",
+     "date": "2026-12-30T17:00:00.000Z",
+     "text": "Paläste der Superreichen: Was aus New Yorks prächtigsten Villen wurde Business Insider Deutschland",
+     "via": "Business Insider Deutschland"
+    },
+    {
+     "title": "Toni Kroos' Icon League wechselt den Besitzer – das ändert sich - Business Insider Deutschland",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVh3Q1NPR2h4NXVVZzJrUDBvUzFHZ25najE5ZHZhVXVsSVlxQVZtTFhPcVUtbDBXbk1VLUpOUnNYalBTTUNaSndsUjgwSnA2MDk1VGotTXN4UXZ0eENNbGtFVDZOU0ZnZTk0Um4xTDdUMWJKRWswMHB6cjhyQV9lWjJiOGE2d21kYnlpcVJiMHNCNHVFYmR1QlpoX3ZmZjJxUG1xdktqY2JyMU1YeFJiTktpdUttUQ?oc=5",
+     "date": "2026-12-31T11:29:30.000Z",
+     "text": "Toni Kroos' Icon League wechselt den Besitzer – das ändert sich Business Insider Deutschland",
+     "via": "Business Insider Deutschland"
+    },
+    {
+     "title": "MyPoster-Gründer: Wie mich das Fasten aus dem Burnout brachte - Business Insider Deutschland",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlpOdTN2OGFuRFZsT1FkN3p1UFVvandaeVFPSkZCcGZSblFUdV9KNTdRUGdoVmJnTl9GYXVjeFRQMGFoVWtBSHpUbkFFa3R6dGZQcXRpeEhxX1pOWlpxNVlKakF6MG5JWnRYM3VfVGhqWndOOU9HaUFFaGdZbGw5NUd6NE9BaThmS3d2dlZWM2hFb1ZCSm1pRk5RVUQzeDFJQzZfRXQ2ZFRGNHA0ZkxVeFV1djk2S005SUMw?oc=5",
+     "date": "2026-12-30T10:18:30.000Z",
+     "text": "MyPoster-Gründer: Wie mich das Fasten aus dem Burnout brachte Business Insider Deutschland",
+     "via": "Business Insider Deutschland"
+    }
+   ]
   },
   {
    "name": "EU-Startups",
@@ -144,26 +193,50 @@
      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
      "date": "2026-12-30T15:00:00.000Z",
      "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
-    },
-    {
-     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-     "date": "2026-12-29T23:23:56.000Z",
-     "text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
     }
    ]
   },
   {
    "name": "Google News: Startups Hamburg",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Nur echte Startup-Meldungen aus Hamburg und Norddeutschland (Gründung, Finanzierung, Produkt). Restaurants, Läden und Nachrufe ignorieren. Reicht 7 Tage zurück.",
+   "ok": true,
+   "items": [
+    {
+     "title": "Leiterplatten aus Hamburg: \"Man rennt uns hier die Bude ein\" - NDR.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMktMVlhXZnZkMzRLOElaOXhuOFRoVGVreHhZZXdkWnl1b0FwMHhFNmVKdERmODM5c3VKNGhFeG5DVGVlRjBtSHRjbUFQbVdnT0U1ZDJ0N1FEd1Bkbi01MF92ZjNnOV9CMWZGWEVxb0dyNWcyQnktMDRKcE5ZWWlfVm9fS0dsMm5YdjdjVGNYLXdwbUsydm4zRHlpZVgxcGhBcUp0WkxoV2JqZFRMU2hzSWZEbnM4TnFmdnZIcg?oc=5",
+     "date": "2026-12-29T09:53:00.000Z",
+     "text": "Leiterplatten aus Hamburg: \"Man rennt uns hier die Bude ein\" NDR.de",
+     "via": "NDR.de"
+    },
+    {
+     "title": "A 26 Ost in Hamburg: Finanzierung für wichtige Autobahnverbindung steht - WELT",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcl95bGhBZUF6MDhPUzZxdWwybHpOZ1hmX0w4ZWIweDhtZVFXLXA3ckdsUFhDb3QzQ19rNHlZYkpTbkhiUUtQWUhDbHVEUWF4MDJ1ZUpvSy03UFM2RXJrck84VmFFMXhTbE5BTVlqVGJfZnpmeHVzYjNHTjZqX0hncVZLQTN1ci1XOGFPY2tmVzE3Z3Y2WlFROXJfRGx2c1NOLUNtVmNERG9PdDJVdDhoTmlxNUVZQ0VmMF9qQnlaWVdDZEt4TVkzazlfcmxKRXN5ZlNwUFV5Ymc3QzBWbTg1OA?oc=5",
+     "date": "2026-12-31T16:02:18.000Z",
+     "text": "A 26 Ost in Hamburg: Finanzierung für wichtige Autobahnverbindung steht WELT",
+     "via": "WELT"
+    },
+    {
+     "title": "Hamburgs Startup-Jahr 2026: Rekorde bei Finanzierung, KI-Events und neue Gewinner - it boltwise",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTXpoQTNUc1NESlY3SFkwOVN1SkZBSU91NjZObjl1cEJnV2IwNlBNSzJEZ2JHOUJ6a3NBbmFJWmY5dkdEWEhUTi1LRlc1cWFZZEl3UmhxMGhieFh1cXFJakVkV2dTM2hjUEhjS1gzQ1dPS01JTUtwWnFLb1g1a0lwWkZ0dzlEZVRUM2hCSzZWb015UExBbVVpdHRHTERRNDFzNThPNnNGZzVCT25NbTA4Ug?oc=5",
+     "date": "2026-12-29T10:34:38.000Z",
+     "text": "Hamburgs Startup-Jahr 2026: Rekorde bei Finanzierung, KI-Events und neue Gewinner it boltwise",
+     "via": "it boltwise"
+    }
+   ]
   },
   {
    "name": "Google News: Finanzierungsrunden DE",
-   "ok": false,
-   "error": "HTTP 503",
-   "items": []
+   "focus": "Finanzierungsrunden deutscher Startups mit Betrag",
+   "ok": true,
+   "items": [
+    {
+     "title": "EU-Startups meldet millionenschwere Finanzierungsrunden zum Jahresende - n24.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcGxyWVVaV2lGaVl5cF9oZGVVbUFrQW1wdkhrblVWR3QtWUY2Qk00TVgxTi1BTFlocWJ0V0dfNllyTHBTcF91Q0pqVlFjRml5ZmJ6S3A1TzRJbndYemNvajVOMU8zcHFZZXNlQVp1T0FGNmZKTTBrRTBobkw0ZER0RGh3eVU0ckdOZHFQZXY3NEhuV0xoMmFFTDVWNWUxSzljdGRjWGJGYkdqaE0?oc=5",
+     "date": "2027-01-01T00:30:41.000Z",
+     "text": "EU-Startups meldet millionenschwere Finanzierungsrunden zum Jahresende n24.com.tr",
+     "via": "n24.com.tr"
+    }
+   ]
   }
  ]
 }
