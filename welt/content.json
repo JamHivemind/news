@@ -1,80 +1,50 @@
 {
-  "date": "2026-12-31",
-  "intro": "Der US-Angriff auf Kuba beschäftigt weiter die Welt, vom UN-Sicherheitsrat bis zu den Nachbarn in Lateinamerika. In der Ukraine gilt zum Jahreswechsel eine kurze Waffenruhe, und Washington prüft laut Medien neue Schläge gegen den Iran.",
+  "date": "2027-01-01",
+  "intro": "Zum Jahreswechsel bleibt die Weltlage angespannt: Nach dem US-Angriff auf Kuba wächst der Streit um die Begründung, und bei Iran steigt die Kriegsgefahr erneut. In der Ukraine hielt die Neujahrs-Waffenruhe im Großen und Ganzen, brach aber an einer Stelle.",
   "regionen": {
-    "Europa": "In der Ukraine gilt eine zweite 48-Stunden-Waffenruhe, begleitet von einem Austausch von 1.400 Kriegsgefangenen. Frankreich meldet Cyberangriffe von „beispielloser Intensität“, und die EU stoppt ab 1. Januar russisches Flüssiggas.",
-    "Nahost": "Israel greift im Libanon einen Bus mit mutmaßlichem Waffennachschub für die Hisbollah an, einen Tag vor dem Ende der UN-Mission Unifil. Die USA beraten über mögliche größere Angriffe auf den Iran.",
-    "Asien": "Taiwan blickt besorgt auf Aussagen von Präsident Trump, die dem chinesischen Standpunkt nahekommen. In Nordindien fordern Schneestürme mindestens 28 Todesopfer.",
-    "Amerika": "Nach dem US-Militärschlag gegen Kuba verlangen Kritiker im UN-Sicherheitsrat Aufklärung, Havanna bestreitet einen formellen Dialog mit Washington. In Kalifornien zwingt ein Wintersturm zur ersten Absage der Rose Parade.",
-    "Afrika": "Im Sudan wird ein Al-Jazeera-Kameramann bei einem Drohnenangriff auf ein Hotel getötet. In Mosambik sollen laut einem Bischof mehr als 30 Christen enthauptet worden sein."
+    "Europa": "In der Ukraine wurde zum Jahreswechsel der Luftkrieg kurz ausgesetzt, ein Frieden rückt damit aber nicht näher; in den Niederlanden wurde trotz Böllerverbot geknallt.",
+    "Nahost": "Die Sorge vor neuen US-Angriffen auf Iran treibt den Ölpreis, Trump sagt zugleich, es sei nichts unmittelbar geplant. Israel setzt dem Friedensrat eine Frist zur Entwaffnung der Hamas.",
+    "Asien": "In Pakistans Grenzprovinz Baluchistan nimmt die Gewalt zu, in Kaschmir sind bei einem Lawinenunglück mindestens 60 Menschen gestorben.",
+    "Amerika": "Nach dem US-Militärschlag gegen Kuba gibt es Streit über die Begründung, und die USA erhöhen im Handelsstreit die Zölle auf kanadische Autos.",
+    "Afrika": "In der Westsahara hat die UN-Mission Minurso nach 30 Jahren ohne Lösung ihre letzten Soldaten abgezogen; die USA stoppen Geldüberweisungen nach Somalia."
   },
   "top": [
     {
-      "title": "Kuba bestreitet Dialog mit Washington – UN-Rat streitet über US-Angriff",
-      "text": "Nach dem US-Militärschlag gegen Kuba spricht Präsident Trump von täglichen Kontakten mit Havanna. Kubas Regierung bestreitet formelle Verhandlungen. Im UN-Sicherheitsrat blieben die USA bei ihrer Darstellung, Kuba habe ein gefährliches Arsenal aufgebaut. China und Russland kritisierten das scharf. Menschenrechtler berichten von härterem Vorgehen gegen Dissidenten, einer von ihnen ist verschwunden.",
-      "url": "https://www.welt.de/politik/ausland/article6b35a06ea11b8fcd3184fc2e/nach-us-militaerschlag-kuba-bestreitet-formellen-dialog-mit-washington-schicksal-von-regierungskritiker-unklar.html",
-      "source": "WELT",
+      "title": "Kuba-Angriff: CIA-Bericht widerspricht Trumps Begründung",
+      "text": "Nach dem US-Militärschlag gegen Kuba gerät US-Präsident Trump unter Druck. Ein Bericht der CIA widerlegt laut tagesschau offenbar seine Argumente für den Angriff. Die Bundesregierung hat sich inzwischen deutlich von dem Angriff distanziert. In Kuba bleibt die Lage angespannt.",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
+      "source": "tagesschau",
       "category": "Weltpolitik",
-      "art": "politik",
+      "art": "konflikt",
       "ort": {
         "name": "Kuba",
-        "lat": 23.13,
-        "lon": -82.38
+        "lat": 23.11,
+        "lon": -82.37
       },
-      "hamburg": "Das Wirtschaftsministerium sieht laut Handelsblatt bisher keine Folgen der Kuba-Krise für die deutsche Gasversorgung.",
+      "hamburg": "Laut NIUS flossen aus EU-Mitteln rechnerisch 45 Millionen Euro deutsches Steuergeld nach Kuba, das Thema berührt also auch die deutsche Politik.",
       "stimmen": [
         {
           "source": "taz",
           "richtung": "links",
-          "url": "https://taz.de/Nach-dem-US-Militaerschlag-gegen-Kuba/!6241946/"
+          "url": "https://taz.de/US-Angriff-auf-Kuba/!6235951/"
         },
         {
-          "source": "tagesschau",
-          "richtung": "mitte",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
-        },
-        {
-          "source": "NZZ",
+          "source": "BILD",
           "richtung": "rechts",
-          "url": "https://www.nzz.ch/international/die-usa-stehen-weitgehend-allein-da-ld.10103618"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: zweite Waffenruhe beginnt nach schweren Angriffen",
-      "text": "Zum Jahreswechsel schweigen die Waffen für 48 Stunden. Kurz davor griff Russland die Ukraine massiv an, große Teile von Kyjiw saßen im Dunkeln. Gleichzeitig tauschen beide Seiten 1.400 Kriegsgefangene aus. Es ist die zweite von drei vereinbarten kurzen Feuerpausen.",
-      "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Ukraine",
-        "lat": 50.45,
-        "lon": 30.52
-      },
-      "stimmen": [
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN0daSFlwTk1PUTBQOVBKMHBCcTItU3RhT1dTR0x1TXJZSER3d1FLbU51ek1zaGQ1UkdXUjhXV0tkcGVaenVHV2xNbjhGYjJkaFRBazBIRVZXSUhTNEoxM3djbnRFRUh3S2VrbGlUU3dsYjU3S1hDOFJJVEVlQXI1TUhubUJnbVhsRm8zMTE2c3J5N2U4RnRjTWFyZU9ua25HTGVfb2ZhX3hReWVsSkloem9wRFM1WW16TVY0Wmc1bnQ4UVlyRTJicHlELWtreHJXcV9zR1lKVGU3Yk9ILU1YYWhfaw?oc=5"
+        },
         {
           "source": "BBC",
           "richtung": "mitte",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "WELT",
-          "richtung": "rechts",
-          "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html"
-        },
-        {
-          "source": "taz",
-          "richtung": "links",
-          "url": "https://taz.de/Russische-Luftangriffe-auf-die-Ukraine/!6241944/"
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "USA erwägen offenbar neue Angriffe gegen den Iran",
-      "text": "Laut Medienberichten berät die US-Regierung über das weitere Vorgehen gegenüber dem Iran, auch größere Angriffe stehen zur Debatte. Bisher beschränkte sich das US-Militär auf einzelne Schläge. Eine Entscheidung steht noch aus. Hintergrund sind laut Spiegel wiederholte Angriffe auf Schiffe in der Straße von Hormus.",
-      "url": "https://www.welt.de/politik/ausland/article6b35af06a11b8fcd3184fc47/medienberichte-trump-regierung-erwaegt-offenbar-neue-angriffe-gegen-den-iran.html",
-      "source": "WELT",
+      "title": "Iran: Trump sagt, nichts sei unmittelbar geplant",
+      "text": "Berichte über mögliche neue US-Angriffe auf Iran ließen den Ölpreis zuletzt um mehr als fünf Prozent steigen. Trump sagte nun, es sei nichts unmittelbar geplant, während Teheran regionale Gespräche sucht. Iranische Militärs sprechen dagegen von sicherer Rache für die Tötung des früheren Obersten Führers Khamenei.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "source": "Reuters",
       "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
@@ -82,207 +52,236 @@
         "lat": 35.69,
         "lon": 51.39
       },
-      "hamburg": "Angriffe auf Handelsschiffe in der Straße von Hormus können Energiepreise und Seewege betreffen, auf die Deutschland als Exportland angewiesen ist.",
+      "hamburg": "Ein steigender Ölpreis wirkt sich in der Regel auch auf die Spritpreise in Deutschland aus.",
       "stimmen": [
         {
           "source": "Spiegel",
           "richtung": "links",
-          "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss"
+          "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss"
         },
         {
-          "source": "Focus",
-          "richtung": "mitte",
-          "url": "https://www.focus.de/politik/ausland/berichte-trump-regierung-beraet-ueber-vorgehen-im-iran_f17e7796-8a4e-49fb-8d6e-f1c25b9de4c8.html"
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html"
         },
         {
           "source": "Fox News",
           "richtung": "rechts",
-          "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+          "url": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine: Neujahrs-Waffenruhe hält weitgehend, aber nicht ganz",
+      "text": "Zum Jahreswechsel haben Russland und die Ukraine den Luftkrieg kurz ausgesetzt, die Feuerpause hielt weitgehend. Ein Frieden rückt laut NZZ damit aber nicht näher. Bei einem mutmaßlichen Verstoß starb in Charkiw ein Kind. Putin und Selenskyj riefen in ihren Neujahrsansprachen beide zum Durchhalten auf.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+      "source": "tagesschau",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Ukraine",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      "hamburg": "Viele Menschen aus der Ukraine leben als Geflüchtete in Deutschland, für sie ist jede Nachricht zur Lage zu Hause wichtig.",
+      "stimmen": [
+        {
+          "source": "NZZ",
+          "richtung": "rechts",
+          "url": "https://www.nzz.ch/international/russland-und-die-ukraine-feuerpause-aber-keine-friedensaussicht-ld.10105264"
+        },
+        {
+          "source": "Fox News",
+          "richtung": "rechts",
+          "url": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"
+        },
+        {
+          "source": "WELT",
+          "richtung": "rechts",
+          "url": "https://www.welt.de/politik/ausland/article6b3731295a25007e0a373517/ukraine-krieg-die-loewin-ist-verwundet-aber-sie-beisst-zurueck-selenskyj-ruft-zu-widerstand-gegen-russland-auf.html"
         }
       ]
     }
   ],
   "entries": [
     {
-      "title": "Trump zu Taiwan: Kurswechsel der USA?",
-      "summary": "Trump sagte mehrfach, Taiwan gehöre zu China. Die NZZ fragt, ob die USA ihre jahrzehntelang offene Haltung aufgeben. Taiwan ist besorgt.",
-      "url": "https://www.nzz.ch/international/vollzieht-trump-in-der-taiwan-politik-einen-kurswechsel-ld.10102649",
-      "source": "NZZ",
-      "category": "Weltpolitik",
-      "art": "politik",
-      "ort": {
-        "name": "Taiwan",
-        "lat": 25.03,
-        "lon": 121.57
-      },
-      "hamburg": "Eine Blockade Taiwans würde laut Militärexperte Carlo Masala die Weltwirtschaft schwer erschüttern, was auch das Exportland Deutschland treffen würde."
-    },
-    {
-      "title": "Libanon: Israel greift Bus an, Unifil-Mission endet",
-      "summary": "Eine israelische Drohne beschoss nahe Tripoli einen Bus mit mutmaßlichen Waffen für die Hisbollah. An Silvester endet nach fast 50 Jahren der Einsatz der UN-Friedenstruppe Unifil.",
-      "url": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070#ref=rss",
-      "source": "Spiegel",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Libanon",
-        "lat": 33.89,
-        "lon": 35.5
-      }
-    },
-    {
-      "title": "Serbien: 21 Tote nach Explosionen in Sprengstoffwerk",
-      "summary": "Fast 200 Häuser wurden vollständig zerstört. Die Zahl der Toten ist auf 21 gestiegen.",
-      "url": "https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18#ref=rss",
-      "source": "Spiegel",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Serbien",
-        "lat": 44.79,
-        "lon": 20.45
-      }
-    },
-    {
-      "title": "Nordindien: Schneestürme fordern 28 Tote",
-      "summary": "Lawinen und Erdrutsche nach tagelangem Schneefall. Mehr als 1.000 Urlauber mussten in Sicherheit gebracht werden.",
-      "url": "https://www.spiegel.de/ausland/indien-schneestuerme-im-norden-fordern-28-tote-urlauber-evakuiert-a-aa556105-aff2-49da-b6b7-8761b856fef2#ref=rss",
-      "source": "Spiegel",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Indien",
-        "lat": 28.61,
-        "lon": 77.21
-      }
-    },
-    {
-      "title": "Kalifornien: Sturm zwingt zur ersten Absage der Rose Parade",
-      "summary": "Die traditionsreiche Neujahrsparade in Pasadena wird wegen anhaltender Unwetter erstmals verschoben.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Katastrophen & Klima",
-      "art": "katastrophe",
-      "ort": {
-        "name": "Pasadena",
-        "lat": 34.15,
-        "lon": -118.14
-      }
-    },
-    {
-      "title": "Sudan: Al-Jazeera-Kameramann bei Drohnenangriff getötet",
-      "summary": "Der Journalist starb laut Al Jazeera bei einem Angriff auf ein Hotel in Gedaref, aus der Stadt wurden mehrere Explosionen gemeldet.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Gedaref",
-        "lat": 14.03,
-        "lon": 35.38
-      }
-    },
-    {
-      "title": "Mosambik: Bischof meldet mehr als 30 enthauptete Christen",
-      "summary": "Die Angriffe lösten Verurteilung aus vielen Ländern aus. Die Zahl stammt von einem Bischof.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
-      "ort": {
-        "name": "Mosambik",
-        "lat": -25.97,
-        "lon": 32.57
-      }
-    },
-    {
-      "title": "Trump verbietet chinesische Autos auf dem US-Markt",
-      "summary": "Trump unterzeichnete ein Gesetz, das chinesische Autos vom US-Markt ausschließt. Es ist laut BBC eine der größten Maßnahmen gegen die Autobranche seit Jahrzehnten, begründet mit Sicherheit und Jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "title": "USA erhöhen Zölle auf kanadische Autos auf 35 Prozent",
+      "summary": "Im Handelsstreit mit Kanada hebt Trump die Zölle von 25 auf 35 Prozent an. Experten warnen vor Störungen im nordamerikanischen Autosektor.",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-cia-angriff-kanada-li.3603183",
+      "source": "Süddeutsche Zeitung",
       "category": "Wirtschaft & Handel",
       "art": "wirtschaft",
       "ort": {
-        "name": "Washington",
-        "lat": 38.9,
+        "name": "Kanada",
+        "lat": 45.42,
+        "lon": -75.7
+      }
+    },
+    {
+      "title": "Trump sperrt chinesische Autos bis 2042 aus",
+      "summary": "Ein Importverbot für Autos aus China ist in Kraft. Es gilt bis mindestens 2042. Peking reagiert verärgert.",
+      "url": "https://www.focus.de/politik/ausland/trump-verbietet-import-von-china-autos-in-usa-bis-2042_8b163846-f58d-4593-83d6-59ac02102910.html",
+      "source": "Focus",
+      "category": "Wirtschaft & Handel",
+      "art": "wirtschaft",
+      "ort": {
+        "name": "USA",
+        "lat": 38.91,
         "lon": -77.04
       }
     },
     {
-      "title": "EU verbannt russisches Flüssiggas zum 1. Januar",
-      "summary": "Umweltschützer warnen, dass ein Gasmangel in Europa Ausnahmen begünstigen könnte.",
-      "url": "https://taz.de/Sanktionen-gegen-Russland/!6241740/",
-      "source": "taz",
-      "category": "Europa",
-      "art": "wirtschaft",
+      "title": "Lawine verschüttet Dorf in Kaschmir – mindestens 60 Tote",
+      "summary": "Die Bergung der Opfer ist laut einem Minister wegen des extremen Wetters schwierig.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe",
       "ort": {
-        "name": "Brüssel",
-        "lat": 50.85,
-        "lon": 4.35
-      },
-      "hamburg": "Deutschlands Gasspeicher sind laut Handelsblatt ungewöhnlich leer, das Ministerium beobachtet die Lieferwege genau."
+        "name": "Kaschmir",
+        "lat": 34.08,
+        "lon": 74.8
+      }
     },
     {
-      "title": "Bundesanwaltschaft ermittelt zu Anschlagsplan in Südbaden",
-      "summary": "Zwei Männer sollen einen Brandanschlag auf ein Rüstungsunternehmen vorbereitet haben. Der Verdacht richtet sich laut Berichten gegen Russland als Auftraggeber.",
-      "url": "https://taz.de/Deutsche-Ruestungsfirma-im-Visier/!6242255/",
-      "source": "taz",
-      "category": "Europa",
+      "title": "Israel setzt Trumps Friedensrat eine Frist",
+      "summary": "Verteidigungsminister Avigdor Liberman fordert, dass das Gremium die Hamas entwaffnet. Danach beansprucht Israel „freie Hand“.",
+      "url": "https://www.welt.de/politik/ausland/article6b36c5cf5a25007e0a373114/gaza-streifen-israel-setzt-trumps-friedensrat-frist-um-hamas-zu-entwaffnen-und-beansprucht-danach-freie-hand.html",
+      "source": "WELT",
+      "category": "Krieg & Konflikte",
       "art": "konflikt",
       "ort": {
-        "name": "Freiburg",
-        "lat": 47.99,
-        "lon": 7.85
-      },
-      "hamburg": "Der mutmaßliche Sabotageplan zeigt, dass Rüstungsfirmen in Deutschland im Fokus stehen."
+        "name": "Israel",
+        "lat": 31.77,
+        "lon": 35.22
+      }
     },
     {
-      "title": "Türkei bringt russisches S-400-System außer Landes",
-      "summary": "Die Türkei will seit Jahren F-35-Kampfjets aus den USA kaufen, was Washington bisher ablehnte. Nun ist laut FAZ der Weg frei.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html",
+      "title": "Eisenkot löst Netanjahu als Regierungschef ab",
+      "summary": "Gadi Eisenkot hat den Likud-Politiker als israelischen Ministerpräsidenten abgelöst, schreibt die NZZ. Netanjahu räumt den Posten, aber noch nicht die Dienstwohnung.",
+      "url": "https://www.nzz.ch/international/benjamin-netanyahu-raeumt-seinen-posten-aber-nicht-seine-wohnung-ld.10105163",
+      "source": "NZZ",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "Israel",
+        "lat": 31.77,
+        "lon": 35.22
+      }
+    },
+    {
+      "title": "Straßburger Münster nach Ruf evakuiert",
+      "summary": "Am Silvesternachmittag verließen viele Menschen hastig das Münster, nachdem ein Mann „Allahu Akbar“ gerufen hatte. Die Polizei rückte mit einem Großeinsatz an.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/allahu-akbar-rufe-in-strassburger-muenster-sorgen-kurzzeitig-fuer-aufruhr-201818135.html",
+      "source": "FAZ",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Straßburg",
+        "lat": 48.58,
+        "lon": 7.75
+      }
+    },
+    {
+      "title": "Pakistan: Gewalt in Baluchistan nimmt zu",
+      "summary": "Bei Angriffen wurden mehrere Soldaten und aufständische Kämpfer getötet. Besonders die Grenzprovinzen zu Afghanistan sind betroffen.",
+      "url": "https://www.sueddeutsche.de/politik/pakistan-baluchistan-angriffe-sicherheitskraefte-afghanistan-li.3603429",
+      "source": "Süddeutsche Zeitung",
+      "category": "Krieg & Konflikte",
+      "art": "konflikt",
+      "ort": {
+        "name": "Quetta",
+        "lat": 30.18,
+        "lon": 67
+      }
+    },
+    {
+      "title": "Guterres nimmt nach zehn Jahren Abschied von der UN-Spitze",
+      "summary": "Sein Amt als UN-Generalsekretär endet in einer Zeit von Kriegen, Spannungen und einer massiven Finanzkrise der Vereinten Nationen.",
+      "url": "https://www.sueddeutsche.de/politik/un-generalsekretaer-antonio-guterres-vereinte-nationen-catherine-pollard-nachfolge-li.3603428",
+      "source": "Süddeutsche Zeitung",
+      "category": "Weltpolitik",
+      "art": "politik",
+      "ort": {
+        "name": "New York",
+        "lat": 40.71,
+        "lon": -74.01
+      }
+    },
+    {
+      "title": "Crans-Montana gedenkt der Brandopfer",
+      "summary": "Ein Jahr nach der Brandkatastrophe in einer Bar standen Angehörige im Schnee vor dem Ort, wo ihre Kinder starben.",
+      "url": "https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss",
+      "source": "Spiegel",
+      "category": "Europa",
+      "art": "katastrophe",
+      "ort": {
+        "name": "Crans-Montana",
+        "lat": 46.31,
+        "lon": 7.48
+      }
+    },
+    {
+      "title": "Niederlande: Trotz Böllerverbot knallt es an Silvester",
+      "summary": "Erstmals sollte ohne Feuerwerk gefeiert werden. Viele hielten sich nicht daran, ein Mensch starb.",
+      "url": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss",
+      "source": "Spiegel",
+      "category": "Europa",
+      "art": "politik",
+      "ort": {
+        "name": "Niederlande",
+        "lat": 52.37,
+        "lon": 4.9
+      },
+      "hamburg": "Auch Hamburg hatte zu Silvester mehrere Böllerverbotszonen."
+    },
+    {
+      "title": "Westsahara: UN-Mission zieht nach 30 Jahren ab",
+      "summary": "Die letzten Soldaten der Mission Minurso haben die Westsahara verlassen. Eine Lösung des Konflikts gibt es nicht.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/westsahara-neue-kriegsgefahr-nach-ende-der-un-mission-201784246.html",
       "source": "FAZ",
       "category": "Weltpolitik",
       "art": "politik",
       "ort": {
-        "name": "Ankara",
-        "lat": 39.93,
-        "lon": 32.86
+        "name": "Westsahara",
+        "lat": 27.15,
+        "lon": -13.2
       }
     },
     {
-      "title": "Frankreich: Cyberangriffe von „beispielloser Intensität“",
-      "summary": "Premier Lecornu warnt, nachdem ein Hackerangriff staatliche Dienste getroffen hat, darunter die Website der Nationalversammlung.",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
-      "source": "tagesschau",
-      "category": "Europa",
-      "art": "politik",
-      "ort": {
-        "name": "Paris",
-        "lat": 48.86,
-        "lon": 2.35
-      }
-    },
-    {
-      "title": "UN: Mindestens 4.400 Tote und Vermisste auf Fluchtrouten über das Meer",
-      "summary": "Die Zahl gilt für 2026 auf den sechs größten Meeresrouten, besonders gefährlich bleibt das Mittelmeer.",
-      "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
-      "source": "tagesschau",
+      "title": "Trump verbietet Geldüberweisungen nach Somalia",
+      "summary": "Laut Reuters bedroht das Verbot eine wichtige Einnahmequelle vieler Familien in Somalia.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "source": "Reuters",
       "category": "Weltpolitik",
       "art": "politik",
-      "hamburg": "Das Mittelmeer ist eine der Hauptrouten nach Europa, Deutschland ist ein Zielland."
+      "ort": {
+        "name": "Somalia",
+        "lat": 2.05,
+        "lon": 45.32
+      }
     },
     {
-      "title": "Nordkoreas Kim sichert Putin weitere Unterstützung zu",
-      "summary": "Nordkorea hat Russland im Krieg gegen die Ukraine bereits mit Soldaten unterstützt.",
-      "url": "https://www.focus.de/politik/ausland/nordkoreas-kim-sichert-putin-weitere-unterstuetzung-zu_c83dec57-a4a1-45df-9042-b803ded78e88.html",
-      "source": "Focus",
-      "category": "Krieg & Konflikte",
-      "art": "konflikt",
+      "title": "MERS-Virus in China: ein Todesfall",
+      "summary": "China hat der WHO drei Fälle der Atemwegserkrankung MERS-CoV gemeldet. Es gibt einen Todesfall und 367 Kontaktpersonen.",
+      "url": "https://www.epochtimes.de/politik/ausland/mers-virus-in-china-ein-todesfall-367-kontaktpersonen-wie-gross-ist-die-gefahr-a5700609.html",
+      "source": "Epoch Times",
+      "category": "Katastrophen & Klima",
+      "art": "katastrophe"
+    },
+    {
+      "title": "Fördergeld für den Hafen: Diese Stadtteile stehen im Fokus",
+      "summary": "Die MOPO berichtet über Fördergeld für den Hamburger Hafen und nennt Stadtteile, die davon im Fokus stehen.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjM0NWdFeWMxa2ExblgwejhrZGxBYjJjMlVOd3ptZU1EUTZ2QlBpT3FEVl9RNElmZVdlcGhwX0plMUFUd3BwbFN0dm9KTmpLMHVvNm1abDFqWEJlTGwzUF93OG11VzlXVWV1YTJSRGkwT01iaExCWk40LTF4aE1KUVpIRlVmbEowYnJFMmhEeGJnaGxXZU1aZzhfUFY0SnQwNWxnOVlYNjNSWFpYUGdTd2RpVVdudw?oc=5",
+      "source": "MOPO",
+      "category": "Hafen & Schifffahrt",
+      "art": "wirtschaft",
       "ort": {
-        "name": "Pjöngjang",
-        "lat": 39.04,
-        "lon": 125.76
-      }
+        "name": "Hamburg",
+        "lat": 53.55,
+        "lon": 9.99
+      },
+      "hamburg": "Es geht um den Hamburger Hafen und damit direkt um die Stadt."
     }
   ]
 }
