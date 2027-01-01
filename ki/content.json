@@ -1,128 +1,42 @@
 {
-  "date": "2026-12-31",
-  "intro": "Zum Jahresende dominieren Sicherheitsthemen: Bei Google wurde Code neuer Gemini-Modelle gestohlen, und rund um Anthropic gibt es neue Vorwürfe und Einschränkungen für Firmenkunden.",
+  "date": "2027-01-01",
+  "intro": "Zum Jahreswechsel dreht sich vieles um Sicherheit: Bei Google wurde Code von KI-Modellen gestohlen, US-Behörden drängen auf neue Verschlüsselung, und Tech-Manager warnen vor Kontrollverlust.",
   "top": [
     {
-      "title": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, FBI ermittelt",
-      "text": "Ein Angreifer hat aus einer Google-Testumgebung Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon erbeutet. Laut Google nutzte er am 24. und 25. Dezember eine Schwachstelle bei Mitarbeiter-Zugängen. Ob auch die Modellgewichte (die eigentlichen „Gehirne“ der KI) gestohlen wurden, lässt Google offen. Das FBI ermittelt.",
-      "url": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/",
-      "source": "The Decoder",
+      "title": "Hacker erbeuten Code von zwei Gemini-Modellen",
+      "text": "Kriminelle haben bei Google den Software-Code von zwei neu veröffentlichten KI-Modellen gestohlen. Laut Medienberichten ermittelt inzwischen das FBI. Experten sind beunruhigt, weil unklar ist, wie gefährlich der Diebstahl werden kann. Für Nutzer heißt das: Sicherheit von KI-Anbietern wird zum Thema, nicht nur ihre Leistung.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
       "category": "Regulierung & Politik"
     },
     {
-      "title": "SpaceX und Tesla verlieren Zugang zu Anthropics KI-Modellen",
-      "text": "Laut einem Bericht der New York Times soll SpaceX heimlich Anthropics KI genutzt haben, um das eigene Modell Grok zu trainieren. Das verstößt gegen die Nutzungsregeln. Anthropic hat deshalb SpaceX und Tesla den Zugang gesperrt. Die Meldung stützt sich auf Medienberichte, eine Bestätigung der Firmen liegt in den Quellen nicht vor.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-      "source": "Bloomberg",
+      "title": "Anthropic wehrt KI-Hackerangriff ab",
+      "text": "Anders als Google hat Anthropic einen Angriff mit KI-Hilfe abgewehrt. Firmenchef Dario Amodei sagt, dabei sei auch viel Glück im Spiel gewesen, und will Sicherheit nun zur obersten Priorität machen. Das zeigt: Auch Angreifer nutzen KI, und selbst große Anbieter sind nicht sicher.",
+      "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/",
+      "source": "The Decoder",
       "category": "Claude & Anthropic"
     },
     {
-      "title": "Claude Opus 5.6: Anthropic schränkt Datenschutz-Option für Firmen ein",
-      "text": "Für Claude Opus 5.6 speichert Anthropic Nutzungsdaten standardmäßig 30 Tage, auch bei Firmenkunden mit „Zero Data Retention“ (Verträge ohne jede Datenspeicherung). Als Grund nennt das Unternehmen den Schutz vor gezielten Jailbreaks, also Tricks, mit denen Nutzer Schutzregeln der KI umgehen. Firmen sollten prüfen, ob das zu ihren Datenschutzvorgaben passt.",
-      "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/",
-      "source": "The Decoder",
-      "category": "Claude & Anthropic",
-      "tipp": "Wer Claude Desktop nutzt, sollte die App auf die neueste Version aktualisieren: Anthropic hat das umstrittene Prüfmodul per Update entfernt."
+      "title": "US-Behörden legen Fristen für neue Verschlüsselung fest",
+      "text": "Fünf US-Behörden, darunter NSA, CISA und NIST, nennen konkrete Verfahren, die zuerst ersetzt werden sollen. Hintergrund ist die Post-Quanten-Verschlüsselung: Sie soll auch gegen künftige, sehr leistungsfähige Rechner schützen. Das Aus für die gängigen Verfahren P-256 und Ed25519 soll laut heise schon Ende 2027 kommen. Unternehmen sollten jetzt klären, wo sie diese nutzen.",
+      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+      "source": "heise online",
+      "category": "Regulierung & Politik",
+      "tipp": "IT-Verantwortliche sollten jetzt prüfen, wo im Unternehmen P-256 oder Ed25519 im Einsatz sind."
     }
   ],
   "entries": [
-    {
-      "title": "Weitere Spähprogramme in Claude Desktop entdeckt",
-      "summary": "Nach dem Rückzug des ersten Prüfmoduls hat die Claude-Community laut Golem zwei weitere Tools namens Sift und Glistening Summit gefunden, die Daten von Desktop-Nutzern sammeln.",
-      "url": "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html",
-      "source": "Golem",
-      "category": "Claude & Anthropic"
-    },
-    {
-      "title": "US-Kongress: Anhörung mit fünf KI-Chefs im Februar",
-      "summary": "Im Februar sollen fünf Chefs großer KI-Firmen im US-Kongress aussagen. Die Demokraten wollen dabei über Regeln für KI sprechen.",
-      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html",
-      "source": "heise online",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Metas KI-Chef nennt Menschen hinter verschlossenen Türen „Vollidioten“",
-      "summary": "Alexandr Wang soll bei einem privaten Treffen gesagt haben, KI werde Menschen bei der Arbeit überholen. Das passt nicht zu Metas öffentlicher Botschaft, KI solle Menschen stärken.",
-      "url": "https://the-decoder.de/angebliches-gedankenspiel-metas-ki-chef-nennt-menschen-zurueckgebliebene-die-von-ki-ersetzt-werden/",
-      "source": "The Decoder",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Google zieht weiteres Pixel-KI-Feature zurück",
-      "summary": "Die Kamera-Hilfe „Camera Coach“, die beim Pixel 10 groß beworben wurde, stellt Google ein. Nutzer wurden per Mail informiert.",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge AI",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Was Claudes neue Office-Funktionen können",
-      "summary": "Claude übernimmt zunehmend klassische Büroaufgaben. t3n ordnet ein, wie sich Anthropics Ansatz von Microsofts Copilot unterscheidet.",
-      "url": "https://t3n.de/news/claude-office-1773849",
-      "source": "t3n",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Südkorea: Notfall-Leitlinien gegen anrufende KI-Agenten",
-      "summary": "Die Zahl der wöchentlichen Nutzer solcher Anruf-Agenten stieg binnen zwei Monaten auf rund 1,17 Millionen. Die Regierung reagiert bei Behörden mit Notfall-Leitlinien.",
-      "url": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/",
-      "source": "The Decoder",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Bytedance startet Weltmodell SeedWorld",
-      "summary": "Das Modell erzeugt aus flachen Bildern begehbare 4D-Welten mit Physik und Ton. Kameras und Objekte lassen sich per Maus, Tastatur oder Sprache steuern.",
-      "url": "https://the-decoder.de/seedworld-neues-ki-modell-von-bytedance-verwandelt-flache-bilder-in-begehbare-raeume/",
-      "source": "The Decoder",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Alibaba veröffentlicht Qwen-Image-3.5",
-      "summary": "Das neue Bildmodell soll Details auch nach hunderten Bearbeitungsschritten erhalten und mehrere Referenzbilder kombinieren können.",
-      "url": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/",
-      "source": "The Decoder",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Wired: KI-Agenten gefährden die Privatsphäre auf neue Weise",
-      "summary": "Wer KI-Agenten sein Leben organisieren lässt, gibt ihnen viele persönliche Daten. Wired beschreibt, warum das mehr Risiken birgt als gezielte Werbung.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "source": "Wired AI",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Betriebsräte: So lassen sich fragwürdige KI-Tools am Arbeitsplatz bremsen",
-      "summary": "Auf dem Chaos Communication Congress zeigte eine Betriebsrätin, wie Beschäftigte mitreden können, wenn KI-Tools überwachen oder Stellen ersetzen sollen.",
-      "url": "https://netzpolitik.org/2026/betriebsraete-wie-angestellte-ki-bullshit-am-arbeitsplatz-stoppen-koennen/",
-      "source": "netzpolitik.org",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "KI-Jahresrückblick: düstere Prognosen und reale Pannen",
-      "summary": "Spiegel fasst das KI-Jahr zusammen: Der Gemini-Diebstahl, die Aussagen von Metas KI-Chef und Anthropics Schnüffel-Modul prägen das Ende von 2026.",
-      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss",
-      "source": "Spiegel Netzwelt",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Anonymer KI-Beweis zum Langlands-Programm sorgt für Skepsis",
-      "summary": "Ein anonymer Nutzer hat auf GitHub einen möglichen Teilbeweis zu einer großen mathematischen Theorie veröffentlicht, erzeugt mit KI. Mathematiker prüfen den Umfang von 18 Millionen Zeilen Code.",
-      "url": "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/",
-      "source": "The Decoder",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "Amazons Gesundheits-KI lässt sich leicht manipulieren",
-      "summary": "Das Sicherheits-Start-up Rein Security brachte „Health AI“ mit einfachen Texteingaben dazu, Teile ihres eigenen Codes zu beschreiben.",
-      "url": "https://the-decoder.de/amazons-gesundheits-ki-health-ai-verraet-im-test-potenzielle-luecken-im-eigenen-code/",
-      "source": "The Decoder",
-      "category": "Forschung & Deep Tech"
-    },
-    {
-      "title": "TechCrunch: KI wird 2027 billiger im Gebrauch, aber teurer im Bau",
-      "summary": "Investoren erwarten sinkende Preise für KI-Nutzung, aber hohe Kosten für Rechenzentren und mehr Druck auf die großen KI-Labore.",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch AI",
-      "category": "Business & Funding"
-    }
+    { "title": "Tech-Manager heizen Debatte über KI-Regulierung an", "summary": "Aussagen von Führungskräften bei Meta und Anthropic über eine mögliche KI-Kontrolle sorgen für Streit. Bald könnte sich die Politik damit befassen.", "url": "https://www.handelsblatt.com/technik/ki/ki-regulierung-menschen-sind-zurueckgeblieben-aussagen-von-ki-mitarbeitern-befeuern-debatte-um-regulierung/100281080.html", "source": "Handelsblatt Tech", "category": "Regulierung & Politik" },
+    { "title": "Microsofts KI-Chef warnt vor „KI-Kontrollverlust“", "summary": "Mustafa Suleyman sieht für 2027 die Gefahr, dass sich KI-Systeme zu schnell entwickeln. Er steht damit nicht allein: Immer mehr Tech-Chefs äußern ähnliche Sorgen.", "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276", "source": "t3n", "category": "Regulierung & Politik" },
+    { "title": "KI-Agenten verhandeln Autopreise – Händler rüsten auf", "summary": "Ein Agent (ein KI-Assistent, der Aufgaben selbstständig erledigt) fragt bei mehreren Autohäusern nach dem besten Preis. Die Händler setzen nun eigene KI dagegen.", "url": "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287", "source": "t3n", "category": "KI im Alltag & Beruf" },
+    { "title": "Google Docs: KI-Pop-ups abschalten", "summary": "Wer die „Mit Gemini schreiben“-Einblendungen in Google Docs stört, kann sie in den Einstellungen ausschalten. TechCrunch erklärt die Schritte.", "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/", "source": "TechCrunch AI", "category": "KI im Alltag & Beruf" },
+    { "title": "KI-Mitschreiber beim Arzt: Was Patienten wissen sollten", "summary": "Eine Krankenpflegerin erklärt, welche Vorteile und Risiken es hat, wenn KI das Arztgespräch aufzeichnet und mitschreibt.", "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/", "source": "Wired AI", "category": "KI im Alltag & Beruf" },
+    { "title": "SK Hynix bestellt Chipanlagen für 6,5 Milliarden Euro", "summary": "Der Chiphersteller kauft bei ASML ein, um die hohe KI-Nachfrage zu bedienen. Es ist der bisher größte bekannte Einzelkauf eines Kunden bei ASML.", "url": "https://www.handelsblatt.com/technik/ki/halbleiter-sk-hynix-bestellt-fuer-65-milliarden-euro-chipanlagen-bei-asml/100281110.html", "source": "Handelsblatt Tech", "category": "Business & Funding" },
+    { "title": "Nvidia könnte KI-Mietfirmen im Stich lassen", "summary": "Neoclouds sind Firmen, die Nvidia-Chips kaufen und Rechenleistung vermieten. Sie hingen stark an Nvidias Finanzierung, die nun unsicher wird.", "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing", "source": "The Verge AI", "category": "Business & Funding" },
+    { "title": "XPeng: Humanoide Roboter könnten mehr Gewinn bringen als Autos", "summary": "Firmenchef He Xiaopeng erwartet, dass das Robotergeschäft langfristig profitabler wird als der Autoverkauf.", "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/", "source": "TechCrunch AI", "category": "Business & Funding" },
+    { "title": "Alibaba bringt Qwen Image 3.5 und Qwen Audio 4", "summary": "Das Bildmodell liegt laut dem Newsletter auf Platz 3, das Sprachmodell auf Platz 1 seiner Ranglisten. Beide sind nicht mehr frei zugänglich (Open Source).", "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/", "source": "AINews (Latent Space)", "category": "Modelle & Releases" },
+    { "title": "Kritik an KI-Hypothese aus Anthropic-Umfeld", "summary": "Fachleute zweifeln eine weitere „Claude Conjecture“ an, eine von Claude erzeugte Biologie-Hypothese. Die KI liefere unpassende Vergleiche statt einfacher Erklärungen.", "url": "https://the-decoder.de/kritik-an-claude-forschungsthesen-ki-liefert-unpassende-vergleiche-statt-einfacher-erklaerungen/", "source": "The Decoder", "category": "Claude & Anthropic" },
+    { "title": "KI-Textdetektor lässt sich mit einem Wort austricksen", "summary": "Das Werkzeug Pangram stuft einen Text um, wenn man nur „Claude“ durch „Chrome“ ersetzt: von 100 % KI auf 100 % Mensch. Solche Detektoren sind also unzuverlässig.", "url": "https://the-decoder.de/ki-text-detektor-pangram-wechselt-mit-nur-einer-wortaenderung-von-100-prozent-ki-auf-100-prozent-mensch/", "source": "The Decoder", "category": "Forschung & Deep Tech" },
+    { "title": "KI knackt Super-Mario-Weltrekord", "summary": "Ein Speedrun in Super Mario Bros. fiel von knapp 5 Minuten auf 57 Sekunden. Der 15 Jahre alte Rekord eines Tool-unterstützten Laufs wurde damit unterboten.", "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html", "source": "Golem", "category": "Forschung & Deep Tech" }
   ]
 }
