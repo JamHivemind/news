@@ -194,6 +194,11 @@
    "cs.AI": 85,
    "cs.LG": 121,
    "cs.CL": 81
+  },
+  "2027-01-01": {
+   "cs.AI": 65,
+   "cs.LG": 150,
+   "cs.CL": 74
   }
  },
  "stocks": {
@@ -1239,41 +1244,41 @@
  "hf": [
   {
    "id": "TelegramMessenger/TinyASR",
-   "likes": 3789,
+   "likes": 3848,
    "downloads": 0,
    "task": "automatic-speech-recognition"
   },
   {
    "id": "openbmb/MiniCPM-o-5_5",
-   "likes": 972,
+   "likes": 988,
    "downloads": 3182,
    "task": "any-to-any"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
-   "likes": 12695,
+   "likes": 12718,
    "downloads": 639930,
    "task": "image-text-to-text"
   },
   {
    "id": "sand-ai/MAGI-2",
-   "likes": 693,
+   "likes": 698,
    "downloads": 1919,
    "task": "text-to-video"
   },
   {
    "id": "FermionResearch/Neutrino-2",
-   "likes": 1249,
+   "likes": 1255,
    "downloads": 21384,
    "task": "text-generation"
   },
   {
    "id": "neuphonic/neutts-mini-1",
-   "likes": 1021,
+   "likes": 1026,
    "downloads": 22587,
    "task": "text-to-speech"
   }
  ],
- "updated": "2027-01-01T05:22:35.546Z",
+ "updated": "2027-01-01T08:51:53.144Z",
  "updatedDay": "2026-11-06"
 }
