@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-02T05:20:53.509Z",
+ "fetched": "2027-01-02T05:23:11.382Z",
  "hours": 48,
  "sources": [
   {
@@ -397,15 +397,15 @@
     },
     {
      "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWmVJNkd5RXpOMElXSTlQcEUxUXRUY2VFYWptVDFLeWM3TWJJVXRJQ08yekNxMXBHY0Nod3l2aXJvc1FLUl85d1NHMUhBaWlERTdXQXBSdEVMSmI0ZVJwbnlRV3Rzam4xd2U4LVdKM3ZxazZCeHJxX2F6LUxxR2FlWEx0RQ?oc=5",
-     "date": "2027-01-01T05:14:49.000Z",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWFkQUNqMzhMSE12cVRZbTMwQS1HalNjWDF1NWMxMjVNMDRrWXUzWlFLaF9xYzhmS3VXLWZCcmVFZ19xUDlOQUtiVUVFWkJCTm9IcTdkUUxtSzBJbnFkNTh3Wl9VTXd0Y3pOUUVHbFRwWGlWU19EaUcxLWNXbEFCS1JKMWw?oc=5",
+     "date": "2027-01-01T21:22:45.000Z",
      "text": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
     {
      "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWFkQUNqMzhMSE12cVRZbTMwQS1HalNjWDF1NWMxMjVNMDRrWXUzWlFLaF9xYzhmS3VXLWZCcmVFZ19xUDlOQUtiVUVFWkJCTm9IcTdkUUxtSzBJbnFkNTh3Wl9VTXd0Y3pOUUVHbFRwWGlWU19EaUcxLWNXbEFCS1JKMWw?oc=5",
-     "date": "2027-01-01T21:22:45.000Z",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWmVJNkd5RXpOMElXSTlQcEUxUXRUY2VFYWptVDFLeWM3TWJJVXRJQ08yekNxMXBHY0Nod3l2aXJvc1FLUl85d1NHMUhBaWlERTdXQXBSdEVMSmI0ZVJwbnlRV3Rzam4xd2U4LVdKM3ZxazZCeHJxX2F6LUxxR2FlWEx0RQ?oc=5",
+     "date": "2027-01-01T05:14:49.000Z",
      "text": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil Auto Motor und Sport",
      "via": "Auto Motor und Sport"
     },
@@ -1133,9 +1133,16 @@
   },
   {
    "name": "Google News: Gebrauchtwagenmarkt",
-   "ok": false,
-   "error": "HTTP 429",
-   "items": []
+   "ok": true,
+   "items": [
+    {
+     "title": "Käufer im Vorteil und Händler im Gegenwind auf dem heimischen Gebrauchtwagenmarkt - Ungarn Heute",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVVzYi1aZkE0WkZTMzNFZk1ieVZSc0ZvMnduTFZXM2ZRcVdBTnBZZ2diN0xfTXVVTTNFQ2M0aFNjMTdOS0hrdU1LY3BxVVUwaTV2LWFnc2F6ZmFpYVkyNF90RVUxNEdldG52dFNFX2NfWGZycktmQTR2WHF0b28td2tkZXYxcXdCeFM2d1F0dXFMNUFuQzI4TkF4MkhsdjFoa0hBbGNaNERZRnNrVWt6VkFkZDZPTVUxZ3c?oc=5",
+     "date": "2026-12-29T12:18:17.000Z",
+     "text": "Käufer im Vorteil und Händler im Gegenwind auf dem heimischen Gebrauchtwagenmarkt Ungarn Heute",
+     "via": "Ungarn Heute"
+    }
+   ]
   },
   {
    "name": "Google News: Porsche 911",
@@ -1460,8 +1467,8 @@
   },
   {
    "name": "Google News: Szene Hamburg",
-   "ok": false,
-   "error": "HTTP 429",
+   "focus": "Treffen, Messen, Ausfahrten und Szene-Neuigkeiten in Hamburg und Norddeutschland. Rubrik Szene & Termine. Keine Unfall- oder Polizeimeldungen, keine Tuner-Kontrollen.",
+   "ok": true,
    "items": []
   }
  ]
