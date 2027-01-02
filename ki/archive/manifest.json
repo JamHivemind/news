@@ -1,6 +1,30 @@
 {
   "briefs": [
     {
+      "date": "2027-01-02",
+      "file": "2027-01-02.html",
+      "headline": "Anthropic schickte Chat-Titel jahrelang an Betrugsschutz-Dienst",
+      "count": 16,
+      "sources": 11,
+      "cats": {
+        "Claude & Anthropic": 2,
+        "Modelle & Releases": 1,
+        "Regulierung & Politik": 5,
+        "Tools & Agenten": 1,
+        "Forschung & Deep Tech": 2,
+        "KI im Alltag & Beruf": 2,
+        "Business & Funding": 3
+      },
+      "ents": {
+        "Anthropic": 4,
+        "OpenAI": 4,
+        "xAI": 1,
+        "Google": 1,
+        "Meta": 1,
+        "Mistral": 1
+      }
+    },
+    {
       "date": "2027-01-01",
       "file": "2027-01-01.html",
       "headline": "Hacker erbeuten Code von zwei Gemini-Modellen",
