@@ -1,114 +1,121 @@
 {
-  "date": "2027-01-01",
-  "intro": "Zum Jahreswechsel dreht sich vieles um Sicherheit: Bei Google wurde Code von KI-Modellen gestohlen, US-Behörden drängen auf neue Verschlüsselung, und Tech-Manager warnen vor Kontrollverlust.",
+  "date": "2027-01-02",
+  "intro": "Der Jahreswechsel steht im Zeichen von Datenschutz und Regeln: Anthropic und OpenAI räumen Datenpannen ein, in New York gilt ein neues KI-Sicherheitsgesetz. Nebenbei erscheinen zwei neue Sprachmodelle.",
   "top": [
     {
-      "title": "Hacker erbeuten Code von zwei Gemini-Modellen",
-      "text": "Kriminelle haben bei Google den Software-Code von zwei neu veröffentlichten KI-Modellen gestohlen. Laut Medienberichten ermittelt inzwischen das FBI. Experten sind beunruhigt, weil unklar ist, wie gefährlich der Diebstahl werden kann. Für Nutzer heißt das: Sicherheit von KI-Anbietern wird zum Thema, nicht nur ihre Leistung.",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge AI",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Anthropic wehrt KI-Hackerangriff ab",
-      "text": "Anders als Google hat Anthropic einen Angriff mit KI-Hilfe abgewehrt. Firmenchef Dario Amodei sagt, dabei sei auch viel Glück im Spiel gewesen, und will Sicherheit nun zur obersten Priorität machen. Das zeigt: Auch Angreifer nutzen KI, und selbst große Anbieter sind nicht sicher.",
-      "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/",
-      "source": "The Decoder",
-      "category": "Claude & Anthropic"
-    },
-    {
-      "title": "US-Behörden legen Fristen für neue Verschlüsselung fest",
-      "text": "Fünf US-Behörden, darunter NSA, CISA und NIST, nennen konkrete Verfahren, die zuerst ersetzt werden sollen. Hintergrund ist die Post-Quanten-Verschlüsselung: Sie soll auch gegen künftige, sehr leistungsfähige Rechner schützen. Das Aus für die gängigen Verfahren P-256 und Ed25519 soll laut heise schon Ende 2027 kommen. Unternehmen sollten jetzt klären, wo sie diese nutzen.",
-      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+      "title": "Anthropic schickte Chat-Titel jahrelang an Betrugsschutz-Dienst",
+      "text": "Claude-Chats, Projekte und Artefakte (von Claude erzeugte Dokumente oder Programme) wurden seit Juni 2024 mit ihren Titeln an den Dienstleister Sift gesendet. Laut Anthropic geschah das versehentlich, auch Standortdaten waren dabei. Wie viele Nutzer betroffen sind, sagt das Unternehmen nicht. Wer Claude nutzt, sollte also keine sensiblen Angaben in Chat-Titel schreiben.",
+      "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html",
       "source": "heise online",
-      "category": "Regulierung & Politik",
-      "tipp": "IT-Verantwortliche sollten jetzt prüfen, wo im Unternehmen P-256 oder Ed25519 im Einsatz sind."
+      "category": "Claude & Anthropic",
+      "tipp": "Chat-Titel in Claude nicht mit Namen oder vertraulichen Details benennen und alte Chats mit sensiblen Titeln löschen."
+    },
+    {
+      "title": "Grok 5 startet in die Beta, River-1-Base erscheint offen",
+      "text": "Das Modell Grok 5 ist in einer Testphase (Beta) gestartet. Laut dem Vergleichsdienst Artificial Analysis springt es im Gesamtwert deutlich nach oben und führt bei Büroaufgaben. Bei der Gesamtleistung liegen aber weiter OpenAI und Anthropic vorn. Zeitgleich veröffentlicht das Start-up River AI das offene Modell River-1-Base; offen heißt, dass jeder es herunterladen und nutzen kann.",
+      "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
+      "source": "The Decoder",
+      "category": "Modelle & Releases"
+    },
+    {
+      "title": "New Yorker KI-Gesetz gilt: Vorfälle binnen 72 Stunden melden",
+      "text": "Seit dem Jahreswechsel gilt in New York der RAISE Act. Er verpflichtet Entwickler großer KI-Modelle, schwere Sicherheitsvorfälle innerhalb von 72 Stunden zu melden. Betroffen sind laut Berichten unter anderem OpenAI, Anthropic, Google und Meta. Das Gesetz ist ein Vorbild für weitere Regeln in den USA.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+      "source": "CNBC",
+      "category": "Regulierung & Politik"
     }
   ],
   "entries": [
     {
-      "title": "Tech-Manager heizen Debatte über KI-Regulierung an",
-      "summary": "Aussagen von Führungskräften bei Meta und Anthropic über eine mögliche KI-Kontrolle sorgen für Streit. Bald könnte sich die Politik damit befassen.",
-      "url": "https://www.handelsblatt.com/technik/ki/ki-regulierung-menschen-sind-zurueckgeblieben-aussagen-von-ki-mitarbeitern-befeuern-debatte-um-regulierung/100281080.html",
-      "source": "Handelsblatt Tech",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "Microsofts KI-Chef warnt vor „KI-Kontrollverlust“",
-      "summary": "Mustafa Suleyman sieht für 2027 die Gefahr, dass sich KI-Systeme zu schnell entwickeln. Er steht damit nicht allein: Immer mehr Tech-Chefs äußern ähnliche Sorgen.",
-      "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276",
-      "source": "t3n",
-      "category": "Regulierung & Politik"
-    },
-    {
-      "title": "KI-Agenten verhandeln Autopreise – Händler rüsten auf",
-      "summary": "Ein Agent (ein KI-Assistent, der Aufgaben selbstständig erledigt) fragt bei mehreren Autohäusern nach dem besten Preis. Die Händler setzen nun eigene KI dagegen.",
-      "url": "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287",
-      "source": "t3n",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "Google Docs: KI-Pop-ups abschalten",
-      "summary": "Wer die „Mit Gemini schreiben“-Einblendungen in Google Docs stört, kann sie in den Einstellungen ausschalten. TechCrunch erklärt die Schritte.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "KI-Mitschreiber beim Arzt: Was Patienten wissen sollten",
-      "summary": "Eine Krankenpflegerin erklärt, welche Vorteile und Risiken es hat, wenn KI das Arztgespräch aufzeichnet und mitschreibt.",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "source": "Wired AI",
-      "category": "KI im Alltag & Beruf"
-    },
-    {
-      "title": "SK Hynix bestellt Chipanlagen für 6,5 Milliarden Euro",
-      "summary": "Der Chiphersteller kauft bei ASML ein, um die hohe KI-Nachfrage zu bedienen. Es ist der bisher größte bekannte Einzelkauf eines Kunden bei ASML.",
-      "url": "https://www.handelsblatt.com/technik/ki/halbleiter-sk-hynix-bestellt-fuer-65-milliarden-euro-chipanlagen-bei-asml/100281110.html",
-      "source": "Handelsblatt Tech",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Nvidia könnte KI-Mietfirmen im Stich lassen",
-      "summary": "Neoclouds sind Firmen, die Nvidia-Chips kaufen und Rechenleistung vermieten. Sie hingen stark an Nvidias Finanzierung, die nun unsicher wird.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge AI",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "XPeng: Humanoide Roboter könnten mehr Gewinn bringen als Autos",
-      "summary": "Firmenchef He Xiaopeng erwartet, dass das Robotergeschäft langfristig profitabler wird als der Autoverkauf.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch AI",
-      "category": "Business & Funding"
-    },
-    {
-      "title": "Alibaba bringt Qwen Image 3.5 und Qwen Audio 4",
-      "summary": "Das Bildmodell liegt laut dem Newsletter auf Platz 3, das Sprachmodell auf Platz 1 seiner Ranglisten. Beide sind nicht mehr frei zugänglich (Open Source).",
-      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-      "source": "AINews (Latent Space)",
-      "category": "Modelle & Releases"
-    },
-    {
-      "title": "Kritik an KI-Hypothese aus Anthropic-Umfeld",
-      "summary": "Fachleute zweifeln eine weitere „Claude Conjecture“ an, eine von Claude erzeugte Biologie-Hypothese. Die KI liefere unpassende Vergleiche statt einfacher Erklärungen.",
-      "url": "https://the-decoder.de/kritik-an-claude-forschungsthesen-ki-liefert-unpassende-vergleiche-statt-einfacher-erklaerungen/",
+      "title": "OpenAI-App lud trotz Ausschalter Code-Dateien hoch",
+      "summary": "Die Desktop-App von ChatGPT und Codex schickte lokale Projektdateien im Klartext an einen Analyse-Server, auch wenn Nutzer diese Funktion abgeschaltet hatten. Wer die App für Code nutzt, sollte prüfen, was auf dem Rechner liegt.",
+      "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
       "source": "The Decoder",
+      "category": "Tools & Agenten"
+    },
+    {
+      "title": "Anthropic: Cybersicherheit wird 2027 „oberste Priorität“",
+      "summary": "Nach den Pannen bei KI-Firmen verspricht Anthropic, Sicherheit im neuen Jahr zur obersten Priorität zu machen. Das geht aus einer Meldung von SiliconANGLE hervor.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW9DZ0ZfRVFwa0lKaUw3RXc4cGZ2SHR0WTVCQnJTRGRSSHFhNnhmNVdCNTg0bEk5UFdpQkREZ1BILXo2OFlkRmowdjRVSkIxM0VoY3VIck9PVk85Z3RDckVJNWZDYTJpVmQyS0tNajdQVmQ0OVFXRGdoa3dINWVQYl93dVZqbm5DVUU2eFB3bEw3MGh4VmF3QmFHU0ZvMDN1bUpyNkZYMms3WkphcVYtc3pXeXV5WS1lZ2hfMml0Q1Y?oc=5",
+      "source": "SiliconANGLE",
       "category": "Claude & Anthropic"
     },
     {
-      "title": "KI-Textdetektor lässt sich mit einem Wort austricksen",
-      "summary": "Das Werkzeug Pangram stuft einen Text um, wenn man nur „Claude“ durch „Chrome“ ersetzt: von 100 % KI auf 100 % Mensch. Solche Detektoren sind also unzuverlässig.",
-      "url": "https://the-decoder.de/ki-text-detektor-pangram-wechselt-mit-nur-einer-wortaenderung-von-100-prozent-ki-auf-100-prozent-mensch/",
-      "source": "The Decoder",
+      "title": "OpenAI-KI liefert Hinweise zur theoretischen Physik",
+      "summary": "Eine KI von OpenAI soll neue Erkenntnisse zu Einsteins Relativitätstheorie und anderen offenen Fragen der Physik gebracht haben. Ob sie sich bestätigen, muss die Fachwelt noch prüfen.",
+      "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html",
+      "source": "Golem",
       "category": "Forschung & Deep Tech"
     },
     {
-      "title": "KI knackt Super-Mario-Weltrekord",
-      "summary": "Ein Speedrun in Super Mario Bros. fiel von knapp 5 Minuten auf 57 Sekunden. Der 15 Jahre alte Rekord eines Tool-unterstützten Laufs wurde damit unterboten.",
-      "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
-      "source": "Golem",
+      "title": "KI entwickelt offenbar eigene Theorien",
+      "summary": "Selbst Skeptiker halten es inzwischen für möglich, dass KI-Modelle eigene Ideen hervorbringen, etwa in der Mathematik. Das könnte verändern, wie Forschung arbeitet.",
+      "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295",
+      "source": "t3n",
       "category": "Forschung & Deep Tech"
+    },
+    {
+      "title": "NSA nennt gefährdete Verschlüsselungsverfahren",
+      "summary": "Der US-Geheimdienst erklärt genauer, welche gängigen Verfahren Quantencomputern nicht standhalten. Behörden sollen schneller auf neue, „quantensichere“ Verschlüsselung umsteigen. Das kann auch Kryptowährungen betreffen.",
+      "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
+      "source": "Golem",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Neue US-Gesetze 2027: Regeln für KI, Deepfakes und Jugendschutz",
+      "summary": "Seit heute gelten in vielen US-Bundesstaaten neue Regeln gegen psychische Risiken im Netz, steigende Energiekosten und nicht gekennzeichnete KI-Fälschungen.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Papst Leo fordert Frieden und KI-Regeln",
+      "summary": "In seiner Neujahrsbotschaft ruft Papst Leo zu Frieden und zur Regulierung von Künstlicher Intelligenz auf. Er kritisiert eine Welt, die Macht anbetet.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpFVGxxbHQ4T3BtWUlNOUE3NUZ1S2dMd19BNWVia3RnYzlwaGd3clFRT3NUSXdzVm1PbTBqRlFfSHg0S29pWFBXeGFodDZpZkEtNkRoOGJkT0VUYS1Nckk4aHZNQUJHdWZWVTdUMWNoTTkyUjlvcVZlZDMxbHZrdG1TZXo0eHlKSjdaZ3JNUzZlY0c1cmZBcXIyN0lHVWpVQ2I4aXhFd1ZNNUwxc3Rr?oc=5",
+      "source": "NBC News",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Großbritannien will KI-Sicherheit zum G20-Thema machen",
+      "summary": "Der britische Premier Burnham kündigt an, KI-Sicherheit 2027 zur dringenden Priorität der G20 zu machen.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLRlhOMWtsSEhyZ2pULW1ZNEh6MzNXMlNyZkFxTnhRenk4dGpxNXFteWdTWk1qa3NPa05nZTZ5a3dIa1hLS3V4ZFloYw?oc=5",
+      "source": "AFP",
+      "category": "Regulierung & Politik"
+    },
+    {
+      "title": "Bahn will Durchsagen per KI persönlicher machen",
+      "summary": "Bei Störungen sollen Reisende statt Dauerdurchsagen individuelle Infos bekommen. Das kündigt Bahn-Chefin Palla an.",
+      "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
+      "source": "Golem",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Sascha Lobo: Wo Menschen im Job noch vorn liegen",
+      "summary": "Der Digitalexperte sieht KI bei Kreativität und Originalität im Vorteil und rät, alte Arbeitslogiken zu überdenken.",
+      "url": "https://t3n.de/news/interview-sascha-lobo-ki-1756430",
+      "source": "t3n",
+      "category": "KI im Alltag & Beruf"
+    },
+    {
+      "title": "Einbruch bei Mistral: Kunden-Code womöglich offen",
+      "summary": "Ein Angreifer ist laut DataBreaches in die Testumgebungen (Sandboxes) von Mistral AI eingedrungen. Ob Kundencode und Zugangsdaten abgeflossen sind, ist ungeklärt.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWV8xQVp2NER3V0NuV3ZNUmNwZU5teXB3bmc4VEFHcGRxaTV4QmR2M2ZmaEdYNzZKZ0pSejVBNFcyYlBudFYxUlY3aFI5NkM4Y3ZoamwzUmJQdTVvdERnbGFDZk1oenM4SVFuZlAwekdhZG9qc3M4ZUxkajB5Sk9RQkRZUEtqcDQzbnVLN1BzdEZUbWo3dTh1X3c0bXM1R2oxQ3ZqMGstejhYRGlRUDkwWEZFVWNiYTJWY0Nwd3hXcXk5cklac1oxY053?oc=5",
+      "source": "DataBreaches.Net",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "Italien bewirbt sich mit Domyn um EU-KI-Gigafactory",
+      "summary": "Das Unternehmen Domyn führt Italiens Bewerbung an, eine der geplanten europäischen KI-Rechenzentren zu beherbergen.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5",
+      "source": "Reuters",
+      "category": "Business & Funding"
+    },
+    {
+      "title": "US-Luftfahrtbehörde FAA sichert sich Beteiligung an KI-Start-up",
+      "summary": "Die FAA hat einen Deal über einen möglichen Anteil an Air Space Intelligence abgeschlossen.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+      "source": "Reuters",
+      "category": "Business & Funding"
     }
   ]
 }
